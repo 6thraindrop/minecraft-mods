@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"bountiful_seas:pond_snail",
+		"garden_patch:tomato",
+		"thousand_dishes:vinegar",
+		"garden_patch:green_onion"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:snail_tomato_noodles",
+		"count": 1
+	}
+}

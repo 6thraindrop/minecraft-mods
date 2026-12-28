@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"spice_route:rosemary",
+		"spice_route:thyme",
+		"spice_route:lavender",
+		"minecraft:honey_bottle"
+	],
+	"time": 18000,
+	"result": {
+		"id": "thousand_dishes:herb_liqueur",
+		"count": 1
+	}
+}

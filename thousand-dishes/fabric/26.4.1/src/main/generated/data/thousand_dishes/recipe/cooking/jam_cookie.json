@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:wheat_flour",
+		"thousand_dishes:butter",
+		"thousand_dishes:berry_jam"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:jam_cookie",
+		"count": 1
+	}
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_transmitter": {
+      "conditions": {
+        "items": [
+          {
+            "items": "patina_circuits:transmitter"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "patina_circuits:antenna"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_transmitter"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "patina_circuits:antenna"
+    ]
+  }
+}

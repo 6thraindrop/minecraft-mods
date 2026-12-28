@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:chicken_feet",
+		"thousand_dishes:spicy_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:spicy_chicken_feet",
+		"count": 1
+	}
+}

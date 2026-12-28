@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:rice_flour",
+		"thousand_dishes:cheese",
+		"minecraft:sugar"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:cheese_balls",
+		"count": 1
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:chocolate",
+		"thousand_dishes:whipped_cream"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:chocolate_tart",
+		"count": 1
+	}
+}

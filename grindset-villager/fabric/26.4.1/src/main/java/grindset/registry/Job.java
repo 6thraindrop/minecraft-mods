@@ -25,7 +25,7 @@ public enum Job {
 	TOOLSMITH(VillagerProfession.TOOLSMITH),
 	WEAPONSMITH(VillagerProfession.WEAPONSMITH),
 	/** 요리 모드의 요리사. */
-	COOK(ResourceKey.create(Registries.VILLAGER_PROFESSION, Identifier.fromNamespaceAndPath("bountiful_cooking", "cook")));
+	COOK(ResourceKey.create(Registries.VILLAGER_PROFESSION, Identifier.fromNamespaceAndPath("thousand_dishes", "cook")));
 
 	public final ResourceKey<VillagerProfession> profession;
 

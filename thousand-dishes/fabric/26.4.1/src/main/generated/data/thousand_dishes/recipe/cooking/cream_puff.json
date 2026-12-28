@@ -1,0 +1,15 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:wheat_flour",
+		"thousand_dishes:butter",
+		"#minecraft:eggs",
+		"thousand_dishes:custard"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:cream_puff",
+		"count": 1
+	}
+}

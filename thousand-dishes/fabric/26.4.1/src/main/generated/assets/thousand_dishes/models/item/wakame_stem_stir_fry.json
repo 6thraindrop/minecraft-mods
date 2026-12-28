@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "thousand_dishes:item/wakame_stem_stir_fry"
+	}
+}

@@ -3,14 +3,14 @@
 		{
 			"condition": "fabric:all_mods_loaded",
 			"values": [
-				"coin_village_trade"
+				"currency_reform"
 			]
 		}
 	],
 	"type": "minecraft:crafting_shapeless",
 	"ingredients": [
 		"minecraft:paper",
-		"coin_village_trade:silver_coin"
+		"currency_reform:silver_coin"
 	],
 	"result": {
 		"id": "grindset_villager:registration_card"

@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:wheat_flour",
+		"minecraft:cocoa_beans"
+	],
+	"time": 200,
+	"result": {
+		"id": "minecraft:cookie",
+		"count": 8
+	}
+}

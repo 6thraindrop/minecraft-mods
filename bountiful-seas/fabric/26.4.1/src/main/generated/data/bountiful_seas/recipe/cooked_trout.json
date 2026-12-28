@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": "bountiful_seas:trout",
+	"result": {
+		"id": "bountiful_seas:cooked_trout"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

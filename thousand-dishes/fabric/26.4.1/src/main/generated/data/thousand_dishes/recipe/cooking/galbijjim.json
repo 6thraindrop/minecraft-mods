@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"#thousand_dishes:beef_cuts",
+		"thousand_dishes:bulgogi_sauce",
+		"orchardist:chestnut",
+		"orchardist:jujube",
+		"orchardist:pear"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:galbijjim",
+		"count": 1
+	}
+}

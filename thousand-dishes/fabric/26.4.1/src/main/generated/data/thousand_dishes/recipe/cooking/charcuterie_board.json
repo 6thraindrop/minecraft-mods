@@ -1,0 +1,31 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains",
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:prosciutto",
+		"thousand_dishes:salami",
+		"thousand_dishes:cheese",
+		"orchardist:olive",
+		"#thousand_dishes:nuts"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:charcuterie_board",
+		"count": 1
+	}
+}

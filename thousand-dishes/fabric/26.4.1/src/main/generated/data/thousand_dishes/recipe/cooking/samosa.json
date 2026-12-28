@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"minecraft:potato",
+		"thousand_dishes:curry_powder"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:samosa",
+		"count": 1
+	}
+}

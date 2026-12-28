@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:pork_fat"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:lard",
+		"count": 1
+	}
+}

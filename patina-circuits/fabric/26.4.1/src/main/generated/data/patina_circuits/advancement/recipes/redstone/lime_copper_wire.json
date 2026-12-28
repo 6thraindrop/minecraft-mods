@@ -1,0 +1,46 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_copper_wire": {
+      "conditions": {
+        "items": [
+          {
+            "items": "patina_circuits:copper_wire"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_lime_carpet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:lime_carpet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "patina_circuits:lime_copper_wire"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_copper_wire"
+    ],
+    [
+      "has_the_recipe",
+      "has_lime_carpet"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "patina_circuits:lime_copper_wire"
+    ]
+  }
+}

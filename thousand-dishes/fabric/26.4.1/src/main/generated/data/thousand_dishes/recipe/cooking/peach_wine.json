@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"orchardist:peach",
+		"minecraft:sugar"
+	],
+	"time": 18000,
+	"result": {
+		"id": "thousand_dishes:peach_wine",
+		"count": 1
+	}
+}

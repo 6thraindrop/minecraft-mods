@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": "bountiful_seas:arapaima",
+	"result": {
+		"id": "bountiful_seas:cooked_arapaima"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

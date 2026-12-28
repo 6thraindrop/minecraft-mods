@@ -1,0 +1,13 @@
+{
+	"values": [
+		"minecraft:pumpkin_seeds",
+		{
+			"id": "gain_grains:peanut",
+			"required": false
+		},
+		{
+			"id": "cash_crops:cotton",
+			"required": false
+		}
+	]
+}

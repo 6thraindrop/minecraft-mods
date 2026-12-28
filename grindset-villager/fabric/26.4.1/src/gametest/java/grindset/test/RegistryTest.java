@@ -88,7 +88,7 @@ public class RegistryTest {
 			RegistryBlock block = RegistryContent.BLOCKS.get(job);
 			if (job.isAvailable()) {
 				// 다른 모드의 블록은 이 클래스를 읽을 때 아직 없을 수 있어 여기서 찾는다
-				Item work = job == Job.COOK ? BuiltInRegistries.ITEM.getValue(Identifier.fromNamespaceAndPath("bountiful_cooking", "oven")) : WORK_BLOCKS.get(job);
+				Item work = job == Job.COOK ? BuiltInRegistries.ITEM.getValue(Identifier.fromNamespaceAndPath("thousand_dishes", "oven")) : WORK_BLOCKS.get(job);
 				ItemStack made = craft(test, work, gold, work, Items.OAK_PLANKS, Items.BOOK, Items.BIRCH_PLANKS, Items.AIR, Items.OAK_PLANKS, Items.AIR);
 				expect(test, made.is(block.asItem()) && made.getCount() == 1, job + " 등록소를 만들어야 한다: " + made);
 				// 재료로 넣은 블록이 정말 그 직업의 작업대인지 바닐라에 물어본다

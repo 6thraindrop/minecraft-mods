@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "bountiful_tests",
+	"version": "1.0.0",
+	"name": "Rule Tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"bountifulcrops.test.AllCropsRulesTest",
+			"bountifulcrops.test.FruitRulesTest",
+			"bountifulcrops.test.GrainRulesTest",
+			"bountifulcrops.cooking.CookingRulesTest",
+			"bountifulcrops.cooking.CookTest",
+			"bountifulcrops.cooking.SproutTest",
+			"bountifulcrops.irrigation.IrrigationRulesTest",
+			"bountifulcrops.irrigation.TankAndPaddyRulesTest",
+			"bountifulcrops.test.MushroomRulesTest",
+			"bountifulcrops.test.VanillaCropRulesTest"
+		],
+		"fabric-client-gametest": ["bountifulcrops.cooking.CookingLookTest"]
+	},
+	"depends": { "orchardist": "*", "garden_patch": "*", "gain_grains": "*", "spice_route": "*", "cash_crops": "*", "fungi_folk": "*", "aquaworks": "*", "thousand_dishes": "*" }
+}

@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cross",
+	"textures": {
+		"cross": "garden_patch:block/cherry_tomato_stage0"
+	}
+}

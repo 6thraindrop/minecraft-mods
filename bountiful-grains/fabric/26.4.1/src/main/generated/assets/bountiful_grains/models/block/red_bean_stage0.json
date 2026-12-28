@@ -1,6 +1,0 @@
-{
-	"parent": "minecraft:block/cross",
-	"textures": {
-		"cross": "bountiful_grains:block/red_bean_stage0"
-	}
-}

@@ -1,0 +1,38 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "garden_patch:ginseng_seeds"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "garden_patch:ginseng",
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 3,
+							"max": 6
+						}
+					},
+					"condition": {
+						"type": "minecraft:match_block",
+						"blocks": "garden_patch:ginseng_crop",
+						"state": {
+							"age": "7"
+						}
+					}
+				}
+			]
+		}
+	]
+}

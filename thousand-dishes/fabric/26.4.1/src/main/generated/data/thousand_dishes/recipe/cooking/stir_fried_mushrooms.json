@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#thousand_dishes:mushrooms",
+		"#thousand_dishes:neutral_oils"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:stir_fried_mushrooms",
+		"count": 1
+	}
+}

@@ -1,0 +1,38 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "fungi_folk:neungi_spawn"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "fungi_folk:neungi",
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 3,
+							"max": 6
+						}
+					},
+					"condition": {
+						"type": "minecraft:match_block",
+						"blocks": "fungi_folk:neungi_crop",
+						"state": {
+							"age": "3"
+						}
+					}
+				}
+			]
+		}
+	]
+}

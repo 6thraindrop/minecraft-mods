@@ -1,0 +1,15 @@
+{
+	"values": [
+		"gain_grains:wandering_trader/emerald_rice",
+		"gain_grains:wandering_trader/emerald_barley",
+		"gain_grains:wandering_trader/emerald_oat",
+		"gain_grains:wandering_trader/emerald_corn",
+		"gain_grains:wandering_trader/emerald_buckwheat",
+		"gain_grains:wandering_trader/emerald_soybean",
+		"gain_grains:wandering_trader/emerald_red_bean",
+		"gain_grains:wandering_trader/emerald_peanut",
+		"gain_grains:wandering_trader/emerald_sesame",
+		"gain_grains:wandering_trader/emerald_rye",
+		"gain_grains:wandering_trader/emerald_mung_bean"
+	]
+}

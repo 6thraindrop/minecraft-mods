@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "light_gray_copper_wire",
+  "key": {
+    "#": {
+      "fabric:type": "fabric:components",
+      "base": "patina_circuits:copper_wire",
+      "components": {
+        "patina_circuits:oxidation": "weathered"
+      }
+    },
+    "C": "minecraft:light_gray_carpet"
+  },
+  "pattern": [
+    "###",
+    "#C#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "patina_circuits:light_gray_copper_wire",
+    "components": {
+      "patina_circuits:oxidation": "weathered"
+    }
+  }
+}

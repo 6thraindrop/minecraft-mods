@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_seas:dried_laver",
+		"thousand_dishes:rice_flour"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:laver_bugak",
+		"count": 1
+	}
+}

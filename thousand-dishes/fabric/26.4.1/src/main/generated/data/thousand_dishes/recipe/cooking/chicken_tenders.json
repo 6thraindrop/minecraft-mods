@@ -1,0 +1,15 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:chicken_breast",
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs",
+		"thousand_dishes:mustard"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:chicken_tenders",
+		"count": 1
+	}
+}

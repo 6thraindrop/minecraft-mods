@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:rice_flour",
+		"orchardist:strawberry",
+		"thousand_dishes:sweet_red_bean"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:strawberry_mochi",
+		"count": 1
+	}
+}

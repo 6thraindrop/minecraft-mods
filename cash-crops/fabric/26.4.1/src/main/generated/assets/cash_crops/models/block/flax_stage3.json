@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cross",
+	"textures": {
+		"cross": "cash_crops:block/flax_stage3"
+	}
+}

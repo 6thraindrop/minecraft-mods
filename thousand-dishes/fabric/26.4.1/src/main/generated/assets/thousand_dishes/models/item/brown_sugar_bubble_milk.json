@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "thousand_dishes:item/brown_sugar_bubble_milk"
+	}
+}

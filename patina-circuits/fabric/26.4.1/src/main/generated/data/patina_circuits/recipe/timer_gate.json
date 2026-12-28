@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "R": "minecraft:redstone",
+    "C": "minecraft:copper_ingot",
+    "X": "minecraft:clock"
+  },
+  "pattern": [
+    " X ",
+    "RCR"
+  ],
+  "result": {
+    "id": "patina_circuits:timer_gate"
+  }
+}

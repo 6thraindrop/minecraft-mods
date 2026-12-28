@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:cooked_rice",
+		"bountiful_seas:eel",
+		"thousand_dishes:teriyaki_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:eel_rice_bowl",
+		"count": 1
+	}
+}

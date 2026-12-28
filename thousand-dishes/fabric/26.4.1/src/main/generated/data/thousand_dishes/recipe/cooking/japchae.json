@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:glass_noodles",
+		"garden_patch:spinach",
+		"fungi_folk:wood_ear",
+		"minecraft:carrot",
+		"thousand_dishes:soy_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:japchae",
+		"count": 1
+	}
+}

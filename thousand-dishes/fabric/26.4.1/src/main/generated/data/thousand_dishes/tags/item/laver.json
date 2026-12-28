@@ -1,0 +1,9 @@
+{
+	"values": [
+		"minecraft:dried_kelp",
+		{
+			"id": "bountiful_seas:dried_laver",
+			"required": false
+		}
+	]
+}

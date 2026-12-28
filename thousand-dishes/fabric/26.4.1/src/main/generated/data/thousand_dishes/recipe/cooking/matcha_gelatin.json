@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:setting_agents",
+		"spice_route:tea_leaf",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:matcha_gelatin",
+		"count": 1
+	}
+}

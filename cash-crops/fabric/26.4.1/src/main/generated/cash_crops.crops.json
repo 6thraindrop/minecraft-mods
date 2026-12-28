@@ -1,0 +1,111 @@
+[
+	{
+		"id": "rapeseed",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "cash_crops:rapeseed"
+	},
+	{
+		"id": "cotton",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"summer",
+			"autumn",
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "cash_crops:cotton"
+	},
+	{
+		"id": "flax",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"summer"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "cash_crops:flax"
+	},
+	{
+		"id": "ramie",
+		"kind": "field",
+		"climate": "wet",
+		"seasons": [
+			"summer",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "cash_crops:ramie"
+	},
+	{
+		"id": "indigo",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "cash_crops:indigo"
+	},
+	{
+		"id": "sugar_beet",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "cash_crops:sugar_beet"
+	},
+	{
+		"id": "jute",
+		"kind": "field",
+		"climate": "wet",
+		"seasons": [
+			"summer",
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "cash_crops:jute"
+	},
+	{
+		"id": "stevia",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "cash_crops:stevia"
+	}
+]

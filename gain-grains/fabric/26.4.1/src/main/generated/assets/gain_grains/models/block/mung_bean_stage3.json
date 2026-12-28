@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cross",
+	"textures": {
+		"cross": "gain_grains:block/mung_bean_stage3"
+	}
+}

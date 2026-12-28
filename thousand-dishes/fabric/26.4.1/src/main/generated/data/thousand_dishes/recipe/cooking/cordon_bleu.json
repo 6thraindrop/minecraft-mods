@@ -1,0 +1,15 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:chicken_breast",
+		"thousand_dishes:ham",
+		"thousand_dishes:cheese",
+		"minecraft:bread"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:cordon_bleu",
+		"count": 1
+	}
+}

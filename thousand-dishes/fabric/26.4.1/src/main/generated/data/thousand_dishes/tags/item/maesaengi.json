@@ -1,0 +1,12 @@
+{
+	"values": [
+		{
+			"id": "bountiful_seas:maesaengi",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:dried_maesaengi",
+			"required": false
+		}
+	]
+}

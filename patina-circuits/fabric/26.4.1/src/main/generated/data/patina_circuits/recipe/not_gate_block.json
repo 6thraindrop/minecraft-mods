@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "patina_circuits:not_gate",
+    "patina_circuits:not_gate",
+    "patina_circuits:not_gate",
+    "patina_circuits:not_gate",
+    "patina_circuits:not_gate",
+    "patina_circuits:not_gate",
+    "patina_circuits:not_gate",
+    "patina_circuits:not_gate"
+  ],
+  "result": {
+    "id": "patina_circuits:not_gate_block"
+  }
+}

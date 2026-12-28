@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:butter",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:melon_bread",
+		"count": 1
+	}
+}

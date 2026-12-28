@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:tomato_sauce",
+		"thousand_dishes:cheese",
+		"spice_route:basil"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:margherita_pizza",
+		"count": 1
+	}
+}

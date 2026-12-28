@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"#G#",
+		"GTG",
+		"#G#"
+	],
+	"key": {
+		"#": "#minecraft:planks",
+		"G": "minecraft:glass",
+		"T": "picky_climate:trellis"
+	},
+	"result": {
+		"id": "picky_climate:greenhouse"
+	}
+}

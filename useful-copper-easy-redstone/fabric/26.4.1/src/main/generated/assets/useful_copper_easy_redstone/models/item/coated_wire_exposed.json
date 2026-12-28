@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "useful_copper_easy_redstone:item/wire_ends_exposed",
-    "layer1": "useful_copper_easy_redstone:item/wire_coat"
-  }
-}

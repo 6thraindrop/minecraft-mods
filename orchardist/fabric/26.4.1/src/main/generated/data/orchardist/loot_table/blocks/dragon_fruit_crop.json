@@ -1,0 +1,38 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "orchardist:dragon_fruit_seeds"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "orchardist:dragon_fruit",
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 3,
+							"max": 6
+						}
+					},
+					"condition": {
+						"type": "minecraft:match_block",
+						"blocks": "orchardist:dragon_fruit_crop",
+						"state": {
+							"age": "7"
+						}
+					}
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"minecraft:cocoa_beans",
+		"minecraft:sugar",
+		"minecraft:milk_bucket"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:chocolate",
+		"count": 2
+	}
+}

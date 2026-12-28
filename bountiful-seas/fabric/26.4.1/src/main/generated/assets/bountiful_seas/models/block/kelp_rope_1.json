@@ -1,0 +1,6 @@
+{
+	"parent": "bountiful_seas:block/hanging_from_rope",
+	"textures": {
+		"plant": "bountiful_seas:block/kelp_rope_1"
+	}
+}

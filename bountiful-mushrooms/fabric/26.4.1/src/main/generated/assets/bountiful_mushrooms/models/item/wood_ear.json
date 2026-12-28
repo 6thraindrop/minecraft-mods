@@ -1,6 +1,0 @@
-{
-	"parent": "minecraft:item/generated",
-	"textures": {
-		"layer0": "bountiful_mushrooms:item/wood_ear"
-	}
-}

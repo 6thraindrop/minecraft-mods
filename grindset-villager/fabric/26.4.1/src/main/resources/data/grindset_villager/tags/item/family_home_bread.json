@@ -2,91 +2,91 @@
 	"values": [
 		"#c:foods/bread",
 		{
-			"id": "bountiful_cooking:red_bean_bun",
+			"id": "thousand_dishes:red_bean_bun",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:rye_bread",
+			"id": "thousand_dishes:rye_bread",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:flaxseed_bread",
+			"id": "thousand_dishes:flaxseed_bread",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:corn_bread",
+			"id": "thousand_dishes:corn_bread",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:garlic_bread",
+			"id": "thousand_dishes:garlic_bread",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:focaccia",
+			"id": "thousand_dishes:focaccia",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:croissant",
+			"id": "thousand_dishes:croissant",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:cinnamon_roll",
+			"id": "thousand_dishes:cinnamon_roll",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:banana_bread",
+			"id": "thousand_dishes:banana_bread",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:naan",
+			"id": "thousand_dishes:naan",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:cheese_bread",
+			"id": "thousand_dishes:cheese_bread",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:bagel",
+			"id": "thousand_dishes:bagel",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:brioche",
+			"id": "thousand_dishes:brioche",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:pretzel",
+			"id": "thousand_dishes:pretzel",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:walnut_bread",
+			"id": "thousand_dishes:walnut_bread",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:melon_bread",
+			"id": "thousand_dishes:melon_bread",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:red_bean_bread",
+			"id": "thousand_dishes:red_bean_bread",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:cream_bread",
+			"id": "thousand_dishes:cream_bread",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:soboro_bread",
+			"id": "thousand_dishes:soboro_bread",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:seaweed_soda_bread",
+			"id": "thousand_dishes:seaweed_soda_bread",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:salt_bread",
+			"id": "thousand_dishes:salt_bread",
 			"required": false
 		},
 		{
-			"id": "bountiful_cooking:sausage_bread",
+			"id": "thousand_dishes:sausage_bread",
 			"required": false
 		}
 	]

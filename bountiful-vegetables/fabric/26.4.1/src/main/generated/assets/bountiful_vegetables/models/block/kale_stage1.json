@@ -1,6 +1,0 @@
-{
-	"parent": "minecraft:block/cross",
-	"textures": {
-		"cross": "bountiful_vegetables:block/kale_stage1"
-	}
-}

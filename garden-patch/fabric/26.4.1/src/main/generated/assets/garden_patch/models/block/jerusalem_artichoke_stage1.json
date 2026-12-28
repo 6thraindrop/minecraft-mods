@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cross",
+	"textures": {
+		"cross": "garden_patch:block/jerusalem_artichoke_stage1"
+	}
+}

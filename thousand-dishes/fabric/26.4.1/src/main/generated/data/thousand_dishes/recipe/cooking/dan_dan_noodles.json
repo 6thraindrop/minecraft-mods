@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"#thousand_dishes:pork_cuts",
+		"gain_grains:peanut",
+		"thousand_dishes:chili_oil"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:dan_dan_noodles",
+		"count": 1
+	}
+}

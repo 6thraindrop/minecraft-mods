@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"bountiful_seas:anchovy",
+		"thousand_dishes:salt",
+		"thousand_dishes:olive_oil"
+	],
+	"time": 6000,
+	"result": {
+		"id": "thousand_dishes:anchovy_fillets",
+		"count": 1
+	}
+}

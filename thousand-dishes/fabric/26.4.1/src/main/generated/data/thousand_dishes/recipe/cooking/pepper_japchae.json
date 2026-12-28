@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#thousand_dishes:pork_cuts",
+		"garden_patch:bell_pepper",
+		"garden_patch:onion",
+		"thousand_dishes:oyster_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:pepper_japchae",
+		"count": 1
+	}
+}

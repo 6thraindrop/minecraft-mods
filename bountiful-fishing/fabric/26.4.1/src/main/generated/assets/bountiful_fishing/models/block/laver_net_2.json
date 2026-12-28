@@ -1,7 +1,0 @@
-{
-	"parent": "bountiful_fishing:block/growing_on_net",
-	"textures": {
-		"plant": "bountiful_fishing:block/laver_net_2",
-		"cover": "bountiful_fishing:block/laver_net_cover_2"
-	}
-}

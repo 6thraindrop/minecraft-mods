@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"#minecraft:eggs",
+		"fungi_folk:shiitake",
+		"thousand_dishes:soy_sauce"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:chawanmushi",
+		"count": 1
+	}
+}

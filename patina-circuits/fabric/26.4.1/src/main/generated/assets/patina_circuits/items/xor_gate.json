@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "patina_circuits:block/xor_gate"
+  }
+}

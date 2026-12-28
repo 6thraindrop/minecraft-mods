@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_latch_gate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "patina_circuits:latch_gate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "patina_circuits:latch_gate_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_latch_gate"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "patina_circuits:latch_gate_block"
+    ]
+  }
+}

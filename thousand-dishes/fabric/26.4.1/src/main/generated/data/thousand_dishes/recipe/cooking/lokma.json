@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"minecraft:honey_bottle"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:lokma",
+		"count": 1
+	}
+}

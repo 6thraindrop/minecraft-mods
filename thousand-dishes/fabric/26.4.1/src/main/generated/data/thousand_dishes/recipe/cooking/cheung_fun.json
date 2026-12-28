@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:rice_flour",
+		"#thousand_dishes:shrimp",
+		"thousand_dishes:soy_sauce"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:cheung_fun",
+		"count": 1
+	}
+}

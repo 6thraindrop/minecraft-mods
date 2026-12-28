@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:chili_oil",
+		"thousand_dishes:doubanjiang",
+		"fungi_folk:wood_ear",
+		"garden_patch:bok_choy",
+		"thousand_dishes:noodles"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:mala_soup",
+		"count": 1
+	}
+}

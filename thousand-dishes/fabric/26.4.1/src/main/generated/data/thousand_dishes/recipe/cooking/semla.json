@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"spice_route:cardamom",
+		"thousand_dishes:whipped_cream",
+		"orchardist:almond"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:semla",
+		"count": 1
+	}
+}

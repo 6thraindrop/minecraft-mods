@@ -1,0 +1,686 @@
+[
+	{
+		"id": "napa_cabbage",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:napa_cabbage"
+	},
+	{
+		"id": "cabbage",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:cabbage"
+	},
+	{
+		"id": "lettuce",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 2,
+		"fruit": "garden_patch:lettuce"
+	},
+	{
+		"id": "spinach",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "garden_patch:spinach"
+	},
+	{
+		"id": "perilla",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 2,
+		"fruit": "garden_patch:perilla"
+	},
+	{
+		"id": "kale",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:kale"
+	},
+	{
+		"id": "bok_choy",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "garden_patch:bok_choy"
+	},
+	{
+		"id": "water_dropwort",
+		"kind": "water",
+		"climate": "wet",
+		"seasons": [
+			"spring",
+			"winter",
+			"dry"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:water_dropwort"
+	},
+	{
+		"id": "garlic_chives",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"summer",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "garden_patch:garlic_chives"
+	},
+	{
+		"id": "mustard_greens",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "garden_patch:mustard_greens"
+	},
+	{
+		"id": "arugula",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 2,
+		"fruit": "garden_patch:arugula"
+	},
+	{
+		"id": "celery",
+		"kind": "field",
+		"climate": "wet",
+		"seasons": [
+			"spring",
+			"autumn",
+			"rainy",
+			"dry"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:celery"
+	},
+	{
+		"id": "daikon",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:daikon"
+	},
+	{
+		"id": "turnip",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:turnip"
+	},
+	{
+		"id": "sweet_potato",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:sweet_potato"
+	},
+	{
+		"id": "onion",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:onion"
+	},
+	{
+		"id": "garlic",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:garlic"
+	},
+	{
+		"id": "green_onion",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:green_onion"
+	},
+	{
+		"id": "ginger",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:ginger"
+	},
+	{
+		"id": "burdock",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "garden_patch:burdock"
+	},
+	{
+		"id": "lotus_root",
+		"kind": "water",
+		"climate": "wet",
+		"seasons": [
+			"summer",
+			"autumn",
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:lotus_root"
+	},
+	{
+		"id": "balloon_flower",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"summer",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "garden_patch:balloon_flower"
+	},
+	{
+		"id": "ginseng",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"summer",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "garden_patch:ginseng"
+	},
+	{
+		"id": "jerusalem_artichoke",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:jerusalem_artichoke"
+	},
+	{
+		"id": "cassava",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "garden_patch:cassava"
+	},
+	{
+		"id": "tomato",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:tomato"
+	},
+	{
+		"id": "cucumber",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:cucumber"
+	},
+	{
+		"id": "eggplant",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:eggplant"
+	},
+	{
+		"id": "chili_pepper",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:chili_pepper"
+	},
+	{
+		"id": "bell_pepper",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:bell_pepper"
+	},
+	{
+		"id": "zucchini",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:zucchini"
+	},
+	{
+		"id": "kabocha",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "garden_patch:kabocha"
+	},
+	{
+		"id": "broccoli",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:broccoli"
+	},
+	{
+		"id": "cauliflower",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:cauliflower"
+	},
+	{
+		"id": "asparagus",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "garden_patch:asparagus"
+	},
+	{
+		"id": "artichoke",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"spring",
+			"summer",
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "garden_patch:artichoke"
+	},
+	{
+		"id": "kohlrabi",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:kohlrabi"
+	},
+	{
+		"id": "brussels_sprout",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:brussels_sprout"
+	},
+	{
+		"id": "bracken",
+		"kind": "field",
+		"climate": "wet",
+		"seasons": [
+			"spring",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:bracken"
+	},
+	{
+		"id": "mugwort",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "garden_patch:mugwort"
+	},
+	{
+		"id": "chicory",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:chicory"
+	},
+	{
+		"id": "parsnip",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:parsnip"
+	},
+	{
+		"id": "jicama",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:jicama"
+	},
+	{
+		"id": "konjac",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "garden_patch:konjac"
+	},
+	{
+		"id": "water_chestnut",
+		"kind": "water",
+		"climate": "wet",
+		"seasons": [
+			"summer",
+			"autumn",
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:water_chestnut"
+	},
+	{
+		"id": "red_radish",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 2,
+		"fruit": "garden_patch:red_radish"
+	},
+	{
+		"id": "cherry_tomato",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:cherry_tomato"
+	},
+	{
+		"id": "jalapeno",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"summer",
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "garden_patch:jalapeno"
+	},
+	{
+		"id": "leek",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "garden_patch:leek"
+	}
+]

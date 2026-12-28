@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:rice_flour",
+		"minecraft:sugar"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:twisted_doughnut",
+		"count": 1
+	}
+}

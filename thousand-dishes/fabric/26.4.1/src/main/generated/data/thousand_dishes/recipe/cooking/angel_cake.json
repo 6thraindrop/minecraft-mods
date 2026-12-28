@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:meringue",
+		"thousand_dishes:wheat_flour"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:angel_cake",
+		"count": 1
+	}
+}

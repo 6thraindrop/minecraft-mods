@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:bamboo_shoot",
+		"#thousand_dishes:beef_cuts",
+		"thousand_dishes:soy_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:bamboo_shoot_beef",
+		"count": 1
+	}
+}

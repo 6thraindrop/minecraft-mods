@@ -2,6 +2,11 @@ plugins {
 	id 'net.fabricmc.fabric-loom' version "${loom_version}" apply false
 }
 
+// 폴더마다 모드 파일의 이름
+ext.fileNames = [
+	core: 'picky-climate', fruits: 'orchardist', vegetables: 'garden-patch', grains: 'gain-grains', herbs: 'spice-route', mushrooms: 'fungi-folk', others: 'cash-crops',
+	seasons: 'farming-season', irrigation: 'aquaworks', cooking: 'thousand-dishes'
+]
 ext.cropMods = ['fruits', 'vegetables', 'grains', 'herbs', 'mushrooms', 'others']
 // 플레이어가 따로 설치하는 모드
 ext.releasedMods = cropMods + ['seasons']
@@ -9,7 +14,7 @@ ext.releasedMods = cropMods + ['seasons']
 subprojects {
 	apply plugin: 'net.fabricmc.fabric-loom'
 
-	base.archivesName = "bountiful-${project.name}"
+	base.archivesName = rootProject.fileNames[project.name] ?: "our-${project.name}"
 
 	dependencies {
 		minecraft "com.mojang:minecraft:${project.minecraft_version}"

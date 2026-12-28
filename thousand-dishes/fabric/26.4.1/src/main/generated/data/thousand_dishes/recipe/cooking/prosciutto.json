@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"thousand_dishes:pork_leg",
+		"thousand_dishes:salt"
+	],
+	"time": 12000,
+	"result": {
+		"id": "thousand_dishes:prosciutto",
+		"count": 1
+	}
+}

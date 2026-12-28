@@ -3,13 +3,13 @@
 		{
 			"condition": "fabric:all_mods_loaded",
 			"values": [
-				"coin_village_trade"
+				"currency_reform"
 			]
 		},
 		{
 			"condition": "fabric:all_mods_loaded",
 			"values": [
-				"bountiful_cooking"
+				"thousand_dishes"
 			]
 		}
 	],
@@ -20,7 +20,7 @@
 			"conditions": {
 				"items": [
 					{
-						"items": "bountiful_cooking:oven"
+						"items": "thousand_dishes:oven"
 					}
 				]
 			}

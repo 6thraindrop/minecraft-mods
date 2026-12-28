@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:buckwheat_sprouts",
+		"thousand_dishes:chili_powder",
+		"thousand_dishes:vinegar",
+		"thousand_dishes:sesame_oil"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:buckwheat_sprout_salad",
+		"count": 1
+	}
+}

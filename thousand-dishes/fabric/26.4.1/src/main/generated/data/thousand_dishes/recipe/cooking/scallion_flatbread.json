@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"garden_patch:green_onion",
+		"#thousand_dishes:neutral_oils"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:scallion_flatbread",
+		"count": 1
+	}
+}

@@ -3,7 +3,7 @@
 		{
 			"condition": "fabric:all_mods_loaded",
 			"values": [
-				"coin_village_trade"
+				"currency_reform"
 			]
 		}
 	],

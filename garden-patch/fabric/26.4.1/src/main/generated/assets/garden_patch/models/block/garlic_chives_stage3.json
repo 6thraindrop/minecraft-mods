@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cross",
+	"textures": {
+		"cross": "garden_patch:block/garlic_chives_stage3"
+	}
+}

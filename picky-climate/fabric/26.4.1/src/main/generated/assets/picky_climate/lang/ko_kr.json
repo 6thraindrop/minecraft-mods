@@ -1,0 +1,22 @@
+{
+	"block.picky_climate.trellis": "지지대",
+	"block.picky_climate.withered_crop": "시든 작물",
+	"block.picky_climate.greenhouse": "온실 블록",
+	"tooltip.picky_climate.greenhouse": "%s×%s 안에서 위아래 1칸까지의 유리 블록을 온실 지붕으로 만든다",
+	"climate.picky_climate.temperate": "온대",
+	"climate.picky_climate.cold": "추움",
+	"climate.picky_climate.hot": "더움",
+	"climate.picky_climate.dry": "건조",
+	"climate.picky_climate.wet": "습지",
+	"tooltip.picky_climate.climate": "기후: %s",
+	"tooltip.picky_climate.season": "제철: %s",
+	"tooltip.picky_climate.fruit_season": "열매 철: %s",
+	"tooltip.picky_climate.tropics": "열대에서는: %s",
+	"season.picky_climate.spring": "봄",
+	"season.picky_climate.summer": "여름",
+	"season.picky_climate.autumn": "가을",
+	"season.picky_climate.winter": "겨울",
+	"season.picky_climate.rainy": "우기",
+	"season.picky_climate.dry": "건기",
+	"gamerule.picky_climate.vanilla_crop_rules": "바닐라 작물에도 기후, 제철, 우클릭 수확 적용"
+}

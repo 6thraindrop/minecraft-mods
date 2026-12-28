@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:rice_flour",
+		"orchardist:coconut",
+		"minecraft:sugar"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:coconut_pancake",
+		"count": 1
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"#thousand_dishes:mushrooms",
+		"thousand_dishes:cheese"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:mushroom_pizza",
+		"count": 1
+	}
+}

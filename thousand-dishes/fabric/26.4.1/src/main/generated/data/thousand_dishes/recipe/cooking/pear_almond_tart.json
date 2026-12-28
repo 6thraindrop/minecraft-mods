@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"orchardist:pear",
+		"orchardist:almond",
+		"thousand_dishes:butter"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:pear_almond_tart",
+		"count": 1
+	}
+}

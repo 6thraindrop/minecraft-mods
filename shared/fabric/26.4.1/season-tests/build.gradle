@@ -1,0 +1,21 @@
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = 'bountiful_season_tests'
+		enableGameTests = true
+		// 작물 그림을 볼 때만 직접 돌린다: gradlew :season-tests:runClientGameTest
+		enableClientGameTests = true
+	}
+}
+
+// 시험 도우미(RuleTest)는 tests의 것을 함께 쓴다
+sourceSets.gametest.java {
+	srcDir rootProject.file('shared/fabric/26.4.1/tests/src/gametest/java')
+	exclude '**/*RulesTest.java', '**/cooking/**'
+}
+
+dependencies {
+	implementation project(':core')
+	rootProject.releasedMods.each { implementation project(":$it") }
+	implementation project(':irrigation')
+}

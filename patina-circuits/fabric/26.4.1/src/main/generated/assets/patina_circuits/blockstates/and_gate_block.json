@@ -1,0 +1,50 @@
+{
+  "variants": {
+    "facing=north,powered=false": {
+      "model": "patina_circuits:block/and_gate_block"
+    },
+    "facing=north,powered=true": {
+      "model": "patina_circuits:block/and_gate_block_on"
+    },
+    "facing=east,powered=false": {
+      "model": "patina_circuits:block/and_gate_block",
+      "y": 90
+    },
+    "facing=east,powered=true": {
+      "model": "patina_circuits:block/and_gate_block_on",
+      "y": 90
+    },
+    "facing=south,powered=false": {
+      "model": "patina_circuits:block/and_gate_block",
+      "y": 180
+    },
+    "facing=south,powered=true": {
+      "model": "patina_circuits:block/and_gate_block_on",
+      "y": 180
+    },
+    "facing=west,powered=false": {
+      "model": "patina_circuits:block/and_gate_block",
+      "y": 270
+    },
+    "facing=west,powered=true": {
+      "model": "patina_circuits:block/and_gate_block_on",
+      "y": 270
+    },
+    "facing=up,powered=false": {
+      "model": "patina_circuits:block/and_gate_block",
+      "x": 270
+    },
+    "facing=up,powered=true": {
+      "model": "patina_circuits:block/and_gate_block_on",
+      "x": 270
+    },
+    "facing=down,powered=false": {
+      "model": "patina_circuits:block/and_gate_block",
+      "x": 90
+    },
+    "facing=down,powered=true": {
+      "model": "patina_circuits:block/and_gate_block_on",
+      "x": 90
+    }
+  }
+}

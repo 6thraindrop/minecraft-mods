@@ -1,8 +1,0 @@
-{
-	"parent": "minecraft:block/orientable",
-	"textures": {
-		"side": "bountiful_cooking:block/oven_side",
-		"front": "bountiful_cooking:block/oven_front",
-		"top": "bountiful_cooking:block/oven_top"
-	}
-}

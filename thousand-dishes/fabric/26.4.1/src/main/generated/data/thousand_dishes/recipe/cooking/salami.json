@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"thousand_dishes:ground_meat",
+		"thousand_dishes:lard",
+		"thousand_dishes:salt"
+	],
+	"time": 12000,
+	"result": {
+		"id": "thousand_dishes:salami",
+		"count": 1
+	}
+}

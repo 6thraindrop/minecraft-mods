@@ -1,0 +1,28 @@
+{
+	"variants": {
+		"age=0": {
+			"model": "spice_route:block/aloe_stage0"
+		},
+		"age=1": {
+			"model": "spice_route:block/aloe_stage0"
+		},
+		"age=2": {
+			"model": "spice_route:block/aloe_stage1"
+		},
+		"age=3": {
+			"model": "spice_route:block/aloe_stage1"
+		},
+		"age=4": {
+			"model": "spice_route:block/aloe_stage2"
+		},
+		"age=5": {
+			"model": "spice_route:block/aloe_stage2"
+		},
+		"age=6": {
+			"model": "spice_route:block/aloe_stage2"
+		},
+		"age=7": {
+			"model": "spice_route:block/aloe_stage3"
+		}
+	}
+}

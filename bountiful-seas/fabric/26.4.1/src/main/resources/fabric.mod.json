@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "bountiful_seas",
+	"version": "${version}",
+	"name": "Bountiful Seas",
+	"description": "Different fish live in different waters: warm and frozen seas, the deep, rivers, lakes, swamps, jungles, mountains and caves.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["bountifulfishing.BountifulFishing"],
+		"client": ["bountifulfishing.client.BountifulFishingClient"]
+	},
+	"mixins": ["bountiful_seas.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

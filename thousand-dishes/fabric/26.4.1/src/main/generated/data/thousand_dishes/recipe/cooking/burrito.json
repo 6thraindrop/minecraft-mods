@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"gain_grains:corn",
+		"thousand_dishes:cooked_rice",
+		"gain_grains:soybean",
+		"thousand_dishes:cheese",
+		"thousand_dishes:salsa"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:burrito",
+		"count": 1
+	}
+}

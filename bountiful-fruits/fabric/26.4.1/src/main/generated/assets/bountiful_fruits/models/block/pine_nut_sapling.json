@@ -1,6 +1,0 @@
-{
-	"parent": "minecraft:block/cross",
-	"textures": {
-		"cross": "bountiful_fruits:block/pine_nut_sapling"
-	}
-}

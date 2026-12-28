@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#thousand_dishes:beef_cuts",
+		"thousand_dishes:glass_noodles",
+		"garden_patch:lotus_root",
+		"thousand_dishes:chili_oil",
+		"thousand_dishes:doubanjiang"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:mala_xiang_guo",
+		"count": 1
+	}
+}

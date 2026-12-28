@@ -1,0 +1,15 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "patina_circuits:block/transmitter"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "patina_circuits:block/radio_digit_2_0"
+      }
+    ]
+  }
+}

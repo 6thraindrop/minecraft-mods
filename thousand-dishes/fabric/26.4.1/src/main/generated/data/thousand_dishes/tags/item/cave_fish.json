@@ -1,0 +1,20 @@
+{
+	"values": [
+		{
+			"id": "bountiful_seas:blind_cavefish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:cave_loach",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:cave_catfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:cave_sculpin",
+			"required": false
+		}
+	]
+}

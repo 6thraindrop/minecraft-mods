@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "patina_circuits:latch_gate",
+    "patina_circuits:latch_gate",
+    "patina_circuits:latch_gate",
+    "patina_circuits:latch_gate",
+    "patina_circuits:latch_gate",
+    "patina_circuits:latch_gate",
+    "patina_circuits:latch_gate",
+    "patina_circuits:latch_gate"
+  ],
+  "result": {
+    "id": "patina_circuits:latch_gate_block"
+  }
+}

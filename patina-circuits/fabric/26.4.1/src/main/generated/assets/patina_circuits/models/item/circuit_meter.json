@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "patina_circuits:item/circuit_meter"
+  }
+}

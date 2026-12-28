@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_seas:sturgeon",
+		"minecraft:bread",
+		"thousand_dishes:butter",
+		"orchardist:lemon"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:caviar_canape",
+		"count": 1
+	}
+}

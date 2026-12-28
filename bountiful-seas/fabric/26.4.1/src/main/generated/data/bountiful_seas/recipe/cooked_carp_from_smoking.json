@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": "bountiful_seas:carp",
+	"result": {
+		"id": "bountiful_seas:cooked_carp"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

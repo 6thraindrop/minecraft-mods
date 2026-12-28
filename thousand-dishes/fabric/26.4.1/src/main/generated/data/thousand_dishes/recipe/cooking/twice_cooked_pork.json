@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#thousand_dishes:pork_cuts",
+		"garden_patch:cabbage",
+		"thousand_dishes:doubanjiang",
+		"garden_patch:green_onion"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:twice_cooked_pork",
+		"count": 1
+	}
+}

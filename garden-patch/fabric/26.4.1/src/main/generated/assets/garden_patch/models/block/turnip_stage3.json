@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cross",
+	"textures": {
+		"cross": "garden_patch:block/turnip_stage3"
+	}
+}

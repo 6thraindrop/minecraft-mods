@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"garden_patch:brussels_sprout",
+		"thousand_dishes:butter"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:roasted_brussels_sprouts",
+		"count": 1
+	}
+}

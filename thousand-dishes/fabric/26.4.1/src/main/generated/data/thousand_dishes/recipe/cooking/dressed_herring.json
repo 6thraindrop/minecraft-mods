@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_seas:herring",
+		"minecraft:beetroot",
+		"minecraft:potato",
+		"minecraft:carrot",
+		"thousand_dishes:mayonnaise"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:dressed_herring",
+		"count": 1
+	}
+}

@@ -3,7 +3,7 @@
 		{
 			"condition": "fabric:all_mods_loaded",
 			"values": [
-				"coin_village_trade"
+				"currency_reform"
 			]
 		}
 	],
@@ -11,7 +11,7 @@
 	"category": "misc",
 	"key": {
 		"B": "#minecraft:beds",
-		"S": "coin_village_trade:silver_coin"
+		"S": "currency_reform:silver_coin"
 	},
 	"pattern": [
 		"BBB",

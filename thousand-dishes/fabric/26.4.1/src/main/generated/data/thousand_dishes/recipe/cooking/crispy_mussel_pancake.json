@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_seas:mussel",
+		"#minecraft:eggs",
+		"thousand_dishes:rice_flour",
+		"thousand_dishes:sambal"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:crispy_mussel_pancake",
+		"count": 1
+	}
+}

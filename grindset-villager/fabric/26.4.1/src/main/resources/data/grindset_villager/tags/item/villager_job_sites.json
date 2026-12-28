@@ -2,7 +2,7 @@
 	"values": [
 		"#c:villager_job_sites",
 		{
-			"id": "bountiful_cooking:oven",
+			"id": "thousand_dishes:oven",
 			"required": false
 		}
 	]

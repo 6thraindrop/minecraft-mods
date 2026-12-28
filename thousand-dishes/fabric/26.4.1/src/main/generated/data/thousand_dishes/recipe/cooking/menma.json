@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"thousand_dishes:bamboo_shoot",
+		"thousand_dishes:salt"
+	],
+	"time": 12000,
+	"result": {
+		"id": "thousand_dishes:menma",
+		"count": 1
+	}
+}

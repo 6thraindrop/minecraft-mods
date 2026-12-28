@@ -1,0 +1,10 @@
+{
+	"schemaVersion": 1,
+	"id": "lightpath-test",
+	"version": "1.0.0",
+	"name": "Lightpath Test",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-client-gametest": ["lightpath.test.BeaconTeleportClientTest"]
+	}
+}

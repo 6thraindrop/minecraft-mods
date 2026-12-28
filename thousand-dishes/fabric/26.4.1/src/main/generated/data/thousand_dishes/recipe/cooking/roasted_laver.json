@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_seas:dried_laver",
+		"thousand_dishes:sesame_oil",
+		"thousand_dishes:salt"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:roasted_laver",
+		"count": 1
+	}
+}

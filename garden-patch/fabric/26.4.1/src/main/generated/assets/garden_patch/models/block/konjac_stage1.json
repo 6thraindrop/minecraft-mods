@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cross",
+	"textures": {
+		"cross": "garden_patch:block/konjac_stage1"
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#minecraft:eggs",
+		"thousand_dishes:soy_sauce",
+		"minecraft:sugar"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:tamagoyaki",
+		"count": 1
+	}
+}

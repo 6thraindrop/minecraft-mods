@@ -15,33 +15,33 @@ Click a mod for its guide. Environment says where to install a mod for multiplay
 
 | Mod | What it does | Environment | Download |
 |---|---|---|---|
-| [Bountiful Core](bountiful-core/README.en.md) | Shared growing rules for the six Bountiful crop mods and Bountiful Seasons | Universal | [1.0.0](bountiful-core/fabric/26.4.1/bountiful-core-1.0.0.jar) |
-| [Bountiful Fruits](bountiful-fruits/README.en.md) | 55 berries, fruit trees and nut trees<br>Needs Bountiful Core | Universal | [1.0.0](bountiful-fruits/fabric/26.4.1/bountiful-fruits-1.0.0.jar) |
-| [Bountiful Vegetables](bountiful-vegetables/README.en.md) | 49 leafy greens, roots, fruiting vegetables and wild greens<br>Needs Bountiful Core | Universal | [1.0.0](bountiful-vegetables/fabric/26.4.1/bountiful-vegetables-1.0.0.jar) |
-| [Bountiful Grains](bountiful-grains/README.en.md) | 11 grains, beans and sesame<br>Needs Bountiful Core | Universal | [1.0.0](bountiful-grains/fabric/26.4.1/bountiful-grains-1.0.0.jar) |
-| [Bountiful Herbs](bountiful-herbs/README.en.md) | 30 herbs, spices, tea and coffee<br>Needs Bountiful Core | Universal | [1.0.0](bountiful-herbs/fabric/26.4.1/bountiful-herbs-1.0.0.jar) |
-| [Bountiful Mushrooms](bountiful-mushrooms/README.en.md) | 11 mushrooms grown on logs and substrate<br>Needs Bountiful Core | Universal | [1.0.0](bountiful-mushrooms/fabric/26.4.1/bountiful-mushrooms-1.0.0.jar) |
-| [Bountiful Other Crops](bountiful-others/README.en.md) | 8 crops for string, dye, sugar and oil<br>Needs Bountiful Core | Universal | [1.0.0](bountiful-others/fabric/26.4.1/bountiful-others-1.0.0.jar) |
-| [Bountiful Seasons](bountiful-seasons/README.en.md) | Four seasons, plus rainy and dry seasons in the tropics<br>Needs Bountiful Core | Universal | [1.0.0](bountiful-seasons/fabric/26.4.1/bountiful-seasons-1.0.0.jar) |
-| [Bountiful Irrigation](bountiful-irrigation/README.en.md) | Water farmland with pumps, pipes and sprinklers | Universal | [1.0.0](bountiful-irrigation/fabric/26.4.1/bountiful-irrigation-1.0.0.jar) |
-| [Bountiful Cooking](bountiful-cooking/README.en.md) | 1142 dishes from around the world, made with 10 kitchen tools | Universal | [1.0.0](bountiful-cooking/fabric/26.4.1/bountiful-cooking-1.0.0.jar) |
-| [Bountiful Fishing](bountiful-fishing/README.en.md) | 78 fish and seafood that depend on where you fish, plus 6 seaweeds | Universal | [1.0.0](bountiful-fishing/fabric/26.4.1/bountiful-fishing-1.0.0.jar) |
+| [Picky Climate](picky-climate/README.en.md) | Growing rules shared by the six crop mods and Farming Season | Universal | [1.1.0](picky-climate/fabric/26.4.1/picky-climate-1.1.0.jar) |
+| [Orchardist](orchardist/README.en.md) | 55 berries, fruit trees and nut trees<br>Needs Picky Climate | Universal | [1.1.0](orchardist/fabric/26.4.1/orchardist-1.1.0.jar) |
+| [Garden Patch](garden-patch/README.en.md) | 49 leafy greens, roots, fruiting vegetables and wild greens<br>Needs Picky Climate | Universal | [1.1.0](garden-patch/fabric/26.4.1/garden-patch-1.1.0.jar) |
+| [Gain Grains](gain-grains/README.en.md) | 11 grains, beans and sesame<br>Needs Picky Climate | Universal | [1.1.0](gain-grains/fabric/26.4.1/gain-grains-1.1.0.jar) |
+| [Spice Route](spice-route/README.en.md) | 30 herbs, spices, tea and coffee<br>Needs Picky Climate | Universal | [1.1.0](spice-route/fabric/26.4.1/spice-route-1.1.0.jar) |
+| [Fungi Folk](fungi-folk/README.en.md) | 11 mushrooms grown on logs and substrate<br>Needs Picky Climate | Universal | [1.1.0](fungi-folk/fabric/26.4.1/fungi-folk-1.1.0.jar) |
+| [Cash Crops](cash-crops/README.en.md) | 8 crops for string, dye, sugar and oil<br>Needs Picky Climate | Universal | [1.1.0](cash-crops/fabric/26.4.1/cash-crops-1.1.0.jar) |
+| [Farming Season](farming-season/README.en.md) | Four seasons, plus rainy and dry seasons in the tropics<br>Needs Picky Climate | Universal | [1.1.0](farming-season/fabric/26.4.1/farming-season-1.1.0.jar) |
+| [Aquaworks](aquaworks/README.en.md) | Water farmland with pumps, pipes and sprinklers | Universal | [1.1.0](aquaworks/fabric/26.4.1/aquaworks-1.1.0.jar) |
+| [Thousand Dishes](thousand-dishes/README.en.md) | 1183 dishes from around the world, made with 10 kitchen tools | Universal | [1.1.0](thousand-dishes/fabric/26.4.1/thousand-dishes-1.1.0.jar) |
+| [Bountiful Seas](bountiful-seas/README.en.md) | 78 fish and seafood that depend on where you fish, plus 6 seaweeds | Universal | [1.1.0](bountiful-seas/fabric/26.4.1/bountiful-seas-1.1.0.jar) |
 
 ### Villagers
 
 | Mod | What it does | Environment | Download |
 |---|---|---|---|
-| [Coin & Village Trade](coin-village-trade/README.en.md) | Trade with coins instead of emeralds, many trades at a click | Universal | [2.0.0](coin-village-trade/fabric/26.4.1/coin-village-trade-2.0.0.jar) |
-| [Grindset Villager](grindset-villager/README.en.md) | Register villagers to trade in one place, put them to work and cut lag | Universal | [1.0.0](grindset-villager/fabric/26.4.1/grindset-villager-1.0.0.jar) |
+| [Currency Reform](currency-reform/README.en.md) | Trade with coins instead of emeralds, many trades at a click | Universal | [2.1.0](currency-reform/fabric/26.4.1/currency-reform-2.1.0.jar) |
+| [Grindset Villager](grindset-villager/README.en.md) | Register villagers to trade in one place, put them to work and cut lag | Universal | [1.1.0](grindset-villager/fabric/26.4.1/grindset-villager-1.1.0.jar) |
 
 ### Redstone and utilities
 
 | Mod | What it does | Environment | Download |
 |---|---|---|---|
-| [Useful Copper & Easy Redstone](useful-copper-easy-redstone/README.en.md) | Copper wires for walls and ceilings, and one-block logic gates | Universal | [1.0.0](useful-copper-easy-redstone/fabric/26.4.1/useful-copper-easy-redstone-1.0.0.jar) |
-| [Beacon Teleport](beacon-teleport/README.en.md) | Teleport between beacons from the beacon screen | Universal | [1.0.0](beacon-teleport/fabric/26.4.1/beaconteleport-1.0.0.jar) |
-| [Hearty Appetite](hearty-appetite/README.en.md) | More maximum health means a bigger appetite | Universal | [1.0.0](hearty-appetite/fabric/26.4.1/hearty-appetite-1.0.0.jar) |
-| [Number Status Bars](number-status-bars/README.en.md) | Health and hunger as bars with numbers | Client | [1.0.0](number-status-bars/fabric/26.4.1/number-status-bars-1.0.0.jar) |
+| [Patina Circuits](patina-circuits/README.en.md) | Copper wires for walls and ceilings, and one-block logic gates | Universal | [1.1.0](patina-circuits/fabric/26.4.1/patina-circuits-1.1.0.jar) |
+| [Lightpath](lightpath/README.en.md) | Teleport between beacons from the beacon screen | Universal | [1.1.0](lightpath/fabric/26.4.1/lightpath-1.1.0.jar) |
+| [Metabolism Boost](metabolism-boost/README.en.md) | More maximum health means a bigger appetite | Universal | [1.1.0](metabolism-boost/fabric/26.4.1/metabolism-boost-1.1.0.jar) |
+| [Too Many Hearts](too-many-hearts/README.en.md) | Health and hunger as bars with numbers | Client | [1.1.0](too-many-hearts/fabric/26.4.1/too-many-hearts-1.1.0.jar) |
 
 ## Installation
 
@@ -49,37 +49,62 @@ Click a mod for its guide. Environment says where to install a mod for multiplay
 2. Put [Fabric API](https://modrinth.com/mod/fabric-api) in your `mods` folder.
 3. Put the mods you want in your `mods` folder.
 
-The six crop mods and Seasons need Bountiful Core. All others work on their own.
+The six crop mods and Farming Season need Picky Climate. All others work on their own.
 
 ```mermaid
 flowchart LR
-  crops["Six crop mods"] --> core["Bountiful Core"]
-  seasons["Bountiful Seasons"] --> core
+  crops["Six crop mods"] --> core["Picky Climate"]
+  seasons["Farming Season"] --> core
 ```
 
-Grindset Villager does not start together with Coin & Village Trade 1.0.0. Use 2.0.0 or later.
+The crop mods are Orchardist, Garden Patch, Gain Grains, Spice Route, Fungi Folk and Cash Crops.
+
+## New names
+
+On 2026-12-28 every mod except Grindset Villager got a new name and ID. Remove the old files and add the new ones.
+
+**Worlds made with the old names do not carry over.** Blocks and items from the old mods disappear, so start a new world.
+
+| Old name | New name |
+|---|---|
+| Bountiful Core | Picky Climate |
+| Bountiful Fruits | Orchardist |
+| Bountiful Vegetables | Garden Patch |
+| Bountiful Grains | Gain Grains |
+| Bountiful Herbs | Spice Route |
+| Bountiful Mushrooms | Fungi Folk |
+| Bountiful Other Crops | Cash Crops |
+| Bountiful Seasons | Farming Season |
+| Bountiful Irrigation | Aquaworks |
+| Bountiful Cooking | Thousand Dishes |
+| Bountiful Fishing | Bountiful Seas |
+| Coin & Village Trade | Currency Reform |
+| Useful Copper & Easy Redstone | Patina Circuits |
+| Beacon Teleport | Lightpath |
+| Hearty Appetite | Metabolism Boost |
+| Number Status Bars | Too Many Hearts |
 
 ## Folders
 
 Everything is sorted by `mod/mod loader/Minecraft version/files`.
 
 ```
-bountiful-fishing/
+bountiful-seas/
   README.md          Korean guide
   README.en.md       English guide
   fabric/
     26.4.1/
-      bountiful-fishing-1.0.0.jar   the mod
+      bountiful-seas-1.1.0.jar   the mod
       src/                          source code
 ```
 
-`bountiful-shared` is not a mod. It holds lists, art tools and automated tests shared by the Bountiful mods.
+`shared` is not a mod. It holds lists, art tools and automated tests shared by the farming and cooking mods.
 
 ## Building
 
 You need Java 25. On Windows use `gradlew.bat` instead of `./gradlew`.
 
-- For Core, the crop mods, Seasons, Irrigation and Cooking, run `./gradlew build` in the top folder.
+- For Picky Climate, the six crop mods, Farming Season, Aquaworks and Thousand Dishes, run `./gradlew build` in the top folder.
 - For the others, run `./gradlew build` in `<mod>/fabric/26.4.1`.
 
 ## License

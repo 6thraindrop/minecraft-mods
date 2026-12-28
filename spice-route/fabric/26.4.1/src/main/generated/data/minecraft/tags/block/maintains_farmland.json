@@ -1,0 +1,28 @@
+{
+	"values": [
+		"spice_route:basil_crop",
+		"spice_route:mint_crop",
+		"spice_route:rosemary_crop",
+		"spice_route:thyme_crop",
+		"spice_route:cilantro_crop",
+		"spice_route:parsley_crop",
+		"spice_route:dill_crop",
+		"spice_route:sage_crop",
+		"spice_route:lavender_crop",
+		"spice_route:lemongrass_crop",
+		"spice_route:black_pepper_crop",
+		"spice_route:turmeric_crop",
+		"spice_route:vanilla_bean_crop",
+		"spice_route:saffron_crop",
+		"spice_route:cumin_crop",
+		"spice_route:tea_leaf_crop",
+		"spice_route:coffee_crop",
+		"spice_route:hop_crop",
+		"spice_route:chamomile_crop",
+		"spice_route:aloe_crop",
+		"spice_route:hibiscus_crop",
+		"spice_route:lemon_balm_crop",
+		"spice_route:cardamom_crop",
+		"spice_route:oregano_crop"
+	]
+}

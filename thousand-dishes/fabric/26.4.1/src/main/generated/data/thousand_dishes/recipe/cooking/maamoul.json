@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:wheat_flour",
+		"orchardist:date",
+		"thousand_dishes:butter",
+		"orchardist:pistachio"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:maamoul",
+		"count": 1
+	}
+}

@@ -1,0 +1,5 @@
+{
+	"trades": "#picky_climate:wandering_trader",
+	"amount": 3,
+	"random_sequence": "picky_climate:trade_set/wandering_trader"
+}

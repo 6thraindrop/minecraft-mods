@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "spice_route:item/star_anise_sapling"
+	}
+}

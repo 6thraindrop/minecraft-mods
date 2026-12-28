@@ -1,5 +1,0 @@
-{
-	"gamerule.bountiful_seasons.days_per_season": "한 계절의 날짜 수",
-	"commands.bountiful_seasons.season": "%s %s일째 (한 계절은 %s일)",
-	"commands.bountiful_seasons.season.none": "이곳에는 계절이 없습니다"
-}

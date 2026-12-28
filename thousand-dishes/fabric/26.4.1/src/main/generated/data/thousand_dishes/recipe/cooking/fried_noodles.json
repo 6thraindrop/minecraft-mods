@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:noodles"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:fried_noodles",
+		"count": 1
+	}
+}

@@ -1,0 +1,738 @@
+[
+	{
+		"id": "strawberry",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "orchardist:strawberry"
+	},
+	{
+		"id": "blueberry",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "orchardist:blueberry"
+	},
+	{
+		"id": "raspberry",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "orchardist:raspberry"
+	},
+	{
+		"id": "cranberry",
+		"kind": "field",
+		"climate": "wet",
+		"seasons": [
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "orchardist:cranberry"
+	},
+	{
+		"id": "grape",
+		"kind": "trellis",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "orchardist:grape"
+	},
+	{
+		"id": "muskmelon",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"summer",
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:muskmelon"
+	},
+	{
+		"id": "kiwi",
+		"kind": "trellis",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "orchardist:kiwi"
+	},
+	{
+		"id": "pineapple",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:pineapple"
+	},
+	{
+		"id": "passion_fruit",
+		"kind": "trellis",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "orchardist:passion_fruit"
+	},
+	{
+		"id": "dragon_fruit",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"summer",
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:dragon_fruit"
+	},
+	{
+		"id": "apple",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "minecraft:apple"
+	},
+	{
+		"id": "pear",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:pear"
+	},
+	{
+		"id": "peach",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:peach"
+	},
+	{
+		"id": "plum",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:plum"
+	},
+	{
+		"id": "cherry",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:cherry"
+	},
+	{
+		"id": "apricot",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:apricot"
+	},
+	{
+		"id": "persimmon",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:persimmon"
+	},
+	{
+		"id": "jujube",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:jujube"
+	},
+	{
+		"id": "chestnut",
+		"kind": "tree",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:chestnut"
+	},
+	{
+		"id": "walnut",
+		"kind": "tree",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:walnut"
+	},
+	{
+		"id": "almond",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"summer",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:almond"
+	},
+	{
+		"id": "tangerine",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"winter"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:tangerine"
+	},
+	{
+		"id": "orange",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:orange"
+	},
+	{
+		"id": "lemon",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"spring",
+			"winter",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "orchardist:lemon"
+	},
+	{
+		"id": "fig",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"summer",
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:fig"
+	},
+	{
+		"id": "pomegranate",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:pomegranate"
+	},
+	{
+		"id": "olive",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "orchardist:olive"
+	},
+	{
+		"id": "avocado",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:avocado"
+	},
+	{
+		"id": "banana",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:banana"
+	},
+	{
+		"id": "mango",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:mango"
+	},
+	{
+		"id": "coconut",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:coconut"
+	},
+	{
+		"id": "papaya",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:papaya"
+	},
+	{
+		"id": "lychee",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:lychee"
+	},
+	{
+		"id": "durian",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:durian"
+	},
+	{
+		"id": "loquat",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:loquat"
+	},
+	{
+		"id": "pine_nut",
+		"kind": "tree",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:pine_nut"
+	},
+	{
+		"id": "ginkgo_nut",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "orchardist:ginkgo_nut"
+	},
+	{
+		"id": "quince",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "orchardist:quince"
+	},
+	{
+		"id": "guava",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:guava"
+	},
+	{
+		"id": "mangosteen",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:mangosteen"
+	},
+	{
+		"id": "rambutan",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:rambutan"
+	},
+	{
+		"id": "jackfruit",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:jackfruit"
+	},
+	{
+		"id": "starfruit",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:starfruit"
+	},
+	{
+		"id": "date",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:date"
+	},
+	{
+		"id": "pecan",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:pecan"
+	},
+	{
+		"id": "hazelnut",
+		"kind": "tree",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:hazelnut"
+	},
+	{
+		"id": "pistachio",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:pistachio"
+	},
+	{
+		"id": "cashew",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "orchardist:cashew"
+	},
+	{
+		"id": "macadamia",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:macadamia"
+	},
+	{
+		"id": "blackberry",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "orchardist:blackberry"
+	},
+	{
+		"id": "green_grape",
+		"kind": "trellis",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "orchardist:green_grape"
+	},
+	{
+		"id": "green_plum",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "orchardist:green_plum"
+	},
+	{
+		"id": "lime",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "orchardist:lime"
+	},
+	{
+		"id": "grapefruit",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:grapefruit"
+	},
+	{
+		"id": "tamarind",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "orchardist:tamarind"
+	}
+]

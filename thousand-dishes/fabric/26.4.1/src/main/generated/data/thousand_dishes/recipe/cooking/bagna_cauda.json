@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:anchovy_fillets",
+		"garden_patch:garlic",
+		"thousand_dishes:olive_oil",
+		"thousand_dishes:butter",
+		"garden_patch:celery"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:bagna_cauda",
+		"count": 1
+	}
+}

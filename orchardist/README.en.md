@@ -1,0 +1,98 @@
+# Orchardist
+
+[한국어](README.md) | English
+
+55 berries, fruit trees and nut trees
+
+**Environment:** Universal (needed on both the server and the client)<br>
+**Download:** [orchardist-1.1.0.jar](fabric/26.4.1/orchardist-1.1.0.jar)
+
+- Tree fruit grows on the leaves: flower, unripe, ripe. Right-click to pick it and it grows again.
+- Fruit appears on leaves with nothing below them, never on leaves you placed yourself.
+- Trees use logs of similar vanilla trees. There are no new wood types.
+- In newly generated land, wild blueberries and raspberries replace sweet berry bushes.
+
+Climate, harvesting, greenhouses and how to get seeds are explained in the [Picky Climate guide](../picky-climate/README.en.md). Seasons only matter when [Farming Season](../farming-season/README.en.md) is installed.
+
+## Works well with
+
+- **Farming Season:** adds growing seasons.
+- **Aquaworks:** sprinklers make crops grow faster. Trees are not affected.
+- **Thousand Dishes:** turns the harvest into dishes.
+
+## List
+
+| Crop | Climate | Grown on | Harvest | Season | Edible raw |
+|---|---|---|---|---|---|
+| Strawberry | Temperate | Farmland | Grows back | Spring | Yes |
+| Blueberry | Cold | Farmland | Grows back | Summer | Yes |
+| Raspberry | Cold | Farmland | Grows back | Summer | Yes |
+| Cranberry | Wet | Farmland | Grows back | Autumn | Yes |
+| Grape | Temperate | Trellis | Grows back | Summer, Autumn | Yes |
+| Muskmelon | Dry | Farmland | Once | Summer | Yes |
+| Kiwi | Temperate | Trellis | Grows back | Summer, Autumn | Yes |
+| Pineapple | Hot | Farmland | Once | Rainy, Dry | Yes |
+| Passion Fruit | Hot | Trellis | Grows back | Rainy | Yes |
+| Dragon Fruit | Dry | Farmland | Grows back | Summer, Autumn | Yes |
+| Apple (vanilla) | Temperate | Tree | Grows back | Autumn | Yes |
+| Pear | Temperate | Tree | Grows back | Autumn | Yes |
+| Peach | Temperate | Tree | Grows back | Summer | Yes |
+| Plum | Temperate | Tree | Grows back | Summer | Yes |
+| Cherry | Temperate | Tree | Grows back | Summer | Yes |
+| Apricot | Temperate | Tree | Grows back | Summer | Yes |
+| Persimmon | Temperate | Tree | Grows back | Autumn | Yes |
+| Jujube | Temperate | Tree | Grows back | Autumn | Yes |
+| Chestnut | Cold | Tree | Grows back | Autumn | Yes |
+| Walnut | Cold | Tree | Grows back | Autumn | Yes |
+| Almond | Dry | Tree | Grows back | Summer | Yes |
+| Tangerine | Temperate | Tree | Grows back | Winter | Yes |
+| Orange | Hot | Tree | Grows back | Dry | Yes |
+| Lemon | Dry | Tree | Grows back | Spring, Winter | No |
+| Fig | Dry | Tree | Grows back | Summer, Autumn | Yes |
+| Pomegranate | Dry | Tree | Grows back | Autumn | Yes |
+| Olive | Dry | Tree | Grows back | Autumn | No |
+| Avocado | Hot | Tree | Grows back | Rainy, Dry | Yes |
+| Banana | Hot | Tree | Grows back | Rainy, Dry | Yes |
+| Mango | Hot | Tree | Grows back | Dry | Yes |
+| Coconut | Hot | Tree | Grows back | Rainy, Dry | Yes |
+| Papaya | Hot | Tree | Grows back | Rainy, Dry | Yes |
+| Lychee | Hot | Tree | Grows back | Rainy | Yes |
+| Durian | Hot | Tree | Grows back | Rainy | Yes |
+| Loquat | Temperate | Tree | Grows back | Summer | Yes |
+| Pine Nut | Cold | Tree | Grows back | Autumn | Yes |
+| Ginkgo Nut | Temperate | Tree | Grows back | Autumn | No |
+| Quince | Temperate | Tree | Grows back | Autumn | No |
+| Guava | Hot | Tree | Grows back | Rainy | Yes |
+| Mangosteen | Hot | Tree | Grows back | Rainy | Yes |
+| Rambutan | Hot | Tree | Grows back | Rainy | Yes |
+| Jackfruit | Hot | Tree | Grows back | Rainy | Yes |
+| Starfruit | Hot | Tree | Grows back | Rainy | Yes |
+| Date | Dry | Tree | Grows back | Autumn | Yes |
+| Pecan | Temperate | Tree | Grows back | Autumn | Yes |
+| Hazelnut | Cold | Tree | Grows back | Autumn | Yes |
+| Pistachio | Dry | Tree | Grows back | Autumn | Yes |
+| Cashew | Hot | Tree | Grows back | Dry | No |
+| Macadamia | Hot | Tree | Grows back | Rainy | Yes |
+| Blackberry | Temperate | Farmland | Grows back | Summer | Yes |
+| Green Grape | Temperate | Trellis | Grows back | Summer, Autumn | Yes |
+| Green Plum | Temperate | Tree | Grows back | Summer | No |
+| Lime | Hot | Tree | Grows back | Rainy | No |
+| Grapefruit | Hot | Tree | Grows back | Dry | Yes |
+| Tamarind | Hot | Tree | Grows back | Dry | Yes |
+
+## Installation
+
+You need:
+
+- Minecraft Java Edition 26.4.1
+- Fabric Loader 0.20.1 or later
+- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Picky Climate](../picky-climate/README.en.md)
+
+Put the downloaded file in your `mods` folder.
+
+On a server, both the server and every player need it.
+
+## License
+
+This repository has no open source license. All rights to the code and original art are reserved. Some textures come from other mods under the MIT License. See [orchardist-third-party-art.txt](fabric/26.4.1/src/main/generated/orchardist-third-party-art.txt) for credits.

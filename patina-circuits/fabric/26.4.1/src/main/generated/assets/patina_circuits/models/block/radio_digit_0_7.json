@@ -1,0 +1,106 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "digits": "patina_circuits:block/radio_digits",
+    "particle": "patina_circuits:block/radio_bottom"
+  },
+  "elements": [
+    {
+      "from": [
+        10.5,
+        8.0,
+        -0.02
+      ],
+      "to": [
+        13.5,
+        13.0,
+        -0.02
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            6.05,
+            6.05,
+            8.95,
+            10.95
+          ],
+          "texture": "#digits"
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        8.0,
+        16.02
+      ],
+      "to": [
+        5.5,
+        13.0,
+        16.02
+      ],
+      "shade": false,
+      "faces": {
+        "south": {
+          "uv": [
+            6.05,
+            6.05,
+            8.95,
+            10.95
+          ],
+          "texture": "#digits"
+        }
+      }
+    },
+    {
+      "from": [
+        -0.02,
+        8.0,
+        2.5
+      ],
+      "to": [
+        -0.02,
+        13.0,
+        5.5
+      ],
+      "shade": false,
+      "faces": {
+        "west": {
+          "uv": [
+            6.05,
+            6.05,
+            8.95,
+            10.95
+          ],
+          "texture": "#digits"
+        }
+      }
+    },
+    {
+      "from": [
+        16.02,
+        8.0,
+        10.5
+      ],
+      "to": [
+        16.02,
+        13.0,
+        13.5
+      ],
+      "shade": false,
+      "faces": {
+        "east": {
+          "uv": [
+            6.05,
+            6.05,
+            8.95,
+            10.95
+          ],
+          "texture": "#digits"
+        }
+      }
+    }
+  ]
+}

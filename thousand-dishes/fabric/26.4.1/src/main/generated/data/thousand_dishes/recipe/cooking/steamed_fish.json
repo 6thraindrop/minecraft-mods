@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"#thousand_dishes:fish",
+		"garden_patch:ginger",
+		"garden_patch:green_onion",
+		"thousand_dishes:soy_sauce"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:steamed_fish",
+		"count": 1
+	}
+}

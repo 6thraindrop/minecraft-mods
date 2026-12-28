@@ -1,0 +1,16 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:chicken_cuts",
+		"thousand_dishes:tomato_sauce",
+		"thousand_dishes:butter",
+		"minecraft:milk_bucket",
+		"thousand_dishes:garam_masala"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:butter_chicken",
+		"count": 1
+	}
+}

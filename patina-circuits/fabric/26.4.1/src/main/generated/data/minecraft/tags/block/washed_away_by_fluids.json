@@ -1,0 +1,14 @@
+{
+  "values": [
+    "patina_circuits:copper_wire",
+    "patina_circuits:terminal",
+    "patina_circuits:copper_repeater",
+    "patina_circuits:and_gate",
+    "patina_circuits:or_gate",
+    "patina_circuits:not_gate",
+    "patina_circuits:xor_gate",
+    "patina_circuits:latch_gate",
+    "patina_circuits:timer_gate",
+    "patina_circuits:counter_gate"
+  ]
+}

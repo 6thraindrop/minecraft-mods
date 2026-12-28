@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "currency_reform_test",
+	"version": "1.0.0",
+	"name": "Currency Reform Test",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"cointrade.test.TogetherTest",
+			"cointrade.test.CoinRulesTest", "cointrade.test.BulkTradeTest", "cointrade.test.BalanceTest", "cointrade.test.OtherModTest", "cointrade.test.ExistingVillagerTest"
+		],
+		"fabric-client-gametest": ["cointrade.test.TradeScreenTest"]
+	},
+	"depends": { "currency_reform": "*" }
+}

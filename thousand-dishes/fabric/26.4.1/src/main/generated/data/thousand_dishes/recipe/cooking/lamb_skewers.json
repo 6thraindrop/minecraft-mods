@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#thousand_dishes:lamb_cuts",
+		"spice_route:cumin",
+		"thousand_dishes:chili_powder",
+		"gain_grains:sesame"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:lamb_skewers",
+		"count": 1
+	}
+}

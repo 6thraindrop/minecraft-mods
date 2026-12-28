@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"thousand_dishes:ground_meat",
+		"thousand_dishes:cheese",
+		"thousand_dishes:pickles",
+		"thousand_dishes:ketchup"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:cheeseburger",
+		"count": 1
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"#thousand_dishes:chicken_cuts",
+		"thousand_dishes:starch",
+		"thousand_dishes:spicy_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:yangnyeom_chicken",
+		"count": 1
+	}
+}

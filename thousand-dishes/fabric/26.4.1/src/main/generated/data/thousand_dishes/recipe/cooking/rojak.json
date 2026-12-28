@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"orchardist:pineapple",
+		"garden_patch:cucumber",
+		"orchardist:tamarind",
+		"thousand_dishes:shrimp_paste",
+		"gain_grains:peanut"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:rojak",
+		"count": 1
+	}
+}

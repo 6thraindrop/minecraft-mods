@@ -1,0 +1,202 @@
+{
+	"values": [
+		"minecraft:cod",
+		"minecraft:salmon",
+		{
+			"id": "bountiful_seas:mackerel",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:horse_mackerel",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:red_seabream",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:rockfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:flounder",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:flying_fish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:mahi_mahi",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:longtooth_grouper",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:herring",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:pollock",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:halibut",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:capelin",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:arctic_char",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:toothfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:hairtail",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:monkfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:tuna",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:blue_marlin",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:oarfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sweetfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:mandarin_fish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:eel",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sturgeon",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:trout",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:carp",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:crucian_carp",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:largemouth_bass",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:northern_pike",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:smelt",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:catfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:loach",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:snakehead",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:piranha",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:tilapia",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:arowana",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:arapaima",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:masu_salmon",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:lenok",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:blind_cavefish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:cave_loach",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:cave_catfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:cave_sculpin",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:olm",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:anchovy",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sardine",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sand_lance",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:gizzard_shad",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:saury",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sardinella",
+			"required": false
+		}
+	]
+}

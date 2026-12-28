@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"minecraft:melon_slice"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:watermelon_juice",
+		"count": 1
+	}
+}

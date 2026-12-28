@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "patina_circuits:item/wire_ends_exposed",
+    "layer1": "patina_circuits:item/wire_coat"
+  }
+}

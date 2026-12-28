@@ -1,0 +1,1336 @@
+# 요리 그림표. 한 줄에 하나: 아이템 id | 틀 색,색 +얹는 것,얹는 것
+# 틀과 얹는 것은 dish_forms.py에 있다. 색은 그 파일의 이름이나 여섯 자리 코드다.
+# "dish 그릇 담는법 색 +재료,재료@x:y"는 tools/dish_bowls.py의 그릇에 재료를 크게 얹는다는 뜻이다.
+# "drink 모양 색,색 +재료"는 tools/dish_drinks.py의 잔과 병이다. "drink mit 폴더/파일"은 MIT 그림에 재료를 놓는다는 뜻이다.
+# "pixel"은 tools/dish_pixels.py에 하나씩 찍어 둔 그림을 쓴다는 뜻이다.
+# "= 폴더/파일"은 tools/third_party의 MIT 그림을 그대로 쓴다는 뜻이다.
+
+# ---- 가공 재료, 양념·소스 ----
+rice_flour | powder f4f2ea
+starch | powder dfe2e0
+cooking_oil | slim e8c02c
+dough | bun f0dcae,d8bc84
+tofu | cubes fdf8ea,f4ebd2,e4d8ba
+fish_cake | logs e2b878,c08c48
+chili_powder | powder c8321e
+teriyaki_sauce | flask 6a3418
+tsuyu | flask 9c5c2c
+tonkatsu_sauce | squeeze 5c2a18
+chili_oil | jar d83810
+bulgogi_sauce | jar 6a3a20
+bbq_sauce | squeeze 8c3018
+doenjang | crock b88444,8c5c28
+gochujang | crock b81c14,d8402c
+spicy_sauce | soup d83c1c,f07838
+black_bean_sauce | soup 34201a,5c3a2c
+five_spice | powder 8c5a34 +stick
+green_curry_paste | soup 7ca048,5c8434,b8cc70
+sambal | mix d84028,b82818,f07848
+peanut_sauce | soup c08c4c,e0b878
+garam_masala | powder a86a2c
+tahini | soup e0c894
+harissa | soup b83018,d85030
+chimichurri | mix 5c9038,3c6c24,d8d068,chili
+mole_sauce | soup 4c2418
+mustard | squeeze e4b420
+mayonnaise | squeeze f8f0cc
+white_sauce | soup f8f0dc
+herb_butter | brick d8dc84 +herb
+custard | soup f7d860
+sweet_red_bean | mix 7c2430,5c1822,9c4048
+salted_shrimp | mix f4a898,f8c8bc,e07868
+xo_sauce | paste a04820
+
+# ---- 밥·죽 ----
+barley_rice | dish white rice d8bc8c,8c6434
+matsutake_rice | dish wood rice f8f0dc +matsutake,matsutake,matsutake
+bibimbap | dish ttuk rice fff8ea +spinach,carrot,sprout,meat,egg
+gimbap | slices nori,rice,carrot
+ssambap | mochi green,lettuce,green +kernel
+kimchi_fried_rice | dish pan rice f07840,ffd8a0 +kimchi,kimchi,egg
+omurice | omelet egg,tomato +herb
+paella | dish paella rice f4b82c +prawn,mussel,lemon,pea,mussel
+salmon_bowl | dish blue rice fff8ea +salmon,avocado,salmon
+yakbap | brick 7c4420 +kernel,cherry
+pumpkin_porridge | dish white soup ff9c20 +cream,sesame@5:9
+red_bean_porridge | dish red soup 6c1c28 +fishball,fishball,fishball
+pine_nut_porridge | dish navy soup fff2cc +almond,almond,almond
+gyudon | dish red rice fff8ea +meat,meat,whiteonion,meat,yolk
+nasi_goreng | dish leaf rice c8702c,f0b060 +egg,chili@13:6,prawn@3:9
+biryani | dish copper rice ffc43c,fff0b8 +drum,onion@4:9,halfegg@12:9
+oyakodon | dish blue rice fff8ea +eggbits,chunk,eggbits,chunk,yolk
+hainan_chicken_rice | dish plate rice fff4d0 +chunk@4:6,chunk@8:5,zucchini@12.5:7,zucchini@11:10,chili@5:10
+lemon_rice | dish bplate rice ffe450,fff8b8 +lemon,lemon,peanut
+mujaddara | dish wplate rice b0783c,5c3414 +whiteonion@8:4,chickpea@4:8,whiteonion@11:9
+jollof_rice | dish clay rice f06028,ffa860 +drum@7:5,scallion@12:9
+jambalaya | dish iron rice dc7030,ffc070 +sausage,prawn,sausage,pea
+poke_bowl | dish coco rice fff8ea +tuna,salmon,avocado,zucchini,cashew
+tendon | dish blue rice fff8ea +bigprawn@5:4,bigprawn@9:5,lotus@12:8,fritter@4:9
+eel_rice_bowl | dish red rice fff8ea +eel@8:4.5,eel@8:8.5
+tuna_rice_bowl | dish navy rice fff8ea +tuna,tuna,tuna,wasabi
+tuna_mayo_rice_ball | onigiri rice,nori +kernel
+flying_fish_roe_rice | dish ttuk rice fff8ea +roe,roe,zucchini,roe,nori
+mackerel_sushi | nigiri 7c98a8,d8e4e8
+shrimp_fried_rice | dish plate rice ffe8a8,ffb040 +prawn,prawn,prawn,pea
+xo_fried_rice | dish bplate rice e8b468,c4501c +scallion,eggbits,chili,scallion
+octopus_rice | dish iron rice e8c8b8,c4506c +tentacle,tentacle
+seafood_risotto | dish plate rice fff0c4 +squidring,prawn,mussel,herb
+curry_rice | dish white soup c8781c +rice@5:4.5,potato@11:5,carrot@12:8.5
+
+# ---- 국·수프 ----
+broccoli_soup | dish bread soup f0d878 +broccoli,broccoli
+doenjang_stew | dish ttuk soup b07428 +tofu,zucchini,tofu
+kimchi_stew | dish brass soup e04020 +kimchi,belly,tofu
+beef_radish_soup | dish white soup ead8a8 +radish,meat,scallion
+samgyetang | dish ttuk soup fff0cc +hen@8:5,jujube@4:9.5,scallion@11:9.5
+neungi_chicken_soup | dish iron soup a87c44 +hen@8:6,woodear@5:10,woodear@11:10
+mugwort_soup | dish white soup a8b060 +spinach,spinach,spinach
+spicy_fish_stew | dish iron soup e04420 +fishhead,fishtail,herb
+mushroom_hot_pot | dish steel soup e0a850 +shroom,enoki,shiitake
+mala_soup | dish red soup e82810 +lotus,bokchoy,woodear
+tom_yum | dish copper soup f07030 +prawn,lime,shroom,chili
+corn_soup | dish white soup ffe060 +kernels,kernels,cream
+lamb_turnip_stew | dish iron soup a06030 +turnip,meat,rosemary
+molokhia | dish white soup 38742c +garlic,chunk
+miso_soup | dish red soup d8a058 +tofu,tofu,scallion
+hot_sour_soup | dish navy soup a84818 +tofu,woodear,eggbits
+suancai_fish | dish white soup e8cc60 +fishcut,fishcut,chili
+green_curry | dish coco soup 98c848 +chunk,greenchili,chunk
+butter_chicken | dish copper soup ff8c30 +chunk@5:6,chunk@10:5,butter@9:9
+dal_curry | dish copper soup f8bc28 +chickpea@5:6,chili@10:6
+palak_paneer | dish copper soup 38842c +paneer,paneer,paneer
+peanut_stew | dish clay soup c88444 +peanut,sweetpotato,meat
+barley_soup | dish wood soup cca464 +shroom,carrot,rice
+gazpacho | dish white soup f04428 +zucchini,ice,crouton
+wonton_soup | dish white soup f0dca0 +wonton,wonton,wonton,scallion
+korma | dish copper soup f8e0a0 +meat,cashew,cashew
+vindaloo | dish clay soup c02414 +meat,chili,garlic
+rendang | dish leaf mound 6c3418 +meat,meat,meat,bay
+fesenjan | dish white soup 6c2c20 +walnut,seeds,drum
+feijoada | dish ttuk soup 281820 +blackbean,orange,sausage,bay
+tortilla_soup | dish clay soup e85c28 +chip,avocado,chip,kernels
+stroganoff | dish plate mound f0d8b0 +meat,shroom,meat,herb
+sinigang | dish clay soup f0c890 +lime,belly,tomato,radish
+cashew_curry | dish coco soup e8a838 +cashew,potato,carrot,cashew
+pozole | dish clay soup d84428 +kernels,radish,kernels,belly
+gumbo | dish iron soup 7c4420 +sausage,prawn,greenchili
+bigos | dish iron soup b87c38 +sausage,apple,cabbage,bay
+loach_soup | dish ttuk soup 8c7030 +loach@8:5,loach@7:8.5,scallion@12:9
+pollock_soup | dish steel soup f0e4c0 +fishcut,tofu,radish,scallion
+crab_stew | dish iron soup e05020 +crab@8:6,radish@5:10,scallion@11:10
+clam_soup | dish white soup e4ecec +clam,clam,clam,scallion
+fish_cake_soup | dish brass soup ecc878 +fishcake@5:5,fishcake@11:5,radish@8:9
+snakehead_soup | dish white soup fff4e0 +fishcut,ginseng,jujube
+pufferfish_soup | dish steel soup e8f0dc +puffer@8:5,herb@4:10,radish@12:10
+oarfish_soup | dish white soup f0e8d0 +oarfish@8:5,shiitake@5:9,scallion@11:9
+clam_miso_soup | dish red soup c89048 +smallclam,smallclam,smallclam,scallion
+bouillabaisse | dish enamel soup f09430 +fishhead,prawn,mussel
+lobster_bisque | dish white soup f8a070 +claw,cream
+ukha | dish wood soup f0d890 +fishhead,potato,carrot,herb
+halaszle | dish enamel soup d82414 +carp@8:5,chili@12:10,whiteonion@4:10
+cave_fish_stew | dish wood soup a89878 +whitefish@8:5,shroom@4:9,potato@12:9
+olm_soup | dish navy soup f0e4e8 +olm@8:5,shroom@12:9
+cioppino | dish enamel soup d83820 +crableg,clam,mussel
+piranha_soup | dish clay soup d86030 +piranha@8:5,tomato@5:10,herb@12:9
+moqueca | dish clay soup f8b040 +prawn,lime,prawn,tomato
+
+# ---- 면 ----
+tomato_pasta | dish plate noodle ffd060 +tomato@8:5,basil@11:8
+garlic_pasta | dish plate noodle fff0b0 +garlic,chili,garlic
+pesto_pasta | dish plate noodle 8cbc3c +basil,cheese
+japchae | dish bplate noodle b87840 +carrot@4:7,spinach@9:5
+soba | dish wplate noodle 9c7c68 +nori@5:6,wasabi@11:8
+naengmyeon | dish steel noodle 9c8478,e4f0f4 +halfegg@5:4,zucchini@11:4
+kalguksu | dish white noodle ffeab0,ecd8a0 +zucchini,shroom
+kongguksu | dish navy noodle ffeab0,fffcee +zucchini@5:4.5,ice@11:5
+pad_thai | dish leaf noodle f0a858 +prawn,lime,peanut
+pho | dish white noodle fffaf0,d8a868 +meat@5:4.5,anise@11:5
+udon | dish blue noodle fffcf4,d8a050 +naruto@5:4.5,scallion@11:5
+chow_mein | dish bplate noodle e0a040 +bokchoy,cabbage
+yakisoba | dish hot noodle a86028 +belly,cabbage,egg
+dan_dan_noodles | dish white noodle ffe0a0,d83014 +minced@5:4.5,minced@8:4,scallion@11:5
+laksa | dish coco noodle ffe8b0,f09030 +prawn@4.5:5,halfegg@11:4.5
+bun_cha | dish leaf noodle fffaf0 +meatball,mint,meatball,chili
+curry_udon | dish white noodle fff0d0,d88818 +carrot@4.5:5,potato@10.5:4.5
+jajangmyeon | dish white noodle ffdc88,ffdc88 +blackbean@6:5,blackbean@9:6,zucchini@13:5
+khao_soi | dish leaf noodle ffc848,e08c20 +drum@5:5,lime@12:5
+clam_noodle_soup | dish steel noodle ffeab0,ecdcb0 +clam@5:4.5,clam@11:5
+seafood_noodle_soup | dish red noodle ffdc90,e03410 +mussel@4.5:5,prawn@9:3.5,squidring@12.5:6
+shrimp_tempura_udon | dish navy noodle fffcf4,c88840 +bigprawn@6:4,bigprawn@10:5,scallion@5:9
+pollock_roe_pasta | dish plate noodle ffdcc8 +nori,roe,scallion
+fish_ball_noodles | dish green noodle ffeab0,f0e4c0 +fishball@4:5,fishball@8:4,bokchoy@12:5
+
+# ---- 고기·생선 ----
+bulgogi | dish pan mound 7c4420 +meat,whiteonion,meat,scallion
+galbijjim | dish clay mound 6c3818 +rib,chestnut,rib,jujube
+jeyuk | dish hot mound c83c18 +belly,belly,whiteonion,scallion
+dakgalbi | dish pan mound e05424 +chunk,perilla,sweetpotato,chunk
+yangnyeom_chicken | wings c42c14 +kernel
+sweet_sour_pork | dish plate mound f08c28 +fritter,pineapple,fritter,carrot
+five_spice_pork | steakk a85030,7c341c +herb
+melon_ham | crescentw f8b860,ham
+lemon_salmon | fillet salmon,f8b898 +lemon,herb
+steamed_fish | saucefishb c8d0c8,scallion +chili
+asparagus_bacon | logs 74a048,bacon
+sage_rabbit | steak c08c54,94602c +leaf,leaf
+tonkatsu | cutlet c8862e,f0d8b8,6c3418 +leaf
+kung_pao_chicken | dish wplate mound b84c20 +chunk,peanut,chili,chunk,peanut
+satay | skewer d8963c,b8742c
+karaage | balls c07c30,b06c26,cc8c3c +lemon,leaf
+adobo | dish ttuk soup 4c2814 +drum,bay,garlic
+tandoori_chicken | steakk d8481c,8c2410 +lemon,herb
+mole_chicken | filletk 5c2c1a,3f1c10 +kernel
+chimichurri_steak | steak 7c4030,6c9c3c +herb
+lomo_saltado | dish plate mound a86030 +fry,tomato,meat,onion
+bbq_ribs | cutlet 8c3018,c87050,5c1c0e
+twice_cooked_pork | dish kplate mound b03c18 +belly,greenchili,belly,belly
+kofta | logs 7c4430,5c2e20
+bobotie | casserole egg,8c5430 +leaf
+swedish_meatballs | ballsw 9c6440,8c5434,a87048 +herb,cherry
+braised_mackerel | saucefish 5c7c8c,c83c1c +chiliring,leaf
+braised_hairtail | filletk c8d4dc,c84420 +chiliring,leaf
+spicy_monkfish | dish kplate mound d84420 +sprout,fishcut,sprout,herb
+steamed_seabream | fish f0a098,white +lemon,herb
+steamed_crucian_carp | saucefish a89058,c84c20 +scallion
+flounder_sashimi | sashimi f8ece0,f0c8bc +wasabi,leaf
+cold_raw_fish_soup | pixel
+masu_salmon_salad | dish bplate mound e88060 +salmon,zucchini,salmon,herb
+grilled_eel | filletk 7c3c18,4c200c +leaf
+smelt_fritters | fries d8a04c +lemon
+spicy_smelt | dish pan mound c43414 +smallfish@6:6,smallfish@7:10
+stir_fried_fish_cake | dish plate mound c88840 +fishcake@5:7,fishcake@11:7,greenchili@8:9
+horse_mackerel_fry | fillet d09440,a86c2c +lemon,leaf
+grilled_capelin | fishk b8a078,8c6c3c +lemon
+takoyaki | balls b87438,c88440,a86830 +nori,sour
+tuna_tataki | sashimi 9c2434,dcb0a0 +scallion,leaf
+miso_toothfish | filletk e8c080,b8803c +leaf
+steamed_grouper | saucefishb c88468,scallion +leaf
+sweet_sour_mandarin_fish | saucefish e89038,d84020 +kernel,cherry
+chili_shrimp | dish plate mound e84c24 +prawn,prawn,prawn,prawn,scallion
+mala_crayfish | dish kplate mound a81810 +crayfish@4:7,crayfish@12:7,chili@8:5
+chili_crab | saucecrab d83818 +scallion,leaf
+ikan_bakar | fishk 9c5428,6c3014 +lime,chili
+grilled_river_prawn | filletk f49058,d8602c +lemon,shrimp
+coconut_tropical_fish | dish leaf mound f8e4b8 +carp@8:7,coconut@12:10,lime@4:10
+goan_fish_curry | dish clay soup f08820 +fishcut,fishcut,coconut
+macher_jhol | dish brass soup e8b020 +carp@8:6,greenchili@12:9,tomato@4:9
+shrimp_curry | dish white soup d89828 +prawn,prawn,rice
+gambas | dish iron soup e89030 +prawn,garlic,prawn,chili
+galician_octopus | dish wplate mound f0d890 +tentacle,tentacle,potato
+trout_almondine | fish b8a47c,f0a890 +kernel,lemon
+roasted_char | fishk c87850,e8a878 +leaf,lemon
+pike_quenelles | ballsw f4e4c0,ecd8ac,f8ecd0 +herb
+herb_lenok | fish 8c9464,d8d0a0 +herb,leaf
+butter_lobster | lobster d83c20,f8e070
+gefilte_fish | ballsw e8dcc0,dcccaa,f0e6d0 +carrotdisc,herb
+jellied_eel | jelly d8e0b8,b8c494,8c9868 +ball
+stargazy_pie | lattice e8c078 +fishhead,fishhead
+chermoula_fish | saucefish c8b078,6c9c34 +lemon,herb
+fried_tilapia | fish c88838,e0a850 +lime,chili
+stuffed_clams | dish plate mound f4dcae +mussel@4:5.5,mussel@11:5.5,mussel@7:8.5,lemon@13:9
+blue_marlin_steak | steak d8a89c,9c6058 +lemon,leaf
+roasted_arapaima | filletk d88c5c,a8502c +lime,leaf
+fish_tacos | taco whitefish,lettuce,f0d8a0
+mahi_mahi_steak | fillet f0cc90,d8a050 +lime,mangocube
+halibut_steak | fillet f8ecd8,e0c898 +lemon,herb
+cornmeal_bass | fillet e0ac40,b8802c +corn,lemon
+crayfish_boil | dish bplate mound e87830 +crayfish@4.5:7,corn,crayfish@12:8,potato
+crab_cakes | balls d0964c,c4863c,dca458 +lemon,herb
+coconut_shrimp | tempura e8c888
+
+# ---- 채소·달걀 ----
+spinach_omelet | omelet egg,deep +leaf
+steamed_egg | dish ttuk mound ffdc50 +scallion
+kimchi_pancake | disc c86c34,kimchi,e08850,d85c34,scallion
+green_onion_pancake | disc d8a450,ecc878,scallion,68ac3c,f4dca0
+chive_pancake | disc b89844,4d8c3b,deep,e4cc80
+potato_pancake | disc c89440,ecd088,e0bc68
+cassava_fries | fries f4e8c8
+lotus_chips | dish bplate mound d8a858 +lotus,lotus,lotus,lotus
+stir_fried_mushrooms | dish kplate mound a87848 +shroom,shiitake,enoki,shroom
+king_oyster_butter | dish hot mound e0b468 +kingmush,kingmush,butter
+lions_mane_steak | steakk f0dcb4,c08c4c +herb
+bok_choy_stir_fry | dish plate mound 70a83c +bokchoy,bokchoy,bokchoy,garlic
+eggplant_stir_fry | dish plate mound 5c3850 +eggplant,eggplant,scallion
+bracken_namul | dish green mound 6c4428 +burdock,burdock,burdock,sesame
+balloon_flower_salad | dish white mound f08860 +root,root,root,sesame
+braised_burdock | dish red mound 5c3018 +burdock,burdock,burdock,burdock,sesame
+mapo_tofu | dish navy soup c02c10 +tofu,tofu,tofu,minced,scallion
+roasted_brussels_sprouts | dish pan mound 8c7434 +brussels,brussels,brussels
+roasted_sunchoke | dish wplate mound a87840 +sunchoke,sunchoke,sunchoke,rosemary
+potato_gratin | gratin f4d078,white
+steamed_corn | logs f5cd3e,8cb04c
+vegetable_tempura | dish wplate mound f0c468 +lotus,sweetpotato,eggplant,fritter
+okonomiyaki | disc a8642c,7c3c18,c8783c,f8f0cc,scallion +nori
+tomato_egg | dish plate mound ffd850 +tomato,eggbits,tomato,tomato
+aloo_gobi | dish copper mound e8b030 +cauliflower,potato,cauliflower
+shakshuka | dish pan soup d83c1c +egg,egg,herb@7:7
+falafel | ballsw 9c6c30,8c5c28,ac7c3c +herb,sour
+baba_ghanoush | dish plate soup d8c8a0 +eggplant@4:7,seeds@10:7,herb@8:10
+rosti | disc b87c2c,dca84c,e8c070,c88c38 +sour
+honey_parsnips | fries e8b850 +honeydrop
+creamed_kohlrabi | dish white soup f4f4dc +turnip,radish,herb
+korokke | balls b87430,a86828,c4823c +leaf,leaf
+mushroom_tofu | dish bplate soup a86c34 +shiitake,tofu,shiitake,tofu,bokchoy
+pakora | dish leaf mound d89030 +fritter,fritter,fritter,fritter,fritter
+fufu | bun f8f0dc,dcd0b4
+spanish_omelet | cake e8b83c,d89c34,f4dc98
+chawanmushi | teacup2 f8e08c +shrimp
+kinpira | dish navy mound c87430 +carrot@10:4,burdock@5:6,burdock@11:8
+oden | dish brass soup f0c070 +konjac@4:5,halfegg@8:8,fishcake@12:4
+tamagoyaki | logs f8d048,f0b830
+yuxiang_eggplant | dish kplate mound a83420 +eggplant,minced,eggplant,scallion
+elote | logs f5cd3e,f4e4c0 +chiliring
+cheese_fondue | dish enamel soup ffd84c +breadfork@6:4,breadfork@11:5
+seafood_pancake | disc c89440,ecd088,scallion,octopus,squid +shrimp
+salted_shrimp_zucchini | dish white mound c8dc80 +zucchini,zucchini,zucchini,prawn
+
+# ---- 샐러드·샌드위치 ----
+green_salad | dish wood mound 68b038 +tomato,zucchini,lettuce
+caprese | dish plate mound f8f0e0 +tomato,mozzarella,mozzarella,tomato,basil
+greek_salad | dish bplate mound 78b83c +tomato,tofu,olive,onion
+coleslaw | dish white mound f4f0c8 +carrot,cabbage,cabbage
+arugula_fig_salad | dish plate mound 4c8c34 +fig,fig,cheese
+kale_apple_salad | dish wplate mound 2c5c28 +apple,walnut,apple
+chicory_grapefruit_salad | dish green mound dce8a0 +grapefruit,lettuce,grapefruit
+waldorf_salad | dish navy mound ece4b4 +apple,walnut
+radish_jicama_salad | dish bplate mound f0ecd8 +redradish,redradish,lime
+guacamole | dish ttuk mound a4cc50 +chip,avocado
+tropical_bowl | dish coco mound ffc83c +dragonfruit,mangosteen,lychee
+jackfruit_taco | taco e8a840,green,redonion
+berry_sandwich | sandwich e23c48,5a4ab0
+banh_mi | sub c87848,8cc44c
+fresh_spring_rolls | logs e8f0e0,8cc44c +shrimp
+gado_gado | dish leaf mound c08040 +halfegg,tofu,zucchini,peanut
+shawarma | wrap a86030,lettuce
+fattoush | dish wplate mound 78b83c +chip,tomato,mint
+raita | dish copper soup f8f8ee +zucchini,herb
+cobb_salad | dish plate mound 90c850 +halfegg,avocado,belly,cheese
+olivier_salad | dish white mound f8ecc0 +pea,carrot,potato
+tuna_nicoise | dish bplate mound 80b848 +tuna,halfegg,olive
+seabream_carpaccio | sashimiw f8d8d0,f0a8a0 +lemon,herb
+dressed_herring | cakeslice a02058,potato,orange
+caviar_canape | cookie e0b870,2a2a34 +sour
+balik_ekmek | sub d8b080,68ac3c
+lobster_roll | sub e85838,lettuce
+shrimp_summer_roll | logs ecf2e8,f8a088 +leaf
+
+# ---- 떡·만두 ----
+red_bean_bun | bun c8843c,a0622a +sesamebits
+songpyeon | mochi f4ecdc,a8c078,f0b8c0
+mugwort_rice_cake | brick 6c8c40
+red_bean_rice_cake | cakeslice 8c3c40,f4ece0,8c3c40
+water_chestnut_cake | brick e8d8a8 +kernel
+strawberry_mochi | mochi f8c8d0,f4b8c4,fcdce0 +strawberry
+empanada | crescent d89c4c,b87830
+tteokbokki | dish iron soup e04018 +ricecake,ricecake,ricecake,ricecake,halfegg
+soup_dumplings | bao f8f0e0,d8c8ac
+pierogi | mandu f0dca8,d0ac68 +sour
+mugwort_mochi | mochi 7c9c48,6c8c3c,8cac58
+sesame_balls | mochi d8a048,c89038,e0b05c +sesamebits,sesamebits,sesamebits
+shrimp_dumplings | mandu f8dcd0,f4b8a4
+shrimp_wonton_soup | dish navy soup f4e4b0 +wonton,wonton,prawn,bokchoy
+
+# ---- 빵·과자 ----
+flaxseed_bread | pixel
+croissant | pixel
+focaccia | pixel
+stone_fruit_tart | pixel
+peach_cobbler | pixel
+lemon_tart | pixel
+blueberry_muffin | pixel
+date_cake | pixel
+carrot_cake | pixel
+strawberry_cake | pixel
+lavender_cookie | pixel
+naan | pixel
+mooncake | pixel
+egg_tart | pixel
+hotteok | pixel
+dorayaki | pixel
+scallion_flatbread | pixel
+coconut_pancake | pixel
+lokma | pixel
+dosa | pixel
+aloo_paratha | pixel
+arepa | pixel
+cheese_bread | pixel
+banh_xeo | pixel
+sweet_potato_pie | pixel
+creme_brulee | pixel
+baklava | pixel
+
+# ---- 단것·잼 ----
+hazelnut_chocolate | mochi 6c3c20,5a3018,7c4826 +kernel
+guava_jelly | jar ec6070
+loquat_jelly | jar f0a83c
+beet_caramel | brick 9c4c2c
+sweet_potato_mattang | heapw e09030,c87420,f0b04c,8c3c50 +sesamebits
+persimmon_walnut_roll | slices c85420,e87830,nut
+patbingsu | bingsu fbfbf6 +redbean,cherry
+mango_bingsu | bingsu fdf0cc +mangocube,mangocube,mint
+fried_banana | logs d8a040,b87828 +honeydrop
+kheer | brassmix f8f0dc,ece0c0,f8f8f0 +pistachio,kernel
+carrot_halwa | brassmix e86c20,f08434,d85c14 +kernel,kernel
+stuffed_dates | mochi 6c3420,5c2a18,7c4028 +kernel,kernel,kernel
+quince_paste | brick c84830
+gulab_jamun | brassmix a8501c,8c3c14,c87034 +syrupball,syrupball
+mango_chutney | jar f8a020
+dulce_de_leche | jar b86c28
+
+# ---- 발효·절임 ----
+kkakdugi | crock e07858,kimchi
+mustard_kimchi | crock c85c34,5c8c34
+pickles | jar 7ca03c
+perilla_pickles | crock 5c4c28,4d6c2c
+plum_syrup | jar 8cac40
+quince_syrup | jar f0c840
+umeboshi | mix c83048,e05868,a82038 +leaf
+soy_marinated_crab | saucecrab a8602c +leaf
+salted_pollock_roe | logs f08878,d85c50
+pickled_herring | jar b8c8d0
+
+# ---- 음료 ----
+green_tea | drink bowl a8c44c,6c9c84 +tealeaf
+milk_tea | drink cup d8a070,78a4e0 +tealeaf
+chai | drink mug c88448,b8542c +cinnamon
+golden_milk | drink mug f8b820,f0d8a0 +turmeric
+chamomile_tea | drink cup f8d850,f4f6fc +chamomile
+mint_tea | drink cup a8cc50,f4f6fc +mint
+hibiscus_tea | drink cup d01c40,f4f6fc +hibiscus
+lemon_balm_tea | drink cup f0ec70,98d088 +lemon
+ginseng_tea | drink bowl e8c050,f0e8d8 +bigginseng
+reishi_tea | drink bowl 8c4020,54443c +reishi
+sujeonggwa | drink bowl a03c18,4878b8 +persimmon@6:5,cinnamon@11:5
+sikhye | drink bowl f8ecc8,4878b8 +rice@7:5,rice@11:5
+green_grape_ade | drink highball c8e468 +greengrapes
+tangerine_juice | drink tumbler ffa428 +tangerine
+pomegranate_juice | drink tumbler c41c40 +pomegranate
+aloe_juice | drink tumbler dcf0b8 +aloe
+passion_ade | drink highball ffc830 +passionfruit,starfruit
+mango_lassi | drink shake ffc040 +mango
+matcha_latte | drink shake 88b048 +tealeaf
+bubble_tea | drink bubble dca878,f4f6fc
+coconut_coffee | drink shake b88c64 +coconut
+cardamom_coffee | drink cezve 4c2814,d07c40 +cardamom
+black_tea | drink mit croptopia-refabricated/item/tea
+kombucha | drink pitcher d89040 +tealeaf
+moroccan_mint_tea | drink shot d0b040 +mint@11:4,mint@12:10
+almond_milk | drink tumbler f8ecd8 +almond@10:11,almond@13:11
+kvass | drink beer 8c4c20,ecd8b0 +breadslice
+ginger_ale | drink tumbler e8bc50 +ginger
+lavender_lemonade | drink highball c4a0f0/fce880 +lavender
+grapefruit_ade | drink highball ff8468 +grapefruit
+lychee_ade | drink highball fcdce4 +lychee
+avocado_shake | drink tumbler b4d468 +avocado
+dragon_fruit_smoothie | drink shake f03ca0 +dragonfruit
+
+# ---- 술 ----
+makgeolli | drink bowl fcf8ec,e0b040
+ginseng_liquor | drink jar f0d480 +bigginseng@6:10
+blackberry_wine | drink bottle 3c1c44,f0dcc0 +blackberry
+plum_wine | drink jar c8c050 +greengrapes@7:10
+sake | drink tokkuri f4f8fc,f0f4fc +rice
+sweet_potato_shochu | drink tokkuri f4ece0,6c4434 +sweetpotato
+wheat_beer | drink beer f8c050,fffaf0 +wheat
+white_wine | drink wine f4ec90 +greengrapes
+sparkling_wine | drink flute f8e890 +greengrapes
+cider | drink beer f0a030,fff4dc +apple
+cherry_brandy | drink snifter b41c30 +cherry
+rum | drink liquor a85420,f8e8c8 +beet
+coconut_wine | drink bowl fcfaf4,744628 +umbrella@11:4,coconut@5:6
+banana_beer | drink beer fcdc3c,ffec90 +wholebanana
+mulled_wine | drink mug 981c34,f4f6fc +orange@5:4,cinnamon@11:4
+sangria | drink pitcher b81c38 +orange,lemon
+mojito | drink highball e4f8d8 +mint@8:3,lime
+pina_colada | drink hurricane fff4c4 +pinefruit
+irish_coffee | drink shake 4c2414 +coffee
+quince_liquor | drink jar f8dc60 +quince@11.5:11
+baijiu | drink tokkuri f8f8fc,d83828 +cornear
+shaoxing_wine | drink crock a8601c,a05828
+stout | drink beer 34180f,e8cca0 +coffee
+rose_wine | drink wine ff9cac +grapes
+brandy | drink snifter c06820 +grapes
+gin | drink liquor d8f0f8,5c90d0 +lemon
+limoncello | drink slim fce830 +lemon
+perry | drink coupe f0f0a8 +pear
+pomegranate_wine | drink bottle 8c1830,f0dcc0 +pomegranate
+date_wine | drink bottle 5c3018,f0dcc0 +date
+coffee_liqueur | drink liquor 4c2814,e8d0a0 +coffee
+tequila | drink shot f8dc88 +lime@12:9
+chicha | drink beer 8c3080,f0d0e8 +cornear
+bourbon | drink liquor c86818,342420 +cornear
+highball | drink highball f8cc68 +lemon
+gin_and_tonic | drink highball dcf0f8 +lime
+mimosa | drink flute ffac30 +orange
+caipirinha | drink rocks dcf0a8 +lime,lime
+margarita | drink coupe c8e474 +lime
+martini | drink martini e4f4ec +olive
+bloody_mary | drink highball d82818 +celery@6:3,tomato
+white_russian | drink rocks fff4e0/9c6c48 +coffee
+moscow_mule | drink mug f8ecc0,d87440 +lime@5:4,ginger@11:4
+eggnog | drink mug fcecb0,88b0e8 +wholeegg
+peach_wine | drink bottle f08c78,fce4d8 +peach
+plum_brandy | drink snifter 8c3458 +plum
+apricot_wine | drink bottle d88830,f8ecd0 +apricot
+strawberry_wine | drink bottle c02840,f8dce0 +strawberry
+blueberry_wine | drink bottle 343c84,d8dcf8 +blueberry
+raspberry_liqueur | drink liquor d02058,f8dce4 +raspberry
+lychee_wine | drink wine fce0e8 +lychee
+tepache | drink pitcher f0b440 +pinefruit
+mango_wine | drink wine ffbc30 +mango
+orange_liqueur | drink liquor f49020,fce8c0 +orange
+pumpkin_beer | drink beer e07820,fce8cc +pumpkin
+buckwheat_shochu | drink tokkuri f8f4ec,505060 +buckwheat
+barley_shochu | drink tokkuri f8f0dc,d0a860 +wheat
+almond_liqueur | drink liquor b86030,f4dcb0 +almond@10:11,almond@13:11
+herb_liqueur | drink liquor 78b030,e8f4c8 +lavender
+arak | drink shot f4f8fc +anise@12:9
+strawberry_makgeolli | drink bowl ffb8c8,e0b040 +strawberry
+singapore_sling | drink hurricane f8506c +cherry
+salty_dog | drink rocks ffb498 +grapefruit
+cosmopolitan | drink martini f0407c +cranberry
+tequila_sunrise | drink highball ffbc30/e83820 +orange
+bellini | drink flute ffc0a4 +peach
+mai_tai | drink hurricane f09030/c04018 +umbrella@8:3,lime
+old_fashioned | drink rocks cc6c1c +orange,cherry
+mint_julep | drink julep c8a050 +mint,mint
+amaretto_sour | drink rocks eca038 +lemon,cherry
+kahlua_milk | drink rocks dcb48c/5c3018 +vanilla
+espresso_martini | drink martini 4c2410 +coffee
+sidecar | drink coupe f49830 +orange
+whiskey_sour | drink coupe fff4d8 +cherry
+hot_toddy | drink mug e08c28,f0c060 +lemon@5:4,cinnamon@11:4
+
+# ---- 다른 모드의 MIT 그림을 그대로 쓰는 것 ----
+butter | = croptopia-refabricated/item/butter
+cheese | = croptopia-refabricated/item/cheese
+salsa | = croptopia-refabricated/item/salsa
+chocolate | = croptopia-refabricated/item/chocolate
+soy_sauce | = croptopia-refabricated/item/soy_sauce
+sushi | = croptopia-refabricated/item/sushi
+oatmeal | = croptopia-refabricated/item/oatmeal
+goulash | = croptopia-refabricated/item/goulash
+fried_chicken | = croptopia-refabricated/item/fried_chicken
+fish_and_chips | = croptopia-refabricated/item/fish_and_chips
+lemon_chicken | = croptopia-refabricated/item/lemon_chicken
+french_fries | = croptopia-refabricated/item/french_fries
+baked_sweet_potato | = croptopia-refabricated/item/baked_sweet_potato
+quesadilla | = croptopia-refabricated/item/quesadilla
+avocado_toast | = croptopia-refabricated/item/avocado_toast
+burrito | = croptopia-refabricated/item/burrito
+caesar_salad | = croptopia-refabricated/item/caesar_salad
+tamales | = croptopia-refabricated/item/tamales
+corn_bread | = croptopia-refabricated/item/corn_bread
+cinnamon_roll | = croptopia-refabricated/item/cinnamon_roll
+cherry_pie | = croptopia-refabricated/item/cherry_pie
+pecan_pie | = croptopia-refabricated/item/pecan_pie
+cheesecake | = croptopia-refabricated/item/cheese_cake
+churros | = croptopia-refabricated/item/churros
+vanilla_ice_cream | = croptopia-refabricated/item/vanilla_ice_cream
+apple_juice | drink mit croptopia-refabricated/item/apple_juice +apple
+grape_juice | drink mit croptopia-refabricated/item/grape_juice +grapes
+lemonade | drink mit croptopia-refabricated/item/lemonade +lemon
+horchata | drink mit croptopia-refabricated/item/horchata +cinnamon
+soy_milk | drink mit croptopia-refabricated/item/soy_milk +soybean
+orange_juice | drink mit croptopia-refabricated/item/orange_juice +orange
+tomato_juice | drink mit croptopia-refabricated/item/tomato_juice +tomato
+beer | drink mit croptopia-refabricated/item/beer +hops
+mead | drink mit croptopia-refabricated/item/mead +honey
+borscht | = croptopia-refabricated/item/borscht
+blt_sandwich | = croptopia-refabricated/item/blt
+hash_browns | = croptopia-refabricated/item/hashed_brown
+tres_leches | = croptopia-refabricated/item/tres_leche_cake
+beef_taco | = croptopia-refabricated/item/taco
+enchiladas | = croptopia-refabricated/item/enchilada
+brownie | = croptopia-refabricated/item/brownies
+shrimp_tempura | = croptopia-refabricated/item/deep_fried_shrimp
+margherita_pizza | = croptopia-refabricated/item/cheese_pizza
+mushroom_pizza | = croptopia-refabricated/item/supreme_pizza
+spring_rolls | = croptopia-refabricated/item/egg_roll
+berry_smoothie | drink mit croptopia-refabricated/item/fruit_smoothie +raspberry@12:11,blueberry@11:6
+green_smoothie | drink mit croptopia-refabricated/item/kale_smoothie +kiwi
+banana_milk | drink mit croptopia-refabricated/item/banana_smoothie +wholebanana
+coffee_cup | drink mit croptopia-refabricated/item/coffee +coffee
+vanilla_latte | drink mit croptopia-refabricated/item/pumpkin_spice_latte +vanilla
+red_wine | drink mit croptopia-refabricated/item/wine +grapes
+leek_potato_soup | = croptopia-refabricated/item/leek_soup
+berry_jam | = croptopia-refabricated/item/strawberry_jam
+macadamia_cookie | = croptopia-refabricated/item/nutty_cookie
+almond_cookie | = croptopia-refabricated/item/snicker_doodle
+sake_steamed_clams | = croptopia-refabricated/item/steamed_clams
+steamed_artichoke | = croptopia-refabricated/item/stuffed_artichoke
+moussaka | = croptopia-refabricated/item/eggplant_parmesan
+leek_quiche | = croptopia-refabricated/item/quiche
+tomato_sauce | = farmersdelight/item/tomato_sauce
+cooked_rice | = farmersdelight/item/cooked_rice
+onion_soup | = farmersdelight/item/onion_soup
+pumpkin_soup | = farmersdelight/item/pumpkin_soup
+beef_stew | = farmersdelight/item/beef_stew
+roast_chicken | = farmersdelight/item/roast_chicken
+cabbage_rolls | = farmersdelight/item/cabbage_rolls
+shepherds_pie | = farmersdelight/item/shepherds_pie
+fried_egg | = farmersdelight/item/fried_egg
+ratatouille | = farmersdelight/item/ratatouille
+fruit_salad | = farmersdelight/item/fruit_salad
+egg_sandwich | = farmersdelight/item/egg_sandwich
+hamburger | = farmersdelight/item/hamburger
+dumplings | = farmersdelight/item/dumplings
+apple_pie | = farmersdelight/item/apple_pie_slice
+noodles | = farmersdelight/item/raw_pasta
+egg_fried_rice | = farmersdelight/item/fried_rice
+minestrone | = farmersdelight/item/vegetable_soup
+fish_chowder | = farmersdelight/item/fish_stew
+beef_noodle_soup | = farmersdelight/item/noodle_soup
+herb_steak | = farmersdelight/item/steak_and_potatoes
+yakitori | = farmersdelight/item/barbecue_stick
+watermelon_juice | drink mit farmersdelight/item/melon_juice +watermelon
+hot_chocolate | drink mit farmersdelight/item/hot_cocoa +chocobar
+curry_powder | = simplefarming/item/curry_powder
+vinegar | = simplefarming/item/vinegar
+tomato_soup | = simplefarming/item/tomato_soup
+lasagna | = simplefarming/item/lasagna
+hot_dog | = simplefarming/item/hotdog
+cassava_cake | = simplefarming/item/cassava_cake
+banana_bread | = simplefarming/item/banana_bread
+pancakes | = simplefarming/item/pancakes
+vodka | drink mit simplefarming/item/vodka +rawpotato
+whisky | drink mit simplefarming/item/whiskey +wheat
+mac_and_cheese | = expandeddelight/item/mac_and_cheese
+maqluba | = ramadandelight/item/maqluba
+sayadieh | = ramadandelight/item/sayadieh
+tagine | = ramadandelight/item/tagine
+harira | = ramadandelight/item/harira
+tabbouleh | = ramadandelight/item/tabbouleh
+samosa | = ramadandelight/item/samosa
+hummus | = ramadandelight/item/hummus_tahini
+lamb_kebab | = ramadandelight/item/kebab
+wheat_flour | = seed-to-cellar/item/wheat_flour
+chili_con_carne | = seed-to-cellar/item/chili_con_carne
+rye_bread | = seed-to-cellar/item/rye_bread
+garlic_bread | = seed-to-cellar/item/garlic_bread
+granola | = seed-to-cellar/item/granola
+marmalade | = seed-to-cellar/item/marmalade
+cranberry_sauce | = seed-to-cellar/item/cranberry_sauce
+sauerkraut | = seed-to-cellar/item/sauerkraut
+napa_kimchi | = seed-to-cellar/item/kimchi
+dolma | = seed-to-cellar/item/stuffed_grape_leaves
+pineapple_fried_rice | = muffins-thaidelight/item/pineapple_fried_rice
+mango_sticky_rice | = muffins-thaidelight/item/mango_sticky_rice
+crab_fried_rice | = muffins-thaidelight/item/crab_fried_rice
+durian_cake | = muffins-thaidelight/item/durian_cake
+basil_pork | = muffins-thaidelight/item/phat_kaphrao
+papaya_salad | = muffins-thaidelight/item/somtam
+fish_sauce | = muffins-thaidelight/item/fish_sauce_bottle
+basil_pesto | = muffins-thaidelight/item/pesto_sauce
+coconut_pudding | = muffins-thaidelight/item/coconut_jelly
+clam_chowder | = collectorsreap/item/clam_chowder
+mint_limeade | drink mit collectorsreap/item/mint_limeade +lime
+carbonara | = collectorsreap/item/carbonara_pasta
+vongole | = collectorsreap/item/clam_pasta
+catfish_po_boy | = collectorsreap/item/prawn_po_boy
+ceviche | = collectorsreap/item/cod_ceviche
+key_lime_pie | = collectorsreap/item/lime_pie_slice
+rice_ball | = sushigocrafting/item/onigiri
+california_roll | = sushigocrafting/item/crab_california
+ketchup | = customized/item/ketchup
+doubanjiang | = customized/item/douban
+truffle_pasta | = fungidelight/item/truffle_pasta
+cream_of_mushroom | = fungidelight/item/creamy_morel_soup
+yogurt | = minecraft-create-new-foods/item/yogurt
+mushroom_risotto | = chimneysmushrooms/item/mushroom_risotto
+stuffed_mushrooms | = chimneysmushrooms/item/stuffed_mushrooms
+ramen | = firmalife/item/ramen
+roasted_chestnuts | = firmalife/item/roasted_chestnuts
+
+# ---- 낚시 모드 해산물 20종으로 만드는 요리 ----
+squid_ink_pasta | = farmersdelight/item/squid_ink_pasta
+snow_crab_legs | = croptopia-refabricated/item/crab_legs
+calamari | = croptopia-refabricated/item/fried_calamari
+fried_squid | = croptopia-refabricated/item/fried_calamari_alt
+oysters_rockefeller | = croptopia-refabricated/item/grilled_oysters
+raw_oysters | = croptopia-refabricated/item/oyster
+spiny_lobster_linguine | = collectorsreap/item/crab_noodles
+abalone_porridge | dish ttuk soup f0ecc0 +abalone,abalone,carrot
+cockle_bibimbap | dish brass rice fff8ea +cockle,cockle,cockle,cockle,scallion
+long_arm_octopus_rice_bowl | dish plate rice fff8ea +octopus@4.5:7,octopus@9:8,chili@13:7
+snail_ssambap | dish leaf rice fff8ea +snail,snail,chili
+sea_urchin_rice_bowl | dish wood rice fff8ea +urchin,urchin,urchin,wasabi
+sea_urchin_sushi | gunkan f0981c,nori
+scallop_rice_bowl | dish green rice fff8ea +scallop,scallop,butter
+squid_stuffed_rice | slices b86840,rice,f4e4c4
+squid_ink_risotto | dish plate rice 34303c,5c5868 +squid,lemon@12:9
+arroz_negro | dish paella rice 34303c,5c5868 +squidring,squidring,tomato,herb
+mussel_pilaf | dish wplate rice f8d490,b87c3c +mussel,mussel,cinnamon
+clam_rice_salad | dish leaf rice fff8ea +smallclam,smallclam,peanut,mint
+oyster_congee | dish blue soup fff8e8 +oyster,oyster,scallion
+buddha_jumps_wall | dish ttuk soup 8c5428 +abalone,scallop,shiitake,cucumber_sea
+freshwater_clam_soup | dish white soup d8e4d8 +smallclam,smallclam,scallion
+oyster_rice_soup | dish ttuk soup f4ecd8 +oyster,rice,oyster,scallion
+clear_octopus_soup | dish steel soup e8ecdc +octopus,radish,octopus,herb
+spicy_seafood_stew | dish iron soup e83818 +crableg@6:4,clam@11:6,squid@4:9
+webfoot_octopus_hot_pot | dish brass soup f0e0b0 +octopus,enoki,cabbage,octopus
+oyster_hot_pot | dish clay soup c89450 +oyster,enoki,tofu,oyster
+crab_corn_soup | dish blue soup fff0a0 +crableg,kernels,eggbits
+crispy_rice_soup | dish white soup e0b878 +crust,cucumber_sea,bokchoy,crust
+snail_curry | dish coco soup 8cb040 +snail,snail,basil
+moules_marinieres | dish steel soup fff0b0 +mussel,mussel,mussel,lemon
+zarzuela | dish clay soup e06830 +mussel,squidring,almond
+oyster_stew | dish white soup fff8ec +oyster,oyster,butter
+conch_chowder | dish bread soup f08040 +conch,potato,chili
+coconut_conch_soup | dish coco soup fffaf0 +conch,conch,herb
+octopus_curry | dish copper soup e0a030 +tentacle,lime
+cuttlefish_tagine | dish tagine soup d84c28 +squid,tomato,squidring
+crab_masala | dish copper soup d06820 +crab@8:6,onion@4:10,scallion@12:10
+crayfish_etouffee | dish plate soup f09030 +crayfish@4:6,rice@10:6,scallion@11:10
+sea_urchin_pasta | dish bplate noodle ffd070 +urchin,urchin,herb
+oyster_noodle_soup | dish blue noodle ffeab0,f4f0e4 +oyster@5:4.5,oyster@11:5
+river_snail_noodles | dish clay noodle fffaf0,d04818 +snail@5:4.5,peanut@11:5
+snail_tomato_noodles | dish wood noodle fffaf0,f06838 +snail@4.5:5,tomato@11:5
+seafood_mee_goreng | dish wplate noodle d86828 +prawn,squidring,bokchoy
+seafood_yaki_udon | dish hot noodle e0b070 +squid,scallop,scallop
+steamed_snow_crab | crab e87048
+butter_abalone | shells 6c7c78,e8c078 +herb,butter
+braised_abalone | dish plate mound 6c3c1c +abalone,bokchoy,abalone
+spiny_lobster_sashimi | sashimi f8ece8,f49c88 +wasabi,leaf
+garlic_spiny_lobster | lobster c84c28,f8e8c0 +lime
+lobster_thermidor | lobster b83420,f0b840
+spicy_squid | dish hot mound d04018 +squidring,squid,squidring,scallion
+spicy_long_arm_octopus | dish wplate mound d84c1c +octopus,zucchini,octopus,whiteonion
+grilled_long_arm_octopus | skewer 9c4428,b85c48
+stuffed_squid | slices f0dcd4,tofu,carrot
+spicy_marinated_crab | saucecrab c82818 +scallion,leaf
+oyster_jeon | balls f0c868,e8b858,f4d488 +oyster,oyster,herb
+seasoned_cockles | shells a86c48,c04828 +scallion
+sea_squirt_sashimi | dish bplate mound ffb050 +squirt,squirt,squirt,zucchini
+grilled_squid | squid c8704c,6c3420
+butter_scallops | scallop d89878,f8e8c8 +butter
+grilled_turban_shell | conch 8c8464,c89850
+fried_oysters | balls c88838,b87830,d89c48 +lemon,leaf
+vinegared_sea_cucumber | dish navy soup d8c898 +cucumber_sea,cucumber_sea,radish
+braised_sea_cucumber | dish plate mound 5c3c24 +cucumber_sea,scallion,cucumber_sea,cucumber_sea
+salt_pepper_squid | dish bplate mound e8c070 +friedring,friedring,friedring,greenchili
+garlic_mantis_shrimp | mantis c87038,e8b060 +chili,scallion
+steamed_mitten_crab | crab c06030
+steamed_garlic_scallops | scallop c8a088,f4ecd0 +scallion
+oyster_omelet | omelet f4cc58,d0ccc0 +oyster,leaf
+black_pepper_crab | saucecrab 5c3420 +chili,scallion
+squid_adobo | dish navy soup 2c1c20 +squid,squid,bay
+crispy_mussel_pancake | disc c89440,f0cc70,orange,scallion +mussel
+sambal_cockles | dish leaf mound c83820 +cockle,cockle,cockle,lime
+kerala_mussels | dish copper mound e09c28 +mussel,mussel,coconut,chili
+grilled_cuttlefish | squid f0e0d0,a87850 +lemon
+squid_tomato_stew | dish enamel soup b82420 +squidring,olive,squidring,olive
+moules_frites | dish plate mound f8d868 +fry@4:5,fry@8:4,mussel@12:7,mussel@4:9,mussel@9:9
+mussel_saganaki | dish pan soup e84020 +mussel@8:4,cheese@4:8,olive@10:9
+coquilles_saint_jacques | scallop e0b090,f0b840 +herb
+escargot | shells 5c4a30,7cac4c
+seared_scallops | ballsw f4dcac,ecca90,f8e4c0 +leaf,lemon
+maryland_crab | crab d04c20 +lemon
+conch_fritters | balls c07830,b06c2c,cc8c40 +herb,conch
+fried_mussels | skewer c8883c,e0ac5c
+spicy_turban_shell_salad | dish plate mound d04428 +conch,zucchini,conch
+squid_ceviche | dish steel soup eef4dc +squidring,lime,squidring
+scallop_tiradito | sashimi f8ecd8,f8c050 +lime,chili
+sea_urchin_ceviche | shells 6c4c84,f8b030 +lemon,leaf
+chalaca_mussels | shells 32303e,e8a030 +lime,herb
+octopus_olive_sauce | sashimiw c88098,7c4c74 +herb,lemon
+oyster_po_boy | sub c89040,lettuce
+crab_soup_dumplings | bao f8ecdc,e8c8a8 +crableg
+crab_rangoon | samosa e0a850
+scallop_dumplings | mandu f4f0e4,dce8d0
+seafood_pizza | pixel
+seafood_pastilla | pixel
+spicy_salted_oysters | crock c8442c,d8ccb8
+salted_squid | mix c83c28,f4c0a8,d85840,scallion
+pickled_mussels | jar d89040
+
+# ---- 제과를 늘린 것 ----
+meringue | pixel
+whipped_cream | pixel
+strawberry_tart | pixel
+blueberry_tart | pixel
+raspberry_chocolate_tart | pixel
+fig_tart | pixel
+pear_almond_tart | pixel
+engadine_tart | pixel
+chocolate_tart | pixel
+green_grape_tart | pixel
+mango_tart | pixel
+kiwi_tart | pixel
+grapefruit_tart | pixel
+tarte_tatin | pixel
+crostata | pixel
+linzer_torte | pixel
+pineapple_tart | pixel
+blueberry_pie | pixel
+blackberry_pie | pixel
+peach_pie | pixel
+walnut_pie | pixel
+cranberry_walnut_pie | pixel
+lemon_meringue_pie | pixel
+banana_cream_pie | pixel
+coconut_cream_pie | pixel
+mud_pie | pixel
+chicken_pot_pie | pixel
+spanakopita | pixel
+mushroom_quiche | pixel
+galette_des_rois | pixel
+apple_strudel | pixel
+mille_feuille | pixel
+apple_crumble | pixel
+cherry_clafoutis | pixel
+shortbread | pixel
+chocolate_chip_cookie | pixel
+oatmeal_cookie | pixel
+gingerbread_man | pixel
+peanut_butter_cookie | pixel
+green_tea_cookie | pixel
+lemon_cookie | pixel
+snickerdoodle | pixel
+cranberry_cookie | pixel
+mint_chocolate_cookie | pixel
+mocha_cookie | pixel
+jam_cookie | pixel
+barazek | pixel
+maamoul | pixel
+walnut_cookie | pixel
+nankhatai | pixel
+biscotti | pixel
+florentine | pixel
+alfajores | pixel
+langue_de_chat | pixel
+meringue_cookie | pixel
+coconut_macaroon | pixel
+macaron | pixel
+raspberry_macaron | pixel
+chocolate_macaron | pixel
+pistachio_macaron | pixel
+green_tea_macaron | pixel
+dacquoise | pixel
+souffle | pixel
+pavlova | pixel
+baked_alaska | pixel
+mont_blanc | pixel
+angel_cake | pixel
+chiffon_cake | pixel
+castella | pixel
+roll_cake | pixel
+chocolate_cake | pixel
+black_forest_cake | pixel
+sachertorte | pixel
+opera_cake | pixel
+tiramisu | pixel
+fondant_au_chocolat | pixel
+lemon_pound_cake | pixel
+pineapple_upside_down_cake | pixel
+basque_cheesecake | pixel
+sweet_potato_cake | pixel
+financier | pixel
+madeleine | pixel
+cupcake | pixel
+chocolate_muffin | pixel
+cranberry_orange_muffin | pixel
+cream_puff | pixel
+eclair | pixel
+paris_brest | pixel
+scone | pixel
+bread_pudding | pixel
+waffle | pixel
+crepe | pixel
+doughnut | pixel
+chocolate_doughnut | pixel
+berliner | pixel
+yakgwa | pixel
+pretzel | pixel
+bagel | pixel
+brioche | pixel
+pain_au_chocolat | pixel
+panettone | pixel
+stollen | pixel
+walnut_bread | pixel
+melon_bread | pixel
+red_bean_bread | pixel
+cream_bread | pixel
+soboro_bread | pixel
+walnut_cakes | pixel
+pineapple_cake | pixel
+bibingka | pixel
+basbousa | pixel
+kunafa | pixel
+malva_pudding | pixel
+eton_mess | pixel
+
+# ---- 해초 요리 ----
+wakame_soup | dish white soup c8a45c +wakame,meat,wakame
+chilled_wakame_soup | dish steel soup d4ecec +wakame,ice,zucchini
+maesaengi_oyster_soup | dish ttuk soup 206038 +oyster,oyster
+laver_egg_soup | dish green soup ecd888 +nori,eggbits,scallion
+kelp_rib_soup | dish clay soup dcb470 +rib,kelpknot,kelpknot
+cochayuyo_stew | dish wood soup d87c2c +kelpknot,potato,sweetpotato
+chungmu_gimbap | dish plate mound d85030 +roll,squidring,roll,roll
+tuna_gimbap | dish bplate mound e8dcc0 +tunagimbap@8:5,tunagimbap@4.5:9,tunagimbap@11.5:9
+tuna_roll | dish kplate mound 485058 +tunaroll,tunaroll,tunaroll,tunaroll
+cucumber_roll | dish leaf mound 60a848 +cucumberroll,cucumberroll,cucumberroll,cucumberroll
+salmon_ochazuke | dish navy soup c0cc70 +rice,salmon,nori
+musubi | pixel
+wakame_udon | dish wood noodle fffcf4,d8a050 +wakame@5:4.5,scallion@11:5
+laver_cream_pasta | dish plate noodle fff0cc +nori,nori
+hijiki_pasta | dish wplate noodle ffd060 +hijiki,garlic
+kelp_salmon_roll | dish bplate mound 6c4420 +kelproll,kelproll,kelproll
+seaweed_fish_cake | dish wplate mound c88830 +isobe@8:4.5,isobe@5:8,isobe@11:9
+kelp_steamed_fish | dish wplate mound 2c6038 +whitefish@8:6,chili@4:9,wakame@12:9
+wakame_stem_stir_fry | dish pan mound 3c7c30 +stem,stem,stem,garlic
+seasoned_laver | dish navy mound 1c3828 +nori,nori,nori,sesame
+roasted_laver | pixel
+laver_bugak | dish bplate mound 2c4434 +bugak,bugak,bugak,bugak
+kelp_chips | dish wood mound 706c2c +kelpchip,kelpchip,kelpchip,sesame
+hijiki_tofu | dish white mound f4ecd8 +hijiki,tofu,hijiki
+simmered_hijiki | dish green mound 3c2c24 +hijiki,carrot,chickpea
+sea_lettuce_salad | dish blue mound 38a840 +sealettuce,radish,sealettuce
+sea_lettuce_peanuts | dish wplate mound 48983c +peanut,peanut,sealettuce,peanut
+sea_lettuce_potatoes | dish hot mound c89840 +potato,sealettuce,potato,butter
+wakame_salad | dish white mound 58c040 +stem,sesame,chili,stem
+spicy_kelp_salad | dish kplate mound 3c6c2c +kelpknot,chili,garlic,kelpknot
+tokoroten | dish navy noodle dcecf0,b08850 +scallion@5:5,lemon@11:5
+guso_salad | dish leaf mound 983040 +redweed,tomato,redweed,whiteonion
+isobeyaki | pixel
+gimmari | dish wplate mound a86c28 +gimmari,gimmari,gimmari
+laverbread | pixel
+seaweed_soda_bread | pixel
+laver_crackers | pixel
+yanggaeng | pixel
+chestnut_yanggaeng | pixel
+anmitsu | dish blue soup e0f0f8 +agar,strawberry,redbean,agar
+almond_tofu | dish white soup dcecf8 +whitecube,jujube,whitecube,whitecube
+coffee_jelly | dish coco soup fff0d8 +darkcube,darkcube,mint
+berry_jelly | pixel
+coconut_agar | pixel
+carrageen_pudding | pixel
+kelp_tea | drink cup a8b048,c06c40 +kelpknot
+sea_moss_drink | drink tumbler f0dcc4 +redweed
+seaweed_coconut_drink | drink highball e4f4f0 +coconut,redweed@11.5:5
+
+# ---- 고기, 소금, 나물, 젤리 ----
+salt | pixel
+sesame_oil | drink bottle a85c1c,f4e0a8 +soybean
+olive_oil | drink slim b4b830 +oliveb
+lard | pixel
+ground_meat | = farmersdelight/item/minced_beef
+bone_broth | pixel
+gelatin | pixel
+ham | pixel
+bacon | = farmersdelight/item/bacon
+sausage | pixel
+prosciutto | pixel
+salami | pixel
+tapioca_pearls | pixel
+white_pearls | pixel
+bamboo_shoot_rice | dish navy rice f8e4bc,c89858 +shootslice,shootslice
+yukhoe_bibimbap | dish brass rice fff8ea +yolk@8:3.5,tuna@4.5:7,spinach@11.5:7
+bacon_fried_rice | dish wplate mound f4d890 +bacon,eggbits,kernels
+lard_rice | dish blue rice fffdf0,a86830 +whitecube@8:4,scallion@11:6
+hamburg_rice | dish plate mound fff8ea +meatball@5:7,egg@11:6
+galbitang | dish ttuk soup ecdcb0 +ribbone@6:4.5,radish@11:8
+gomtang | dish brass soup fcf8ec +steak@6:5,scallion@11:8
+seolleongtang | dish white soup fffdf6 +noodlebundle@5:6,steak@10:5
+oxtail_soup | dish ttuk soup f0e4c4 +oxtail,oxtail
+gamjatang | dish iron soup d04820 +ribbone@6:4,potato@11:6,perilla@5:9
+budae_jjigae | dish enamel soup f07030 +ham@5:5,wurst@11:5,noodlebundle@8:9
+sundae_soup | dish clay soup f0e0c0 +sundaeslice,sundaeslice,scallion
+blood_haejangguk | dish ttuk soup a85020 +bloodcube,scallion,bloodcube,cabbage
+tripe_hot_pot | dish pan soup e05028 +tripe,tripe,scallion
+pot_au_feu | dish enamel soup e8c880 +steak@5:5,carrot@11:5,bay@8:9
+bak_kut_teh | dish clay soup 8c5428 +ribbone,anise,garlic
+caldo_verde | dish green soup 88b048 +wurst@5:5,potato@11:6,spinach@8:9
+menudo | dish wood soup d04024 +tripe,kernels,lime
+oxtail_stew | dish iron soup 8c4420 +oxtail,oxtail,blackbean
+bamboo_shoot_curry | dish coco soup e85c2c +shootslice,basil,shootslice
+tonkotsu_ramen | dish kbowl noodle fff0c0,f8ecd4 +belly@5:4.5,halfegg@11:5,nori@8:9
+spaghetti_bolognese | dish plate noodle ffd868 +minced@8:4,basil@11:7
+spaghetti_meatballs | dish bplate noodle ffd060,d83c20 +meatball,meatball
+sausage_pasta | dish kplate noodle ffd868 +wurst,wurst
+sirloin_steak | dish hot mound 5c3420 +steak@7:6,butter@7:5,rosemary@12:8
+roast_beef | dish plate mound 8c4830 +tuna,tuna,potato
+grilled_galbi | dish hot mound 7c4020 +ribbone,ribbone
+smoked_brisket | dish wplate mound 6c2c14 +steak,steak,pickle
+yukjeon | dish bplate mound ffd860 +eggjeon,eggjeon,eggjeon
+yukhoe | dish kplate mound c82838 +yolk@8:5,minced@4.5:9,minced@11.5:9
+gyukatsu | pixel
+grilled_tripe | dish hot mound 9c5c30 +tripe,tripe,scallion
+samgyeopsal | dish pan mound 5c5450 +belly,belly,lettuce
+bossam | dish wplate mound fff0e0 +belly,kimchi,belly
+dongpo_pork | dish ttuk soup 7c2c14 +dongpo@8:5,bokchoy@4:9
+pork_neck_grill | dish plate mound c88860 +meat,garlic,meat,salt
+spare_ribs | dish wplate mound 9c3018 +ribbone,ribbone,ribbone
+jokbal | dish bplate mound 8c4420 +trotter,lettuce,trotter
+schweinshaxe | dish plate mound e8dc98 +schwein@7:5,potato@12:9
+sundae | dish plate mound 5c3030 +sundaeslice,sundaeslice,sundaeslice,sundaeslice
+blood_sausage | pixel
+meatloaf | pixel
+hamburg_steak | dish hot mound 6c3414 +hamburg@7:6,broccoli@12:8
+cordon_bleu | pixel
+currywurst | dish plate mound d84020 +wurst,wurst,chip
+sausage_vegetables | dish wplate mound e06830 +wurst,onion,zucchini,wurst
+bacon_mushrooms | dish bplate mound a86840 +baconroll,baconroll,baconroll
+buffalo_wings | dish plate mound f06020 +wing,wing,wing
+braised_wings | dish clay mound 7c3414 +wingd,wingd,sesame
+salted_chicken_leg | dish wplate mound e0a050 +drum,drum,salt
+cajun_drumsticks | dish red mound d87828 +drum,drum,drum
+spicy_chicken_feet | dish hot mound c82818 +footr,footr,footr
+dim_sum_chicken_feet | dish steamer mound b86428 +foot,foot,chili
+roast_lamb_ribs | dish kplate mound 6c3c28 +lambchop,rosemary,lambchop
+roast_lamb_leg | dish brass mound b07840 +lambleg@7:5,potato@12:9,potato@4:10
+mechoui | dish tagine mound c07838 +lambleg,carrot
+beef_jerky | pixel
+biltong | pixel
+jokpyeon | dish plate mound e8d0a0 +aspic@8:5,aspic@4.5:9,aspic@11.5:9
+bamboo_shoot_beef | dish pan mound a06030 +shootslice,steak,shootslice
+salted_mackerel | dish plate mound e8e8e8 +smallfish@8:6,salt@4:9,lemon@12:9
+salt_grilled_sweetfish | dish leaf mound d8c89c +smallfish@8:5,smallfish@8:9
+salt_crusted_fish | dish hot mound fcfcfc +whitefish@8:5,lemon@12:9,herb@4:9
+gravlax | dish bplate mound fff4ec +salmon,herb,salmon,lemon
+stir_fried_bamboo_shoots | dish wplate mound c89c5c +shootslice,shiitake,shootslice
+simmered_bamboo_shoots | dish green soup a86c34 +shoot,shoot
+bacon_and_eggs | dish plate mound f8f0e0 +egg,egg,bacon@8:10
+ham_omelet | dish bplate mound ffd84c +ham,pea,eggbits
+scotch_egg | pixel
+salt_baked_potato | dish hot mound fcfcfc +potato,potato,potato,salt
+chicken_breast_salad | dish leaf mound 8ccc50 +whitechunk,tomato,lettuce,whitechunk
+croque_monsieur | pixel
+jambon_beurre | pixel
+bagel_sandwich | pixel
+pastrami_sandwich | pixel
+charcuterie_board | dish wplate mound c88850 +salami,hamroll,cheese,olive,walnut
+prosciutto_arugula | dish plate mound 6cac40 +hamroll,cheese,hamroll
+corn_dog | pixel
+bamboo_shoot_dumplings | dish steamer mound f4e8d0 +wonton,prawn,wonton
+pepperoni_pizza | pixel
+quiche_lorraine | pixel
+salt_bread | pixel
+sausage_bread | pixel
+salted_caramel_cookie | pixel
+salted_caramel | pixel
+grape_gummy | pixel
+lemon_gelatin | pixel
+orange_gelatin | pixel
+peach_gelatin | pixel
+watermelon_gelatin | pixel
+lychee_gelatin | pixel
+green_grape_gelatin | pixel
+melon_gelatin | pixel
+cherry_gelatin | pixel
+kiwi_gelatin | pixel
+matcha_gelatin | pixel
+wine_gelatin | pixel
+gummy_bears | pixel
+rainbow_gelatin | pixel
+konjac_gelatin | pixel
+panna_cotta | pixel
+mango_pudding | pixel
+chocolate_pudding | pixel
+black_sesame_pudding | pixel
+menma | dish clay mound a87434 +shootstrip,shootstrip,shootstrip
+preserved_lemon | drink jar f8ec9c +lemon,lemon
+salted_eggs | dish ttuk mound e4ecf0 +duckegg,yolk,duckegg
+white_bubble_tea | drink whitebubble e0b080,f4f6fc +tealeaf
+brown_sugar_bubble_milk | drink bubble f0dcc0,fff8ec +honey
+strawberry_bubble_tea | drink bubble ffa0b0,ffe0e8 +strawberry
+mango_bubble_tea | drink bubble ffb83c,fff0c8 +mango
+chocolate_bubble_tea | drink shake 6c3c20 +chocobar
+coffee_bubble_tea | drink bubble 7c4c2c,fff6e4 +coffee
+sweet_potato_bubble_tea | drink bubble b880d0,f0dcf8 +sweetpotato
+melon_bubble_tea | drink bubble b4e08c,ecfadc +melonball
+grapefruit_white_bubble | drink whitebubble ff8870 +grapefruit
+peach_white_bubble | drink whitebubble ffc49c +peach
+passion_white_bubble | drink whitebubble f8c030 +passionfruit
+green_grape_white_bubble | drink whitebubble d8f0a0 +greengrapes
+lychee_white_bubble | drink whitebubble fce4e8 +lychee
+beef_sirloin | pixel
+beef_ribs | pixel
+beef_brisket | pixel
+beef_bones | pixel
+oxtail | pixel
+tripe | pixel
+pork_belly | pixel
+pork_neck | pixel
+pork_ribs | pixel
+pork_leg | pixel
+pig_trotter | pixel
+pork_fat | pixel
+blood | pixel
+chicken_leg | pixel
+chicken_wing | pixel
+chicken_breast | pixel
+chicken_feet | pixel
+lamb_ribs | = farmersdelight/item/mutton_chops
+lamb_leg | pixel
+rock_salt_chunk | pixel
+bamboo_shoot | pixel
+
+
+
+# ---- 시루에서 기른 것으로 만드는 요리 ----
+soybean_sprout_rice | dish ttuk rice fff8ea +soysprout@5:4,soysprout@9:7
+sprout_bibimbap | dish wood rice fff8ea +radishsprout@5:4,buckwheatsprout@11:4,gochujang@8:8
+salmon_hand_roll | pixel
+soybean_sprout_soup | dish white soup f0e8b8 +soysprout@6:4,soysprout@9:8
+sprout_rice_soup | dish ttuk soup e8a868 +soysprout@5:4,yolk@12:6,scallion@6:9
+jjolmyeon | dish steel noodle f08840,c83c1c +soysprout@5:4,cabbage@11:7
+sprout_fried_noodles | dish pan noodle d89040,8c5020 +mungsprout@5:4,steak@10:7
+char_kway_teow | dish leaf noodle a86434,603014 +mungsprout@5:4,bigprawn@11:6
+sapporo_ramen | dish red noodle f8dc80,d88c38 +mungsprout@5:4,kernels@11:4,butter@8:7
+makguksu | dish steel noodle a88468,684c38 +buckwheatsprout@6:3,gochujang@11:6
+sprout_bulgogi | dish pan mound d84020 +soysprout@5:4,belly@11:5,soysprout@7:9
+braised_seafood_sprouts | dish hot mound cc3818 +bigprawn@11:4,soysprout@5:5,clam@11:9,squidring@5:10
+brisket_sprouts | dish wplate mound a86c3c +mungsprout@5:4,steak@11:7,mungsprout@5:9
+chop_suey | dish blue mound d8b870 +mungsprout@5:4,chunk@11:4,herb@8:8
+beef_tataki | dish kplate mound 5c2420 +tuna@4:8,tuna@9:8,radishsprout@8:4
+salmon_sprout_roll | pixel
+chicken_mustard_salad | dish bplate mound f0d070 +chunk@4:5,buckwheatsprout@10:4,zucchini@8:9
+soybean_sprout_salad | dish plate mound f0dc88 +soysprout@5:4,scallion@12:5,soysprout@9:8
+mung_sprout_salad | dish navy mound e8e4c4 +mungsprout@6:4,mungsprout@9:8
+stir_fried_mung_sprouts | dish pan mound c09858 +mungsprout@5:4,garlic@11:5,mungsprout@7:9
+nokdujeon | pixel
+egg_foo_young | pixel
+hiroshima_okonomiyaki | dish hot mound 7c3c18 +noodlebundle@4:7,mungsprout@7:4,yolk@11:7,nori2@8:10
+tangpyeongchae | dish brass mound f0ece0 +jelly@4:4,jelly@8:6,nori2@11:4,steak@5:8,herb@11:8
+radish_wraps | pixel
+chilled_tofu | pixel
+buckwheat_sprout_salad | dish clay mound e08058 +buckwheatsprout@5:4,buckwheatsprout@10:5
+radish_sprout_salad | dish coco mound a8d068 +radishsprout@5:4,tomato@11:4,radishsprout@7:8
+egg_cress_sandwich | pixel
+buckwheat_sprout_apple_salad | dish leaf mound e8dca0 +apple@4:5,buckwheatsprout@10:4,walnut@8:8
+lumpia | pixel
+buckwheat_galette | pixel
+sprout_juice | drink tumbler 9ccc4c +mint
+
+
+
+# ---- 당면과 굴소스 요리 ----
+glass_noodles | pixel
+oyster_sauce | pixel
+beef_fried_rice | dish pan rice f0cc80,a8642c +steak@5:5,scallion@10:4,eggbits@8:9
+bulgogi_hot_pot | dish copper soup a86430 +steak@4:6,glassnoodle@10:5,shiitake@8:10
+sukiyaki | dish iron soup 7c4420 +belly@4:4,tofu@11:4,yolk@8:7,glassnoodle@4:9
+spicy_glass_noodles | dish white noodle e08058,b04828 +fishcake@5:4,spinach@11:5
+ants_climbing_a_tree | dish red noodle dcd0b0,9c7040 +minced@5:4,minced@10:5,scallion@8:8
+pancit_sotanghon | dish wood noodle f0e4b8,d0b468 +chunk@5:4,carrot@11:5
+pad_see_ew | dish kplate noodle c88c54,643414 +belly@5:5,spinach@10:5,eggbits@8:9
+lo_mein | dish red noodle f0b850,b06828 +chunk@5:4,cabbage@11:5
+jjimdak | dish hot mound 6c3818 +drum@5:4,potato@11:5,glassnoodle@7:9
+mala_xiang_guo | dish iron mound b82c18 +lotus@5:4,steak@11:5,glassnoodle@7:9
+goong_ob_woonsen | dish clay noodle e4dcc4,a89468 +bigprawn@5:4,bigprawn@10:5,scallion@7:9
+beef_broccoli | dish wplate mound 7c4824 +broccoli@4:4,steak@10:5,broccoli@7:9
+pepper_japchae | dish bplate mound c89058 +pepperstrip@5:4,meat@11:5,pepperstrip@8:9
+nanjawanseu | dish kplate mound 6c3414 +hamburg@5:5,hamburg@11:7,bokchoy@11:3
+yusanseul | dish brass mound d8b078 +prawn@4:4,shiitake@11:4,cucumbersea@7:8
+palbochae | dish plate mound d8a060 +prawn@4:4,squidring@10:4,bokchoy@5:9,shroom@11:9
+asparagus_shrimp | dish green mound c4d088 +asparagus@5:4,prawn@11:5,asparagus@7:9
+oyster_sauce_lettuce | dish bplate mound 5c9c34 +lettuce@5:4,lettuce@11:5,sauce@8:8
+oyster_sauce_mushrooms | dish pan mound 7c5030 +shroom@4:4,shiitake@10:5,shroom@7:9
+di_san_xian | dish clay mound 8c4c24 +eggplant@4:4,potato@11:4,pepperstrip@7:9
+braised_tofu | dish ttuk mound 8c4c20 +tofu@4:4,tofu@10:5,tofu@6:9
+yum_woon_sen | dish leaf noodle eef0e4,b8c8b8 +prawn@4:4,lime@11:4,chili@8:8
+harusame_salad | dish blue noodle f0f4ec,b4c8c4 +zucchini@5:4,ham@11:5
+kimchi_dumplings | pixel
+glass_noodle_sundae | pixel
+cha_gio | pixel
+
+
+# ---- 튀김과 분식, 버거, 피자 ----
+canola_oil | drink slim f4e048 +canolaflower
+fried_noodles | pixel
+soy_garlic_chicken | dish kplate mound 5c2c10 +soycrisp@4:5,soycrisp@11:5,soycrisp@8:8,garlic@8:4
+scallion_chicken | dish plate mound c88838 +crispy@4:7,crispy@11:7,leekheap@8:4
+dakgangjeong | dish ttuk mound a82010 +redcrisp@4:5,redcrisp@11:5,redcrisp@8:8,peanut@8:3
+chicken_nuggets | pixel
+chicken_tenders | pixel
+chicken_katsu | dish green mound e4c890 +katsu@6:5,cabbage@12:8
+chicken_nanban | dish blue mound f0c878 +crispy@4:5,crispy@11:5,tartar@7:6
+cheese_katsu | dish kplate mound c08030 +cheesekatsu@7:6,cabbage@12:3
+menchi_katsu | dish wood mound b87430 +menchi@5:5,menchi@11:7
+fish_katsu | dish leaf mound dca850 +fishcutlet@7:5,lemon@12:9
+kkanpunggi | dish brass mound 9c3c14 +crispy@4:5,crispy@11:5,chili@8:4,greenchili@6:9,chili@11:9
+youlinji | dish plate mound 9cc850 +crispy@5:5,crispy@10:7,chili@11:3,greenchili@4:9
+guobaorou | dish wplate mound f0c070 +flatpork@5:5,flatpork@11:6,carrot@8:9
+fried_octopus | dish red mound d89840 +friedtentacle@4:5,friedtentacle@11:5,lemon@8:9
+fried_crab | dish coco mound e0a448 +crab@8:6
+hot_bar | pixel
+fish_cake_skewers | pixel
+stir_fried_sundae | dish pan mound c83c18 +sundaeslice@3:6,sundaeslice@10:5,sundaeslice@6:9,cabbage@7:4,perilla@11:9
+white_sundae | dish iron mound f0e8d0 +sundaeslice@4:7,sundaeslice@9:4,glassnoodle@11:9,sesame@5:4
+onion_rings | pixel
+sweet_potato_fritters | pixel
+potato_wedges | pixel
+potato_chips | pixel
+tornado_potato | pixel
+cheese_sticks | pixel
+stuffed_pepper_fritters | dish wplate mound c88c3c +pepperfry@4:6,pepperfry@8:6,pepperfry@12:6
+perilla_fritters | dish kplate mound c88c3c +perillafry@5:5,perillafry@11:7
+fried_mushrooms | dish green mound b87830 +mushfry@4:5,mushfry@11:5,mushfry@8:9
+agedashi_tofu | dish navy soup a86420 +tofufry@5:5,tofufry@11:6,scallion@8:9
+nachos | pixel
+arancini | pixel
+fried_dumplings | pixel
+tteok_skewers | pixel
+cheese_balls | pixel
+cheese_corn_dog | pixel
+potato_corn_dog | pixel
+rose_tteokbokki | dish wplate soup f49470 +ricecake@4:4,ricecake@11:4,wurst@6:8,ricecake@11:9
+royal_tteokbokki | dish brass mound 8c5420 +ricecake@4:4,meat@11:4,carrot@7:7,ricecake@11:9,shiitake@4:9
+bunsik_platter | pixel
+ramyeon | dish brass noodle ffb040,d84418 +halfegg@5:5,scallion@11:5
+seafood_ramyeon | dish kbowl noodle ffa838,c82c10 +prawn@4:4,mussel@11:4,soysprout@8:8
+rabokki | dish pan noodle f87c30,c42410 +ricecake@4:4,fishcake@11:5,ricecake@7:9
+twisted_doughnut | pixel
+curry_bread | pixel
+beignets | pixel
+quattro_cheese_pizza | pixel
+hawaiian_pizza | pixel
+bulgogi_pizza | pixel
+sweet_potato_pizza | pixel
+potato_bacon_pizza | pixel
+vegetable_pizza | pixel
+shrimp_pizza | pixel
+calzone | pixel
+cheeseburger | pixel
+chicken_burger | pixel
+shrimp_burger | pixel
+fish_burger | pixel
+bulgogi_burger | pixel
+bacon_burger | pixel
+mushroom_burger | pixel
+bean_burger | pixel
+
+# ---- 떼로 다니는 물고기, 새우와 타마린드 ----
+anchovy_broth | pixel
+anchovy_fillets | pixel
+shrimp_paste | drink jar b06070,8a3a18 +krill
+tamarind_chutney | drink jar 6c3014,e0a860 +tamarind
+worcestershire_sauce | drink slim 2c1408 +tamarind
+janchi_noodles | dish brass noodle fff4d8,e0c080 +eggstrip@5:5,zucchinistrip@11:5
+sujebi | dish clay soup e8cc90 +doughflake@4:5,doughflake@11:4,zucchini@7:8,potato@12:9
+saury_soba | dish kbowl noodle a88468,4c2c18 +sauryfish@8:5,scallion@11:9
+sardine_pasta | dish bplate noodle ffe490,d0a040 +sardine@7:5,seeds2@12:9,crouton@4:9
+anchovy_pasta | dish plate noodle ffe490,d0a040 +filletroll@5:5,filletroll@11:6,chili@8:9
+puttanesca | dish wplate noodle f0803c,b83018 +filletroll@11:5,olive@5:4,olive@6:8,garlic@11:9
+flying_fish_roe_pasta | dish navy noodle fff8e0,e8d8a8 +roeheap@7:5,nori@12:7
+assam_laksa | dish enamel noodle f8dca0,a84818 +pineapple@4:4,fishcut@11:5,tamarind@7:8
+flying_fish_roe_gunkan | pixel
+shirasu_don | dish blue rice fff8ec,f0e4d0 +whitebait@6:4,whitebait@10:7,ginger2@4:8
+sardine_sushi | pixel
+nasi_lemak | pixel
+belacan_fried_rice | dish wood rice e8a060,b85830 +halfegg@5:5,krill@11:5,chili@8:9
+dried_shrimp_fried_rice | dish red rice ffe8b0,e8b860 +dryshrimp@5:5,dryshrimp@11:6,scallion@7:9
+bisi_bele_bath | dish steel rice e8a838,b86018 +pea@4:5,tamarind@10:5,chili@6:9
+tamarind_rice | dish leaf rice d8a040,8c4c18 +peanut@4:6,tamarind@9:5,peanut@12:9
+korean_egg_soup | dish white soup f0dc90 +eggribbon@5:5,eggribbon@11:7,scallion@11:3
+sardine_ball_soup | dish red soup c09450 +greyball@4:5,greyball@11:5,greyball@7:8,radish@12:9
+rasam | dish steel soup b84018 +tomato@5:5,garlic@11:4,herb@9:8
+sambar | dish brass soup d08020 +eggplant@4:5,pea@8:4,chili@12:6,tamarind@7:9
+kaeng_som | dish coco soup f07818 +fishtail@5:4,papayacube@11:5,chili@8:9
+krill_soup | dish green soup ffe4d0 +krill@5:5,krill@11:5,potato@8:9
+stir_fried_anchovies | dish bplate mound b07838 +dryanchovy@5:4,dryanchovy@10:6,dryanchovy@5:8,sesame@12:9
+stir_fried_sand_lance | dish wplate mound c83c18 +longdry@7:4,longdry@8:7,longdry@7:10
+ginger_sand_lance | dish kplate mound 7c4820 +longfish@7:5,longfish@8:8,ginger2@12:3
+stir_fried_dried_shrimp | dish ttuk mound c83814 +dryshrimp@4:4,dryshrimp@11:4,dryshrimp@7:8
+fried_anchovies | pixel
+boquerones | pixel
+grilled_sardines | pixel
+sardine_plum_braise | dish navy mound 8c5428 +sardine@7:4,sardine@8:8,plum@12:5
+sardines_in_tomato | dish pan soup d83c18 +sardine@7:4,sardine@6:8,whiteonion@11:6
+stuffed_sardines | pixel
+sarde_in_saor | dish plate mound f0d8c0 +sardine@6:5,onion@11:4,onion@4:8,sardine@9:8
+sardine_kefta | dish tagine mound c04c18 +meatball@5:5,meatball@11:5,meatball@8:8,herb@4:9
+grilled_gizzard_shad | pixel
+gizzard_shad_salad | dish wplate mound d85030 +rawstrip@5:4,rawstrip@10:6,rawstrip@5:8,perilla@12:3
+grilled_saury | pixel
+gwamegi | pixel
+braised_sardinella | dish iron mound 9c5424 +shadfish@7:4,potato@4:8,greenchili@11:7
+krill_croquettes | pixel
+butter_krill | dish pan mound f0b048 +krill@4:4,krill@10:4,krill@7:8,butter@12:8
+kakiage | pixel
+tamarind_shrimp | dish leaf mound 8c3c14 +bigprawn@5:4,bigprawn@11:7,tamarind@5:9
+tamarind_wings | dish bplate mound c87838 +wingd@5:6,chili@12:4,tamarind@10:8
+tamarind_ribs | dish wood mound 7c2c10 +rib@5:4,rib@10:7,tamarind@4:8
+tamarind_fish | pixel
+salisbury_steak | pixel
+flying_fish_roe_omelet | pixel
+belacan_bokchoy | dish iron mound 7c5c24 +bokchoy@5:5,bokchoy@11:5,krill@8:8
+tamarind_egg_curry | dish copper soup d08c30 +egg@4:5,egg@9:4,tamarind@11:8
+son_in_law_eggs | dish leaf mound a84c14 +friedegg2@4:5,friedegg2@11:5,friedegg2@8:8,chili@12:9
+perilla_anchovy | dish steamer mound 5c3418 +perilla@4:4,perilla@11:4,dryanchovy@8:8,chili@12:9
+bagna_cauda | pixel
+janssons_temptation | pixel
+welsh_rarebit | pixel
+anchovy_toast | pixel
+sardine_banh_mi | pixel
+rojak | dish coco mound 7c3c18 +pineapple@4:4,cucumber2@11:4,peanut@7:7,pineapple@11:9
+bhel_puri | dish bplate mound f4d8a0 +whiteonion@4:5,tomato@10:4,tamarind@6:8,herb@12:8
+flying_fish_roe_salad | dish blue mound f8f0dc +crableg@5:4,roeheap@11:5,cucumber2@7:8
+pani_puri | pixel
+anchovy_pizza | pixel
+pissaladiere | pixel
+tamarind_candy | pixel
+tamarind_juice | drink tumbler a85820 +tamarind
+jaljeera | drink rocks 8c9c34 +tamarind@11.5:8,mint@4.5:4
+tamarind_margarita | drink coupe b06428 +tamarind@11:10,lime@12:4
+salted_anchovies | drink crock a86038,a86038 +anchovy
+
+# ---- 중화 요리 ----
+menbosha | pixel
+tanghulu | pixel
+lamb_skewers | pixel
+char_siu | pixel
+char_siu_bao | pixel
+cheung_fun | pixel
+shaomai | pixel
+zongzi | pixel
+sichuan_hot_pot | pixel
+jianbing | pixel
+roujiamo | pixel
+tangyuan | pixel
+
+# ---- 북유럽, 인도네시아, 필리핀, 카리브해, 베트남, 지중해, 말레이시아 ----
+salmon_cream_soup | dish navy soup fcdcc0 +salmon@5:5,potato@11:5,herb@8:9
+farikal | dish iron soup ccc07c +cabbage@4:5,lambchop@11:6
+risgrynsgrot | dish blue rice fffaf0,ecdcc0 +butter@6:5,cinnamon@11:5
+akvavit | drink slim f0dc84 +rawpotato,herb@12:4
+soto_ayam | dish white soup f4bc20 +halfegg@4:5,mungsprout@11:4,chunk@9:8
+bakso | dish green soup e0b878 +meatball@4:4,meatball@8:6,meatball@12:4,noodlebundle@5:9,bokchoy@12:9
+halo_halo | = ubes-delight/item/halo_halo
+sisig | = ubes-delight/item/sisig
+kare_kare | dish clay soup dc8428 +oxtail@4:5,eggplant@11:4,bokchoy@10:9
+bicol_express | dish coco soup fce4c4 +belly@5:5,chili@12:4,greenchili@9:9
+ropa_vieja | dish iron mound c04c24 +pepperstrip@5:5,herb@9:9,pepperstrip@11:7,olive@12:3
+rice_and_peas | dish wood rice ecd0b0,8c2828 +rosemary@11:4,redbean@5:5
+rum_punch | drink tumbler f8b030/d82848 +cherry@12:4,orange@11.5:11
+bo_kho | dish red soup b04c18 +meat@4:5,carrot@11:4,anise@9:9
+che | drink tumbler fffaf0/98bc48 +coconut
+smorrebrod | pixel
+semla | pixel
+aebleskiver | pixel
+toast_skagen | pixel
+karelian_pasty | pixel
+princess_cake | pixel
+nasi_kuning | pixel
+fried_tempeh | pixel
+martabak | pixel
+klepon | pixel
+dadar_gulung | pixel
+cendol | pixel
+lechon | pixel
+turon | pixel
+puto | pixel
+jamaican_patty | pixel
+cuban_sandwich | pixel
+rum_cake | pixel
+gyros | pixel
+lahmacun | pixel
+turkish_delight | pixel
+kaya_toast | pixel
+roti_canai | pixel
+jerk_chicken | pixel
+cha_ca | pixel
+com_tam | pixel

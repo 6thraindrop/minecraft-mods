@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "red_copper_wire",
+  "key": {
+    "#": {
+      "fabric:type": "fabric:components",
+      "base": "patina_circuits:copper_wire",
+      "components": {
+        "!patina_circuits:oxidation": {}
+      }
+    },
+    "C": "minecraft:red_carpet"
+  },
+  "pattern": [
+    "###",
+    "#C#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "patina_circuits:red_copper_wire"
+  }
+}

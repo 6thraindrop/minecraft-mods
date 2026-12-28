@@ -1,0 +1,20 @@
+{
+	"values": [
+		{
+			"id": "bountiful_seas:crab",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:swimming_crab",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:snow_crab",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:mitten_crab",
+			"required": false
+		}
+	]
+}

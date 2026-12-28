@@ -1,6 +1,0 @@
-{
-	"parent": "minecraft:item/generated",
-	"textures": {
-		"layer0": "coin_village_trade:item/gold_coin"
-	}
-}

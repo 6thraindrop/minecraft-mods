@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"garden_patch:eggplant",
+		"thousand_dishes:soy_sauce",
+		"garden_patch:green_onion"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:eggplant_stir_fry",
+		"count": 1
+	}
+}

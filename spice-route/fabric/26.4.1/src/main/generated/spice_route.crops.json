@@ -1,0 +1,435 @@
+[
+	{
+		"id": "basil",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "spice_route:basil"
+	},
+	{
+		"id": "mint",
+		"kind": "field",
+		"climate": "wet",
+		"seasons": [
+			"spring",
+			"summer",
+			"autumn",
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "spice_route:mint"
+	},
+	{
+		"id": "rosemary",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"spring",
+			"summer",
+			"autumn",
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "spice_route:rosemary"
+	},
+	{
+		"id": "thyme",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"spring",
+			"summer",
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "spice_route:thyme"
+	},
+	{
+		"id": "cilantro",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "spice_route:cilantro"
+	},
+	{
+		"id": "parsley",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"summer",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "spice_route:parsley"
+	},
+	{
+		"id": "dill",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"summer"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "spice_route:dill"
+	},
+	{
+		"id": "sage",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"spring",
+			"summer",
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "spice_route:sage"
+	},
+	{
+		"id": "lavender",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "spice_route:lavender"
+	},
+	{
+		"id": "lemongrass",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "spice_route:lemongrass"
+	},
+	{
+		"id": "black_pepper",
+		"kind": "trellis",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "spice_route:black_pepper"
+	},
+	{
+		"id": "turmeric",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "spice_route:turmeric"
+	},
+	{
+		"id": "wasabi",
+		"kind": "water",
+		"climate": "wet",
+		"seasons": [
+			"spring",
+			"autumn",
+			"winter",
+			"rainy",
+			"dry"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "spice_route:wasabi"
+	},
+	{
+		"id": "vanilla_bean",
+		"kind": "trellis",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "spice_route:vanilla_bean"
+	},
+	{
+		"id": "saffron",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"autumn",
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "spice_route:saffron"
+	},
+	{
+		"id": "cumin",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"spring",
+			"summer",
+			"rainy",
+			"dry"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "spice_route:cumin"
+	},
+	{
+		"id": "tea_leaf",
+		"kind": "field",
+		"climate": "wet",
+		"seasons": [
+			"spring",
+			"summer",
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "spice_route:tea_leaf"
+	},
+	{
+		"id": "coffee",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": false,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "spice_route:coffee"
+	},
+	{
+		"id": "hop",
+		"kind": "trellis",
+		"climate": "cold",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "spice_route:hop"
+	},
+	{
+		"id": "chamomile",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "spice_route:chamomile"
+	},
+	{
+		"id": "aloe",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"spring",
+			"summer",
+			"autumn",
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "spice_route:aloe"
+	},
+	{
+		"id": "cinnamon",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "spice_route:cinnamon"
+	},
+	{
+		"id": "hibiscus",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "spice_route:hibiscus"
+	},
+	{
+		"id": "lemon_balm",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "spice_route:lemon_balm"
+	},
+	{
+		"id": "cardamom",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "spice_route:cardamom"
+	},
+	{
+		"id": "bay_leaf",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"spring",
+			"summer",
+			"autumn",
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "spice_route:bay_leaf"
+	},
+	{
+		"id": "sansho",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "spice_route:sansho"
+	},
+	{
+		"id": "star_anise",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "spice_route:star_anise"
+	},
+	{
+		"id": "clove",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "spice_route:clove"
+	},
+	{
+		"id": "oregano",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"spring",
+			"summer",
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "spice_route:oregano"
+	}
+]

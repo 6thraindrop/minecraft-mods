@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:chocolate"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:chocolate_doughnut",
+		"count": 1
+	}
+}

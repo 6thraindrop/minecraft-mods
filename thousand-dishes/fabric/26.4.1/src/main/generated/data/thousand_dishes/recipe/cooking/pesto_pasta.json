@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"thousand_dishes:cheese",
+		"thousand_dishes:basil_pesto"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:pesto_pasta",
+		"count": 1
+	}
+}

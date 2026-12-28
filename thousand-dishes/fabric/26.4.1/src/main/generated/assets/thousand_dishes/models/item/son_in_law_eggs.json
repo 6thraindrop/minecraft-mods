@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "thousand_dishes:item/son_in_law_eggs"
+	}
+}

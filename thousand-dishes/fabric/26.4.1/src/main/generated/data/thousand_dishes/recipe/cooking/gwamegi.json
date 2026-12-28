@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_seas:saury",
+		"#thousand_dishes:wakame",
+		"garden_patch:garlic",
+		"garden_patch:green_onion",
+		"thousand_dishes:gochujang"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:gwamegi",
+		"count": 1
+	}
+}

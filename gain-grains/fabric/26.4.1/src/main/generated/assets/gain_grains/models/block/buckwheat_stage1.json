@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cross",
+	"textures": {
+		"cross": "gain_grains:block/buckwheat_stage1"
+	}
+}

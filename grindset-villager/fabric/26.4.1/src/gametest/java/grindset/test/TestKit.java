@@ -30,7 +30,7 @@ import net.minecraft.world.phys.Vec3;
 /** 시험이 함께 쓰는 도우미. 돈은 에메랄드 개수로 적으므로 동전 모드를 함께 켜도 같은 시험이 돈다. */
 final class TestKit {
 	private static final BlockPos SPOT = new BlockPos(2, 2, 2);
-	static final boolean COINS = FabricLoader.getInstance().isModLoaded("coin_village_trade");
+	static final boolean COINS = FabricLoader.getInstance().isModLoaded("currency_reform");
 
 	private TestKit() {
 	}
@@ -51,7 +51,7 @@ final class TestKit {
 
 	/** 블록을 만들 때 드는 비싼 재료. */
 	static Item gold() {
-		return COINS ? BuiltInRegistries.ITEM.getValue(Identifier.fromNamespaceAndPath("coin_village_trade", "gold_coin")) : Items.EMERALD_BLOCK;
+		return COINS ? BuiltInRegistries.ITEM.getValue(Identifier.fromNamespaceAndPath("currency_reform", "gold_coin")) : Items.EMERALD_BLOCK;
 	}
 
 	static Item silver() {

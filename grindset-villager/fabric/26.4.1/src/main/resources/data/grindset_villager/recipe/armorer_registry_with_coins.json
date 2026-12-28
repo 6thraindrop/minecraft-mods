@@ -3,7 +3,7 @@
 		{
 			"condition": "fabric:all_mods_loaded",
 			"values": [
-				"coin_village_trade"
+				"currency_reform"
 			]
 		}
 	],
@@ -12,7 +12,7 @@
 	"group": "villager_registry",
 	"key": {
 		"W": "minecraft:blast_furnace",
-		"C": "coin_village_trade:gold_coin",
+		"C": "currency_reform:gold_coin",
 		"P": "#minecraft:planks",
 		"B": "minecraft:book"
 	},

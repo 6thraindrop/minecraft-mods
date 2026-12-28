@@ -1,0 +1,49 @@
+# Lightpath
+
+[한국어](README.md) | English
+
+Teleport between beacons from the beacon screen
+
+**Environment:** Universal (needed on both the server and the client)<br>
+**Download:** [lightpath-1.1.0.jar](fabric/26.4.1/lightpath-1.1.0.jar)
+
+Adds a Teleport tab to the beacon screen.
+
+## How to use
+
+1. Build two or more active beacons.
+2. Open each of them once. By default only beacons you have opened are listed.
+3. Click a destination on the Teleport tab.
+
+- You can name a beacon on the Teleport tab. Only the player who placed it and operators can.
+- After a teleport you wait 10 seconds. Taking damage also starts the 10 seconds. There is no wait in Creative mode.
+
+## Settings
+
+The owner of a singleplayer world or a server operator changes them on the Teleport Settings tab. Each world keeps its own.
+
+| Setting | Default | Choices |
+|---|---|---|
+| Destinations | Opened by you | Opened by you, all on the server, placed by you |
+| Cost | Free | Free, XP levels, 1 beacon item |
+| Base price | 1 level | 0–100 levels, only when the cost is XP |
+| Distance | +1 level per 1000 blocks | Only when the cost is XP |
+| Other dimensions | off | Also lists beacons in the Nether and the End |
+
+Defaults for new worlds are in `config/lightpath.json`.
+
+## Installation
+
+You need:
+
+- Minecraft Java Edition 26.4.1
+- Fabric Loader 0.20.1 or later
+- [Fabric API](https://modrinth.com/mod/fabric-api)
+
+Put the downloaded file in your `mods` folder.
+
+On a server, both the server and every player need it.
+
+## License
+
+This repository has no open source license. All rights to the code and original art are reserved.

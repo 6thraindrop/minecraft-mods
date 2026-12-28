@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_seas:eel",
+		"thousand_dishes:spicy_sauce",
+		"garden_patch:ginger",
+		"garden_patch:perilla"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:grilled_eel",
+		"count": 1
+	}
+}

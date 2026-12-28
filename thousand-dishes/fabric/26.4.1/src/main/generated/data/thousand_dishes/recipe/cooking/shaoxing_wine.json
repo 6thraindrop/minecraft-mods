@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"gain_grains:rice",
+		"minecraft:wheat",
+		"minecraft:sugar"
+	],
+	"time": 18000,
+	"result": {
+		"id": "thousand_dishes:shaoxing_wine",
+		"count": 1
+	}
+}

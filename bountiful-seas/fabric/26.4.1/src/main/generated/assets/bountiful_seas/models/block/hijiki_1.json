@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/template_seagrass",
+	"textures": {
+		"texture": "bountiful_seas:block/hijiki_1"
+	}
+}

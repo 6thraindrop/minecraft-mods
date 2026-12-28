@@ -1,0 +1,871 @@
+[
+	{
+		"id": "bountiful_seas:mackerel",
+		"terrains": [
+			"ocean"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:horse_mackerel",
+		"terrains": [
+			"ocean",
+			"warm_ocean"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 4,
+		"shoals": true,
+		"bait": "dough"
+	},
+	{
+		"id": "bountiful_seas:red_seabream",
+		"terrains": [
+			"ocean",
+			"warm_ocean"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:rockfish",
+		"terrains": [
+			"ocean",
+			"cold_ocean"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "earthworm"
+	},
+	{
+		"id": "bountiful_seas:flounder",
+		"terrains": [
+			"ocean"
+		],
+		"rarity": "rare",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:flying_fish",
+		"terrains": [
+			"warm_ocean"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 4,
+		"shoals": true,
+		"bait": "dough"
+	},
+	{
+		"id": "bountiful_seas:mahi_mahi",
+		"terrains": [
+			"warm_ocean"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:longtooth_grouper",
+		"terrains": [
+			"warm_ocean"
+		],
+		"rarity": "rare",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:herring",
+		"terrains": [
+			"cold_ocean",
+			"frozen_ocean"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 4,
+		"shoals": true,
+		"bait": "dough"
+	},
+	{
+		"id": "bountiful_seas:pollock",
+		"terrains": [
+			"cold_ocean",
+			"deep_ocean"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:halibut",
+		"terrains": [
+			"cold_ocean"
+		],
+		"rarity": "rare",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:capelin",
+		"terrains": [
+			"frozen_ocean"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 4,
+		"shoals": true,
+		"bait": "dough"
+	},
+	{
+		"id": "bountiful_seas:arctic_char",
+		"terrains": [
+			"frozen_ocean",
+			"mountain"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "earthworm"
+	},
+	{
+		"id": "bountiful_seas:toothfish",
+		"terrains": [
+			"frozen_ocean",
+			"deep_ocean"
+		],
+		"rarity": "rare",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:hairtail",
+		"terrains": [
+			"deep_ocean"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "glow"
+	},
+	{
+		"id": "bountiful_seas:monkfish",
+		"terrains": [
+			"deep_ocean"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "glow"
+	},
+	{
+		"id": "bountiful_seas:tuna",
+		"terrains": [
+			"deep_ocean"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:blue_marlin",
+		"terrains": [
+			"deep_ocean"
+		],
+		"rarity": "rare",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:oarfish",
+		"terrains": [
+			"deep_ocean"
+		],
+		"rarity": "rare",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "glow"
+	},
+	{
+		"id": "bountiful_seas:sweetfish",
+		"terrains": [
+			"river"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 4,
+		"shoals": true,
+		"bait": "dough"
+	},
+	{
+		"id": "bountiful_seas:mandarin_fish",
+		"terrains": [
+			"river"
+		],
+		"rarity": "rare",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:eel",
+		"terrains": [
+			"river",
+			"swamp"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "earthworm"
+	},
+	{
+		"id": "bountiful_seas:sturgeon",
+		"terrains": [
+			"river"
+		],
+		"rarity": "rare",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "earthworm"
+	},
+	{
+		"id": "bountiful_seas:trout",
+		"terrains": [
+			"river",
+			"mountain"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "earthworm"
+	},
+	{
+		"id": "bountiful_seas:carp",
+		"terrains": [
+			"river",
+			"lake"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "dough"
+	},
+	{
+		"id": "bountiful_seas:crucian_carp",
+		"terrains": [
+			"lake",
+			"swamp"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 4,
+		"bait": "dough"
+	},
+	{
+		"id": "bountiful_seas:largemouth_bass",
+		"terrains": [
+			"lake"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:northern_pike",
+		"terrains": [
+			"lake"
+		],
+		"rarity": "rare",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:smelt",
+		"terrains": [
+			"lake",
+			"mountain"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 4,
+		"shoals": true,
+		"bait": "dough"
+	},
+	{
+		"id": "bountiful_seas:catfish",
+		"terrains": [
+			"swamp"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "earthworm"
+	},
+	{
+		"id": "bountiful_seas:loach",
+		"terrains": [
+			"swamp"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 4,
+		"bait": "earthworm"
+	},
+	{
+		"id": "bountiful_seas:snakehead",
+		"terrains": [
+			"swamp"
+		],
+		"rarity": "rare",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:piranha",
+		"terrains": [
+			"jungle"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 4,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:tilapia",
+		"terrains": [
+			"jungle"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "dough"
+	},
+	{
+		"id": "bountiful_seas:arowana",
+		"terrains": [
+			"jungle"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "earthworm"
+	},
+	{
+		"id": "bountiful_seas:arapaima",
+		"terrains": [
+			"jungle"
+		],
+		"rarity": "rare",
+		"caught": "rod",
+		"cooked": 8,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:masu_salmon",
+		"terrains": [
+			"mountain"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "earthworm"
+	},
+	{
+		"id": "bountiful_seas:lenok",
+		"terrains": [
+			"mountain"
+		],
+		"rarity": "rare",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:blind_cavefish",
+		"terrains": [
+			"cave"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 4,
+		"bait": "dough"
+	},
+	{
+		"id": "bountiful_seas:cave_loach",
+		"terrains": [
+			"cave"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 4,
+		"bait": "earthworm"
+	},
+	{
+		"id": "bountiful_seas:cave_catfish",
+		"terrains": [
+			"cave"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 6,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:cave_sculpin",
+		"terrains": [
+			"cave"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 4,
+		"bait": "earthworm"
+	},
+	{
+		"id": "bountiful_seas:olm",
+		"terrains": [
+			"cave"
+		],
+		"rarity": "rare",
+		"caught": "rod",
+		"cooked": 4,
+		"bait": "glow"
+	},
+	{
+		"id": "bountiful_seas:squid",
+		"terrains": [
+			"ocean",
+			"cold_ocean"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 5,
+		"bait": "glow"
+	},
+	{
+		"id": "bountiful_seas:cuttlefish",
+		"terrains": [
+			"warm_ocean",
+			"ocean"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 5,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:long_arm_octopus",
+		"terrains": [
+			"ocean",
+			"cold_ocean"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"cooked": 5,
+		"bait": "earthworm"
+	},
+	{
+		"id": "bountiful_seas:webfoot_octopus",
+		"terrains": [
+			"warm_ocean",
+			"ocean"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"cooked": 5,
+		"bait": "cut"
+	},
+	{
+		"id": "bountiful_seas:crab",
+		"terrains": [
+			"ocean",
+			"cold_ocean",
+			"frozen_ocean",
+			"deep_ocean"
+		],
+		"rarity": "usual",
+		"caught": "trap",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:lobster",
+		"terrains": [
+			"cold_ocean",
+			"deep_ocean"
+		],
+		"rarity": "rare",
+		"caught": "trap",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:shrimp",
+		"terrains": [
+			"warm_ocean",
+			"ocean",
+			"frozen_ocean"
+		],
+		"rarity": "common",
+		"caught": "trap",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:clam",
+		"terrains": [
+			"warm_ocean",
+			"ocean",
+			"cold_ocean"
+		],
+		"rarity": "common",
+		"caught": "trap",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:octopus",
+		"terrains": [
+			"warm_ocean",
+			"deep_ocean"
+		],
+		"rarity": "usual",
+		"caught": "trap",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:crayfish",
+		"terrains": [
+			"river",
+			"lake",
+			"swamp",
+			"mountain",
+			"cave"
+		],
+		"rarity": "usual",
+		"caught": "trap",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:freshwater_prawn",
+		"terrains": [
+			"river",
+			"lake",
+			"swamp",
+			"jungle",
+			"cave"
+		],
+		"rarity": "common",
+		"caught": "trap",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:swimming_crab",
+		"terrains": [
+			"warm_ocean",
+			"ocean"
+		],
+		"rarity": "usual",
+		"caught": "trap",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:snow_crab",
+		"terrains": [
+			"cold_ocean",
+			"frozen_ocean"
+		],
+		"rarity": "rare",
+		"caught": "trap",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:spiny_lobster",
+		"terrains": [
+			"warm_ocean"
+		],
+		"rarity": "rare",
+		"caught": "trap",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:mantis_shrimp",
+		"terrains": [
+			"warm_ocean",
+			"ocean"
+		],
+		"rarity": "usual",
+		"caught": "trap",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:mitten_crab",
+		"terrains": [
+			"river",
+			"lake"
+		],
+		"rarity": "usual",
+		"caught": "trap",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:oyster",
+		"terrains": [
+			"ocean",
+			"cold_ocean"
+		],
+		"rarity": "common",
+		"caught": "dig",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:mussel",
+		"terrains": [
+			"cold_ocean",
+			"frozen_ocean",
+			"deep_ocean"
+		],
+		"rarity": "common",
+		"caught": "dig",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:scallop",
+		"terrains": [
+			"ocean",
+			"cold_ocean",
+			"frozen_ocean",
+			"deep_ocean"
+		],
+		"rarity": "usual",
+		"caught": "dig",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:abalone",
+		"terrains": [
+			"ocean",
+			"cold_ocean"
+		],
+		"rarity": "rare",
+		"caught": "dig",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:turban_shell",
+		"terrains": [
+			"warm_ocean",
+			"ocean"
+		],
+		"rarity": "usual",
+		"caught": "dig",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:cockle",
+		"terrains": [
+			"warm_ocean",
+			"ocean"
+		],
+		"rarity": "common",
+		"caught": "dig",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:freshwater_clam",
+		"terrains": [
+			"river",
+			"lake"
+		],
+		"rarity": "common",
+		"caught": "dig",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:pond_snail",
+		"terrains": [
+			"lake",
+			"swamp",
+			"jungle"
+		],
+		"rarity": "common",
+		"caught": "dig",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:sea_urchin",
+		"terrains": [
+			"ocean",
+			"cold_ocean",
+			"frozen_ocean"
+		],
+		"rarity": "usual",
+		"caught": "dig",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:sea_cucumber",
+		"terrains": [
+			"warm_ocean",
+			"ocean",
+			"cold_ocean",
+			"deep_ocean"
+		],
+		"rarity": "usual",
+		"caught": "dig",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:sea_squirt",
+		"terrains": [
+			"ocean",
+			"cold_ocean"
+		],
+		"rarity": "usual",
+		"caught": "dig",
+		"cooked": 5
+	},
+	{
+		"id": "bountiful_seas:anchovy",
+		"terrains": [
+			"warm_ocean",
+			"ocean"
+		],
+		"rarity": "common",
+		"caught": "net",
+		"cooked": 3,
+		"dried": true,
+		"shoals": true
+	},
+	{
+		"id": "bountiful_seas:sardine",
+		"terrains": [
+			"warm_ocean",
+			"ocean"
+		],
+		"rarity": "common",
+		"caught": "net",
+		"cooked": 4,
+		"shoals": true
+	},
+	{
+		"id": "bountiful_seas:sand_lance",
+		"terrains": [
+			"ocean",
+			"cold_ocean"
+		],
+		"rarity": "common",
+		"caught": "net",
+		"cooked": 3,
+		"dried": true,
+		"shoals": true
+	},
+	{
+		"id": "bountiful_seas:gizzard_shad",
+		"terrains": [
+			"ocean"
+		],
+		"rarity": "usual",
+		"caught": "net",
+		"cooked": 4,
+		"shoals": true
+	},
+	{
+		"id": "bountiful_seas:saury",
+		"terrains": [
+			"cold_ocean",
+			"deep_ocean"
+		],
+		"rarity": "common",
+		"caught": "net",
+		"cooked": 4,
+		"shoals": true
+	},
+	{
+		"id": "bountiful_seas:sardinella",
+		"terrains": [
+			"warm_ocean",
+			"ocean"
+		],
+		"rarity": "usual",
+		"caught": "net",
+		"cooked": 3,
+		"dried": true,
+		"shoals": true
+	},
+	{
+		"id": "bountiful_seas:krill",
+		"terrains": [
+			"frozen_ocean",
+			"deep_ocean"
+		],
+		"rarity": "common",
+		"caught": "net",
+		"cooked": 3,
+		"dried": true,
+		"shoals": true
+	},
+	{
+		"id": "bountiful_seas:paste_shrimp",
+		"terrains": [
+			"ocean"
+		],
+		"rarity": "common",
+		"caught": "net",
+		"cooked": 3,
+		"dried": true,
+		"shoals": true
+	},
+	{
+		"id": "minecraft:cod",
+		"terrains": [
+			"ocean",
+			"cold_ocean"
+		],
+		"rarity": "common",
+		"caught": "rod",
+		"bait": "cut"
+	},
+	{
+		"id": "minecraft:salmon",
+		"terrains": [
+			"cold_ocean",
+			"frozen_ocean",
+			"river"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"bait": "cut"
+	},
+	{
+		"id": "minecraft:tropical_fish",
+		"terrains": [
+			"warm_ocean",
+			"jungle"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"bait": "dough"
+	},
+	{
+		"id": "minecraft:pufferfish",
+		"terrains": [
+			"warm_ocean"
+		],
+		"rarity": "usual",
+		"caught": "rod",
+		"bait": "cut"
+	}
+]

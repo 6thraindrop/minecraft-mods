@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "fungi_folk:item/shiitake_spawn"
+	}
+}

@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#thousand_dishes:lamb_cuts",
+		"garden_patch:onion",
+		"garden_patch:bell_pepper",
+		"thousand_dishes:harissa"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:lamb_kebab",
+		"count": 1
+	}
+}

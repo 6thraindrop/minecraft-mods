@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"fungi_folk:lions_mane",
+		"thousand_dishes:butter",
+		"spice_route:thyme"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:lions_mane_steak",
+		"count": 1
+	}
+}

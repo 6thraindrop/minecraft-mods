@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:ground_meat",
+		"#minecraft:eggs",
+		"minecraft:bread"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:scotch_egg",
+		"count": 1
+	}
+}

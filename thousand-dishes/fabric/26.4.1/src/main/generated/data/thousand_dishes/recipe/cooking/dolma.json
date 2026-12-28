@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"#thousand_dishes:lamb_cuts",
+		"gain_grains:rice",
+		"garden_patch:bell_pepper",
+		"spice_route:mint"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:dolma",
+		"count": 1
+	}
+}

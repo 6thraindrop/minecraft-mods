@@ -1,0 +1,12 @@
+{
+	"schemaVersion": 1,
+	"id": "bountiful_season_tests",
+	"version": "1.0.0",
+	"name": "Season Tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": ["bountifulcrops.test.SeasonTest", "bountifulcrops.seasons.SeasonColorTest"],
+		"fabric-client-gametest": ["bountifulcrops.test.CropScreens"]
+	},
+	"depends": { "farming_season": "*", "orchardist": "*", "gain_grains": "*", "fungi_folk": "*" }
+}

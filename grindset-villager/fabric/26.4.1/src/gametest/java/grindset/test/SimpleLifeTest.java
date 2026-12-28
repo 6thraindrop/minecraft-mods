@@ -204,7 +204,7 @@ public class SimpleLifeTest {
 		// 다른 시험이 150틱에 낮으로 바꾼다
 		test.runAtTickTime(300, () -> {
 			expect(test, cook.getOffers().getFirst().isOutOfStock(), "퇴비통으로는 재입고하지 않아야 한다");
-			var oven = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath("bountiful_cooking", "oven"));
+			var oven = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath("thousand_dishes", "oven"));
 			land.level.setBlockAndUpdate(land.ground(-8, 0), oven.defaultBlockState());
 		});
 		test.runAtTickTime(450, () -> {

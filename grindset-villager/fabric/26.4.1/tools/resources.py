@@ -8,7 +8,7 @@ from designs import DESIGNS
 
 ID = "grindset_villager"
 # 있으면 제작에 동전을 쓰는 모드
-COIN_MOD = "coin_village_trade"
+COIN_MOD = "currency_reform"
 RES = Path(__file__).resolve().parent.parent / "src/main/resources"
 ASSETS = RES / "assets" / ID
 DATA = RES / "data" / ID
@@ -53,7 +53,7 @@ JOBS = {
     "shepherd": ("양치기", "Shepherd", "loom"),
     "toolsmith": ("도구 대장장이", "Toolsmith", "smithing_table"),
     "weaponsmith": ("무기 대장장이", "Weaponsmith", "grindstone"),
-    "cook": ("요리사", "Cook", "bountiful_cooking:oven"),
+    "cook": ("요리사", "Cook", "thousand_dishes:oven"),
 }
 
 
@@ -80,7 +80,7 @@ def tags():
         return {"id": name, "required": False}
     for name, values in {
         "villager_job_sites": ["#c:villager_job_sites"] + [optional(work) for _, _, work in JOBS.values() if ":" in work],
-        "family_home_bread": ["#c:foods/bread"] + [optional(f"bountiful_cooking:{bread}") for bread in COOKING_BREADS],
+        "family_home_bread": ["#c:foods/bread"] + [optional(f"thousand_dishes:{bread}") for bread in COOKING_BREADS],
         "family_home_vegetables": ["#c:foods/vegetable"],
     }.items():
         write(DATA / "tags/item" / f"{name}.json", {"values": values})

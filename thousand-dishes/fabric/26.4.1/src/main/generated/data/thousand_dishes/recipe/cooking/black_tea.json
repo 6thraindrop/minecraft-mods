@@ -1,0 +1,20 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"spice_route:tea_leaf"
+	],
+	"time": 12000,
+	"result": {
+		"id": "thousand_dishes:black_tea",
+		"count": 1
+	}
+}

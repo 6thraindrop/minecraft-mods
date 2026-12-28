@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:chicken_feet",
+		"thousand_dishes:soy_sauce",
+		"thousand_dishes:doubanjiang"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:dim_sum_chicken_feet",
+		"count": 1
+	}
+}

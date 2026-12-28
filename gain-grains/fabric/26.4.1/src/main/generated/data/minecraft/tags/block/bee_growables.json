@@ -1,0 +1,15 @@
+{
+	"values": [
+		"gain_grains:rice_crop",
+		"gain_grains:barley_crop",
+		"gain_grains:oat_crop",
+		"gain_grains:corn_crop",
+		"gain_grains:buckwheat_crop",
+		"gain_grains:soybean_crop",
+		"gain_grains:red_bean_crop",
+		"gain_grains:peanut_crop",
+		"gain_grains:sesame_crop",
+		"gain_grains:rye_crop",
+		"gain_grains:mung_bean_crop"
+	]
+}

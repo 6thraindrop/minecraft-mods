@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"#thousand_dishes:chicken_cuts",
+		"minecraft:carrot",
+		"garden_patch:cabbage",
+		"thousand_dishes:oyster_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:lo_mein",
+		"count": 1
+	}
+}

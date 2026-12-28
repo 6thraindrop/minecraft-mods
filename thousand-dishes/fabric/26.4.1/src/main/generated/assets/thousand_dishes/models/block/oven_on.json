@@ -1,0 +1,8 @@
+{
+	"parent": "minecraft:block/orientable",
+	"textures": {
+		"side": "thousand_dishes:block/oven_side",
+		"front": "thousand_dishes:block/oven_front_on",
+		"top": "thousand_dishes:block/oven_top"
+	}
+}

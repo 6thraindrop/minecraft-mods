@@ -1,0 +1,7 @@
+{
+	"variants": {
+		"": {
+			"model": "orchardist:block/apple_sapling"
+		}
+	}
+}

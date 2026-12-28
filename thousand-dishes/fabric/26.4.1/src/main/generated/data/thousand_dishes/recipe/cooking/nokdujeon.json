@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"gain_grains:mung_bean",
+		"thousand_dishes:mung_bean_sprouts",
+		"#thousand_dishes:pork_cuts",
+		"thousand_dishes:napa_kimchi"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:nokdujeon",
+		"count": 1
+	}
+}

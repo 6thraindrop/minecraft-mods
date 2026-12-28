@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:sculk_sensor",
+    "minecraft:amethyst_shard",
+    "minecraft:copper_ingot",
+    "minecraft:redstone",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "patina_circuits:receiver"
+  }
+}

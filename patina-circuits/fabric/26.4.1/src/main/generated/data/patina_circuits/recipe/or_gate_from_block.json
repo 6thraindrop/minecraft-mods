@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "patina_circuits:or_gate_block"
+  ],
+  "result": {
+    "count": 8,
+    "id": "patina_circuits:or_gate"
+  }
+}

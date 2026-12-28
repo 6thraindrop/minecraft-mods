@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": "bountiful_seas:mackerel",
+	"result": {
+		"id": "bountiful_seas:cooked_mackerel"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

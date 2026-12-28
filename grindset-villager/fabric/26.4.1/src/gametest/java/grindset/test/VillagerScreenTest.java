@@ -61,7 +61,7 @@ public class VillagerScreenTest implements FabricClientGameTest {
 				+ "{buy:{id:\"minecraft:emerald\",count:20},specialPrice:0,sell:{id:\"minecraft:cake\",count:1},maxUses:12,xp:0,priceMultiplier:0.05f}]}}");
 			if (TestKit.COINS) {
 				// 화면을 시험하는 값이 가치표에 따라 달라지지 않게 원래 값으로 둔다
-				this.command("gamerule coin_village_trade:balanced_trades false");
+				this.command("gamerule currency_reform:balanced_trades false");
 			}
 
 			this.section("등록소", this::testRegistryScreen);

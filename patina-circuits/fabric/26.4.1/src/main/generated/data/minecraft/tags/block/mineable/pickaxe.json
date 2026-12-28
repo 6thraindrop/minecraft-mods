@@ -1,0 +1,21 @@
+{
+  "values": [
+    "patina_circuits:and_gate_block",
+    "patina_circuits:or_gate_block",
+    "patina_circuits:not_gate_block",
+    "patina_circuits:xor_gate_block",
+    "patina_circuits:latch_gate_block",
+    "patina_circuits:timer_gate_block",
+    "patina_circuits:counter_gate_block",
+    "patina_circuits:transmitter",
+    "patina_circuits:receiver",
+    "patina_circuits:antenna",
+    "patina_circuits:exposed_antenna",
+    "patina_circuits:weathered_antenna",
+    "patina_circuits:oxidized_antenna",
+    "patina_circuits:waxed_antenna",
+    "patina_circuits:waxed_exposed_antenna",
+    "patina_circuits:waxed_weathered_antenna",
+    "patina_circuits:waxed_oxidized_antenna"
+  ]
+}

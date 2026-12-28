@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"#thousand_dishes:chicken_cuts",
+		"orchardist:lemon",
+		"garden_patch:chili_pepper",
+		"thousand_dishes:garam_masala"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:tandoori_chicken",
+		"count": 1
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:sweet_red_bean"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:red_bean_bun",
+		"count": 1
+	}
+}

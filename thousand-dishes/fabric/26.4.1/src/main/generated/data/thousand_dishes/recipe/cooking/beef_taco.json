@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"gain_grains:corn",
+		"#thousand_dishes:beef_cuts",
+		"thousand_dishes:salsa"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:beef_taco",
+		"count": 1
+	}
+}

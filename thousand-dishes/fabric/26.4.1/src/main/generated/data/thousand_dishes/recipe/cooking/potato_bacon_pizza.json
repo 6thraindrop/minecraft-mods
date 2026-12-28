@@ -1,0 +1,16 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"minecraft:potato",
+		"#thousand_dishes:bacons",
+		"thousand_dishes:cheese",
+		"thousand_dishes:mayonnaise"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:potato_bacon_pizza",
+		"count": 1
+	}
+}

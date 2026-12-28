@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:ground_meat",
+		"thousand_dishes:curry_powder",
+		"garden_patch:chili_pepper"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:jamaican_patty",
+		"count": 1
+	}
+}

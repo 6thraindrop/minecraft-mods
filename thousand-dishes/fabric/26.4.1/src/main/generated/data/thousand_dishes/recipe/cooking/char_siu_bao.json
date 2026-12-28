@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:char_siu",
+		"thousand_dishes:oyster_sauce"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:char_siu_bao",
+		"count": 1
+	}
+}

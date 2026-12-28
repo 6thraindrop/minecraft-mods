@@ -1,0 +1,22 @@
+{
+	"block.picky_climate.trellis": "Trellis",
+	"block.picky_climate.withered_crop": "Withered Crop",
+	"block.picky_climate.greenhouse": "Greenhouse Block",
+	"tooltip.picky_climate.greenhouse": "Turns glass blocks within %s×%s, up to 1 block higher or lower, into a greenhouse roof",
+	"climate.picky_climate.temperate": "Temperate",
+	"climate.picky_climate.cold": "Cold",
+	"climate.picky_climate.hot": "Hot",
+	"climate.picky_climate.dry": "Dry",
+	"climate.picky_climate.wet": "Wet",
+	"tooltip.picky_climate.climate": "Climate: %s",
+	"tooltip.picky_climate.season": "Season: %s",
+	"tooltip.picky_climate.fruit_season": "Bears fruit in: %s",
+	"tooltip.picky_climate.tropics": "In the tropics: %s",
+	"season.picky_climate.spring": "Spring",
+	"season.picky_climate.summer": "Summer",
+	"season.picky_climate.autumn": "Autumn",
+	"season.picky_climate.winter": "Winter",
+	"season.picky_climate.rainy": "Rainy Season",
+	"season.picky_climate.dry": "Dry Season",
+	"gamerule.picky_climate.vanilla_crop_rules": "Climate, season and harvest rules for vanilla crops"
+}

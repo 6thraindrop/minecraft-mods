@@ -1,0 +1,20 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"garden_patch:chili_pepper"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:chili_powder",
+		"count": 2
+	}
+}

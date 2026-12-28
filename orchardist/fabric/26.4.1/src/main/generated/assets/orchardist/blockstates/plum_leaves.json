@@ -1,0 +1,16 @@
+{
+	"variants": {
+		"fruit=0": {
+			"model": "minecraft:block/oak_leaves"
+		},
+		"fruit=1": {
+			"model": "orchardist:block/plum_leaves_flower"
+		},
+		"fruit=2": {
+			"model": "orchardist:block/plum_leaves_unripe"
+		},
+		"fruit=3": {
+			"model": "orchardist:block/plum_leaves_ripe"
+		}
+	}
+}

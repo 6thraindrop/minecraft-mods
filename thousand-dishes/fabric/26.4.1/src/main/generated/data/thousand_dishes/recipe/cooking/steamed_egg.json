@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"#minecraft:eggs",
+		"garden_patch:green_onion"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:steamed_egg",
+		"count": 1
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:meringue"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:meringue_cookie",
+		"count": 1
+	}
+}

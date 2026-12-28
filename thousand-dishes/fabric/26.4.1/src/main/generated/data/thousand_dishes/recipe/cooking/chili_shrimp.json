@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"#thousand_dishes:shrimp",
+		"thousand_dishes:starch",
+		"thousand_dishes:ketchup",
+		"thousand_dishes:doubanjiang"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:chili_shrimp",
+		"count": 1
+	}
+}

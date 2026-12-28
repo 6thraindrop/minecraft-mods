@@ -1,0 +1,151 @@
+[
+	{
+		"id": "shiitake",
+		"kind": "mushroom",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "fungi_folk:shiitake"
+	},
+	{
+		"id": "matsutake",
+		"kind": "mushroom",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "fungi_folk:matsutake"
+	},
+	{
+		"id": "oyster_mushroom",
+		"kind": "mushroom",
+		"climate": "temperate",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "fungi_folk:oyster_mushroom"
+	},
+	{
+		"id": "enoki",
+		"kind": "mushroom",
+		"climate": "cold",
+		"seasons": [
+			"winter"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "fungi_folk:enoki"
+	},
+	{
+		"id": "king_oyster_mushroom",
+		"kind": "mushroom",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "fungi_folk:king_oyster_mushroom"
+	},
+	{
+		"id": "wood_ear",
+		"kind": "mushroom",
+		"climate": "wet",
+		"seasons": [
+			"summer",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "fungi_folk:wood_ear"
+	},
+	{
+		"id": "reishi",
+		"kind": "mushroom",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "fungi_folk:reishi"
+	},
+	{
+		"id": "lions_mane",
+		"kind": "mushroom",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "fungi_folk:lions_mane"
+	},
+	{
+		"id": "button_mushroom",
+		"kind": "mushroom",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "fungi_folk:button_mushroom"
+	},
+	{
+		"id": "truffle",
+		"kind": "mushroom",
+		"climate": "temperate",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "fungi_folk:truffle"
+	},
+	{
+		"id": "neungi",
+		"kind": "mushroom",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "fungi_folk:neungi"
+	}
+]

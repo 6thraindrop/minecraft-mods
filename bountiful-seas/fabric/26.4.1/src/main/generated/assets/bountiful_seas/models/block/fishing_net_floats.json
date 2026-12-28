@@ -1,0 +1,213 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "#rope",
+		"rope": "bountiful_seas:block/seaweed_rope"
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				13,
+				7
+			],
+			"to": [
+				16,
+				15,
+				9
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						0,
+						0,
+						16,
+						2
+					],
+					"texture": "#rope"
+				},
+				"south": {
+					"uv": [
+						0,
+						0,
+						16,
+						2
+					],
+					"texture": "#rope"
+				},
+				"up": {
+					"uv": [
+						0,
+						0,
+						16,
+						2
+					],
+					"texture": "#rope"
+				},
+				"down": {
+					"uv": [
+						0,
+						0,
+						16,
+						2
+					],
+					"texture": "#rope"
+				},
+				"east": {
+					"uv": [
+						0,
+						0,
+						2,
+						2
+					],
+					"texture": "#rope"
+				},
+				"west": {
+					"uv": [
+						0,
+						0,
+						2,
+						2
+					],
+					"texture": "#rope"
+				}
+			}
+		},
+		{
+			"from": [
+				2,
+				12,
+				6
+			],
+			"to": [
+				6,
+				16,
+				10
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						0,
+						4,
+						5,
+						8
+					],
+					"texture": "#rope"
+				},
+				"south": {
+					"uv": [
+						0,
+						4,
+						5,
+						8
+					],
+					"texture": "#rope"
+				},
+				"east": {
+					"uv": [
+						0,
+						4,
+						5,
+						8
+					],
+					"texture": "#rope"
+				},
+				"west": {
+					"uv": [
+						0,
+						4,
+						5,
+						8
+					],
+					"texture": "#rope"
+				},
+				"up": {
+					"uv": [
+						6,
+						4,
+						11,
+						9
+					],
+					"texture": "#rope"
+				},
+				"down": {
+					"uv": [
+						6,
+						4,
+						11,
+						9
+					],
+					"texture": "#rope"
+				}
+			}
+		},
+		{
+			"from": [
+				10,
+				12,
+				6
+			],
+			"to": [
+				14,
+				16,
+				10
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						0,
+						4,
+						5,
+						8
+					],
+					"texture": "#rope"
+				},
+				"south": {
+					"uv": [
+						0,
+						4,
+						5,
+						8
+					],
+					"texture": "#rope"
+				},
+				"east": {
+					"uv": [
+						0,
+						4,
+						5,
+						8
+					],
+					"texture": "#rope"
+				},
+				"west": {
+					"uv": [
+						0,
+						4,
+						5,
+						8
+					],
+					"texture": "#rope"
+				},
+				"up": {
+					"uv": [
+						6,
+						4,
+						11,
+						9
+					],
+					"texture": "#rope"
+				},
+				"down": {
+					"uv": [
+						6,
+						4,
+						11,
+						9
+					],
+					"texture": "#rope"
+				}
+			}
+		}
+	]
+}

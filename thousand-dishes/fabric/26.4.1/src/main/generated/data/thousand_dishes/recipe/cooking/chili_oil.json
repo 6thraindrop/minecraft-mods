@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:neutral_oils",
+		"thousand_dishes:chili_powder",
+		"spice_route:sansho"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:chili_oil",
+		"count": 2
+	}
+}

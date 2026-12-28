@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		["minecraft:potato", "minecraft:beetroot"],
+		"minecraft:potato"
+	],
+	"time": 100,
+	"result": {
+		"id": "minecraft:stick"
+	}
+}

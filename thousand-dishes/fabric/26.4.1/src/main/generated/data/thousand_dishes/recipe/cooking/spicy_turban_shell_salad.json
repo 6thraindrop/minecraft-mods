@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_seas:turban_shell",
+		"thousand_dishes:gochujang",
+		"thousand_dishes:vinegar",
+		"garden_patch:cucumber",
+		"garden_patch:water_dropwort"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:spicy_turban_shell_salad",
+		"count": 1
+	}
+}

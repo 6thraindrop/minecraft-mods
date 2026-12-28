@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:sundae",
+		"garden_patch:cabbage",
+		"garden_patch:perilla",
+		"thousand_dishes:spicy_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:stir_fried_sundae",
+		"count": 1
+	}
+}

@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"thousand_dishes:bulgogi",
+		"garden_patch:lettuce",
+		"thousand_dishes:mayonnaise"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:bulgogi_burger",
+		"count": 1
+	}
+}
