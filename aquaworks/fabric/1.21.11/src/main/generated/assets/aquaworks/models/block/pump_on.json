@@ -1,0 +1,150 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "aquaworks:block/pump",
+		"case": "aquaworks:block/pump",
+		"light": "aquaworks:block/pump_light"
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				0,
+				0
+			],
+			"to": [
+				16,
+				16,
+				16
+			],
+			"faces": {
+				"down": {
+					"texture": "#case",
+					"cullface": "down"
+				},
+				"up": {
+					"texture": "#case",
+					"cullface": "up"
+				},
+				"north": {
+					"texture": "#case",
+					"cullface": "north"
+				},
+				"south": {
+					"texture": "#case",
+					"cullface": "south"
+				},
+				"west": {
+					"texture": "#case",
+					"cullface": "west"
+				},
+				"east": {
+					"texture": "#case",
+					"cullface": "east"
+				}
+			}
+		},
+		{
+			"from": [
+				4,
+				4,
+				-0.02
+			],
+			"to": [
+				12,
+				12,
+				16.02
+			],
+			"shade": false,
+			"light_emission": 15,
+			"faces": {
+				"north": {
+					"uv": [
+						4,
+						4,
+						12,
+						12
+					],
+					"texture": "#light"
+				},
+				"south": {
+					"uv": [
+						4,
+						4,
+						12,
+						12
+					],
+					"texture": "#light"
+				}
+			}
+		},
+		{
+			"from": [
+				-0.02,
+				4,
+				4
+			],
+			"to": [
+				16.02,
+				12,
+				12
+			],
+			"shade": false,
+			"light_emission": 15,
+			"faces": {
+				"west": {
+					"uv": [
+						4,
+						4,
+						12,
+						12
+					],
+					"texture": "#light"
+				},
+				"east": {
+					"uv": [
+						4,
+						4,
+						12,
+						12
+					],
+					"texture": "#light"
+				}
+			}
+		},
+		{
+			"from": [
+				4,
+				-0.02,
+				4
+			],
+			"to": [
+				12,
+				16.02,
+				12
+			],
+			"shade": false,
+			"light_emission": 15,
+			"faces": {
+				"down": {
+					"uv": [
+						4,
+						4,
+						12,
+						12
+					],
+					"texture": "#light"
+				},
+				"up": {
+					"uv": [
+						4,
+						4,
+						12,
+						12
+					],
+					"texture": "#light"
+				}
+			}
+		}
+	]
+}

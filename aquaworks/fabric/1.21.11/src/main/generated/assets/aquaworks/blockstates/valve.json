@@ -1,0 +1,28 @@
+{
+	"variants": {
+		"axis=x,open=true": {
+			"model": "aquaworks:block/valve_open",
+			"x": 270,
+			"y": 90
+		},
+		"axis=x,open=false": {
+			"model": "aquaworks:block/valve_closed",
+			"x": 270,
+			"y": 90
+		},
+		"axis=y,open=true": {
+			"model": "aquaworks:block/valve_open"
+		},
+		"axis=y,open=false": {
+			"model": "aquaworks:block/valve_closed"
+		},
+		"axis=z,open=true": {
+			"model": "aquaworks:block/valve_open",
+			"x": 270
+		},
+		"axis=z,open=false": {
+			"model": "aquaworks:block/valve_closed",
+			"x": 270
+		}
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"CGC",
+		"CPC",
+		"CCC"
+	],
+	"key": {
+		"C": "minecraft:copper_ingot",
+		"G": "minecraft:glass",
+		"P": "aquaworks:water_pipe"
+	},
+	"result": {
+		"id": "aquaworks:water_tank",
+		"count": 1
+	}
+}

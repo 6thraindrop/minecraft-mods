@@ -4,9 +4,10 @@
 
 펌프, 파이프, 스프링클러로 밭에 물 주기
 
-**마인크래프트:** 26.1~26.4.1 (Fabric)<br>
+**마인크래프트:** 26.1~26.4.1, 1.21.11 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [aquaworks-1.2.0.jar](fabric/26.1-26.4/aquaworks-1.2.0.jar)
+**내려받기:** [aquaworks-1.2.0.jar](fabric/26.1-26.4/aquaworks-1.2.0.jar)<br>
+**1.21.11용 내려받기:** [aquaworks-1.2.0+1.21.11.jar](fabric/1.21.11/aquaworks-1.2.0+1.21.11.jar)
 
 물길을 파지 않고 밭을 적시고, 작물을 조금 더 빨리 키웁니다. 바닐라 작물에도 듣습니다.
 
@@ -53,7 +54,7 @@
 
 필요한 것:
 
-- Minecraft Java Edition 26.1~26.4.1
+- Minecraft Java Edition 26.1~26.4.1 또는 1.21.11. 두 파일이 다르므로 버전에 맞는 것을 받으세요
 - Fabric Loader 0.20.1 이상
 - [Fabric API](https://modrinth.com/mod/fabric-api): 쓰는 마인크래프트 버전에 맞는 것
 

@@ -4,9 +4,10 @@
 
 Health and hunger as bars with numbers
 
-**Minecraft:** 26.1 to 26.4.1 (Fabric)<br>
+**Minecraft:** 26.1 to 26.4.1 and 1.21.11 (Fabric)<br>
 **Environment:** Client (optional on the server)<br>
-**Download:** [too-many-hearts-1.2.0.jar](fabric/26.1-26.4/too-many-hearts-1.2.0.jar)
+**Download:** [too-many-hearts-1.2.0.jar](fabric/26.1-26.4/too-many-hearts-1.2.0.jar)<br>
+**Download for 1.21.11:** [too-many-hearts-1.2.0+1.21.11.jar](fabric/1.21.11/too-many-hearts-1.2.0+1.21.11.jar)
 
 Replaces hearts and drumsticks with bars that show numbers.
 
@@ -27,7 +28,7 @@ It is enough to install it on the client. With the mod on the server too, satura
 
 You need:
 
-- Minecraft Java Edition 26.1 to 26.4.1
+- Minecraft Java Edition 26.1 to 26.4.1, or 1.21.11. These are two different files, so pick the one for your version
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 

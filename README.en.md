@@ -23,7 +23,7 @@ Click a mod for its guide. Environment says where to install a mod for multiplay
 | [Fungi Folk](fungi-folk/README.en.md) | 11 mushrooms grown on logs and substrate<br>Needs Picky Climate | 26.3 to 26.4.1 | Universal | [1.2.0](fungi-folk/fabric/26.3-26.4/fungi-folk-1.2.0.jar) |
 | [Cash Crops](cash-crops/README.en.md) | 8 crops for string, dye, sugar and oil<br>Needs Picky Climate | 26.3 to 26.4.1 | Universal | [1.2.0](cash-crops/fabric/26.3-26.4/cash-crops-1.2.0.jar) |
 | [Farming Season](farming-season/README.en.md) | Four seasons, plus rainy and dry seasons in the tropics<br>Needs Picky Climate | 26.3 to 26.4.1 | Universal | [1.2.0](farming-season/fabric/26.3-26.4/farming-season-1.2.0.jar) |
-| [Aquaworks](aquaworks/README.en.md) | Water farmland with pumps, pipes and sprinklers | 26.1 to 26.4.1 | Universal | [1.2.0](aquaworks/fabric/26.1-26.4/aquaworks-1.2.0.jar) |
+| [Aquaworks](aquaworks/README.en.md) | Water farmland with pumps, pipes and sprinklers | 26.1 to 26.4.1<br>1.21.11 | Universal | [1.2.0](aquaworks/fabric/26.1-26.4/aquaworks-1.2.0.jar)<br>[for 1.21.11](aquaworks/fabric/1.21.11/aquaworks-1.2.0+1.21.11.jar) |
 | [Thousand Dishes](thousand-dishes/README.en.md) | 1183 dishes from around the world, made with 10 kitchen tools | 26.4 to 26.4.1 | Universal | [1.2.0](thousand-dishes/fabric/26.4/thousand-dishes-1.2.0.jar) |
 | [Bountiful Seas](bountiful-seas/README.en.md) | 78 fish and seafood that depend on where you fish, plus 6 seaweeds | 26.4 to 26.4.1 | Universal | [1.2.0](bountiful-seas/fabric/26.4/bountiful-seas-1.2.0.jar) |
 
@@ -40,8 +40,8 @@ Click a mod for its guide. Environment says where to install a mod for multiplay
 |---|---|---|---|---|
 | [Patina Circuits](patina-circuits/README.en.md) | Copper wires for walls and ceilings, and one-block logic gates | 26.4 to 26.4.1 | Universal | [1.2.0](patina-circuits/fabric/26.4/patina-circuits-1.2.0.jar) |
 | [Lightpath](lightpath/README.en.md) | Teleport between beacons from the beacon screen | 26.4 to 26.4.1 | Universal | [1.2.0](lightpath/fabric/26.4/lightpath-1.2.0.jar) |
-| [Metabolism Boost](metabolism-boost/README.en.md) | More maximum health means a bigger appetite | 26.1 to 26.4.1 | Universal | [1.2.0](metabolism-boost/fabric/26.1-26.4/metabolism-boost-1.2.0.jar) |
-| [Too Many Hearts](too-many-hearts/README.en.md) | Health and hunger as bars with numbers | 26.1 to 26.4.1 | Client | [1.2.0](too-many-hearts/fabric/26.1-26.4/too-many-hearts-1.2.0.jar) |
+| [Metabolism Boost](metabolism-boost/README.en.md) | More maximum health means a bigger appetite | 26.1 to 26.4.1<br>1.21.11 | Universal | [1.2.0](metabolism-boost/fabric/26.1-26.4/metabolism-boost-1.2.0.jar)<br>[for 1.21.11](metabolism-boost/fabric/1.21.11/metabolism-boost-1.2.0+1.21.11.jar) |
+| [Too Many Hearts](too-many-hearts/README.en.md) | Health and hunger as bars with numbers | 26.1 to 26.4.1<br>1.21.11 | Client | [1.2.0](too-many-hearts/fabric/26.1-26.4/too-many-hearts-1.2.0.jar)<br>[for 1.21.11](too-many-hearts/fabric/1.21.11/too-many-hearts-1.2.0+1.21.11.jar) |
 
 ## Installation
 
@@ -86,7 +86,7 @@ On 2026-12-28 every mod except Grindset Villager got a new name and ID. Remove t
 
 ## Folders
 
-Everything is sorted by `mod/mod loader/Minecraft version/files`. A version folder is named after the versions its file runs on: `26.1-26.4` means 26.1 to 26.4.1.
+Everything is sorted by `mod/mod loader/Minecraft version/files`. A version folder is named after the versions its file runs on: `26.1-26.4` means 26.1 to 26.4.1, and `1.21.11` means only 1.21.11.
 
 ```
 bountiful-seas/
@@ -105,7 +105,7 @@ bountiful-seas/
 You need Java 25. On Windows use `gradlew.bat` instead of `./gradlew`.
 
 - For Picky Climate, the six crop mods, Farming Season, Aquaworks and Thousand Dishes, run `./gradlew build` in the top folder.
-- For the others, run `./gradlew build` in `<mod>/fabric/<version>`.
+- For the others and the 1.21.11 versions, run `./gradlew build` in `<mod>/fabric/<version>`.
 
 ## License
 

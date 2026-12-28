@@ -23,7 +23,7 @@
 | [Fungi Folk](fungi-folk/README.md) | 통나무와 배지에서 기르는 버섯 11종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](fungi-folk/fabric/26.3-26.4/fungi-folk-1.2.0.jar) |
 | [Cash Crops](cash-crops/README.md) | 실, 염료, 설탕, 기름을 얻는 작물 8종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](cash-crops/fabric/26.3-26.4/cash-crops-1.2.0.jar) |
 | [Farming Season](farming-season/README.md) | 사계절과 열대의 우기·건기<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](farming-season/fabric/26.3-26.4/farming-season-1.2.0.jar) |
-| [Aquaworks](aquaworks/README.md) | 펌프, 파이프, 스프링클러로 밭에 물 주기 | 26.1~26.4.1 | 유니버설 | [1.2.0](aquaworks/fabric/26.1-26.4/aquaworks-1.2.0.jar) |
+| [Aquaworks](aquaworks/README.md) | 펌프, 파이프, 스프링클러로 밭에 물 주기 | 26.1~26.4.1<br>1.21.11 | 유니버설 | [1.2.0](aquaworks/fabric/26.1-26.4/aquaworks-1.2.0.jar)<br>[1.21.11용](aquaworks/fabric/1.21.11/aquaworks-1.2.0+1.21.11.jar) |
 | [Thousand Dishes](thousand-dishes/README.md) | 요리 도구 10가지로 만드는 세계 요리 1183가지 | 26.4~26.4.1 | 유니버설 | [1.2.0](thousand-dishes/fabric/26.4/thousand-dishes-1.2.0.jar) |
 | [Bountiful Seas](bountiful-seas/README.md) | 지형마다 다른 물고기와 해산물 78종, 해초 6종 | 26.4~26.4.1 | 유니버설 | [1.2.0](bountiful-seas/fabric/26.4/bountiful-seas-1.2.0.jar) |
 
@@ -40,8 +40,8 @@
 |---|---|---|---|---|
 | [Patina Circuits](patina-circuits/README.md) | 벽과 천장에 붙는 구리 전선과 한 칸짜리 논리 소자 | 26.4~26.4.1 | 유니버설 | [1.2.0](patina-circuits/fabric/26.4/patina-circuits-1.2.0.jar) |
 | [Lightpath](lightpath/README.md) | 신호기 화면에서 다른 신호기로 순간이동 | 26.4~26.4.1 | 유니버설 | [1.2.0](lightpath/fabric/26.4/lightpath-1.2.0.jar) |
-| [Metabolism Boost](metabolism-boost/README.md) | 최대 체력이 늘면 배고픔 최대치도 늘리기 | 26.1~26.4.1 | 유니버설 | [1.2.0](metabolism-boost/fabric/26.1-26.4/metabolism-boost-1.2.0.jar) |
-| [Too Many Hearts](too-many-hearts/README.md) | 체력과 배고픔을 숫자가 적힌 바로 보기 | 26.1~26.4.1 | 클라이언트 | [1.2.0](too-many-hearts/fabric/26.1-26.4/too-many-hearts-1.2.0.jar) |
+| [Metabolism Boost](metabolism-boost/README.md) | 최대 체력이 늘면 배고픔 최대치도 늘리기 | 26.1~26.4.1<br>1.21.11 | 유니버설 | [1.2.0](metabolism-boost/fabric/26.1-26.4/metabolism-boost-1.2.0.jar)<br>[1.21.11용](metabolism-boost/fabric/1.21.11/metabolism-boost-1.2.0+1.21.11.jar) |
+| [Too Many Hearts](too-many-hearts/README.md) | 체력과 배고픔을 숫자가 적힌 바로 보기 | 26.1~26.4.1<br>1.21.11 | 클라이언트 | [1.2.0](too-many-hearts/fabric/26.1-26.4/too-many-hearts-1.2.0.jar)<br>[1.21.11용](too-many-hearts/fabric/1.21.11/too-many-hearts-1.2.0+1.21.11.jar) |
 
 ## 설치
 
@@ -86,7 +86,7 @@ flowchart LR
 
 ## 폴더
 
-`모드/모드 로더/마인크래프트 버전/파일` 순서로 나눕니다. 버전 폴더의 이름은 그 파일이 되는 버전입니다. `26.1-26.4`는 26.1부터 26.4.1까지 됩니다.
+`모드/모드 로더/마인크래프트 버전/파일` 순서로 나눕니다. 버전 폴더의 이름은 그 파일이 되는 버전입니다. `26.1-26.4`는 26.1부터 26.4.1까지, `1.21.11`은 1.21.11에서만 됩니다.
 
 ```
 bountiful-seas/
@@ -105,7 +105,7 @@ bountiful-seas/
 Java 25가 필요합니다. Windows에서는 `./gradlew` 대신 `gradlew.bat`을 씁니다.
 
 - Picky Climate, 작물 모드 6개, Farming Season, Aquaworks, Thousand Dishes는 맨 위 폴더에서 `./gradlew build`를 실행합니다.
-- 나머지는 `모드/fabric/버전` 폴더에서 `./gradlew build`를 실행합니다.
+- 나머지와 1.21.11용은 `모드/fabric/버전` 폴더에서 `./gradlew build`를 실행합니다.
 
 ## 라이선스
 
