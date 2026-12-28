@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"BBB",
+		"BPB",
+		"BBB"
+	],
+	"key": {
+		"B": "minecraft:bamboo",
+		"P": "#minecraft:planks"
+	},
+	"result": {
+		"id": "bountiful_cooking:steamer"
+	}
+}

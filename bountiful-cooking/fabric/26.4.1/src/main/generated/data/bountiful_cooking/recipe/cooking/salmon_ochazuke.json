@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_cooking:cooked_rice",
+		"minecraft:salmon",
+		"bountiful_herbs:tea_leaf",
+		"#bountiful_cooking:laver"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:salmon_ochazuke",
+		"count": 1
+	}
+}

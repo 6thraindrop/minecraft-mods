@@ -1,0 +1,15 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"minecraft:bread",
+		"bountiful_cooking:bacon",
+		"bountiful_cooking:cheese",
+		"#minecraft:eggs"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:bagel_sandwich",
+		"count": 1
+	}
+}

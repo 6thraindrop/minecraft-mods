@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_cooking:cooked_rice",
+		"bountiful_fishing:tuna",
+		"bountiful_cooking:gochujang",
+		"bountiful_vegetables:lettuce",
+		"bountiful_vegetables:cucumber"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:tuna_rice_bowl",
+		"count": 1
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#bountiful_cooking:pork_cuts",
+		"bountiful_herbs:basil",
+		"bountiful_vegetables:chili_pepper",
+		"bountiful_vegetables:garlic",
+		"bountiful_cooking:soy_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:basil_pork",
+		"count": 1
+	}
+}

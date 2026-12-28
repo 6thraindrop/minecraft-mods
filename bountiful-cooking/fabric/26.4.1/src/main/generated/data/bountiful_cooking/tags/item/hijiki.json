@@ -1,0 +1,12 @@
+{
+	"values": [
+		{
+			"id": "bountiful_fishing:hijiki",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:dried_hijiki",
+			"required": false
+		}
+	]
+}

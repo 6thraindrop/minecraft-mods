@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "bountiful_cooking:item/dragon_fruit_smoothie"
+	}
+}

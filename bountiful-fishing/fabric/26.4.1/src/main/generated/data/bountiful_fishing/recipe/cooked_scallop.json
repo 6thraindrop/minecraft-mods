@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": "bountiful_fishing:scallop",
+	"result": {
+		"id": "bountiful_fishing:cooked_scallop"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cross",
+	"textures": {
+		"cross": "bountiful_herbs:block/parsley_stage1"
+	}
+}

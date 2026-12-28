@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#bountiful_cooking:beef_cuts",
+		"bountiful_vegetables:onion",
+		"bountiful_vegetables:tomato",
+		"minecraft:potato",
+		"bountiful_cooking:soy_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:lomo_saltado",
+		"count": 1
+	}
+}

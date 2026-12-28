@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_grains:corn",
+		"bountiful_cooking:cheese",
+		"bountiful_vegetables:chili_pepper",
+		"bountiful_fruits:lime"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:elote",
+		"count": 1
+	}
+}

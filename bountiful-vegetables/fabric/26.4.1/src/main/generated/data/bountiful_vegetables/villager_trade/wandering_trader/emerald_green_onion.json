@@ -1,0 +1,11 @@
+{
+	"wants": {
+		"id": "minecraft:emerald"
+	},
+	"gives": {
+		"id": "bountiful_vegetables:green_onion_seeds",
+		"count": 2
+	},
+	"max_uses": 8,
+	"reputation_discount": 0.05
+}

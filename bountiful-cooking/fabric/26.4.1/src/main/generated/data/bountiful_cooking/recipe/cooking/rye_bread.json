@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_grains:rye",
+		"bountiful_cooking:dough"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:rye_bread",
+		"count": 1
+	}
+}

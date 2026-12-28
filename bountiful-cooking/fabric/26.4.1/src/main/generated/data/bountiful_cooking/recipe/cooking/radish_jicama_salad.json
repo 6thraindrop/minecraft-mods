@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_vegetables:red_radish",
+		"bountiful_vegetables:jicama",
+		"bountiful_fruits:lime"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:radish_jicama_salad",
+		"count": 1
+	}
+}

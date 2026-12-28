@@ -1,0 +1,13 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:pork_belly",
+		"bountiful_cooking:salt"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:bacon",
+		"count": 1
+	}
+}

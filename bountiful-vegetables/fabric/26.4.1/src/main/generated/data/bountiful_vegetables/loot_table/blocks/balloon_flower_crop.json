@@ -1,0 +1,38 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "bountiful_vegetables:balloon_flower_seeds"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "bountiful_vegetables:balloon_flower",
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 3,
+							"max": 6
+						}
+					},
+					"condition": {
+						"type": "minecraft:match_block",
+						"blocks": "bountiful_vegetables:balloon_flower_crop",
+						"state": {
+							"age": "7"
+						}
+					}
+				}
+			]
+		}
+	]
+}

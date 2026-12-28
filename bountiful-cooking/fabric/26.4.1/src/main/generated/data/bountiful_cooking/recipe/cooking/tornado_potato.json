@@ -1,0 +1,13 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"minecraft:potato",
+		"bountiful_cooking:chili_powder"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:tornado_potato",
+		"count": 1
+	}
+}

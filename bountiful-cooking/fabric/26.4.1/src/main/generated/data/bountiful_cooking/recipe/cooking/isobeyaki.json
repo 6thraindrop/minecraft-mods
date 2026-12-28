@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_cooking:rice_flour",
+		"#bountiful_cooking:laver",
+		"bountiful_cooking:soy_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:isobeyaki",
+		"count": 1
+	}
+}

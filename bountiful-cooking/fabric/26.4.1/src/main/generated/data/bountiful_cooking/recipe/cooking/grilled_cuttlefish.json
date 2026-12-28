@@ -1,0 +1,42 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_fishing:cuttlefish",
+		"bountiful_fruits:olive",
+		"bountiful_fruits:lemon",
+		"bountiful_herbs:parsley",
+		"bountiful_vegetables:garlic"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:grilled_cuttlefish",
+		"count": 1
+	}
+}

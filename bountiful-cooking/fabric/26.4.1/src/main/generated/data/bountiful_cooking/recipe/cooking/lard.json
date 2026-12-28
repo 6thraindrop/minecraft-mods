@@ -1,0 +1,12 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_cooking:pork_fat"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:lard",
+		"count": 1
+	}
+}

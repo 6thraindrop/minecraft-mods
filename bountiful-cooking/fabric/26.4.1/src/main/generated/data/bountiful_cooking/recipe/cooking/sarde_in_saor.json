@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_fishing:sardine",
+		"bountiful_vegetables:onion",
+		"bountiful_cooking:vinegar",
+		"bountiful_fruits:pine_nut"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:sarde_in_saor",
+		"count": 1
+	}
+}

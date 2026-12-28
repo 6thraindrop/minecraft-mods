@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_grains:buckwheat",
+		"bountiful_cooking:buckwheat_sprouts",
+		"#bountiful_cooking:laver",
+		"bountiful_cooking:gochujang",
+		"bountiful_cooking:vinegar"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:makguksu",
+		"count": 1
+	}
+}

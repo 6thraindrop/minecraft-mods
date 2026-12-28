@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cross",
+	"textures": {
+		"cross": "bountiful_vegetables:block/perilla_stage3"
+	}
+}

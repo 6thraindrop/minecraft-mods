@@ -1,0 +1,38 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "bountiful_fruits:muskmelon_seeds"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "bountiful_fruits:muskmelon",
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 3,
+							"max": 6
+						}
+					},
+					"condition": {
+						"type": "minecraft:match_block",
+						"blocks": "bountiful_fruits:muskmelon_crop",
+						"state": {
+							"age": "7"
+						}
+					}
+				}
+			]
+		}
+	]
+}

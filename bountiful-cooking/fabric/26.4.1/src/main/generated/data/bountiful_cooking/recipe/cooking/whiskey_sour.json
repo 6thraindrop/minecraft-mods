@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"bountiful_cooking:whisky",
+		"bountiful_fruits:lemon",
+		"minecraft:honey_bottle",
+		"#minecraft:eggs"
+	],
+	"time": 100,
+	"result": {
+		"id": "bountiful_cooking:whiskey_sour",
+		"count": 1
+	}
+}

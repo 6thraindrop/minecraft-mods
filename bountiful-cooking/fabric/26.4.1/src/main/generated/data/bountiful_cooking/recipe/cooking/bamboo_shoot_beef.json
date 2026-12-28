@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_cooking:bamboo_shoot",
+		"#bountiful_cooking:beef_cuts",
+		"bountiful_cooking:soy_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:bamboo_shoot_beef",
+		"count": 1
+	}
+}

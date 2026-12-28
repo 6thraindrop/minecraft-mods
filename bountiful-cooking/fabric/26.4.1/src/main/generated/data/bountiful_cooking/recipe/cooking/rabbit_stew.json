@@ -1,0 +1,16 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"minecraft:rabbit",
+		"minecraft:potato",
+		"minecraft:carrot",
+		"#bountiful_cooking:mushrooms",
+		"minecraft:bowl"
+	],
+	"time": 200,
+	"result": {
+		"id": "minecraft:rabbit_stew",
+		"count": 1
+	}
+}

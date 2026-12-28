@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"CGC",
+		"CPC",
+		"CCC"
+	],
+	"key": {
+		"C": "minecraft:copper_ingot",
+		"G": "minecraft:glass",
+		"P": "bountiful_irrigation:water_pipe"
+	},
+	"result": {
+		"id": "bountiful_irrigation:water_tank",
+		"count": 1
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"#minecraft:eggs",
+		"#bountiful_cooking:neutral_oils",
+		"bountiful_cooking:vinegar"
+	],
+	"time": 100,
+	"result": {
+		"id": "bountiful_cooking:mayonnaise",
+		"count": 2
+	}
+}

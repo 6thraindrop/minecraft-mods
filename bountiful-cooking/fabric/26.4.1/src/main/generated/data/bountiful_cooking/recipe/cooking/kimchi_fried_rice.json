@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_cooking:cooked_rice",
+		"bountiful_cooking:napa_kimchi",
+		"#bountiful_cooking:neutral_oils"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:kimchi_fried_rice",
+		"count": 1
+	}
+}

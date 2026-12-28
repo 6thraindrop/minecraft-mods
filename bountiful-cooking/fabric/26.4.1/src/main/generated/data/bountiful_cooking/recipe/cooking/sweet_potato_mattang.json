@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_vegetables:sweet_potato",
+		"minecraft:sugar"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:sweet_potato_mattang",
+		"count": 1
+	}
+}

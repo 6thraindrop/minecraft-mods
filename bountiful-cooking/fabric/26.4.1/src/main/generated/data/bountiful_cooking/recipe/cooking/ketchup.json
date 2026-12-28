@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_cooking:tomato_sauce",
+		"bountiful_cooking:vinegar",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:ketchup",
+		"count": 2
+	}
+}

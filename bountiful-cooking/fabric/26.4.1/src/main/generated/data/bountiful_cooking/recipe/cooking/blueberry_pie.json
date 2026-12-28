@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:dough",
+		"bountiful_fruits:blueberry",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:blueberry_pie",
+		"count": 1
+	}
+}

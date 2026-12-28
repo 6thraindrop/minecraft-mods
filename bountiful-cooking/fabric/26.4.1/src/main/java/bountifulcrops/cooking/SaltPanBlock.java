@@ -1,0 +1,117 @@
+package bountifulcrops.cooking;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.tags.FluidTags;
+import net.minecraft.tags.TagKey;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.ItemUtils;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.world.level.block.state.properties.IntegerProperty;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.shapes.VoxelShape;
+
+/** 바닷물을 밝은 곳에서 말려 소금을 얻는 염전. 옆에 물이 있으면 저절로 다시 찬다. */
+public class SaltPanBlock extends Block {
+	/** 0은 빈 것, 1부터 3까지는 마르는 바닷물, 4는 소금. */
+	public static final IntegerProperty STAGE = IntegerProperty.create("stage", 0, 4);
+	static final int EMPTY = 0;
+	static final int FILLED = 1;
+	static final int SALT = 4;
+	/** 바닷물을 얻을 수 있는 곳. */
+	private static final TagKey<Biome> SEASIDE = TagKey.create(Registries.BIOME, BountifulCooking.id("seaside"));
+	private static final VoxelShape SHAPE = Block.column(16.0, 0.0, 4.0);
+	/** 한 단계 마르는 데 걸리는 랜덤 틱의 평균. 세 단계를 지나 소금이 되기까지 10분쯤이다. */
+	private static final int SLOWNESS = 3;
+	/** 바닐라 작물처럼 이 밝기부터 마른다. 햇빛이든 횃불 빛이든 된다. */
+	private static final int MIN_LIGHT = 9;
+
+	SaltPanBlock(final BlockBehaviour.Properties properties) {
+		super(properties);
+		this.registerDefaultState(this.stateDefinition.any().setValue(STAGE, EMPTY));
+	}
+
+	@Override
+	protected void createBlockStateDefinition(final StateDefinition.Builder<Block, BlockState> builder) {
+		builder.add(STAGE);
+	}
+
+	@Override
+	protected VoxelShape getShape(final BlockState state, final BlockGetter level, final BlockPos pos, final CollisionContext context) {
+		return SHAPE;
+	}
+
+	@Override
+	protected void randomTick(final BlockState state, final ServerLevel level, final BlockPos pos, final RandomSource random) {
+		int stage = state.getValue(STAGE);
+		if (stage == EMPTY) {
+			if (isSeaside(level, pos) && touchesWater(level, pos)) {
+				level.setBlockAndUpdate(pos, state.setValue(STAGE, FILLED));
+			}
+		} else if (level.isRainingAt(pos.above())) {
+			// 비를 맞으면 다시 묽어진다
+			if (stage > FILLED) {
+				level.setBlockAndUpdate(pos, state.setValue(STAGE, FILLED));
+			}
+		} else if (stage < SALT && level.getMaxLocalRawBrightness(pos.above()) >= MIN_LIGHT && random.nextInt(SLOWNESS) == 0) {
+			level.setBlockAndUpdate(pos, state.setValue(STAGE, stage + 1));
+		}
+	}
+
+	private static boolean isSeaside(final Level level, final BlockPos pos) {
+		return level.getBiome(pos).is(SEASIDE);
+	}
+
+	private static boolean touchesWater(final Level level, final BlockPos pos) {
+		return Direction.Plane.HORIZONTAL.stream().map(pos::relative).map(level::getFluidState).anyMatch(fluid -> fluid.is(FluidTags.WATER) && fluid.isSource());
+	}
+
+	@Override
+	protected InteractionResult useItemOn(
+		final ItemStack stack, final BlockState state, final Level level, final BlockPos pos, final Player player, final InteractionHand hand, final BlockHitResult hit
+	) {
+		if (!stack.is(Items.WATER_BUCKET) || state.getValue(STAGE) != EMPTY) {
+			return super.useItemOn(stack, state, level, pos, player, hand, hit);
+		}
+		if (!level.isClientSide()) {
+			if (isSeaside(level, pos)) {
+				player.setItemInHand(hand, ItemUtils.createFilledResult(stack, player, new ItemStack(Items.BUCKET)));
+				level.setBlockAndUpdate(pos, state.setValue(STAGE, FILLED));
+				level.playSound(null, pos, SoundEvents.BUCKET_EMPTY, SoundSource.BLOCKS, 1.0F, 1.0F);
+			} else {
+				player.sendOverlayMessage(Component.translatable("message." + BountifulCooking.ID + ".fresh_water"));
+			}
+		}
+		return InteractionResult.SUCCESS;
+	}
+
+	@Override
+	protected InteractionResult useWithoutItem(final BlockState state, final Level level, final BlockPos pos, final Player player, final BlockHitResult hit) {
+		if (state.getValue(STAGE) != SALT) {
+			return super.useWithoutItem(state, level, pos, player, hit);
+		}
+		if (!level.isClientSide()) {
+			popResource(level, pos, new ItemStack(BountifulCooking.ingredient("salt"), 1 + level.getRandom().nextInt(3)));
+			level.setBlockAndUpdate(pos, state.setValue(STAGE, EMPTY));
+			level.playSound(null, pos, SoundEvents.CROP_BREAK, SoundSource.BLOCKS, 1.0F, 1.2F);
+		}
+		return InteractionResult.SUCCESS;
+	}
+}

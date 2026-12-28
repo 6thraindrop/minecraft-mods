@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_cooking:cooked_rice",
+		"#bountiful_cooking:chicken_cuts",
+		"#minecraft:eggs",
+		"bountiful_vegetables:onion",
+		"bountiful_cooking:soy_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:oyakodon",
+		"count": 1
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_cooking:sausage",
+		"bountiful_cooking:dough",
+		"minecraft:potato"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:potato_corn_dog",
+		"count": 1
+	}
+}

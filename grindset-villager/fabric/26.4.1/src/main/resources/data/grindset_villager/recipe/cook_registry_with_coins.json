@@ -1,0 +1,33 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:all_mods_loaded",
+			"values": [
+				"coin_village_trade"
+			]
+		},
+		{
+			"condition": "fabric:all_mods_loaded",
+			"values": [
+				"bountiful_cooking"
+			]
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"group": "villager_registry",
+	"key": {
+		"W": "bountiful_cooking:oven",
+		"C": "coin_village_trade:gold_coin",
+		"P": "#minecraft:planks",
+		"B": "minecraft:book"
+	},
+	"pattern": [
+		"WCW",
+		"PBP",
+		" P "
+	],
+	"result": {
+		"id": "grindset_villager:cook_registry"
+	}
+}

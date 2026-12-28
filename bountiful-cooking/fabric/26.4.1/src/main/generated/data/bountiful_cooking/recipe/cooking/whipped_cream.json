@@ -1,0 +1,13 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"minecraft:milk_bucket",
+		"minecraft:sugar"
+	],
+	"time": 100,
+	"result": {
+		"id": "bountiful_cooking:whipped_cream",
+		"count": 1
+	}
+}

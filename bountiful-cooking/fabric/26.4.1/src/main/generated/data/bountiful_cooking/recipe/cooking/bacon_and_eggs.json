@@ -1,0 +1,13 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_cooking:bacon",
+		"#minecraft:eggs"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:bacon_and_eggs",
+		"count": 1
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"minecraft:milk_bucket"
+	],
+	"time": 100,
+	"result": {
+		"id": "bountiful_cooking:butter",
+		"count": 1
+	}
+}

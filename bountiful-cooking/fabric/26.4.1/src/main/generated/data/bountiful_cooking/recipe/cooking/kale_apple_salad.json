@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits",
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_vegetables:kale",
+		"minecraft:apple",
+		"#bountiful_cooking:nuts"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:kale_apple_salad",
+		"count": 1
+	}
+}

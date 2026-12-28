@@ -1,0 +1,20 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"bountiful_herbs:tea_leaf"
+	],
+	"time": 12000,
+	"result": {
+		"id": "bountiful_cooking:black_tea",
+		"count": 1
+	}
+}

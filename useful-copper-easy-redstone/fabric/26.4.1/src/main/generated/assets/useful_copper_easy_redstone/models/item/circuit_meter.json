@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "useful_copper_easy_redstone:item/circuit_meter"
+  }
+}

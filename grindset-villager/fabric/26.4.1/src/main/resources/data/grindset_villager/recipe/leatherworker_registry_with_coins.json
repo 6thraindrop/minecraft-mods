@@ -1,0 +1,27 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:all_mods_loaded",
+			"values": [
+				"coin_village_trade"
+			]
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"group": "villager_registry",
+	"key": {
+		"W": "minecraft:cauldron",
+		"C": "coin_village_trade:gold_coin",
+		"P": "#minecraft:planks",
+		"B": "minecraft:book"
+	},
+	"pattern": [
+		"WCW",
+		"PBP",
+		" P "
+	],
+	"result": {
+		"id": "grindset_villager:leatherworker_registry"
+	}
+}

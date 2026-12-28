@@ -1,0 +1,15 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"minecraft:carrot",
+		"bountiful_cooking:wheat_flour",
+		"#minecraft:eggs",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:carrot_cake",
+		"count": 1
+	}
+}

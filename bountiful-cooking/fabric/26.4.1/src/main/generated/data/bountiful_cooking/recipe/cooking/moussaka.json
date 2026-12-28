@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_vegetables:eggplant",
+		"#bountiful_cooking:lamb_cuts",
+		"bountiful_cooking:tomato_sauce",
+		"bountiful_cooking:white_sauce"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:moussaka",
+		"count": 1
+	}
+}

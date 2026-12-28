@@ -1,0 +1,38 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "bountiful_vegetables:celery_seeds"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "bountiful_vegetables:celery",
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 4
+						}
+					},
+					"condition": {
+						"type": "minecraft:match_block",
+						"blocks": "bountiful_vegetables:celery_crop",
+						"state": {
+							"age": "7"
+						}
+					}
+				}
+			]
+		}
+	]
+}

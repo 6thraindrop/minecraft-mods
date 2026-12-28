@@ -1,0 +1,43 @@
+{
+	"values": [
+		"minecraft:brown_mushroom",
+		"minecraft:red_mushroom",
+		"minecraft:shelf_mushroom",
+		{
+			"id": "bountiful_mushrooms:shiitake",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:matsutake",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:oyster_mushroom",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:enoki",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:king_oyster_mushroom",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:wood_ear",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:button_mushroom",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:lions_mane",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:neungi",
+			"required": false
+		}
+	]
+}

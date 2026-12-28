@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_cooking:bone_broth",
+		"bountiful_cooking:sundae",
+		"bountiful_vegetables:green_onion"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:sundae_soup",
+		"count": 1
+	}
+}

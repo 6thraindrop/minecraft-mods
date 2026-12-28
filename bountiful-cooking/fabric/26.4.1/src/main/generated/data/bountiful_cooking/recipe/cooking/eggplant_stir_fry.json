@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_vegetables:eggplant",
+		"bountiful_cooking:soy_sauce",
+		"bountiful_vegetables:green_onion"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:eggplant_stir_fry",
+		"count": 1
+	}
+}

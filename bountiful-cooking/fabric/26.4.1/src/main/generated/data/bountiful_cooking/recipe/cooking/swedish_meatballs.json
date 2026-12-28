@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#bountiful_cooking:beef_cuts",
+		"bountiful_cooking:white_sauce",
+		"minecraft:potato",
+		"bountiful_cooking:cranberry_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:swedish_meatballs",
+		"count": 1
+	}
+}

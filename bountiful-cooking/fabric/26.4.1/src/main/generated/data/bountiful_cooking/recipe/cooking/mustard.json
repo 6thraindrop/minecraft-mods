@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"bountiful_vegetables:mustard_greens",
+		"bountiful_cooking:vinegar"
+	],
+	"time": 100,
+	"result": {
+		"id": "bountiful_cooking:mustard",
+		"count": 2
+	}
+}

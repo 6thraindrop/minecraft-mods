@@ -1,0 +1,43 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}" apply false
+}
+
+ext.cropMods = ['fruits', 'vegetables', 'grains', 'herbs', 'mushrooms', 'others']
+// 플레이어가 따로 설치하는 모드
+ext.releasedMods = cropMods + ['seasons']
+
+subprojects {
+	apply plugin: 'net.fabricmc.fabric-loom'
+
+	base.archivesName = "bountiful-${project.name}"
+
+	dependencies {
+		minecraft "com.mojang:minecraft:${project.minecraft_version}"
+		implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+		implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	}
+
+	// tools/generate.py가 crops.csv로 만드는 파일
+	sourceSets.main.resources.srcDir 'src/main/generated'
+
+	processResources {
+		def version = project.version
+		inputs.property 'version', version
+
+		filesMatching('fabric.mod.json') {
+			expand 'version': version
+		}
+	}
+
+	if (project.name in rootProject.releasedMods) {
+		dependencies {
+			// 공통 모드는 파일 안에 넣지 않는다. 플레이어가 따로 설치한다
+			implementation project(':core')
+		}
+	}
+
+	tasks.withType(JavaCompile).configureEach {
+		it.options.release = 25
+		it.options.encoding = 'UTF-8'
+	}
+}

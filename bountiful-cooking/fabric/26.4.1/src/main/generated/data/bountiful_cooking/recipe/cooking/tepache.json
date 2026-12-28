@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"bountiful_fruits:pineapple",
+		"minecraft:sugar"
+	],
+	"time": 12000,
+	"result": {
+		"id": "bountiful_cooking:tepache",
+		"count": 1
+	}
+}

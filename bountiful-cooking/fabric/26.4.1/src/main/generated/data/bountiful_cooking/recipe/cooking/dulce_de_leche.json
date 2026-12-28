@@ -1,0 +1,13 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"minecraft:milk_bucket",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:dulce_de_leche",
+		"count": 1
+	}
+}

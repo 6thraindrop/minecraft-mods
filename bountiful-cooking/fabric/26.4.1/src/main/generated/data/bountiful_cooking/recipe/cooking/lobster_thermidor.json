@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_fishing:lobster",
+		"bountiful_cooking:white_sauce",
+		"bountiful_cooking:cheese",
+		"bountiful_cooking:mustard",
+		"bountiful_cooking:brandy"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:lobster_thermidor",
+		"count": 1
+	}
+}

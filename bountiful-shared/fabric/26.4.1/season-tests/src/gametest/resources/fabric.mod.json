@@ -1,0 +1,12 @@
+{
+	"schemaVersion": 1,
+	"id": "bountiful_season_tests",
+	"version": "1.0.0",
+	"name": "Bountiful Season Tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": ["bountifulcrops.test.SeasonTest", "bountifulcrops.seasons.SeasonColorTest"],
+		"fabric-client-gametest": ["bountifulcrops.test.CropScreens"]
+	},
+	"depends": { "bountiful_seasons": "*", "bountiful_fruits": "*", "bountiful_grains": "*", "bountiful_mushrooms": "*" }
+}

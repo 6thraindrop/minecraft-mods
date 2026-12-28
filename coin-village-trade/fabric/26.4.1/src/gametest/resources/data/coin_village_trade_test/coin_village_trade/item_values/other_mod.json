@@ -1,0 +1,8 @@
+{
+	"values": {
+		"minecraft:echo_shard": {"sell": {"count": 1, "price": 30}, "buy": {"count": 1, "price": 80}},
+		"#minecraft:decorated_pot_sherds": {"sell": {"count": 2, "price": 15}},
+		"missing_mod:nothing": {"sell": {"count": 1, "price": 1}},
+		"minecraft:heart_of_the_sea": {"multiplier": 4}
+	}
+}

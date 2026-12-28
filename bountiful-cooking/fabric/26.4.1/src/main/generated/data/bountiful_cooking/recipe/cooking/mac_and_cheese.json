@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_cooking:noodles",
+		"bountiful_cooking:cheese",
+		"bountiful_cooking:white_sauce"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:mac_and_cheese",
+		"count": 1
+	}
+}

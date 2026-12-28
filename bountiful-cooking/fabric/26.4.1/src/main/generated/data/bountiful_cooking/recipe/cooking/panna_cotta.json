@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#bountiful_cooking:setting_agents",
+		"bountiful_cooking:whipped_cream",
+		"bountiful_herbs:vanilla_bean"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:panna_cotta",
+		"count": 1
+	}
+}

@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#bountiful_cooking:shrimp",
+		"bountiful_vegetables:garlic",
+		"bountiful_vegetables:chili_pepper",
+		"bountiful_fruits:olive"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:gambas",
+		"count": 1
+	}
+}

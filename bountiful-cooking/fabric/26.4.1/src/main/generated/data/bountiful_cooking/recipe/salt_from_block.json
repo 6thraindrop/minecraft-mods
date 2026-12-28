@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		"bountiful_cooking:salt_block"
+	],
+	"result": {
+		"id": "bountiful_cooking:salt",
+		"count": 9
+	}
+}

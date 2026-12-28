@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_vegetables:perilla",
+		"bountiful_fishing:dried_anchovy",
+		"bountiful_cooking:soy_sauce",
+		"bountiful_vegetables:chili_pepper"
+	],
+	"time": 300,
+	"result": {
+		"id": "bountiful_cooking:perilla_anchovy",
+		"count": 1
+	}
+}

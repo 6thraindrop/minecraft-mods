@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/orientable_with_bottom",
+	"textures": {
+		"front": "bountiful_irrigation:block/paddy_inlet_closed",
+		"side": "bountiful_irrigation:block/paddy_inlet_side",
+		"top": "bountiful_irrigation:block/paddy_inlet_side",
+		"bottom": "bountiful_irrigation:block/paddy_inlet_side"
+	}
+}

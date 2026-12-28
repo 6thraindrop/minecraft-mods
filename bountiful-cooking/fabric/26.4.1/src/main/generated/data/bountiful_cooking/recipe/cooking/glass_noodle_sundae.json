@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_cooking:tripe",
+		"bountiful_cooking:blood",
+		"bountiful_cooking:glass_noodles"
+	],
+	"time": 300,
+	"result": {
+		"id": "bountiful_cooking:glass_noodle_sundae",
+		"count": 1
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"values": [
+		"minecraft:potato",
+		{
+			"id": "bountiful_vegetables:sweet_potato",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:cassava",
+			"required": false
+		},
+		{
+			"id": "bountiful_grains:corn",
+			"required": false
+		}
+	]
+}

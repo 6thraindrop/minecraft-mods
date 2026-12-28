@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:comparator",
+    "minecraft:copper_ingot",
+    "minecraft:copper_ingot",
+    "minecraft:glass_pane"
+  ],
+  "result": {
+    "id": "useful_copper_easy_redstone:circuit_meter"
+  }
+}

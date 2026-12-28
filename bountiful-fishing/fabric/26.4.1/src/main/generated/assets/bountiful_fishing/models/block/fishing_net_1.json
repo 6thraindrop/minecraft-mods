@@ -1,0 +1,41 @@
+{
+	"textures": {
+		"particle": "#fish",
+		"fish": "bountiful_fishing:block/fishing_net_1"
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				0,
+				7.6
+			],
+			"to": [
+				16,
+				16,
+				8.4
+			],
+			"shade_direction_override": "up",
+			"faces": {
+				"north": {
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					],
+					"texture": "#fish"
+				},
+				"south": {
+					"uv": [
+						16,
+						0,
+						0,
+						16
+					],
+					"texture": "#fish"
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:dough",
+		"bountiful_cooking:butter",
+		"bountiful_cooking:chocolate"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:pain_au_chocolat",
+		"count": 1
+	}
+}

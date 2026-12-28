@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_cooking:noodles",
+		"#bountiful_cooking:pork_cuts",
+		"bountiful_grains:peanut",
+		"bountiful_cooking:chili_oil"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:dan_dan_noodles",
+		"count": 1
+	}
+}

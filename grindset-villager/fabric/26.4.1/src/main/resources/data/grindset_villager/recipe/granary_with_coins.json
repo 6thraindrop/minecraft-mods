@@ -1,0 +1,27 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:all_mods_loaded",
+			"values": [
+				"coin_village_trade"
+			]
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"O": "minecraft:composter",
+		"D": "minecraft:dirt",
+		"W": "minecraft:water_bucket",
+		"X": "minecraft:chest",
+		"C": "coin_village_trade:gold_coin"
+	},
+	"pattern": [
+		" C ",
+		"XOW",
+		"DDD"
+	],
+	"result": {
+		"id": "grindset_villager:granary"
+	}
+}

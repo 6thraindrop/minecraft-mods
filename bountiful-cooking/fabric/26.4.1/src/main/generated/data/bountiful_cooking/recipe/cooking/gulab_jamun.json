@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_cooking:cheese",
+		"bountiful_cooking:wheat_flour",
+		"minecraft:honey_bottle",
+		"bountiful_herbs:cardamom"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:gulab_jamun",
+		"count": 1
+	}
+}

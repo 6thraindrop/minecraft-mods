@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_fishing:octopus",
+		"bountiful_fruits:coconut",
+		"bountiful_cooking:curry_powder",
+		"bountiful_fruits:lime"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:octopus_curry",
+		"count": 1
+	}
+}

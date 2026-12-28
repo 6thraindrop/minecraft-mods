@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"#bountiful_cooking:small_fish",
+		"bountiful_cooking:dough",
+		"#minecraft:eggs",
+		"minecraft:potato",
+		"minecraft:milk_bucket"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:stargazy_pie",
+		"count": 1
+	}
+}

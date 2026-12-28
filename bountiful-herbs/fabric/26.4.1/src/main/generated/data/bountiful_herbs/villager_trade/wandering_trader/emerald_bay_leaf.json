@@ -1,0 +1,12 @@
+{
+	"wants": {
+		"id": "minecraft:emerald",
+		"count": 5
+	},
+	"gives": {
+		"id": "bountiful_herbs:bay_leaf_sapling",
+		"count": 2
+	},
+	"max_uses": 8,
+	"reputation_discount": 0.05
+}

@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": "bountiful_fishing:toothfish",
+	"result": {
+		"id": "bountiful_fishing:cooked_toothfish"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

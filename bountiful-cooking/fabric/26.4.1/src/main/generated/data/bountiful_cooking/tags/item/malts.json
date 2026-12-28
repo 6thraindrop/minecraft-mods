@@ -1,0 +1,12 @@
+{
+	"values": [
+		{
+			"id": "bountiful_cooking:barley_malt",
+			"required": false
+		},
+		{
+			"id": "bountiful_grains:barley",
+			"required": false
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"bountiful_fruits:almond",
+		"bountiful_fruits:apricot",
+		"minecraft:sugar"
+	],
+	"time": 18000,
+	"result": {
+		"id": "bountiful_cooking:almond_liqueur",
+		"count": 1
+	}
+}

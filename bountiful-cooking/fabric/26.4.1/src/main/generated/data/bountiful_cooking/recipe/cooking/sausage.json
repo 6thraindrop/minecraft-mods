@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_cooking:ground_meat",
+		"bountiful_cooking:tripe",
+		"bountiful_cooking:salt"
+	],
+	"time": 300,
+	"result": {
+		"id": "bountiful_cooking:sausage",
+		"count": 1
+	}
+}

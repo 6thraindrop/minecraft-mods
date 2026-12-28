@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": "bountiful_fishing:crucian_carp",
+	"result": {
+		"id": "bountiful_fishing:cooked_crucian_carp"
+	},
+	"experience": 0.35,
+	"cookingtime": 600
+}

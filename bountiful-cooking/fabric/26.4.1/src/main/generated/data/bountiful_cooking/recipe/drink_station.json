@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"GCG",
+		"PPP"
+	],
+	"key": {
+		"G": "minecraft:glass_bottle",
+		"C": "minecraft:copper_ingot",
+		"P": "#minecraft:planks"
+	},
+	"result": {
+		"id": "bountiful_cooking:drink_station"
+	}
+}

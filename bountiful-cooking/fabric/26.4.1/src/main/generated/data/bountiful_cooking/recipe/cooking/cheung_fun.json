@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_cooking:rice_flour",
+		"#bountiful_cooking:shrimp",
+		"bountiful_cooking:soy_sauce"
+	],
+	"time": 300,
+	"result": {
+		"id": "bountiful_cooking:cheung_fun",
+		"count": 1
+	}
+}

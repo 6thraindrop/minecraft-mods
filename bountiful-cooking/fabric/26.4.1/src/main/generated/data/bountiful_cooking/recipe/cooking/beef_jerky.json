@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:beef_sirloin",
+		"bountiful_cooking:soy_sauce",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:beef_jerky",
+		"count": 1
+	}
+}

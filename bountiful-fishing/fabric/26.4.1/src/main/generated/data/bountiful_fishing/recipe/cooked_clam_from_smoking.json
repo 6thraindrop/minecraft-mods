@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": "bountiful_fishing:clam",
+	"result": {
+		"id": "bountiful_fishing:cooked_clam"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

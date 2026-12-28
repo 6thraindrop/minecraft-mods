@@ -1,0 +1,9 @@
+{
+	"values": [
+		"#c:villager_job_sites",
+		{
+			"id": "bountiful_cooking:oven",
+			"required": false
+		}
+	]
+}

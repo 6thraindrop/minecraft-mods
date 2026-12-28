@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_fishing:squid",
+		"bountiful_cooking:teriyaki_sauce"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:grilled_squid",
+		"count": 1
+	}
+}

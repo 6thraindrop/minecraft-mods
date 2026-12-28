@@ -1,0 +1,7 @@
+{
+	"parent": "bountiful_fishing:block/growing_on_net",
+	"textures": {
+		"plant": "bountiful_fishing:block/maesaengi_net_1",
+		"cover": "bountiful_fishing:block/maesaengi_net_cover_1"
+	}
+}

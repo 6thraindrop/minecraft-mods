@@ -1,0 +1,15 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_cooking:bone_broth",
+		"bountiful_cooking:beef_brisket",
+		"bountiful_cooking:noodles",
+		"bountiful_cooking:salt"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:seolleongtang",
+		"count": 1
+	}
+}

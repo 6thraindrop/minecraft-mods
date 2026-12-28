@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_fishing:carp",
+		"bountiful_vegetables:onion",
+		"minecraft:carrot",
+		"#minecraft:eggs"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:gefilte_fish",
+		"count": 1
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"minecraft:apple"
+	],
+	"time": 100,
+	"result": {
+		"id": "bountiful_cooking:apple_juice",
+		"count": 1
+	}
+}

@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_fishing:crucian_carp",
+		"bountiful_vegetables:daikon",
+		"bountiful_cooking:chili_powder",
+		"bountiful_cooking:soy_sauce"
+	],
+	"time": 300,
+	"result": {
+		"id": "bountiful_cooking:steamed_crucian_carp",
+		"count": 1
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"values": [
+		{
+			"id": "bountiful_fishing:crab",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:swimming_crab",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:snow_crab",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:mitten_crab",
+			"required": false
+		}
+	]
+}

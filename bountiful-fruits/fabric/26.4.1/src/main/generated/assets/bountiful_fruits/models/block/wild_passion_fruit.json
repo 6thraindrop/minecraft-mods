@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cross",
+	"textures": {
+		"cross": "bountiful_fruits:block/wild_passion_fruit"
+	}
+}

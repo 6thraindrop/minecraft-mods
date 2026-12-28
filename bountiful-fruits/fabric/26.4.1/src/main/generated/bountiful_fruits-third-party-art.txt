@@ -1,0 +1,231 @@
+Some textures in this mod come from other Minecraft mods under the MIT License. Some were recolored or shifted.
+
+========================================================================
+Croptopia (Croptopia Refabricated)
+https://github.com/pcal43/croptopia-refabricated (commit e2882cab2b66)
+
+Textures: block/almond_ripe, block/almond_sapling, block/almond_unripe, block/apple_ripe, block/apple_sapling, block/apple_unripe, block/apricot_ripe, block/apricot_sapling, block/apricot_unripe, block/avocado_ripe, block/avocado_sapling, block/avocado_unripe, block/banana_ripe, block/banana_sapling, block/banana_unripe, block/blackberry_stage0, block/blackberry_stage1, block/blackberry_stage2, block/blackberry_stage3, block/blueberry_stage0, block/blueberry_stage1, block/blueberry_stage2, block/blueberry_stage3, block/cashew_ripe, block/cashew_sapling, block/cashew_unripe, block/cherry_ripe, block/cherry_sapling, block/cherry_unripe, block/chestnut_ripe, block/chestnut_sapling, block/chestnut_unripe, block/coconut_ripe, block/coconut_sapling, block/coconut_unripe, block/cranberry_stage0, block/cranberry_stage1, block/cranberry_stage2, block/cranberry_stage3, block/date_ripe, block/date_sapling, block/date_unripe, block/durian_ripe, block/durian_unripe, block/fig_ripe, block/fig_sapling, block/fig_unripe, block/ginkgo_nut_ripe, block/ginkgo_nut_sapling, block/ginkgo_nut_unripe, block/grape_stage0, block/grape_stage1, block/grape_stage2, block/grape_stage3, block/grapefruit_ripe, block/grapefruit_sapling, block/grapefruit_unripe, block/green_plum_ripe, block/green_plum_sapling, block/green_plum_unripe, block/guava_ripe, block/guava_sapling, block/guava_unripe, block/hazelnut_ripe, block/hazelnut_sapling, block/hazelnut_unripe, block/jackfruit_ripe, block/jackfruit_sapling, block/jackfruit_unripe, block/jujube_ripe, block/jujube_sapling, block/jujube_unripe, block/kiwi_stage0, block/kiwi_stage1, block/kiwi_stage2, block/kiwi_stage3, block/lemon_ripe, block/lemon_sapling, block/lemon_unripe, block/lime_ripe, block/lime_sapling, block/lime_unripe, block/loquat_ripe, block/loquat_sapling, block/loquat_unripe, block/lychee_ripe, block/lychee_unripe, block/macadamia_ripe, block/macadamia_sapling, block/macadamia_unripe, block/mango_ripe, block/mango_sapling, block/mango_unripe, block/mangosteen_ripe, block/mangosteen_sapling, block/mangosteen_unripe, block/olive_ripe, block/olive_sapling, block/olive_unripe, block/orange_ripe, block/orange_sapling, block/orange_unripe, block/papaya_ripe, block/papaya_unripe, block/peach_ripe, block/peach_sapling, block/peach_unripe, block/pear_ripe, block/pear_sapling, block/pear_unripe, block/pecan_ripe, block/pecan_sapling, block/pecan_unripe, block/persimmon_ripe, block/persimmon_sapling, block/persimmon_unripe, block/pine_nut_ripe, block/pine_nut_sapling, block/pine_nut_unripe, block/pineapple_stage0, block/pineapple_stage1, block/pineapple_stage2, block/pineapple_stage3, block/pistachio_ripe, block/pistachio_sapling, block/pistachio_unripe, block/plum_ripe, block/plum_sapling, block/plum_unripe, block/pomegranate_ripe, block/pomegranate_sapling, block/pomegranate_unripe, block/quince_ripe, block/quince_sapling, block/quince_unripe, block/rambutan_ripe, block/rambutan_sapling, block/rambutan_unripe, block/raspberry_stage0, block/raspberry_stage1, block/raspberry_stage2, block/raspberry_stage3, block/starfruit_ripe, block/starfruit_sapling, block/starfruit_unripe, block/strawberry_stage0, block/strawberry_stage1, block/strawberry_stage2, block/strawberry_stage3, block/tamarind_ripe, block/tamarind_sapling, block/tamarind_unripe, block/tangerine_ripe, block/tangerine_sapling, block/tangerine_unripe, block/walnut_ripe, block/walnut_sapling, block/walnut_unripe, block/wild_grape, block/wild_kiwi, item/almond, item/apricot, item/avocado, item/banana, item/blackberry, item/blackberry_seeds, item/blueberry, item/blueberry_seeds, item/cashew, item/cherry, item/coconut, item/cranberry, item/cranberry_seeds, item/date, item/dragon_fruit, item/dragon_fruit_seeds, item/fig, item/grape, item/grape_seeds, item/grapefruit, item/green_grape_seeds, item/kiwi, item/kiwi_seeds, item/lemon, item/lime, item/mango, item/muskmelon_seeds, item/olive, item/orange, item/passion_fruit_seeds, item/peach, item/pear, item/pecan, item/persimmon, item/pineapple, item/pineapple_seeds, item/plum, item/raspberry, item/raspberry_seeds, item/starfruit, item/strawberry, item/strawberry_seeds, item/walnut
+
+The MIT License (MIT)
+
+Copyright (c) 2020 Thonk, Rainbowcraft2
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+========================================================================
+Seed to Cellar
+https://github.com/spencerharris192/seed-to-cellar (commit dec5b7944819)
+
+Textures: block/green_grape_stage0, block/green_grape_stage1, block/green_grape_stage2, block/green_grape_stage3, block/wild_green_grape, item/green_grape
+
+MIT License
+
+Copyright (c) 2026 Mebb
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+A handful of acorns
+https://github.com/Lepidocrocite/ahandfulofacorns (commit 33eccd527a54)
+
+Textures: item/chestnut, item/pine_nut
+
+The original project declares "MIT" as its license (on Modrinth) but its repository has no license file naming the author.
+The text below is the standard MIT license with the author of the repository named.
+
+MIT License
+
+Copyright (c) Lepidocrocite
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+xue-s-Fruit
+https://github.com/Oringes9235/xue-s-Fruit (commit 502fbfa94034)
+
+Textures: block/durian_sapling, block/lychee_sapling, item/durian, item/lychee
+
+MIT License
+
+Copyright (c) 2026 薛锋鹏 (Xue Fengpeng)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+Loquat Madness
+https://github.com/thecrazyquevi/LoquatMadness-26.1.X (commit 3cef7271c194)
+
+Textures: item/loquat
+
+The original project declares "MIT" as its license (on Modrinth) but its repository has no license file naming the author.
+The text below is the standard MIT license with the author of the repository named.
+
+MIT License
+
+Copyright (c) thecrazyquevi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+Muffin's Thai Delight
+https://github.com/FireMuffin303/Muffins-ThaiDelight (commit 7db8c51eb3ca)
+
+Textures: block/papaya_sapling, item/papaya
+
+The MIT License (MIT)
+
+Copyright (c) 2024 FireMuffin303
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+========================================================================
+Collector's Reap
+https://github.com/brnbrd/CollectorsReap (commit 8efcd0354309)
+
+Textures: item/pomegranate
+
+MIT License
+
+Copyright (c) 2022 brdbrn
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+Create: Garnished
+https://github.com/DakotaPride/create-garnished (commit 42e8c06f4e7c)
+
+Textures: item/hazelnut, item/macadamia, item/pistachio
+
+MIT License
+
+Copyright (c) 2025 DakotaPride
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

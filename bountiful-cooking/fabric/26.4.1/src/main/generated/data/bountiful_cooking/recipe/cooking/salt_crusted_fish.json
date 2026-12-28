@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_fishing:red_seabream",
+		"bountiful_cooking:salt",
+		"#minecraft:eggs",
+		"bountiful_fruits:lemon"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:salt_crusted_fish",
+		"count": 1
+	}
+}

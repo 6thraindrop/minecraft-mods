@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"#bountiful_cooking:sea_lettuce",
+		"bountiful_cooking:wheat_flour",
+		"bountiful_cooking:yogurt"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:seaweed_soda_bread",
+		"count": 1
+	}
+}

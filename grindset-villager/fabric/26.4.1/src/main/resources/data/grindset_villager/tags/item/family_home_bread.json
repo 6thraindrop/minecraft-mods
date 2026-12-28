@@ -1,0 +1,93 @@
+{
+	"values": [
+		"#c:foods/bread",
+		{
+			"id": "bountiful_cooking:red_bean_bun",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:rye_bread",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:flaxseed_bread",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:corn_bread",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:garlic_bread",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:focaccia",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:croissant",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:cinnamon_roll",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:banana_bread",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:naan",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:cheese_bread",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:bagel",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:brioche",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:pretzel",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:walnut_bread",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:melon_bread",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:red_bean_bread",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:cream_bread",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:soboro_bread",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:seaweed_soda_bread",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:salt_bread",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:sausage_bread",
+			"required": false
+		}
+	]
+}

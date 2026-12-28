@@ -1,0 +1,13 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:dough",
+		"bountiful_cooking:butter"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:croissant",
+		"count": 1
+	}
+}

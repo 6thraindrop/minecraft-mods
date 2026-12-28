@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_fishing:agar_weed",
+		"bountiful_vegetables:tomato",
+		"bountiful_vegetables:onion",
+		"bountiful_cooking:vinegar"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:guso_salad",
+		"count": 1
+	}
+}

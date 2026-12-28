@@ -1,0 +1,28 @@
+{
+	"variants": {
+		"axis=x,open=true": {
+			"model": "bountiful_irrigation:block/valve_open",
+			"x": 270,
+			"y": 90
+		},
+		"axis=x,open=false": {
+			"model": "bountiful_irrigation:block/valve_closed",
+			"x": 270,
+			"y": 90
+		},
+		"axis=y,open=true": {
+			"model": "bountiful_irrigation:block/valve_open"
+		},
+		"axis=y,open=false": {
+			"model": "bountiful_irrigation:block/valve_closed"
+		},
+		"axis=z,open=true": {
+			"model": "bountiful_irrigation:block/valve_open",
+			"x": 270
+		},
+		"axis=z,open=false": {
+			"model": "bountiful_irrigation:block/valve_closed",
+			"x": 270
+		}
+	}
+}

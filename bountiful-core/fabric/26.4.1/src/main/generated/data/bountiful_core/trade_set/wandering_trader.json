@@ -1,0 +1,5 @@
+{
+	"trades": "#bountiful_core:wandering_trader",
+	"amount": 3,
+	"random_sequence": "bountiful_core:trade_set/wandering_trader"
+}

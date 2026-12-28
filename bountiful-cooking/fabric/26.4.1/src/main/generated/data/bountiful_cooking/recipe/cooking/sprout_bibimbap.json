@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_cooking:cooked_rice",
+		"bountiful_cooking:daikon_sprouts",
+		"bountiful_cooking:buckwheat_sprouts",
+		"bountiful_cooking:gochujang",
+		"bountiful_cooking:sesame_oil"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:sprout_bibimbap",
+		"count": 1
+	}
+}

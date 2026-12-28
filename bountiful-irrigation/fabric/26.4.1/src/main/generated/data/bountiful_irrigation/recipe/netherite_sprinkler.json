@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"M",
+		"B"
+	],
+	"key": {
+		"M": "minecraft:netherite_ingot",
+		"B": "bountiful_irrigation:diamond_sprinkler"
+	},
+	"result": {
+		"id": "bountiful_irrigation:netherite_sprinkler",
+		"count": 1
+	}
+}

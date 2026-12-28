@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#bountiful_cooking:shrimp",
+		"bountiful_fruits:tamarind",
+		"bountiful_vegetables:garlic",
+		"minecraft:sugar"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:tamarind_shrimp",
+		"count": 1
+	}
+}

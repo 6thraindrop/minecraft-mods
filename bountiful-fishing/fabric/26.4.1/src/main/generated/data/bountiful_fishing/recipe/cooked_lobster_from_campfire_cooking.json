@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": "bountiful_fishing:lobster",
+	"result": {
+		"id": "bountiful_fishing:cooked_lobster"
+	},
+	"experience": 0.35,
+	"cookingtime": 600
+}

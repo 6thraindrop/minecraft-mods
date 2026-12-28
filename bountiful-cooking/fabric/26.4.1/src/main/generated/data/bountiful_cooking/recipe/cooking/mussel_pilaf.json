@@ -1,0 +1,42 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_grains:rice",
+		"bountiful_fishing:mussel",
+		"bountiful_herbs:black_pepper",
+		"bountiful_herbs:cinnamon",
+		"bountiful_fruits:pine_nut"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:mussel_pilaf",
+		"count": 1
+	}
+}

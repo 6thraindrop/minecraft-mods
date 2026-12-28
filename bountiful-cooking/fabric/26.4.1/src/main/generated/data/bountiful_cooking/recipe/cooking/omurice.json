@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_cooking:cooked_rice",
+		"#minecraft:eggs",
+		"bountiful_cooking:tomato_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:omurice",
+		"count": 1
+	}
+}

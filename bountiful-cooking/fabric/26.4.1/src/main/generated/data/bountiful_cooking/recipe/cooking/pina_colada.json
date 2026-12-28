@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_others"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"bountiful_cooking:rum",
+		"bountiful_fruits:pineapple",
+		"bountiful_fruits:coconut"
+	],
+	"time": 100,
+	"result": {
+		"id": "bountiful_cooking:pina_colada",
+		"count": 1
+	}
+}

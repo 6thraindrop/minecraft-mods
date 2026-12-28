@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "useful_copper_easy_redstone",
+	"version": "${version}",
+	"name": "Useful Copper & Easy Redstone",
+	"description": "Copper wires that climb walls and ceilings, carry redstone signals up to 60 blocks and rust over time.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["coppercircuits.CopperCircuits"],
+		"client": ["coppercircuits.client.CopperCircuitsClient"]
+	},
+	"mixins": [
+		"useful_copper_easy_redstone.mixins.json",
+		{ "config": "useful_copper_easy_redstone.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

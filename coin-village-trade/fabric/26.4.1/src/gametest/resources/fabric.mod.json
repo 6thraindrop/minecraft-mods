@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "coin_village_trade_test",
+	"version": "1.0.0",
+	"name": "Coin & Village Trade Test",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"cointrade.test.TogetherTest",
+			"cointrade.test.CoinRulesTest", "cointrade.test.BulkTradeTest", "cointrade.test.BalanceTest", "cointrade.test.OtherModTest", "cointrade.test.ExistingVillagerTest"
+		],
+		"fabric-client-gametest": ["cointrade.test.TradeScreenTest"]
+	},
+	"depends": { "coin_village_trade": "*" }
+}

@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_grains:peanut",
+		"#bountiful_cooking:beef_cuts",
+		"bountiful_vegetables:tomato",
+		"bountiful_vegetables:sweet_potato"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:peanut_stew",
+		"count": 1
+	}
+}

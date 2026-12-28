@@ -1,0 +1,686 @@
+[
+	{
+		"id": "napa_cabbage",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:napa_cabbage"
+	},
+	{
+		"id": "cabbage",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:cabbage"
+	},
+	{
+		"id": "lettuce",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:lettuce"
+	},
+	{
+		"id": "spinach",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:spinach"
+	},
+	{
+		"id": "perilla",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:perilla"
+	},
+	{
+		"id": "kale",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:kale"
+	},
+	{
+		"id": "bok_choy",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:bok_choy"
+	},
+	{
+		"id": "water_dropwort",
+		"kind": "water",
+		"climate": "wet",
+		"seasons": [
+			"spring",
+			"winter",
+			"dry"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:water_dropwort"
+	},
+	{
+		"id": "garlic_chives",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"summer",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:garlic_chives"
+	},
+	{
+		"id": "mustard_greens",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:mustard_greens"
+	},
+	{
+		"id": "arugula",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:arugula"
+	},
+	{
+		"id": "celery",
+		"kind": "field",
+		"climate": "wet",
+		"seasons": [
+			"spring",
+			"autumn",
+			"rainy",
+			"dry"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:celery"
+	},
+	{
+		"id": "daikon",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:daikon"
+	},
+	{
+		"id": "turnip",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:turnip"
+	},
+	{
+		"id": "sweet_potato",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:sweet_potato"
+	},
+	{
+		"id": "onion",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:onion"
+	},
+	{
+		"id": "garlic",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:garlic"
+	},
+	{
+		"id": "green_onion",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:green_onion"
+	},
+	{
+		"id": "ginger",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:ginger"
+	},
+	{
+		"id": "burdock",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:burdock"
+	},
+	{
+		"id": "lotus_root",
+		"kind": "water",
+		"climate": "wet",
+		"seasons": [
+			"summer",
+			"autumn",
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:lotus_root"
+	},
+	{
+		"id": "balloon_flower",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"summer",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:balloon_flower"
+	},
+	{
+		"id": "ginseng",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"summer",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:ginseng"
+	},
+	{
+		"id": "jerusalem_artichoke",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:jerusalem_artichoke"
+	},
+	{
+		"id": "cassava",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:cassava"
+	},
+	{
+		"id": "tomato",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:tomato"
+	},
+	{
+		"id": "cucumber",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:cucumber"
+	},
+	{
+		"id": "eggplant",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:eggplant"
+	},
+	{
+		"id": "chili_pepper",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:chili_pepper"
+	},
+	{
+		"id": "bell_pepper",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:bell_pepper"
+	},
+	{
+		"id": "zucchini",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:zucchini"
+	},
+	{
+		"id": "kabocha",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:kabocha"
+	},
+	{
+		"id": "broccoli",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:broccoli"
+	},
+	{
+		"id": "cauliflower",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:cauliflower"
+	},
+	{
+		"id": "asparagus",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:asparagus"
+	},
+	{
+		"id": "artichoke",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"spring",
+			"summer",
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:artichoke"
+	},
+	{
+		"id": "kohlrabi",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:kohlrabi"
+	},
+	{
+		"id": "brussels_sprout",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:brussels_sprout"
+	},
+	{
+		"id": "bracken",
+		"kind": "field",
+		"climate": "wet",
+		"seasons": [
+			"spring",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:bracken"
+	},
+	{
+		"id": "mugwort",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:mugwort"
+	},
+	{
+		"id": "chicory",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:chicory"
+	},
+	{
+		"id": "parsnip",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:parsnip"
+	},
+	{
+		"id": "jicama",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:jicama"
+	},
+	{
+		"id": "konjac",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:konjac"
+	},
+	{
+		"id": "water_chestnut",
+		"kind": "water",
+		"climate": "wet",
+		"seasons": [
+			"summer",
+			"autumn",
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:water_chestnut"
+	},
+	{
+		"id": "red_radish",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 0.7,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:red_radish"
+	},
+	{
+		"id": "cherry_tomato",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:cherry_tomato"
+	},
+	{
+		"id": "jalapeno",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"summer",
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_vegetables:jalapeno"
+	},
+	{
+		"id": "leek",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_vegetables:leek"
+	}
+]

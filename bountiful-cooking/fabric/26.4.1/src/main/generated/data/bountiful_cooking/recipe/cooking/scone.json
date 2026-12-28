@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:wheat_flour",
+		"bountiful_cooking:butter",
+		"minecraft:milk_bucket"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:scone",
+		"count": 1
+	}
+}

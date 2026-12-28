@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"bountiful_cooking:tequila",
+		"bountiful_fruits:orange",
+		"bountiful_fruits:pomegranate"
+	],
+	"time": 100,
+	"result": {
+		"id": "bountiful_cooking:tequila_sunrise",
+		"count": 1
+	}
+}

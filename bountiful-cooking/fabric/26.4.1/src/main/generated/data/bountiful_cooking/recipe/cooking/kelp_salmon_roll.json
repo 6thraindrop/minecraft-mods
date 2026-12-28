@@ -1,0 +1,15 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"minecraft:kelp",
+		"minecraft:salmon",
+		"bountiful_cooking:soy_sauce",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:kelp_salmon_roll",
+		"count": 1
+	}
+}

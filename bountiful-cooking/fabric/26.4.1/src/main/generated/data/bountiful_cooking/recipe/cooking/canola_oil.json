@@ -1,0 +1,20 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_others"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oil_press",
+	"ingredients": [
+		"bountiful_others:rapeseed"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:canola_oil",
+		"count": 2
+	}
+}

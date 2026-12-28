@@ -1,0 +1,9 @@
+{
+	"values": {
+		"minecraft:shulker_shell": {"sell": {"count": 1, "price": 30}, "buy": {"count": 150, "price": 10}},
+		"minecraft:nether_star": {"buy": {"count": 1, "price": 9000}},
+		"minecraft:trident": {"multiplier": 50000000},
+		"minecraft:elytra": {"buy": {"count": 3, "price": 100}},
+		"minecraft:dragon_egg": {"buy": {"count": 1, "price": 6400}}
+	}
+}

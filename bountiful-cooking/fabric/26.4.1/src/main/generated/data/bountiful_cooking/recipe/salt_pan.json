@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"P P",
+		"CCC"
+	],
+	"key": {
+		"P": "#minecraft:planks",
+		"C": "minecraft:clay"
+	},
+	"result": {
+		"id": "bountiful_cooking:salt_pan"
+	}
+}

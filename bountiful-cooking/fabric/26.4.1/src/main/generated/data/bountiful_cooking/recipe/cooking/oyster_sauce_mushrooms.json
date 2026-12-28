@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#bountiful_cooking:mushrooms",
+		"bountiful_vegetables:onion",
+		"bountiful_cooking:oyster_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:oyster_sauce_mushrooms",
+		"count": 1
+	}
+}

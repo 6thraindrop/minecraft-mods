@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"bountiful_cooking:beef_brisket",
+		"bountiful_cooking:mustard",
+		"bountiful_cooking:pickles"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:pastrami_sandwich",
+		"count": 1
+	}
+}

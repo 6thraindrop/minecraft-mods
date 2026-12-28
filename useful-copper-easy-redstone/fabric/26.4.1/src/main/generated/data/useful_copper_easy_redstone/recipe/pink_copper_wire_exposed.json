@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "pink_copper_wire",
+  "key": {
+    "#": {
+      "fabric:type": "fabric:components",
+      "base": "useful_copper_easy_redstone:copper_wire",
+      "components": {
+        "useful_copper_easy_redstone:oxidation": "exposed"
+      }
+    },
+    "C": "minecraft:pink_carpet"
+  },
+  "pattern": [
+    "###",
+    "#C#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "useful_copper_easy_redstone:pink_copper_wire",
+    "components": {
+      "useful_copper_easy_redstone:oxidation": "exposed"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_cooking:rice_flour",
+		"bountiful_grains:red_bean"
+	],
+	"time": 300,
+	"result": {
+		"id": "bountiful_cooking:red_bean_rice_cake",
+		"count": 1
+	}
+}

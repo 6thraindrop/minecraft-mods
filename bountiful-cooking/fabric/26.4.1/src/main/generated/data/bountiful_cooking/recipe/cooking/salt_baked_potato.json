@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"minecraft:potato",
+		"bountiful_cooking:salt",
+		"bountiful_cooking:butter"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:salt_baked_potato",
+		"count": 1
+	}
+}

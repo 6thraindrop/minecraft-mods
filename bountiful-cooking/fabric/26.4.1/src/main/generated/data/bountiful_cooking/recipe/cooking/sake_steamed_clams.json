@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_fishing:clam",
+		"bountiful_cooking:sake",
+		"bountiful_vegetables:garlic",
+		"bountiful_vegetables:green_onion"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:sake_steamed_clams",
+		"count": 1
+	}
+}

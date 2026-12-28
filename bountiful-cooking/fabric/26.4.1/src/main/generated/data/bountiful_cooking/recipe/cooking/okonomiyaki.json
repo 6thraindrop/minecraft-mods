@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_vegetables:cabbage",
+		"bountiful_cooking:wheat_flour",
+		"#minecraft:eggs",
+		"#bountiful_cooking:pork_cuts",
+		"bountiful_cooking:tonkatsu_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:okonomiyaki",
+		"count": 1
+	}
+}

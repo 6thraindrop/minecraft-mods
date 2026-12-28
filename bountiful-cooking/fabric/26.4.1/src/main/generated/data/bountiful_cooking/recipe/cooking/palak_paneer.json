@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_vegetables:spinach",
+		"bountiful_cooking:cheese",
+		"bountiful_vegetables:garlic",
+		"bountiful_cooking:garam_masala"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:palak_paneer",
+		"count": 1
+	}
+}

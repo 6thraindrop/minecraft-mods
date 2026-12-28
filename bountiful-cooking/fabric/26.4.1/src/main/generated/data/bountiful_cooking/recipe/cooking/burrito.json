@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_grains:corn",
+		"bountiful_cooking:cooked_rice",
+		"bountiful_grains:soybean",
+		"bountiful_cooking:cheese",
+		"bountiful_cooking:salsa"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:burrito",
+		"count": 1
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"CTC",
+		"CBC",
+		"CCC"
+	],
+	"key": {
+		"C": "minecraft:copper_ingot",
+		"T": "minecraft:piston",
+		"B": "minecraft:bucket"
+	},
+	"result": {
+		"id": "bountiful_irrigation:pump",
+		"count": 1
+	}
+}

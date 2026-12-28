@@ -1,0 +1,22 @@
+{
+	"block.bountiful_core.trellis": "지지대",
+	"block.bountiful_core.withered_crop": "시든 작물",
+	"block.bountiful_core.greenhouse": "온실 블록",
+	"tooltip.bountiful_core.greenhouse": "%s×%s 안에서 위아래 1칸까지의 유리 블록을 온실 지붕으로 만든다",
+	"climate.bountiful_core.temperate": "온대",
+	"climate.bountiful_core.cold": "추움",
+	"climate.bountiful_core.hot": "더움",
+	"climate.bountiful_core.dry": "건조",
+	"climate.bountiful_core.wet": "습지",
+	"tooltip.bountiful_core.climate": "기후: %s",
+	"tooltip.bountiful_core.season": "제철: %s",
+	"tooltip.bountiful_core.fruit_season": "열매 철: %s",
+	"tooltip.bountiful_core.tropics": "열대에서는: %s",
+	"season.bountiful_core.spring": "봄",
+	"season.bountiful_core.summer": "여름",
+	"season.bountiful_core.autumn": "가을",
+	"season.bountiful_core.winter": "겨울",
+	"season.bountiful_core.rainy": "우기",
+	"season.bountiful_core.dry": "건기",
+	"gamerule.bountiful_core.vanilla_crop_rules": "바닐라 작물에도 기후, 제철, 우클릭 수확 적용"
+}

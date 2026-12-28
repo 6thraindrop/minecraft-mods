@@ -1,0 +1,154 @@
+[
+	{
+		"id": "rice",
+		"kind": "water",
+		"climate": "wet",
+		"seasons": [
+			"summer",
+			"autumn",
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_grains:rice"
+	},
+	{
+		"id": "barley",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_grains:barley"
+	},
+	{
+		"id": "oat",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"spring",
+			"summer"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_grains:oat"
+	},
+	{
+		"id": "corn",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_grains:corn"
+	},
+	{
+		"id": "buckwheat",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_grains:buckwheat"
+	},
+	{
+		"id": "soybean",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_grains:soybean"
+	},
+	{
+		"id": "red_bean",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_grains:red_bean"
+	},
+	{
+		"id": "peanut",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"summer",
+			"autumn",
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_grains:peanut"
+	},
+	{
+		"id": "sesame",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_grains:sesame"
+	},
+	{
+		"id": "rye",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 1.0,
+		"nutrition": 0,
+		"fruit": "bountiful_grains:rye"
+	},
+	{
+		"id": "mung_bean",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": false,
+		"separate_seed": false,
+		"slowness": 0.7,
+		"nutrition": 0,
+		"fruit": "bountiful_grains:mung_bean"
+	}
+]

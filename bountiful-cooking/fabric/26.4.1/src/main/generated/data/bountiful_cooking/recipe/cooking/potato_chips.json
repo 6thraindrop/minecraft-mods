@@ -1,0 +1,13 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"minecraft:potato",
+		"bountiful_cooking:salt"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:potato_chips",
+		"count": 1
+	}
+}

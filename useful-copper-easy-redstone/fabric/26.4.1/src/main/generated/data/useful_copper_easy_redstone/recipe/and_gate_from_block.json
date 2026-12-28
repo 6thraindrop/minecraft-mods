@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "useful_copper_easy_redstone:and_gate_block"
+  ],
+  "result": {
+    "count": 8,
+    "id": "useful_copper_easy_redstone:and_gate"
+  }
+}

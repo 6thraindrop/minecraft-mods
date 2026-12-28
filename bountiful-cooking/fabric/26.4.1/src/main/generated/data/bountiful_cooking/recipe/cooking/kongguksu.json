@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_cooking:noodles",
+		"bountiful_grains:soybean",
+		"bountiful_vegetables:cucumber"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:kongguksu",
+		"count": 1
+	}
+}

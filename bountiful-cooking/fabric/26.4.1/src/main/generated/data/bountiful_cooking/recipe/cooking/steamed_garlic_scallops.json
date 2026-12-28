@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_fishing:scallop",
+		"bountiful_cooking:glass_noodles",
+		"bountiful_vegetables:garlic",
+		"bountiful_cooking:soy_sauce",
+		"bountiful_vegetables:green_onion"
+	],
+	"time": 300,
+	"result": {
+		"id": "bountiful_cooking:steamed_garlic_scallops",
+		"count": 1
+	}
+}

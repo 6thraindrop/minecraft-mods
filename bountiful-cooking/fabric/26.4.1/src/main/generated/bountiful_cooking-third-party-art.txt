@@ -1,0 +1,408 @@
+Some textures in this mod come from other Minecraft mods under the MIT License. Some were recolored or shifted.
+
+========================================================================
+Croptopia (Croptopia Refabricated)
+https://github.com/pcal43/croptopia-refabricated (commit e2882cab2b66)
+
+Textures: item/almond_cookie, item/apple_juice, item/avocado_toast, item/baked_sweet_potato, item/banana_milk, item/beef_taco, item/beer, item/beet_caramel, item/berry_jam, item/berry_sandwich, item/berry_smoothie, item/black_tea, item/blt_sandwich, item/bobotie, item/borscht, item/brownie, item/burrito, item/butter, item/caesar_salad, item/calamari, item/cassava_fries, item/caviar_canape, item/cheese, item/cheesecake, item/cherry_pie, item/chocolate, item/churros, item/cinnamon_roll, item/coconut_shrimp, item/coffee_cup, item/cooking_oil, item/corn_bread, item/enchiladas, item/fish_and_chips, item/fish_tacos, item/french_fries, item/fried_chicken, item/fried_squid, item/goulash, item/grape_juice, item/green_smoothie, item/hash_browns, item/herb_butter, item/honey_parsnips, item/horchata, item/jackfruit_taco, item/leek_potato_soup, item/leek_quiche, item/lemon_chicken, item/lemonade, item/macadamia_cookie, item/margherita_pizza, item/mead, item/moussaka, item/mugwort_rice_cake, item/mushroom_pizza, item/oatmeal, item/orange_juice, item/oysters_rockefeller, item/pecan_pie, item/quesadilla, item/quince_paste, item/raw_oysters, item/red_wine, item/sake_steamed_clams, item/salsa, item/shawarma, item/shrimp_tempura, item/smelt_fritters, item/snow_crab_legs, item/soy_milk, item/soy_sauce, item/spring_rolls, item/steamed_artichoke, item/sushi, item/tamales, item/tomato_juice, item/tres_leches, item/vanilla_ice_cream, item/vanilla_latte, item/water_chestnut_cake, item/yakbap, item/yangnyeom_chicken
+
+The MIT License (MIT)
+
+Copyright (c) 2020 Thonk, Rainbowcraft2
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+========================================================================
+Farmer's Delight
+https://github.com/vectorwing/FarmersDelight (commit dd8b9b0bfec9)
+
+Textures: item/apple_pie, item/bacon, item/beef_noodle_soup, item/beef_stew, item/cabbage_rolls, item/cooked_rice, item/dumplings, item/egg_fried_rice, item/egg_sandwich, item/fish_chowder, item/fried_egg, item/fried_mussels, item/fruit_salad, item/grilled_long_arm_octopus, item/ground_meat, item/hamburger, item/herb_steak, item/hot_chocolate, item/lamb_ribs, item/minestrone, item/noodles, item/onion_soup, item/potato_gratin, item/pumpkin_soup, item/ratatouille, item/roast_chicken, item/satay, item/shepherds_pie, item/squid_ink_pasta, item/tomato_sauce, item/watermelon_juice, item/yakitori
+
+MIT License
+
+Copyright (c) 2020 vectorwing
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+Simple Farming
+https://github.com/cweckerl/simplefarming (commit afd9564c1c0b)
+
+Textures: item/banana_bread, item/cassava_cake, item/chili_powder, item/curry_powder, item/five_spice, item/garam_masala, item/hot_dog, item/lasagna, item/pancakes, item/rice_flour, item/starch, item/teriyaki_sauce, item/tomato_soup, item/tsuyu, item/vinegar, item/vodka, item/whisky
+
+The original repository declares "MIT" as the license in META-INF/mods.toml but has no license file for the mod itself.
+The text below is the standard MIT license with the author named there.
+
+MIT License
+
+Copyright (c) enemeez (cweckerl)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+Expanded Delight
+https://github.com/ianm1647/expandeddelight (commit ea8264006547)
+
+Textures: item/mac_and_cheese
+
+The original repository declares "MIT" as the license in gradle.properties (mod_license) but has no license file for the mod itself.
+The text below is the standard MIT license with the author named there.
+
+MIT License
+
+Copyright (c) ianm1647
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+Ramadan Delight
+https://github.com/MehdiNoui/RamadanDelight (commit 58130726483f)
+
+Textures: item/crab_rangoon, item/harira, item/hummus, item/lamb_kebab, item/maqluba, item/samosa, item/sayadieh, item/tabbouleh, item/tagine
+
+The original repository declares "MIT" as the license in gradle.properties (mod_license) and README.md but has no license file for the mod itself.
+The text below is the standard MIT license with the author named there.
+
+MIT License
+
+Copyright (c) Eggmain (Mehdi Noui)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+Seed to Cellar
+https://github.com/spencerharris192/seed-to-cellar (commit dec5b7944819)
+
+Textures: item/bulgogi_sauce, item/chili_con_carne, item/chili_oil, item/cranberry_sauce, item/doenjang, item/dolma, item/dulce_de_leche, item/garlic_bread, item/gochujang, item/granola, item/guava_jelly, item/kkakdugi, item/loquat_jelly, item/mango_chutney, item/marmalade, item/mustard_kimchi, item/napa_kimchi, item/perilla_pickles, item/pickled_herring, item/pickled_mussels, item/pickles, item/plum_syrup, item/quince_syrup, item/rye_bread, item/sauerkraut, item/spicy_salted_oysters, item/wheat_flour
+
+MIT License
+
+Copyright (c) 2026 Mebb
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+Muffin's Thai Delight
+https://github.com/FireMuffin303/Muffins-ThaiDelight (commit 7db8c51eb3ca)
+
+Textures: item/basil_pesto, item/basil_pork, item/coconut_pudding, item/crab_fried_rice, item/durian_cake, item/fish_sauce, item/mango_sticky_rice, item/papaya_salad, item/pineapple_fried_rice
+
+The MIT License (MIT)
+
+Copyright (c) 2024 FireMuffin303
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+========================================================================
+Collector's Reap
+https://github.com/brnbrd/CollectorsReap (commit 8efcd0354309)
+
+Textures: item/balik_ekmek, item/banh_mi, item/carbonara, item/catfish_po_boy, item/ceviche, item/clam_chowder, item/key_lime_pie, item/lobster_roll, item/mint_limeade, item/oyster_po_boy, item/spiny_lobster_linguine, item/vongole
+
+MIT License
+
+Copyright (c) 2022 brdbrn
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+Sushi Go Crafting
+https://github.com/Buuz135/SushiGoCrafting (commit a18d53cab55f)
+
+Textures: item/california_roll, item/rice_ball, item/tuna_mayo_rice_ball
+
+MIT License
+
+Copyright (c) 2018 
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+Customized
+https://github.com/Mangopill/Customized (commit 55c50a30a772)
+
+Textures: item/bbq_sauce, item/doubanjiang, item/ketchup, item/mayonnaise, item/mustard, item/tonkatsu_sauce, item/xo_sauce
+
+MIT License
+
+Copyright (c) 2024 Mango_pill
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+Fungi Delight
+https://github.com/MehdiNoui/FungiDelight (commit d52ac5d63c04)
+
+Textures: item/cream_of_mushroom, item/truffle_pasta
+
+The original project declares "MIT" as its license (in README.md) but its repository has no license file naming the author.
+The text below is the standard MIT license with the author of the repository named.
+
+MIT License
+
+Copyright (c) Mehdi Noui
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+Create New Foods
+https://github.com/tivie/minecraft-create-new-foods (commit 4553a1215a45)
+
+Textures: item/yogurt
+
+The MIT License (MIT)
+
+Copyright (c) 2026 Tivie
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+========================================================================
+Chimney's Mushrooms
+https://github.com/ThomasBestvina/ChimneysMushrooms (commit 7c88215dcb4e)
+
+Textures: item/mushroom_risotto, item/stuffed_mushrooms
+
+The original project declares "MIT" as its license (on Modrinth) but its repository has no license file naming the author.
+The text below is the standard MIT license with the author of the repository named.
+
+MIT License
+
+Copyright (c) Thomas Bestvina
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+Firmalife
+https://github.com/eerussianguy/firmalife (commit 7268a8f17cff)
+
+Textures: item/ramen, item/roasted_chestnuts
+
+MIT License
+
+Copyright (c) 2022 eerussianguy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"bountiful_fishing:mussel",
+		"bountiful_cooking:vinegar",
+		"bountiful_vegetables:bell_pepper",
+		"bountiful_herbs:bay_leaf",
+		"bountiful_cooking:salt"
+	],
+	"time": 12000,
+	"result": {
+		"id": "bountiful_cooking:pickled_mussels",
+		"count": 1
+	}
+}

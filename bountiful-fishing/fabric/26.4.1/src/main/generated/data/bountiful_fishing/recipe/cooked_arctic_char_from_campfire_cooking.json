@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": "bountiful_fishing:arctic_char",
+	"result": {
+		"id": "bountiful_fishing:cooked_arctic_char"
+	},
+	"experience": 0.35,
+	"cookingtime": 600
+}

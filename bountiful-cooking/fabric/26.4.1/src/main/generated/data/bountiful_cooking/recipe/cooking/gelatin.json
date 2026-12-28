@@ -1,0 +1,12 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#bountiful_cooking:gelatin_parts"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:gelatin",
+		"count": 1
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"bountiful_grains:sesame",
+		"#bountiful_cooking:neutral_oils"
+	],
+	"time": 100,
+	"result": {
+		"id": "bountiful_cooking:tahini",
+		"count": 2
+	}
+}

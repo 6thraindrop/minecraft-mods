@@ -1,0 +1,31 @@
+{
+	"values": [
+		"bountiful_fishing:cooked_squid",
+		"bountiful_fishing:cooked_cuttlefish",
+		"bountiful_fishing:cooked_long_arm_octopus",
+		"bountiful_fishing:cooked_webfoot_octopus",
+		"bountiful_fishing:cooked_crab",
+		"bountiful_fishing:cooked_lobster",
+		"bountiful_fishing:cooked_shrimp",
+		"bountiful_fishing:cooked_clam",
+		"bountiful_fishing:cooked_octopus",
+		"bountiful_fishing:cooked_crayfish",
+		"bountiful_fishing:cooked_freshwater_prawn",
+		"bountiful_fishing:cooked_swimming_crab",
+		"bountiful_fishing:cooked_snow_crab",
+		"bountiful_fishing:cooked_spiny_lobster",
+		"bountiful_fishing:cooked_mantis_shrimp",
+		"bountiful_fishing:cooked_mitten_crab",
+		"bountiful_fishing:cooked_oyster",
+		"bountiful_fishing:cooked_mussel",
+		"bountiful_fishing:cooked_scallop",
+		"bountiful_fishing:cooked_abalone",
+		"bountiful_fishing:cooked_turban_shell",
+		"bountiful_fishing:cooked_cockle",
+		"bountiful_fishing:cooked_freshwater_clam",
+		"bountiful_fishing:cooked_pond_snail",
+		"bountiful_fishing:cooked_sea_urchin",
+		"bountiful_fishing:cooked_sea_cucumber",
+		"bountiful_fishing:cooked_sea_squirt"
+	]
+}

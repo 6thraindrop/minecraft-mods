@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"pattern": [
+		"  I",
+		" IS",
+		"# S"
+	],
+	"key": {
+		"#": "minecraft:stick",
+		"I": "minecraft:iron_ingot",
+		"S": "minecraft:string"
+	},
+	"result": {
+		"id": "bountiful_fishing:iron_fishing_rod"
+	}
+}

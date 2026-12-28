@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": "bountiful_fishing:oyster",
+	"result": {
+		"id": "bountiful_fishing:cooked_oyster"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

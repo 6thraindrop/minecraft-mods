@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"C C",
+		"CCC"
+	],
+	"key": {
+		"C": "minecraft:copper_ingot"
+	},
+	"result": {
+		"id": "bountiful_cooking:cooking_pot"
+	}
+}

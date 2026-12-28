@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "bountiful_cooking:item/dulce_de_leche"
+	}
+}

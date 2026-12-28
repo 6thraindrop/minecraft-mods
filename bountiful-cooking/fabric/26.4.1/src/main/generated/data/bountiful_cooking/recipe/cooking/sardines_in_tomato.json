@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_fishing:sardine",
+		"bountiful_cooking:tomato_sauce",
+		"bountiful_vegetables:onion",
+		"bountiful_cooking:olive_oil"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:sardines_in_tomato",
+		"count": 1
+	}
+}

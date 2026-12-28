@@ -1,0 +1,35 @@
+{
+	"type": "minecraft:block_interact",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "bountiful_herbs:coffee",
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 3,
+							"max": 6
+						}
+					}
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "bountiful_herbs:coffee",
+					"condition": {
+						"type": "minecraft:random_chance",
+						"chance": 0.1
+					}
+				}
+			]
+		}
+	]
+}

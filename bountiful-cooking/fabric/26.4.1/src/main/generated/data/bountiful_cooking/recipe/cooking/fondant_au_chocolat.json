@@ -1,0 +1,15 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:chocolate",
+		"bountiful_cooking:butter",
+		"#minecraft:eggs",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:fondant_au_chocolat",
+		"count": 1
+	}
+}

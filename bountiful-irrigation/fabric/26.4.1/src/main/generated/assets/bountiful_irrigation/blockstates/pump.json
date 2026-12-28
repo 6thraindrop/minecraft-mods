@@ -1,0 +1,10 @@
+{
+	"variants": {
+		"pumping=false": {
+			"model": "bountiful_irrigation:block/pump"
+		},
+		"pumping=true": {
+			"model": "bountiful_irrigation:block/pump_on"
+		}
+	}
+}

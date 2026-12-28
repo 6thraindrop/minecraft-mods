@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits",
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_cooking:buckwheat_sprouts",
+		"minecraft:apple",
+		"#bountiful_cooking:nuts",
+		"bountiful_cooking:olive_oil"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:buckwheat_sprout_apple_salad",
+		"count": 1
+	}
+}

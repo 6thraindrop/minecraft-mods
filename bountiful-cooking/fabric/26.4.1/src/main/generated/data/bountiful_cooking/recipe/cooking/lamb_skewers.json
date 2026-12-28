@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#bountiful_cooking:lamb_cuts",
+		"bountiful_herbs:cumin",
+		"bountiful_cooking:chili_powder",
+		"bountiful_grains:sesame"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:lamb_skewers",
+		"count": 1
+	}
+}

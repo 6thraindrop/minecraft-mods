@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": "bountiful_fishing:mantis_shrimp",
+	"result": {
+		"id": "bountiful_fishing:cooked_mantis_shrimp"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

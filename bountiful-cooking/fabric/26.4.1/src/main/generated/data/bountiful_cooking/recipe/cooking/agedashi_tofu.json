@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_cooking:tofu",
+		"bountiful_cooking:starch",
+		"bountiful_cooking:tsuyu"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:agedashi_tofu",
+		"count": 1
+	}
+}

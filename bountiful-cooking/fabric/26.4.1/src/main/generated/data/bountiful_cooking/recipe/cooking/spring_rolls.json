@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_mushrooms"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_cooking:dough",
+		"bountiful_vegetables:cabbage",
+		"minecraft:carrot",
+		"bountiful_mushrooms:wood_ear"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:spring_rolls",
+		"count": 1
+	}
+}

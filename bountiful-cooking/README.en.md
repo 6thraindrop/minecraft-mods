@@ -1,0 +1,74 @@
+# Bountiful Cooking
+
+[한국어](README.md) | English
+
+1142 dishes from around the world, made with 10 kitchen tools
+
+**Environment:** Universal (needed on both the server and the client)<br>
+**Download:** [bountiful-cooking-1.0.0.jar](fabric/26.4.1/bountiful-cooking-1.0.0.jar)
+
+Cook with crops, fish and meat, and sell the dishes to a cook villager. A dish only appears when the mods that provide its ingredients are installed.
+
+| Also installed | Dishes you can make |
+|---|---|
+| Nothing | 156 |
+| Bountiful Fishing | 195 |
+| All six Bountiful crop mods | 862 |
+| All six crop mods and Fishing | 1142 |
+
+## Getting started
+
+1. Craft a **Cookbook** from 1 book and 1 wheat. Dishes you can make right now come first.
+2. Place the tool the cookbook names. The Cooking Pot, Frying Pan, Bamboo Steamer and Deep Fryer go on top of a campfire or a lit furnace or oven.
+3. Add the ingredients and press the start button. The recipe button on the tool's screen fills in ingredients for you.
+
+## Tools
+
+| Tool | Used for |
+|---|---|
+| Cutting Board and Kitchen Knife | Cutting and dough. Put ingredients on it and right-click 3 times with the knife; knead with an empty hand |
+| Frying Pan | Frying |
+| Mortar and Pestle | Flour, salt, seasonings |
+| Cooking Pot | Boiling |
+| Bamboo Steamer | Steaming |
+| Oven | Baking and roasting. Needs fuel |
+| Drink Station | Tea, juice, cocktails |
+| Fermentation Crock | Kimchi, sauces, cheese, alcohol. Takes 5 to 20 minutes |
+| Oil Press | Cooking, sesame and olive oil |
+| Deep Fryer | Deep-frying. One oil lasts 8 batches |
+
+- Food left too long in the Frying Pan or Oven burns.
+- All tools except the Cutting Board and Frying Pan work with hoppers.
+
+## Finding ingredients
+
+- **Cuts of meat:** animals killed with the Butcher Knife also drop cuts such as sirloin, pork belly and drumsticks.
+- **Salt:** mine Rock Salt on the ocean floor, or place a Salt Pan by the sea, fill it with a water bucket and let it dry.
+- **Bamboo shoots:** sometimes come up around fully grown bamboo.
+- **Sprouts:** with Bountiful Grains or Vegetables you can grow bean sprouts and more in a Sprout Pot.
+
+## Cook villager
+
+- A new profession whose job site is the Oven. Villages can have a restaurant.
+- Cooks buy dishes and sell all 73 prepared ingredients, even those from mods you do not have.
+- The 72 finest dishes and alcoholic drinks have special effects.
+
+## Vanilla food changes
+
+Bread, cookies, cake, pumpkin pie, mushroom stew, beetroot soup and rabbit stew are made with kitchen tools instead of the crafting table. For bread, grind wheat in the mortar, knead the flour on the cutting board and bake it in an oven or furnace.
+
+## Installation
+
+You need:
+
+- Minecraft Java Edition 26.4.1
+- Fabric Loader 0.20.1 or later
+- [Fabric API](https://modrinth.com/mod/fabric-api)
+
+Put the downloaded file in your `mods` folder.
+
+On a server, both the server and every player need it.
+
+## License
+
+This repository has no open source license. All rights to the code and original art are reserved. Some textures come from other mods under the MIT License. See [bountiful_cooking-third-party-art.txt](fabric/26.4.1/src/main/generated/bountiful_cooking-third-party-art.txt) for credits.

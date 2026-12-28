@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_grains:rice",
+		"#bountiful_cooking:lamb_cuts",
+		"bountiful_herbs:saffron",
+		"bountiful_vegetables:onion",
+		"bountiful_cooking:garam_masala"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:biryani",
+		"count": 1
+	}
+}

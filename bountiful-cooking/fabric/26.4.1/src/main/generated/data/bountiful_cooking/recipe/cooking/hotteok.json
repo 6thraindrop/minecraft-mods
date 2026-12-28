@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_cooking:dough",
+		"minecraft:sugar",
+		"bountiful_herbs:cinnamon",
+		"bountiful_grains:peanut",
+		"#bountiful_cooking:neutral_oils"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:hotteok",
+		"count": 1
+	}
+}

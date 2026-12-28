@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"#minecraft:eggs",
+		"bountiful_cooking:mayonnaise"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:egg_sandwich",
+		"count": 1
+	}
+}

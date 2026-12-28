@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "blue_dye",
+	"ingredients": [
+		"bountiful_others:indigo"
+	],
+	"result": {
+		"id": "minecraft:blue_dye"
+	}
+}

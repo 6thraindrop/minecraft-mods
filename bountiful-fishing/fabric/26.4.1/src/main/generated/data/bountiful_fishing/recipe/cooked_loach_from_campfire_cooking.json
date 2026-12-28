@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": "bountiful_fishing:loach",
+	"result": {
+		"id": "bountiful_fishing:cooked_loach"
+	},
+	"experience": 0.35,
+	"cookingtime": 600
+}

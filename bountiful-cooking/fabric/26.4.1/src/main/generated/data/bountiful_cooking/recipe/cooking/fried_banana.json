@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_fruits:banana",
+		"bountiful_cooking:wheat_flour"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:fried_banana",
+		"count": 1
+	}
+}

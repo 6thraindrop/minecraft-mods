@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_fruits:macadamia",
+		"bountiful_cooking:wheat_flour",
+		"bountiful_cooking:chocolate"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:macadamia_cookie",
+		"count": 1
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:wheat_flour",
+		"#minecraft:eggs",
+		"bountiful_cooking:chocolate",
+		"bountiful_fruits:cherry",
+		"bountiful_cooking:whipped_cream"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:black_forest_cake",
+		"count": 1
+	}
+}

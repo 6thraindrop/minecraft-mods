@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"bountiful_fruits:dragon_fruit",
+		"bountiful_fruits:banana",
+		"minecraft:milk_bucket"
+	],
+	"time": 100,
+	"result": {
+		"id": "bountiful_cooking:dragon_fruit_smoothie",
+		"count": 1
+	}
+}

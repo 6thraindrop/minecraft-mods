@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"SSS",
+		"SSS",
+		"SSS"
+	],
+	"key": {
+		"S": "bountiful_cooking:salt"
+	},
+	"result": {
+		"id": "bountiful_cooking:salt_block"
+	}
+}

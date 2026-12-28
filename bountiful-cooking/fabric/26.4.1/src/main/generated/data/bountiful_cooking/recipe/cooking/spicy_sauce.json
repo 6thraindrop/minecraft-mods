@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"bountiful_cooking:gochujang",
+		"bountiful_cooking:chili_powder",
+		"bountiful_vegetables:garlic",
+		"minecraft:sugar"
+	],
+	"time": 100,
+	"result": {
+		"id": "bountiful_cooking:spicy_sauce",
+		"count": 2
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#bountiful_cooking:lamb_cuts",
+		"bountiful_cooking:bone_broth",
+		"bountiful_cooking:chili_oil",
+		"bountiful_vegetables:napa_cabbage",
+		"bountiful_cooking:tofu"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:sichuan_hot_pot",
+		"count": 1
+	}
+}

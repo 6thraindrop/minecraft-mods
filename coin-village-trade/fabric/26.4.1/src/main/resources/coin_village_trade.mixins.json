@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "cointrade.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"AbstractVillagerMixin",
+		"InventoryMixin",
+		"MerchantMenuAccessor",
+		"MerchantMenuMixin",
+		"MerchantOfferMixin",
+		"VillagerMixin",
+		"VillagerTradeMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

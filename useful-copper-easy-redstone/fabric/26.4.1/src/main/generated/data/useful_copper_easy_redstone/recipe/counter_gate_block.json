@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "useful_copper_easy_redstone:counter_gate",
+    "useful_copper_easy_redstone:counter_gate",
+    "useful_copper_easy_redstone:counter_gate",
+    "useful_copper_easy_redstone:counter_gate",
+    "useful_copper_easy_redstone:counter_gate",
+    "useful_copper_easy_redstone:counter_gate",
+    "useful_copper_easy_redstone:counter_gate",
+    "useful_copper_easy_redstone:counter_gate"
+  ],
+  "result": {
+    "id": "useful_copper_easy_redstone:counter_gate_block"
+  }
+}

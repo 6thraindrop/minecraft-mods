@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#bountiful_cooking:setting_agents",
+		"minecraft:melon_slice",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:watermelon_gelatin",
+		"count": 1
+	}
+}

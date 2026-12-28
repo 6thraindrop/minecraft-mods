@@ -1,0 +1,9 @@
+{
+	"values": [
+		"minecraft:pumpkin",
+		{
+			"id": "bountiful_vegetables:kabocha",
+			"required": false
+		}
+	]
+}

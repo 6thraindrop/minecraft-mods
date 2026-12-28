@@ -1,0 +1,97 @@
+{
+	"multipart": [
+		{
+			"when": {
+				"axis": "x"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/fishing_net"
+			}
+		},
+		{
+			"when": {
+				"axis": "z"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/fishing_net",
+				"y": 90
+			}
+		},
+		{
+			"when": {
+				"axis": "x",
+				"top": "true"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/fishing_net_floats"
+			}
+		},
+		{
+			"when": {
+				"axis": "z",
+				"top": "true"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/fishing_net_floats",
+				"y": 90
+			}
+		},
+		{
+			"when": {
+				"axis": "x",
+				"fill": "1"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/fishing_net_1"
+			}
+		},
+		{
+			"when": {
+				"axis": "z",
+				"fill": "1"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/fishing_net_1",
+				"y": 90
+			}
+		},
+		{
+			"when": {
+				"axis": "x",
+				"fill": "2"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/fishing_net_2"
+			}
+		},
+		{
+			"when": {
+				"axis": "z",
+				"fill": "2"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/fishing_net_2",
+				"y": 90
+			}
+		},
+		{
+			"when": {
+				"axis": "x",
+				"fill": "3"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/fishing_net_3"
+			}
+		},
+		{
+			"when": {
+				"axis": "z",
+				"fill": "3"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/fishing_net_3",
+				"y": 90
+			}
+		}
+	]
+}

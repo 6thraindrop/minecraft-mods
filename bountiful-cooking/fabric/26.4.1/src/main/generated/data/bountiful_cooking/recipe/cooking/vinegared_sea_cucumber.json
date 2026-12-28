@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_fishing:sea_cucumber",
+		"bountiful_cooking:vinegar",
+		"bountiful_cooking:soy_sauce",
+		"bountiful_vegetables:daikon"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:vinegared_sea_cucumber",
+		"count": 1
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"minecraft:sugar",
+		"bountiful_cooking:butter",
+		"bountiful_cooking:salt"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:salted_caramel",
+		"count": 1
+	}
+}

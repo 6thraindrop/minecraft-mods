@@ -1,0 +1,42 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_fishing:squid",
+		"bountiful_fruits:lime",
+		"bountiful_vegetables:onion",
+		"bountiful_herbs:cilantro",
+		"bountiful_vegetables:chili_pepper"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:squid_ceviche",
+		"count": 1
+	}
+}

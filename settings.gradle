@@ -1,0 +1,22 @@
+pluginManagement {
+	repositories {
+		maven {
+			name = 'Fabric'
+			url = 'https://maven.fabricmc.net/'
+		}
+		mavenCentral()
+		gradlePluginPortal()
+	}
+}
+
+rootProject.name = 'bountifulcrops'
+
+include 'core', 'fruits', 'vegetables', 'grains', 'herbs', 'mushrooms', 'others', 'seasons', 'irrigation', 'cooking'
+// 모든 모드를 함께 켜고 규칙을 확인하는 자동 시험
+include 'tests'
+// 계절 모드까지 켠 자동 시험. 계절이 없을 때의 규칙과 섞이지 않도록 따로 돌린다
+include 'season-tests'
+
+// 폴더는 "모드/모드 로더/마인크래프트 버전" 순서다
+['core', 'fruits', 'vegetables', 'grains', 'herbs', 'mushrooms', 'others', 'seasons', 'irrigation', 'cooking'].each { project(":$it").projectDir = file("bountiful-$it/fabric/26.4.1") }
+['tests', 'season-tests'].each { project(":$it").projectDir = file("bountiful-shared/fabric/26.4.1/$it") }

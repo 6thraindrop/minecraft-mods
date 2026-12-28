@@ -1,0 +1,14 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"minecraft:potato",
+		"bountiful_cooking:cheese",
+		"bountiful_cooking:white_sauce"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:potato_gratin",
+		"count": 1
+	}
+}

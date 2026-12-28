@@ -1,0 +1,60 @@
+// 규칙 시험: gradlew :tests:runGameTest, 요리 화면 시험: gradlew :tests:runClientGameTest
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = 'bountiful_tests'
+		enableGameTests = true
+		enableClientGameTests = true
+	}
+}
+
+dependencies {
+	implementation project(':core')
+	rootProject.cropMods.each { implementation project(":$it") }
+	implementation project(':irrigation')
+	implementation project(':cooking')
+	// 동전 주민 거래 모드와 함께 시험할 때: gradlew :tests:runGameTest -PcoinMod=<모드 파일 경로>
+	if (project.hasProperty('coinMod')) {
+		runtimeOnly files(project.property('coinMod'))
+	}
+	// 요리사 등록소까지 시험할 때: gradlew :tests:runClientGameTest -PvillagerMod=<Grindset Villager 파일 경로>
+	if (project.hasProperty('villagerMod')) {
+		runtimeOnly files(project.property('villagerMod'))
+	}
+	// 낚시 모드의 물고기까지 시험할 때: gradlew :tests:runGameTest -PfishingMod=<모드 파일 경로>
+	if (project.hasProperty('fishingMod')) {
+		runtimeOnly files(project.property('fishingMod'))
+	}
+}
+
+// 완성된 모드 파일만 넣은 실제 서버를 켜서, 공통 모드에 하나씩만 더해도 되는지 확인한다
+configurations { standaloneFabricApi { transitive = false } }
+
+dependencies {
+	standaloneFabricApi "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	// 배포용 Fabric API에는 없는 시험 기능. 서버를 켜서 월드까지 읽은 뒤 스스로 끈다
+	standaloneFabricApi fabricApi.module('fabric-gametest-api-v1', project.fabric_api_version)
+}
+
+def standaloneRuns = rootProject.releasedMods.collect { name ->
+	tasks.register("runAlone_$name", net.fabricmc.loom.task.prod.ServerProductionRunTask) {
+		installerVersion = '2.0.1'
+		mods.setFrom(configurations.standaloneFabricApi, project(':core').tasks.named('jar'), project(":$name").tasks.named('jar'))
+		runDir = layout.buildDirectory.dir("standalone/$name")
+		jvmArgs.addAll('-Dfabric-api.gametest=true', '-Xmx1G')
+	}
+}
+
+// 급수 모드와 요리 모드는 공통 모드 없이도 켜져야 한다
+def coreless = ['irrigation', 'cooking'].collect { name ->
+	tasks.register("runAlone_$name", net.fabricmc.loom.task.prod.ServerProductionRunTask) {
+		installerVersion = '2.0.1'
+		mods.setFrom(configurations.standaloneFabricApi, project(":$name").tasks.named('jar'))
+		runDir = layout.buildDirectory.dir("standalone/$name")
+		jvmArgs.addAll('-Dfabric-api.gametest=true', '-Xmx1G')
+	}
+}
+
+tasks.register('checkStandalone') {
+	dependsOn standaloneRuns, coreless
+}

@@ -1,0 +1,42 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"condition": {
+				"type": "minecraft:survives_explosion"
+			},
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:item",
+							"name": "bountiful_fishing:laver",
+							"condition": {
+								"type": "minecraft:match_block",
+								"blocks": "bountiful_fishing:laver",
+								"state": {
+									"age": "2"
+								}
+							},
+							"modifier": {
+								"type": "minecraft:set_count",
+								"count": {
+									"type": "minecraft:uniform",
+									"min": 2,
+									"max": 3
+								}
+							}
+						},
+						{
+							"type": "minecraft:item",
+							"name": "bountiful_fishing:laver"
+						}
+					]
+				}
+			]
+		}
+	],
+	"random_sequence": "bountiful_fishing:blocks/laver"
+}

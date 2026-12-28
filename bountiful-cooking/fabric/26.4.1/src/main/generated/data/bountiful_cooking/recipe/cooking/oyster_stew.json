@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_fishing:oyster",
+		"minecraft:milk_bucket",
+		"bountiful_cooking:butter",
+		"bountiful_vegetables:celery"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:oyster_stew",
+		"count": 1
+	}
+}

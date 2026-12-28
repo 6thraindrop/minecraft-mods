@@ -1,0 +1,15 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:dough",
+		"bountiful_cooking:bacon",
+		"#minecraft:eggs",
+		"minecraft:milk_bucket"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:quiche_lorraine",
+		"count": 1
+	}
+}

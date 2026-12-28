@@ -1,0 +1,46 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_copper_wire": {
+      "conditions": {
+        "items": [
+          {
+            "items": "useful_copper_easy_redstone:copper_wire"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_light_gray_carpet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:light_gray_carpet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "useful_copper_easy_redstone:light_gray_copper_wire"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_copper_wire"
+    ],
+    [
+      "has_the_recipe",
+      "has_light_gray_carpet"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "useful_copper_easy_redstone:light_gray_copper_wire"
+    ]
+  }
+}

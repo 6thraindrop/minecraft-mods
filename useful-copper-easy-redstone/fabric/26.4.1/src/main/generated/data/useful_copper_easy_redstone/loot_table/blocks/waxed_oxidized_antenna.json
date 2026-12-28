@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "useful_copper_easy_redstone:waxed_oxidized_antenna"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "useful_copper_easy_redstone:blocks/waxed_oxidized_antenna"
+}

@@ -1,0 +1,13 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"minecraft:beetroot",
+		"minecraft:bowl"
+	],
+	"time": 200,
+	"result": {
+		"id": "minecraft:beetroot_soup",
+		"count": 1
+	}
+}

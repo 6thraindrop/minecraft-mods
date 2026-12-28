@@ -1,0 +1,41 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_fishing:freshwater_prawn",
+		"bountiful_fruits:lime",
+		"bountiful_vegetables:chili_pepper",
+		"bountiful_herbs:cilantro"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:grilled_river_prawn",
+		"count": 1
+	}
+}

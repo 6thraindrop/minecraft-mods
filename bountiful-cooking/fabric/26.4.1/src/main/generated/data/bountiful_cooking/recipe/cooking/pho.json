@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_cooking:rice_flour",
+		"#bountiful_cooking:beef_cuts",
+		"bountiful_herbs:star_anise",
+		"bountiful_fruits:lime",
+		"bountiful_cooking:fish_sauce"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:pho",
+		"count": 1
+	}
+}

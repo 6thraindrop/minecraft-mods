@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_vegetables:artichoke",
+		"bountiful_fruits:lemon",
+		"bountiful_cooking:butter"
+	],
+	"time": 300,
+	"result": {
+		"id": "bountiful_cooking:steamed_artichoke",
+		"count": 1
+	}
+}

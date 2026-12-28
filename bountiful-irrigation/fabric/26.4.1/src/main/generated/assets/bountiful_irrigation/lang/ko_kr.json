@@ -1,0 +1,19 @@
+{
+	"block.bountiful_irrigation.pump": "펌프",
+	"block.bountiful_irrigation.water_pipe": "파이프",
+	"block.bountiful_irrigation.valve": "밸브",
+	"block.bountiful_irrigation.water_tank": "물탱크",
+	"block.bountiful_irrigation.paddy_inlet": "논 급수구",
+	"block.bountiful_irrigation.paddy_water": "논물",
+	"block.bountiful_irrigation.copper_sprinkler": "구리 스프링클러",
+	"block.bountiful_irrigation.iron_sprinkler": "철 스프링클러",
+	"block.bountiful_irrigation.golden_sprinkler": "금 스프링클러",
+	"block.bountiful_irrigation.diamond_sprinkler": "다이아몬드 스프링클러",
+	"block.bountiful_irrigation.netherite_sprinkler": "네더라이트 스프링클러",
+	"tooltip.bountiful_irrigation.pump": "닿은 고인 물을 퍼서 파이프 %s칸까지 보낸다. 물을 계속 쓰므로 다시 차오르는 물가에 놓는다. 파이프 중간에 하나 더 끼우면 더 멀리 간다",
+	"tooltip.bountiful_irrigation.valve": "우클릭이나 레드스톤 신호로 물을 막고 연다",
+	"tooltip.bountiful_irrigation.water_tank": "비, 펌프, 양동이로 물을 %s칸까지 모은다. 얼지 않는다. 붙여 놓은 탱크는 물을 나눈다. 옆에 붙은 펌프가 모은 물을 쓴다",
+	"tooltip.bountiful_irrigation.paddy_inlet": "둑에 끼우면 앞쪽 논에 물을 %s칸까지 채운다. 우클릭이나 레드스톤 신호로 물을 빼고 채운다",
+	"message.bountiful_irrigation.not_a_paddy": "막힌 논이 아닙니다. 둑과 바닥이 뚫렸는지, %s칸보다 넓은지 살펴보세요",
+	"tooltip.bountiful_irrigation.sprinkler": "%s×%s칸에 물을 뿌려 작물을 %s%% 더 빨리 키운다. 바닥, 천장, 벽에 놓을 수 있다"
+}

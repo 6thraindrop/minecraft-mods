@@ -1,0 +1,59 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+base.archivesName = 'grindset-villager'
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		'grindset_villager' {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+// 규칙 시험: gradlew runGameTest, 게임 화면 시험: gradlew runClientGameTest
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = 'grindset_villager_test'
+		enableGameTests = true
+		enableClientGameTests = true
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	// 요리 모드와 함께 시험할 때: gradlew runGameTest -PcookingMod=<모드 파일 경로>
+	if (project.hasProperty('cookingMod')) {
+		runtimeOnly files(project.property('cookingMod'))
+	}
+	// 동전 모드와 함께 시험할 때: gradlew runGameTest -PcoinMod=<모드 파일 경로>
+	if (project.hasProperty('coinMod')) {
+		runtimeOnly files(project.property('coinMod'))
+	}
+}
+
+processResources {
+	def version = project.version
+	inputs.property 'version', version
+
+	filesMatching('fabric.mod.json') {
+		expand 'version': version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+	it.options.encoding = 'UTF-8'
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}

@@ -1,0 +1,23 @@
+{
+	"type": "minecraft:block_interact",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "bountiful_fishing:maesaengi",
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 3
+						}
+					}
+				}
+			]
+		}
+	],
+	"random_sequence": "bountiful_fishing:harvest/maesaengi_net"
+}

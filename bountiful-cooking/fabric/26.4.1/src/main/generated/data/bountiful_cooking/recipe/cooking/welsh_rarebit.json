@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"minecraft:bread",
+		"bountiful_cooking:cheese",
+		"bountiful_cooking:beer",
+		"bountiful_cooking:worcestershire_sauce"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:welsh_rarebit",
+		"count": 1
+	}
+}

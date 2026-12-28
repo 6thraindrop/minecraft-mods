@@ -1,0 +1,40 @@
+# Hearty Appetite
+
+[한국어](README.md) | English
+
+More maximum health means a bigger appetite
+
+**Environment:** Universal (needed on both the server and the client)<br>
+**Download:** [hearty-appetite-1.0.0.jar](fabric/26.4.1/hearty-appetite-1.0.0.jar)
+
+The more maximum health you have, the more food you can hold and the faster you get hungry. This mod does not raise your health; it matches hunger to health raised by other mods or commands.
+
+| Maximum health | Maximum food | Hunger speed | Health per heal |
+|---|---|---|---|
+| 20 or less | 20 | 1× | 1 |
+| 40 | 40 | 2× | 2 |
+| 60 | 60 | 3× | 3 |
+| 100 | 100 | 5× | 5 |
+
+- You regenerate health at 20 food or more, whatever your maximum. Vanilla starts at 18, so this is slightly harder.
+- You respawn with 20 food.
+- Sprinting needs the same amount of food as in vanilla.
+
+## Works well with
+
+- **[Number Status Bars](../number-status-bars/README.en.md):** shows food as numbers such as `28/40`. Without it, the 10 vanilla icons show how full you are.
+
+## Installation
+
+You need:
+
+- Minecraft Java Edition 26.4.1
+- Fabric Loader 0.20.1 or later
+
+Put the downloaded file in your `mods` folder.
+
+On a server, both the server and every player need it.
+
+## License
+
+This repository has no open source license. All rights to the code and original art are reserved.

@@ -1,0 +1,89 @@
+# Bountiful Vegetables
+
+[한국어](README.md) | English
+
+49 leafy greens, roots, fruiting vegetables and wild greens
+
+**Environment:** Universal (needed on both the server and the client)<br>
+**Download:** [bountiful-vegetables-1.0.0.jar](fabric/26.4.1/bountiful-vegetables-1.0.0.jar)
+
+Vegetables for farmland, plus water dropwort, lotus root and water chestnut for shallow water.
+
+Climate, harvesting, greenhouses and how to get seeds are explained in the [Core guide](../bountiful-core/README.en.md). Seasons only matter when [Bountiful Seasons](../bountiful-seasons/README.en.md) is installed.
+
+## Works well with
+
+- **Bountiful Seasons:** adds growing seasons.
+- **Bountiful Irrigation:** sprinklers make crops grow faster.
+- **Bountiful Cooking:** turns the harvest into dishes.
+
+## List
+
+| Crop | Climate | Grown on | Harvest | Season | Edible raw |
+|---|---|---|---|---|---|
+| Napa Cabbage | Cold | Farmland | Once | Autumn | Yes |
+| Cabbage | Cold | Farmland | Once | Spring, Autumn | Yes |
+| Lettuce | Temperate | Farmland | Once | Spring, Autumn | Yes |
+| Spinach | Cold | Farmland | Once | Spring, Autumn, Winter | No |
+| Perilla | Temperate | Farmland | Grows back | Summer | Yes |
+| Kale | Cold | Farmland | Grows back | Autumn, Winter | Yes |
+| Bok Choy | Temperate | Farmland | Once | Spring, Autumn | No |
+| Water Dropwort | Wet | Shallow water | Once | Spring, Winter | No |
+| Garlic Chives | Temperate | Farmland | Grows back | Spring, Summer, Autumn | No |
+| Mustard Greens | Cold | Farmland | Once | Autumn | No |
+| Arugula | Temperate | Farmland | Once | Spring, Autumn | Yes |
+| Celery | Wet | Farmland | Once | Spring, Autumn | Yes |
+| Daikon | Cold | Farmland | Once | Autumn, Winter | Yes |
+| Turnip | Cold | Farmland | Once | Autumn, Winter | No |
+| Sweet Potato | Hot | Farmland | Once | Rainy | Yes |
+| Onion | Temperate | Farmland | Once | Spring | No |
+| Garlic | Temperate | Farmland | Once | Spring, Autumn | No |
+| Green Onion | Temperate | Farmland | Once | Spring, Autumn, Winter | No |
+| Ginger | Hot | Farmland | Once | Rainy | No |
+| Burdock | Temperate | Farmland | Once | Summer, Autumn | No |
+| Lotus Root | Wet | Shallow water | Once | Summer, Autumn | No |
+| Balloon Flower | Temperate | Farmland | Once | Spring, Summer, Autumn | No |
+| Ginseng | Cold | Farmland | Once | Spring, Summer, Autumn | Yes |
+| Jerusalem Artichoke | Temperate | Farmland | Once | Summer, Autumn | No |
+| Cassava | Hot | Farmland | Once | Rainy, Dry | No |
+| Tomato | Temperate | Farmland | Grows back | Summer | Yes |
+| Cucumber | Temperate | Farmland | Grows back | Summer | Yes |
+| Eggplant | Hot | Farmland | Grows back | Rainy | No |
+| Chili Pepper | Hot | Farmland | Grows back | Rainy, Dry | Yes |
+| Bell Pepper | Temperate | Farmland | Grows back | Summer, Autumn | Yes |
+| Zucchini | Temperate | Farmland | Grows back | Summer | No |
+| Kabocha | Temperate | Farmland | Once | Summer, Autumn | No |
+| Broccoli | Cold | Farmland | Once | Spring, Autumn | No |
+| Cauliflower | Cold | Farmland | Once | Spring, Autumn | No |
+| Asparagus | Temperate | Farmland | Grows back | Spring | No |
+| Artichoke | Dry | Farmland | Grows back | Spring, Summer | No |
+| Kohlrabi | Cold | Farmland | Once | Spring, Autumn | Yes |
+| Brussels Sprout | Cold | Farmland | Once | Autumn, Winter | No |
+| Bracken Fiddlehead | Wet | Farmland | Grows back | Spring | No |
+| Mugwort | Temperate | Farmland | Grows back | Spring | No |
+| Chicory | Temperate | Farmland | Once | Spring, Autumn | Yes |
+| Parsnip | Cold | Farmland | Once | Autumn, Winter | No |
+| Jicama | Hot | Farmland | Once | Rainy | Yes |
+| Konjac | Hot | Farmland | Once | Rainy | No |
+| Water Chestnut | Wet | Shallow water | Once | Summer, Autumn | Yes |
+| Red Radish | Temperate | Farmland | Once | Spring, Autumn | Yes |
+| Cherry Tomato | Temperate | Farmland | Grows back | Summer | Yes |
+| Jalapeno | Dry | Farmland | Grows back | Summer, Autumn | Yes |
+| Leek | Cold | Farmland | Once | Autumn, Winter | No |
+
+## Installation
+
+You need:
+
+- Minecraft Java Edition 26.4.1
+- Fabric Loader 0.20.1 or later
+- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Bountiful Core](../bountiful-core/README.en.md)
+
+Put the downloaded file in your `mods` folder.
+
+On a server, both the server and every player need it.
+
+## License
+
+This repository has no open source license. All rights to the code and original art are reserved. Some textures come from other mods under the MIT License. See [bountiful_vegetables-third-party-art.txt](fabric/26.4.1/src/main/generated/bountiful_vegetables-third-party-art.txt) for credits.

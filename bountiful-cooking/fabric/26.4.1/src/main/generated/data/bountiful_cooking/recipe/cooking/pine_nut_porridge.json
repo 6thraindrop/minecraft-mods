@@ -1,0 +1,27 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_fruits:pine_nut",
+		"bountiful_grains:rice"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:pine_nut_porridge",
+		"count": 1
+	}
+}

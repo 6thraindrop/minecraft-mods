@@ -1,0 +1,7 @@
+{
+	"parent": "bountiful_fishing:block/growing_on_net",
+	"textures": {
+		"plant": "bountiful_fishing:block/sea_lettuce_net_0",
+		"cover": "bountiful_fishing:block/sea_lettuce_net_cover_0"
+	}
+}

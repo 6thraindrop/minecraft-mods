@@ -1,0 +1,26 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:all_mods_loaded",
+			"values": [
+				"coin_village_trade"
+			]
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "redstone",
+	"key": {
+		"C": "coin_village_trade:gold_coin",
+		"E": "minecraft:emerald",
+		"H": "minecraft:hopper",
+		"X": "minecraft:chest"
+	},
+	"pattern": [
+		"CEC",
+		"HXH",
+		"C C"
+	],
+	"result": {
+		"id": "grindset_villager:auto_trader"
+	}
+}

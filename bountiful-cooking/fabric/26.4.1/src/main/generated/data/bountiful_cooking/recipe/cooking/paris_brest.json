@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:wheat_flour",
+		"bountiful_cooking:butter",
+		"#minecraft:eggs",
+		"bountiful_fruits:hazelnut",
+		"bountiful_cooking:whipped_cream"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:paris_brest",
+		"count": 1
+	}
+}

@@ -1,0 +1,42 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_fishing:blue_marlin",
+		"bountiful_fruits:mango",
+		"bountiful_fruits:lime",
+		"bountiful_vegetables:chili_pepper",
+		"bountiful_herbs:cilantro"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:blue_marlin_steak",
+		"count": 1
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"id": "bountiful_core",
+	"version": "${version}",
+	"name": "Bountiful Core",
+	"description": "Shared growing rules for the Bountiful crop mods.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": { "main": ["bountifulcrops.core.BountifulCore"], "client": ["bountifulcrops.core.BountifulCoreClient"] },
+	"mixins": ["bountiful_core.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

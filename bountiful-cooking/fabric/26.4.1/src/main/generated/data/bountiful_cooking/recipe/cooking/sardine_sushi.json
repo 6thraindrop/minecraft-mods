@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_cooking:cooked_rice",
+		"bountiful_fishing:sardine",
+		"bountiful_cooking:vinegar",
+		"bountiful_vegetables:ginger"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:sardine_sushi",
+		"count": 1
+	}
+}

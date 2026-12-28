@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": "bountiful_fishing:cuttlefish",
+	"result": {
+		"id": "bountiful_fishing:cooked_cuttlefish"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

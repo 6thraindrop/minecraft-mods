@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": "bountiful_fishing:longtooth_grouper",
+	"result": {
+		"id": "bountiful_fishing:cooked_longtooth_grouper"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

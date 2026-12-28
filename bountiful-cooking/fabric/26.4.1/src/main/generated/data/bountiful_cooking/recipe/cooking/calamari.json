@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_fishing:squid",
+		"bountiful_cooking:wheat_flour",
+		"bountiful_fruits:lemon"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:calamari",
+		"count": 1
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:not",
+			"value": {
+				"condition": "fabric:all_mods_loaded",
+				"values": [
+					"coin_village_trade"
+				]
+			}
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"group": "villager_registry",
+	"key": {
+		"W": "minecraft:stonecutter",
+		"C": "minecraft:emerald_block",
+		"P": "#minecraft:planks",
+		"B": "minecraft:book"
+	},
+	"pattern": [
+		"WCW",
+		"PBP",
+		" P "
+	],
+	"result": {
+		"id": "grindset_villager:mason_registry"
+	}
+}

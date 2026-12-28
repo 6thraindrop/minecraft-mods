@@ -1,0 +1,44 @@
+{
+	"values": [
+		{
+			"id": "bountiful_fruits:chestnut",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:walnut",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:almond",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:pine_nut",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:pecan",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:hazelnut",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:pistachio",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:cashew",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:macadamia",
+			"required": false
+		},
+		{
+			"id": "bountiful_grains:peanut",
+			"required": false
+		}
+	]
+}

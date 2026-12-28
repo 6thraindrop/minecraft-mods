@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": "bountiful_fishing:blind_cavefish",
+	"result": {
+		"id": "bountiful_fishing:cooked_blind_cavefish"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

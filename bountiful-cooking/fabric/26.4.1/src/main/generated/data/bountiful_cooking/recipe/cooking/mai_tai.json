@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_others"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"bountiful_cooking:rum",
+		"bountiful_fruits:almond",
+		"bountiful_fruits:lime",
+		"bountiful_fruits:orange"
+	],
+	"time": 100,
+	"result": {
+		"id": "bountiful_cooking:mai_tai",
+		"count": 1
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"minecraft:bread",
+		"#minecraft:eggs",
+		"minecraft:milk_bucket",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:bread_pudding",
+		"count": 1
+	}
+}

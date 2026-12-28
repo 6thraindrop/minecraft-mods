@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits",
+				"bountiful_grains"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:dough",
+		"#bountiful_cooking:nuts",
+		"bountiful_cooking:sweet_red_bean"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:mooncake",
+		"count": 1
+	}
+}

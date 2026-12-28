@@ -1,0 +1,30 @@
+{
+	"variants": {
+		"facing=up": {
+			"model": "bountiful_irrigation:block/golden_sprinkler"
+		},
+		"facing=down": {
+			"model": "bountiful_irrigation:block/golden_sprinkler",
+			"x": 180
+		},
+		"facing=north": {
+			"model": "bountiful_irrigation:block/golden_sprinkler",
+			"x": 90
+		},
+		"facing=south": {
+			"model": "bountiful_irrigation:block/golden_sprinkler",
+			"x": 90,
+			"y": 180
+		},
+		"facing=west": {
+			"model": "bountiful_irrigation:block/golden_sprinkler",
+			"x": 90,
+			"y": 270
+		},
+		"facing=east": {
+			"model": "bountiful_irrigation:block/golden_sprinkler",
+			"x": 90,
+			"y": 90
+		}
+	}
+}

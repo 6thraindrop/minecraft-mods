@@ -1,0 +1,12 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"minecraft:potato"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:french_fries",
+		"count": 1
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"providers": [
+		{
+			"type": "bitmap",
+			"file": "number_status_bars:font/small.png",
+			"height": 5,
+			"ascent": 5,
+			"chars": ["0123456789+/"]
+		}
+	]
+}

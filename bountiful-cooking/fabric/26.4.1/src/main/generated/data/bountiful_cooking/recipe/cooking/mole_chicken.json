@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#bountiful_cooking:chicken_cuts",
+		"bountiful_grains:sesame",
+		"bountiful_cooking:mole_sauce"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:mole_chicken",
+		"count": 1
+	}
+}

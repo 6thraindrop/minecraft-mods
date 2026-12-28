@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/template_seagrass",
+	"textures": {
+		"texture": "bountiful_fishing:block/wakame_0"
+	}
+}

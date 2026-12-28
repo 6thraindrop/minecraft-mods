@@ -1,0 +1,13 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"bountiful_cooking:bamboo_shoot",
+		"bountiful_cooking:salt"
+	],
+	"time": 12000,
+	"result": {
+		"id": "bountiful_cooking:menma",
+		"count": 1
+	}
+}

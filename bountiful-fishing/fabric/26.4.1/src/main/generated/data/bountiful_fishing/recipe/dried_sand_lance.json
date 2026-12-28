@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": "bountiful_fishing:sand_lance",
+	"result": {
+		"id": "bountiful_fishing:dried_sand_lance"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

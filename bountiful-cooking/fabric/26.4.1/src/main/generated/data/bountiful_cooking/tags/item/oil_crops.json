@@ -1,0 +1,13 @@
+{
+	"values": [
+		"minecraft:pumpkin_seeds",
+		{
+			"id": "bountiful_grains:peanut",
+			"required": false
+		},
+		{
+			"id": "bountiful_others:cotton",
+			"required": false
+		}
+	]
+}

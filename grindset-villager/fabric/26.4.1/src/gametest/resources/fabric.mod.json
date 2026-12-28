@@ -1,0 +1,12 @@
+{
+	"schemaVersion": 1,
+	"id": "grindset_villager_test",
+	"version": "1.0.0",
+	"name": "Grindset Villager Test",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": ["grindset.test.RegistryTest", "grindset.test.CookRegistryTest", "grindset.test.SimpleLifeTest", "grindset.test.StationTest", "grindset.test.AutoTraderTest", "grindset.test.FastVillagerTest", "grindset.test.VillagerBench"],
+		"fabric-client-gametest": ["grindset.test.VillagerScreenTest"]
+	},
+	"depends": { "grindset_villager": "*" }
+}

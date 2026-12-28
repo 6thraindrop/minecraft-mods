@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:dough",
+		"bountiful_cooking:tomato_sauce",
+		"bountiful_cooking:cheese",
+		"bountiful_cooking:anchovy_fillets",
+		"bountiful_fruits:olive"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:anchovy_pizza",
+		"count": 1
+	}
+}

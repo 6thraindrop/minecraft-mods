@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": "bountiful_fishing:turban_shell",
+	"result": {
+		"id": "bountiful_fishing:cooked_turban_shell"
+	},
+	"experience": 0.35,
+	"cookingtime": 600
+}

@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_cooking:buckwheat_sprouts",
+		"bountiful_cooking:chili_powder",
+		"bountiful_cooking:vinegar",
+		"bountiful_cooking:sesame_oil"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:buckwheat_sprout_salad",
+		"count": 1
+	}
+}

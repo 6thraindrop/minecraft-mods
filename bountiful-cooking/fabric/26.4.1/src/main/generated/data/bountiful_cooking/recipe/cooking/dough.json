@@ -1,0 +1,13 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_cooking:wheat_flour"
+	],
+	"time": 0,
+	"by_hand": true,
+	"result": {
+		"id": "bountiful_cooking:dough",
+		"count": 1
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_cooking:dough",
+		"bountiful_cooking:bamboo_shoot",
+		"#bountiful_cooking:shrimp"
+	],
+	"time": 300,
+	"result": {
+		"id": "bountiful_cooking:bamboo_shoot_dumplings",
+		"count": 1
+	}
+}

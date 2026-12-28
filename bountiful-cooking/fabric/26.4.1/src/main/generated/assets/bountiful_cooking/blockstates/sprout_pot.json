@@ -1,0 +1,76 @@
+{
+	"variants": {
+		"seed=none,growth=0": {
+			"model": "bountiful_cooking:block/sprout_pot"
+		},
+		"seed=none,growth=1": {
+			"model": "bountiful_cooking:block/sprout_pot"
+		},
+		"seed=none,growth=2": {
+			"model": "bountiful_cooking:block/sprout_pot"
+		},
+		"seed=none,growth=3": {
+			"model": "bountiful_cooking:block/sprout_pot"
+		},
+		"seed=soybean,growth=0": {
+			"model": "bountiful_cooking:block/sprout_pot_soybean_0"
+		},
+		"seed=soybean,growth=1": {
+			"model": "bountiful_cooking:block/sprout_pot_soybean_1"
+		},
+		"seed=soybean,growth=2": {
+			"model": "bountiful_cooking:block/sprout_pot_soybean_2"
+		},
+		"seed=soybean,growth=3": {
+			"model": "bountiful_cooking:block/sprout_pot_soybean_3"
+		},
+		"seed=mung_bean,growth=0": {
+			"model": "bountiful_cooking:block/sprout_pot_mung_bean_0"
+		},
+		"seed=mung_bean,growth=1": {
+			"model": "bountiful_cooking:block/sprout_pot_mung_bean_1"
+		},
+		"seed=mung_bean,growth=2": {
+			"model": "bountiful_cooking:block/sprout_pot_mung_bean_2"
+		},
+		"seed=mung_bean,growth=3": {
+			"model": "bountiful_cooking:block/sprout_pot_mung_bean_3"
+		},
+		"seed=barley,growth=0": {
+			"model": "bountiful_cooking:block/sprout_pot_barley_0"
+		},
+		"seed=barley,growth=1": {
+			"model": "bountiful_cooking:block/sprout_pot_barley_1"
+		},
+		"seed=barley,growth=2": {
+			"model": "bountiful_cooking:block/sprout_pot_barley_2"
+		},
+		"seed=barley,growth=3": {
+			"model": "bountiful_cooking:block/sprout_pot_barley_3"
+		},
+		"seed=daikon,growth=0": {
+			"model": "bountiful_cooking:block/sprout_pot_daikon_0"
+		},
+		"seed=daikon,growth=1": {
+			"model": "bountiful_cooking:block/sprout_pot_daikon_1"
+		},
+		"seed=daikon,growth=2": {
+			"model": "bountiful_cooking:block/sprout_pot_daikon_2"
+		},
+		"seed=daikon,growth=3": {
+			"model": "bountiful_cooking:block/sprout_pot_daikon_3"
+		},
+		"seed=buckwheat,growth=0": {
+			"model": "bountiful_cooking:block/sprout_pot_buckwheat_0"
+		},
+		"seed=buckwheat,growth=1": {
+			"model": "bountiful_cooking:block/sprout_pot_buckwheat_1"
+		},
+		"seed=buckwheat,growth=2": {
+			"model": "bountiful_cooking:block/sprout_pot_buckwheat_2"
+		},
+		"seed=buckwheat,growth=3": {
+			"model": "bountiful_cooking:block/sprout_pot_buckwheat_3"
+		}
+	}
+}

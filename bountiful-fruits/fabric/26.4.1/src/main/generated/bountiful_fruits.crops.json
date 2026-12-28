@@ -1,0 +1,738 @@
+[
+	{
+		"id": "strawberry",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"spring"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:strawberry"
+	},
+	{
+		"id": "blueberry",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:blueberry"
+	},
+	{
+		"id": "raspberry",
+		"kind": "field",
+		"climate": "cold",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:raspberry"
+	},
+	{
+		"id": "cranberry",
+		"kind": "field",
+		"climate": "wet",
+		"seasons": [
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:cranberry"
+	},
+	{
+		"id": "grape",
+		"kind": "trellis",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:grape"
+	},
+	{
+		"id": "muskmelon",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"summer",
+			"rainy"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:muskmelon"
+	},
+	{
+		"id": "kiwi",
+		"kind": "trellis",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:kiwi"
+	},
+	{
+		"id": "pineapple",
+		"kind": "field",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": false,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:pineapple"
+	},
+	{
+		"id": "passion_fruit",
+		"kind": "trellis",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:passion_fruit"
+	},
+	{
+		"id": "dragon_fruit",
+		"kind": "field",
+		"climate": "dry",
+		"seasons": [
+			"summer",
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:dragon_fruit"
+	},
+	{
+		"id": "apple",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "minecraft:apple"
+	},
+	{
+		"id": "pear",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:pear"
+	},
+	{
+		"id": "peach",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:peach"
+	},
+	{
+		"id": "plum",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:plum"
+	},
+	{
+		"id": "cherry",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:cherry"
+	},
+	{
+		"id": "apricot",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:apricot"
+	},
+	{
+		"id": "persimmon",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:persimmon"
+	},
+	{
+		"id": "jujube",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:jujube"
+	},
+	{
+		"id": "chestnut",
+		"kind": "tree",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:chestnut"
+	},
+	{
+		"id": "walnut",
+		"kind": "tree",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:walnut"
+	},
+	{
+		"id": "almond",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"summer",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:almond"
+	},
+	{
+		"id": "tangerine",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"winter"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:tangerine"
+	},
+	{
+		"id": "orange",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:orange"
+	},
+	{
+		"id": "lemon",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"spring",
+			"winter",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_fruits:lemon"
+	},
+	{
+		"id": "fig",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"summer",
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:fig"
+	},
+	{
+		"id": "pomegranate",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:pomegranate"
+	},
+	{
+		"id": "olive",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_fruits:olive"
+	},
+	{
+		"id": "avocado",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:avocado"
+	},
+	{
+		"id": "banana",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:banana"
+	},
+	{
+		"id": "mango",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:mango"
+	},
+	{
+		"id": "coconut",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:coconut"
+	},
+	{
+		"id": "papaya",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy",
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:papaya"
+	},
+	{
+		"id": "lychee",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:lychee"
+	},
+	{
+		"id": "durian",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:durian"
+	},
+	{
+		"id": "loquat",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:loquat"
+	},
+	{
+		"id": "pine_nut",
+		"kind": "tree",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:pine_nut"
+	},
+	{
+		"id": "ginkgo_nut",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_fruits:ginkgo_nut"
+	},
+	{
+		"id": "quince",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_fruits:quince"
+	},
+	{
+		"id": "guava",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:guava"
+	},
+	{
+		"id": "mangosteen",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:mangosteen"
+	},
+	{
+		"id": "rambutan",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:rambutan"
+	},
+	{
+		"id": "jackfruit",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:jackfruit"
+	},
+	{
+		"id": "starfruit",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:starfruit"
+	},
+	{
+		"id": "date",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:date"
+	},
+	{
+		"id": "pecan",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:pecan"
+	},
+	{
+		"id": "hazelnut",
+		"kind": "tree",
+		"climate": "cold",
+		"seasons": [
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:hazelnut"
+	},
+	{
+		"id": "pistachio",
+		"kind": "tree",
+		"climate": "dry",
+		"seasons": [
+			"autumn",
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:pistachio"
+	},
+	{
+		"id": "cashew",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_fruits:cashew"
+	},
+	{
+		"id": "macadamia",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:macadamia"
+	},
+	{
+		"id": "blackberry",
+		"kind": "field",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:blackberry"
+	},
+	{
+		"id": "green_grape",
+		"kind": "trellis",
+		"climate": "temperate",
+		"seasons": [
+			"summer",
+			"autumn"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.0,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:green_grape"
+	},
+	{
+		"id": "green_plum",
+		"kind": "tree",
+		"climate": "temperate",
+		"seasons": [
+			"summer"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_fruits:green_plum"
+	},
+	{
+		"id": "lime",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"rainy"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 0,
+		"fruit": "bountiful_fruits:lime"
+	},
+	{
+		"id": "grapefruit",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:grapefruit"
+	},
+	{
+		"id": "tamarind",
+		"kind": "tree",
+		"climate": "hot",
+		"seasons": [
+			"dry"
+		],
+		"regrows": true,
+		"separate_seed": true,
+		"slowness": 1.6,
+		"nutrition": 2,
+		"fruit": "bountiful_fruits:tamarind"
+	}
+]

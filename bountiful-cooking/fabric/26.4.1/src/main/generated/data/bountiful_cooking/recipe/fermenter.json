@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"TTT",
+		"TBT",
+		"TTT"
+	],
+	"key": {
+		"T": "minecraft:brick",
+		"B": "minecraft:barrel"
+	},
+	"result": {
+		"id": "bountiful_cooking:fermenter"
+	}
+}

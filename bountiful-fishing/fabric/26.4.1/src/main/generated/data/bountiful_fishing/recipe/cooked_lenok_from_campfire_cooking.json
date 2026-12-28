@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": "bountiful_fishing:lenok",
+	"result": {
+		"id": "bountiful_fishing:cooked_lenok"
+	},
+	"experience": 0.35,
+	"cookingtime": 600
+}

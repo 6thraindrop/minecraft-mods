@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": "bountiful_fishing:sweetfish",
+	"result": {
+		"id": "bountiful_fishing:cooked_sweetfish"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

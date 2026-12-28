@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "useful_copper_easy_redstone:item/weathered_copper_wire"
+  }
+}

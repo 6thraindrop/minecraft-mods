@@ -1,0 +1,12 @@
+{
+	"values": [
+		{
+			"id": "bountiful_fishing:shrimp",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:freshwater_prawn",
+			"required": false
+		}
+	]
+}

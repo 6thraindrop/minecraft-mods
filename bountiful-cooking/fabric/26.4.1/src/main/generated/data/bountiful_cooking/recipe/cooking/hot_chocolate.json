@@ -1,0 +1,13 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"minecraft:milk_bucket",
+		"bountiful_cooking:chocolate"
+	],
+	"time": 100,
+	"result": {
+		"id": "bountiful_cooking:hot_chocolate",
+		"count": 1
+	}
+}

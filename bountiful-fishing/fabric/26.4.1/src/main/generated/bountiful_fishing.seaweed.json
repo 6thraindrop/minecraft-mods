@@ -1,0 +1,86 @@
+[
+	{
+		"id": "bountiful_fishing:wakame",
+		"terrains": [
+			"ocean",
+			"cold_ocean"
+		],
+		"seasons": [
+			"winter",
+			"spring"
+		],
+		"farm": "rope"
+	},
+	{
+		"id": "bountiful_fishing:agar_weed",
+		"terrains": [
+			"warm_ocean",
+			"ocean"
+		],
+		"seasons": [
+			"spring",
+			"summer"
+		]
+	},
+	{
+		"id": "bountiful_fishing:laver",
+		"terrains": [
+			"cold_ocean",
+			"frozen_ocean"
+		],
+		"seasons": [
+			"autumn",
+			"winter"
+		],
+		"farm": "net"
+	},
+	{
+		"id": "bountiful_fishing:hijiki",
+		"terrains": [
+			"warm_ocean",
+			"ocean"
+		],
+		"seasons": [
+			"spring",
+			"summer"
+		],
+		"farm": "rope"
+	},
+	{
+		"id": "bountiful_fishing:sea_lettuce",
+		"terrains": [
+			"warm_ocean",
+			"ocean",
+			"cold_ocean"
+		],
+		"seasons": [
+			"autumn",
+			"winter",
+			"spring"
+		],
+		"farm": "net"
+	},
+	{
+		"id": "bountiful_fishing:maesaengi",
+		"terrains": [
+			"cold_ocean",
+			"frozen_ocean"
+		],
+		"seasons": [
+			"winter"
+		],
+		"farm": "net"
+	},
+	{
+		"id": "minecraft:kelp",
+		"terrains": [
+			"ocean",
+			"cold_ocean"
+		],
+		"seasons": [
+			"winter",
+			"spring"
+		],
+		"farm": "rope"
+	}
+]

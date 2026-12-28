@@ -1,0 +1,78 @@
+{
+	"multipart": [
+		{
+			"when": {
+				"axis": "x"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/spawning_straw"
+			}
+		},
+		{
+			"when": {
+				"axis": "z"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/spawning_straw",
+				"y": 90
+			}
+		},
+		{
+			"when": {
+				"axis": "x",
+				"fill": "1"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/spawning_straw_1"
+			}
+		},
+		{
+			"when": {
+				"axis": "z",
+				"fill": "1"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/spawning_straw_1",
+				"y": 90
+			}
+		},
+		{
+			"when": {
+				"axis": "x",
+				"fill": "2"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/spawning_straw_2"
+			}
+		},
+		{
+			"when": {
+				"axis": "z",
+				"fill": "2"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/spawning_straw_2",
+				"y": 90
+			}
+		},
+		{
+			"when": {
+				"axis": "x",
+				"fill": "3"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/spawning_straw_3"
+			}
+		},
+		{
+			"when": {
+				"axis": "z",
+				"fill": "3"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/spawning_straw_3",
+				"y": 90
+			}
+		}
+	]
+}

@@ -1,0 +1,6 @@
+{
+	"parent": "bountiful_fishing:block/hanging_from_rope",
+	"textures": {
+		"plant": "bountiful_fishing:block/wakame_rope_2"
+	}
+}

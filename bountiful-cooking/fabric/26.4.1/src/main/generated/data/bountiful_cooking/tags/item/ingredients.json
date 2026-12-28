@@ -1,0 +1,1201 @@
+{
+	"values": [
+		"#bountiful_cooking:flour_grains",
+		{
+			"id": "bountiful_grains:rice",
+			"required": false
+		},
+		"#bountiful_cooking:starch_crops",
+		"#bountiful_cooking:oil_crops",
+		"minecraft:milk_bucket",
+		"bountiful_cooking:wheat_flour",
+		"bountiful_cooking:dough",
+		{
+			"id": "bountiful_grains:soybean",
+			"required": false
+		},
+		"bountiful_cooking:salt",
+		"#bountiful_cooking:fish",
+		"bountiful_cooking:starch",
+		"#minecraft:eggs",
+		"minecraft:sugar",
+		"bountiful_cooking:rock_salt_chunk",
+		{
+			"id": "bountiful_grains:sesame",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:olive",
+			"required": false
+		},
+		"bountiful_cooking:pork_fat",
+		"#bountiful_cooking:mincing_meats",
+		"bountiful_cooking:beef_bones",
+		"#bountiful_cooking:gelatin_parts",
+		"bountiful_cooking:pork_leg",
+		"bountiful_cooking:pork_belly",
+		"bountiful_cooking:ground_meat",
+		"bountiful_cooking:tripe",
+		"bountiful_cooking:lard",
+		"#bountiful_cooking:setting_agents",
+		{
+			"id": "bountiful_others:rapeseed",
+			"required": false
+		},
+		"bountiful_cooking:noodles",
+		{
+			"id": "#bountiful_cooking:dried_fish",
+			"required": false
+		},
+		"minecraft:dried_kelp",
+		{
+			"id": "bountiful_fishing:anchovy",
+			"required": false
+		},
+		"bountiful_cooking:olive_oil",
+		{
+			"id": "bountiful_vegetables:chili_pepper",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:turmeric",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:cumin",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:cilantro",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:tomato",
+			"required": false
+		},
+		"minecraft:apple",
+		"minecraft:wheat",
+		"bountiful_cooking:chili_powder",
+		"bountiful_cooking:soy_sauce",
+		{
+			"id": "bountiful_vegetables:garlic",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:green_onion",
+			"required": false
+		},
+		"bountiful_cooking:gochujang",
+		{
+			"id": "bountiful_vegetables:ginger",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:shiitake",
+			"required": false
+		},
+		"bountiful_cooking:ketchup",
+		"#bountiful_cooking:neutral_oils",
+		{
+			"id": "bountiful_herbs:sansho",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:star_anise",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:clove",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:cinnamon",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:lemongrass",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:lime",
+			"required": false
+		},
+		{
+			"id": "bountiful_grains:peanut",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:coconut",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:cardamom",
+			"required": false
+		},
+		"#bountiful_cooking:cooking_oils",
+		{
+			"id": "bountiful_vegetables:onion",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:parsley",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:oregano",
+			"required": false
+		},
+		"bountiful_cooking:vinegar",
+		"minecraft:cocoa_beans",
+		"bountiful_cooking:tomato_sauce",
+		"minecraft:honey_bottle",
+		{
+			"id": "bountiful_vegetables:mustard_greens",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:basil",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:pine_nut",
+			"required": false
+		},
+		"bountiful_cooking:cheese",
+		"bountiful_cooking:butter",
+		{
+			"id": "bountiful_grains:red_bean",
+			"required": false
+		},
+		{
+			"id": "#bountiful_cooking:pickling_shrimp",
+			"required": false
+		},
+		{
+			"id": "#bountiful_cooking:shrimp",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:clam",
+			"required": false
+		},
+		"bountiful_cooking:chili_oil",
+		{
+			"id": "bountiful_fishing:oyster",
+			"required": false
+		},
+		{
+			"id": "#bountiful_cooking:dried_shrimp",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:tamarind",
+			"required": false
+		},
+		"bountiful_cooking:anchovy_fillets",
+		{
+			"id": "bountiful_grains:barley",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:matsutake",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:ginkgo_nut",
+			"required": false
+		},
+		"bountiful_cooking:cooked_rice",
+		{
+			"id": "bountiful_vegetables:bracken",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:balloon_flower",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:spinach",
+			"required": false
+		},
+		"#bountiful_cooking:laver",
+		"minecraft:carrot",
+		{
+			"id": "bountiful_vegetables:perilla",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:lettuce",
+			"required": false
+		},
+		"bountiful_cooking:doenjang",
+		"bountiful_cooking:napa_kimchi",
+		{
+			"id": "bountiful_fruits:pineapple",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:cashew",
+			"required": false
+		},
+		"bountiful_cooking:curry_powder",
+		"minecraft:potato",
+		"#bountiful_cooking:mushrooms",
+		{
+			"id": "bountiful_herbs:saffron",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:bell_pepper",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:wasabi",
+			"required": false
+		},
+		"minecraft:salmon",
+		{
+			"id": "bountiful_fruits:avocado",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:jujube",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:chestnut",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:mango",
+			"required": false
+		},
+		"#bountiful_cooking:pumpkins",
+		"bountiful_cooking:rice_flour",
+		{
+			"id": "bountiful_grains:oat",
+			"required": false
+		},
+		"#bountiful_cooking:berries",
+		"#bountiful_cooking:beef_cuts",
+		"bountiful_cooking:teriyaki_sauce",
+		"bountiful_cooking:sambal",
+		"#bountiful_cooking:lamb_cuts",
+		"bountiful_cooking:garam_masala",
+		"#bountiful_cooking:chicken_cuts",
+		{
+			"id": "bountiful_vegetables:cucumber",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:lemon",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:thyme",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:celery",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:macadamia",
+			"required": false
+		},
+		"bountiful_cooking:vegetable_tempura",
+		"bountiful_cooking:tsuyu",
+		{
+			"id": "bountiful_vegetables:eggplant",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:eel",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:tuna",
+			"required": false
+		},
+		"bountiful_cooking:mayonnaise",
+		{
+			"id": "bountiful_fishing:flying_fish_roe",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:mackerel",
+			"required": false
+		},
+		{
+			"id": "#bountiful_cooking:crabs",
+			"required": false
+		},
+		"bountiful_cooking:xo_sauce",
+		{
+			"id": "bountiful_fishing:octopus",
+			"required": false
+		},
+		{
+			"id": "#bountiful_cooking:seafood",
+			"required": false
+		},
+		"bountiful_cooking:white_wine",
+		{
+			"id": "bountiful_fishing:abalone",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:cockle",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:long_arm_octopus",
+			"required": false
+		},
+		"bountiful_cooking:spicy_sauce",
+		{
+			"id": "bountiful_fishing:pond_snail",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:sea_urchin",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:scallop",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:squid",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:cuttlefish",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:mussel",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:black_pepper",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:freshwater_clam",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:mint",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:dried_laver",
+			"required": false
+		},
+		"bountiful_cooking:kkakdugi",
+		{
+			"id": "bountiful_herbs:tea_leaf",
+			"required": false
+		},
+		"#bountiful_cooking:pork_cuts",
+		"bountiful_cooking:bamboo_shoot",
+		"bountiful_cooking:beef_sirloin",
+		"bountiful_cooking:sesame_oil",
+		"bountiful_cooking:bacon",
+		{
+			"id": "bountiful_grains:corn",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:soybean_sprouts",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:daikon_sprouts",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:buckwheat_sprouts",
+			"required": false
+		},
+		"bountiful_cooking:oyster_sauce",
+		"minecraft:bread",
+		{
+			"id": "bountiful_fishing:sardine",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:dried_anchovy",
+			"required": false
+		},
+		"bountiful_cooking:shrimp_paste",
+		"bountiful_cooking:tofu",
+		{
+			"id": "bountiful_vegetables:zucchini",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:daikon",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:ginseng",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:neungi",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:mugwort",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:water_dropwort",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:oyster_mushroom",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:enoki",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:napa_cabbage",
+			"required": false
+		},
+		"bountiful_cooking:doubanjiang",
+		{
+			"id": "bountiful_mushrooms:wood_ear",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:bok_choy",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:jalapeno",
+			"required": false
+		},
+		"bountiful_cooking:fish_sauce",
+		{
+			"id": "bountiful_vegetables:leek",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:broccoli",
+			"required": false
+		},
+		"minecraft:beetroot",
+		{
+			"id": "bountiful_vegetables:cabbage",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:dill",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:turnip",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:rosemary",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:bay_leaf",
+			"required": false
+		},
+		{
+			"id": "bountiful_others:jute",
+			"required": false
+		},
+		"bountiful_cooking:green_curry_paste",
+		{
+			"id": "bountiful_fruits:date",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:apricot",
+			"required": false
+		},
+		"bountiful_cooking:harissa",
+		{
+			"id": "bountiful_vegetables:sweet_potato",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:pomegranate",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:walnut",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:orange",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:red_radish",
+			"required": false
+		},
+		"bountiful_cooking:sauerkraut",
+		{
+			"id": "bountiful_fishing:loach",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:garlic_chives",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:pollock",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:swimming_crab",
+			"required": false
+		},
+		"bountiful_cooking:fish_cake",
+		{
+			"id": "bountiful_fishing:snakehead",
+			"required": false
+		},
+		"minecraft:pufferfish",
+		{
+			"id": "bountiful_fishing:oarfish",
+			"required": false
+		},
+		"bountiful_cooking:sake",
+		{
+			"id": "bountiful_fishing:rockfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:lobster",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:carp",
+			"required": false
+		},
+		{
+			"id": "#bountiful_cooking:cave_fish",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:olm",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:piranha",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:sea_cucumber",
+			"required": false
+		},
+		"bountiful_cooking:shaoxing_wine",
+		{
+			"id": "bountiful_fishing:webfoot_octopus",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:almond",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:turban_shell",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:cassava",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:crayfish",
+			"required": false
+		},
+		{
+			"id": "#bountiful_cooking:wakame",
+			"required": false
+		},
+		"minecraft:snowball",
+		{
+			"id": "#bountiful_cooking:maesaengi",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:laver",
+			"required": false
+		},
+		"minecraft:kelp",
+		"bountiful_cooking:beef_ribs",
+		"bountiful_cooking:bone_broth",
+		"bountiful_cooking:beef_brisket",
+		"bountiful_cooking:oxtail",
+		"bountiful_cooking:pork_ribs",
+		"bountiful_cooking:ham",
+		"bountiful_cooking:sausage",
+		"bountiful_cooking:sundae",
+		"bountiful_cooking:blood",
+		{
+			"id": "bountiful_vegetables:kale",
+			"required": false
+		},
+		"bountiful_cooking:salted_shrimp",
+		"bountiful_cooking:glass_noodles",
+		"bountiful_cooking:bulgogi_sauce",
+		"bountiful_cooking:anchovy_broth",
+		{
+			"id": "bountiful_fruits:papaya",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:krill",
+			"required": false
+		},
+		"#bountiful_cooking:bacons",
+		"bountiful_cooking:basil_pesto",
+		{
+			"id": "bountiful_mushrooms:truffle",
+			"required": false
+		},
+		"bountiful_cooking:white_sauce",
+		{
+			"id": "bountiful_grains:buckwheat",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:pear",
+			"required": false
+		},
+		"#bountiful_cooking:stir_fry_sauces",
+		"bountiful_cooking:tonkatsu_sauce",
+		"bountiful_cooking:five_spice",
+		"bountiful_cooking:black_bean_sauce",
+		"bountiful_cooking:shrimp_tempura",
+		"bountiful_cooking:salted_pollock_roe",
+		{
+			"id": "bountiful_fishing:spiny_lobster",
+			"required": false
+		},
+		{
+			"id": "#bountiful_cooking:hijiki",
+			"required": false
+		},
+		{
+			"id": "bountiful_cooking:mung_bean_sprouts",
+			"required": false
+		},
+		"bountiful_cooking:fried_noodles",
+		{
+			"id": "bountiful_fishing:saury",
+			"required": false
+		},
+		"bountiful_cooking:herb_butter",
+		{
+			"id": "bountiful_herbs:sage",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:asparagus",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:muskmelon",
+			"required": false
+		},
+		"#bountiful_cooking:hams",
+		"minecraft:rabbit",
+		"bountiful_cooking:peanut_sauce",
+		"bountiful_cooking:mole_sauce",
+		"bountiful_cooking:chimichurri",
+		"bountiful_cooking:salsa",
+		"bountiful_cooking:bbq_sauce",
+		"bountiful_cooking:cranberry_sauce",
+		{
+			"id": "bountiful_fishing:hairtail",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:monkfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:red_seabream",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:crucian_carp",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:flounder",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:masu_salmon",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:smelt",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:horse_mackerel",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:capelin",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:toothfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:longtooth_grouper",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:mandarin_fish",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:arowana",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:banana",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:freshwater_prawn",
+			"required": false
+		},
+		"minecraft:tropical_fish",
+		"bountiful_cooking:mustard",
+		{
+			"id": "bountiful_fishing:trout",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:arctic_char",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:northern_pike",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:lenok",
+			"required": false
+		},
+		{
+			"id": "#bountiful_cooking:small_fish",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:tilapia",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:blue_marlin",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:arapaima",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:mahi_mahi",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:halibut",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:largemouth_bass",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:snow_crab",
+			"required": false
+		},
+		"bountiful_cooking:brandy",
+		{
+			"id": "bountiful_fishing:sea_squirt",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:mantis_shrimp",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:mitten_crab",
+			"required": false
+		},
+		"bountiful_cooking:red_wine",
+		{
+			"id": "bountiful_mushrooms:button_mushroom",
+			"required": false
+		},
+		"bountiful_cooking:beer",
+		{
+			"id": "#bountiful_cooking:sea_lettuce",
+			"required": false
+		},
+		"bountiful_cooking:pork_neck",
+		"bountiful_cooking:pig_trotter",
+		"bountiful_cooking:chicken_breast",
+		"bountiful_cooking:chicken_wing",
+		"bountiful_cooking:chicken_leg",
+		"bountiful_cooking:chicken_feet",
+		"bountiful_cooking:lamb_ribs",
+		"bountiful_cooking:lamb_leg",
+		{
+			"id": "bountiful_fishing:sweetfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:lotus_root",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:dried_sand_lance",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:sand_lance",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:green_plum",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:gizzard_shad",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:sardinella",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:paste_shrimp",
+			"required": false
+		},
+		"bountiful_cooking:worcestershire_sauce",
+		{
+			"id": "bountiful_mushrooms:king_oyster_mushroom",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:lions_mane",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:burdock",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:brussels_sprout",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:jerusalem_artichoke",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:artichoke",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:cauliflower",
+			"required": false
+		},
+		"bountiful_cooking:tahini",
+		{
+			"id": "bountiful_vegetables:parsnip",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:kohlrabi",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:konjac",
+			"required": false
+		},
+		{
+			"id": "bountiful_grains:mung_bean",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:cherry_tomato",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:arugula",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:fig",
+			"required": false
+		},
+		{
+			"id": "#bountiful_cooking:nuts",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:chicory",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:grapefruit",
+			"required": false
+		},
+		{
+			"id": "bountiful_vegetables:jicama",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:dragon_fruit",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:mangosteen",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:rambutan",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:lychee",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:jackfruit",
+			"required": false
+		},
+		"bountiful_cooking:yogurt",
+		"#bountiful_cooking:sausages",
+		{
+			"id": "bountiful_fishing:herring",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:sturgeon",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:catfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:agar_jelly",
+			"required": false
+		},
+		{
+			"id": "bountiful_fishing:agar_weed",
+			"required": false
+		},
+		"bountiful_cooking:pickles",
+		"bountiful_cooking:prosciutto",
+		"bountiful_cooking:salami",
+		"bountiful_cooking:fried_chicken",
+		"bountiful_cooking:fish_katsu",
+		"bountiful_cooking:bulgogi",
+		"bountiful_cooking:tamarind_chutney",
+		"bountiful_cooking:sweet_red_bean",
+		{
+			"id": "bountiful_vegetables:water_chestnut",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:strawberry",
+			"required": false
+		},
+		"bountiful_cooking:dumplings",
+		"bountiful_cooking:tteokbokki",
+		"bountiful_cooking:gimmari",
+		"bountiful_cooking:fish_cake_skewers",
+		"bountiful_cooking:char_siu",
+		{
+			"id": "bountiful_grains:rye",
+			"required": false
+		},
+		{
+			"id": "bountiful_others:flax",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:cherry",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:pecan",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:plum",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:peach",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:blueberry",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:durian",
+			"required": false
+		},
+		"bountiful_cooking:chocolate",
+		{
+			"id": "bountiful_herbs:lavender",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:pistachio",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:vanilla_bean",
+			"required": false
+		},
+		"bountiful_cooking:custard",
+		{
+			"id": "bountiful_fruits:raspberry",
+			"required": false
+		},
+		"bountiful_cooking:whipped_cream",
+		{
+			"id": "bountiful_fruits:green_grape",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:kiwi",
+			"required": false
+		},
+		"bountiful_cooking:berry_jam",
+		{
+			"id": "bountiful_fruits:hazelnut",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:blackberry",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:cranberry",
+			"required": false
+		},
+		"bountiful_cooking:meringue",
+		{
+			"id": "bountiful_herbs:coffee",
+			"required": false
+		},
+		"bountiful_cooking:dulce_de_leche",
+		"bountiful_cooking:vanilla_ice_cream",
+		{
+			"id": "bountiful_fruits:grape",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:guava",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:loquat",
+			"required": false
+		},
+		{
+			"id": "bountiful_others:sugar_beet",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:persimmon",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:quince",
+			"required": false
+		},
+		"bountiful_cooking:meringue_cookie",
+		{
+			"id": "bountiful_fishing:dried_agar_weed",
+			"required": false
+		},
+		"minecraft:melon_slice",
+		{
+			"id": "bountiful_herbs:chamomile",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:hibiscus",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:lemon_balm",
+			"required": false
+		},
+		{
+			"id": "bountiful_others:stevia",
+			"required": false
+		},
+		{
+			"id": "bountiful_mushrooms:reishi",
+			"required": false
+		},
+		{
+			"id": "#bountiful_cooking:malts",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:tangerine",
+			"required": false
+		},
+		{
+			"id": "bountiful_herbs:aloe",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:passion_fruit",
+			"required": false
+		},
+		{
+			"id": "bountiful_fruits:starfruit",
+			"required": false
+		},
+		"bountiful_cooking:tapioca_pearls",
+		"bountiful_cooking:white_pearls",
+		{
+			"id": "bountiful_herbs:hop",
+			"required": false
+		},
+		"bountiful_cooking:rum",
+		"bountiful_cooking:whisky",
+		"bountiful_cooking:gin",
+		"bountiful_cooking:sparkling_wine",
+		"bountiful_cooking:tequila",
+		"bountiful_cooking:vodka",
+		"bountiful_cooking:makgeolli",
+		"bountiful_cooking:bourbon",
+		"bountiful_cooking:almond_liqueur",
+		"bountiful_cooking:coffee_liqueur",
+		"bountiful_cooking:orange_liqueur",
+		"minecraft:pumpkin",
+		"minecraft:bowl"
+	]
+}

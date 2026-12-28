@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_cooking:rice_flour",
+		"bountiful_vegetables:lettuce",
+		"minecraft:carrot",
+		"bountiful_herbs:mint",
+		"bountiful_cooking:peanut_sauce"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:fresh_spring_rolls",
+		"count": 1
+	}
+}

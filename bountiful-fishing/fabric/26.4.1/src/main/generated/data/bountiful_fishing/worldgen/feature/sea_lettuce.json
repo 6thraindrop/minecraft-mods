@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:simple_block",
+	"to_place": {
+		"id": "bountiful_fishing:sea_lettuce",
+		"properties": {
+			"age": "2"
+		}
+	}
+}

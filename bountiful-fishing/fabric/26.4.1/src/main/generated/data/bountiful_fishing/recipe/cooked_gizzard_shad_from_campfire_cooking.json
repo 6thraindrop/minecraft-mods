@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": "bountiful_fishing:gizzard_shad",
+	"result": {
+		"id": "bountiful_fishing:cooked_gizzard_shad"
+	},
+	"experience": 0.35,
+	"cookingtime": 600
+}

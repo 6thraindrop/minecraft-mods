@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "number_status_bars",
+	"version": "${version}",
+	"name": "Number Status Bars",
+	"description": "Shows health and hunger as bars with numbers instead of icons.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["statusbars.SaturationSync"],
+		"client": ["statusbars.client.StatusBarsClient"]
+	},
+	"mixins": [
+		{ "config": "number_status_bars.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

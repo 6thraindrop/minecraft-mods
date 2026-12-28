@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"IBI",
+		"III"
+	],
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"B": "minecraft:iron_bars"
+	},
+	"result": {
+		"id": "bountiful_cooking:fryer"
+	}
+}

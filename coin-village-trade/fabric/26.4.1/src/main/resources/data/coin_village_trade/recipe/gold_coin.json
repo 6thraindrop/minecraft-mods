@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		"minecraft:gold_block",
+		"minecraft:gold_block",
+		"minecraft:gold_block"
+	],
+	"result": {
+		"id": "coin_village_trade:gold_coin"
+	}
+}

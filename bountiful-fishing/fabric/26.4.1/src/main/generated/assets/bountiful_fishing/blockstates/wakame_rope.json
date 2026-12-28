@@ -1,0 +1,78 @@
+{
+	"multipart": [
+		{
+			"when": {
+				"axis": "x"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/seaweed_rope"
+			}
+		},
+		{
+			"when": {
+				"axis": "z"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/seaweed_rope",
+				"y": 90
+			}
+		},
+		{
+			"when": {
+				"axis": "x",
+				"age": "0"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/wakame_rope_0"
+			}
+		},
+		{
+			"when": {
+				"axis": "z",
+				"age": "0"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/wakame_rope_0",
+				"y": 90
+			}
+		},
+		{
+			"when": {
+				"axis": "x",
+				"age": "1"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/wakame_rope_1"
+			}
+		},
+		{
+			"when": {
+				"axis": "z",
+				"age": "1"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/wakame_rope_1",
+				"y": 90
+			}
+		},
+		{
+			"when": {
+				"axis": "x",
+				"age": "2"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/wakame_rope_2"
+			}
+		},
+		{
+			"when": {
+				"axis": "z",
+				"age": "2"
+			},
+			"apply": {
+				"model": "bountiful_fishing:block/wakame_rope_2",
+				"y": 90
+			}
+		}
+	]
+}

@@ -1,0 +1,15 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:wheat_flour",
+		"#minecraft:eggs",
+		"minecraft:honey_bottle",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:castella",
+		"count": 1
+	}
+}

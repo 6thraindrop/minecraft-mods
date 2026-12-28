@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fruits"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_cooking:wheat_flour",
+		"bountiful_fruits:hazelnut",
+		"bountiful_cooking:butter",
+		"bountiful_cooking:berry_jam",
+		"bountiful_herbs:cinnamon"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:linzer_torte",
+		"count": 1
+	}
+}

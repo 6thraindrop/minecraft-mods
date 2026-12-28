@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_cooking:tteokbokki",
+		"bountiful_cooking:sundae",
+		"bountiful_cooking:gimmari",
+		"bountiful_cooking:fish_cake_skewers"
+	],
+	"time": 0,
+	"result": {
+		"id": "bountiful_cooking:bunsik_platter",
+		"count": 1
+	}
+}

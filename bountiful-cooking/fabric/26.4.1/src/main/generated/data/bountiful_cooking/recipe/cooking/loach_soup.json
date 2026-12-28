@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_herbs"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_fishing:loach",
+		"bountiful_cooking:doenjang",
+		"bountiful_vegetables:garlic_chives",
+		"bountiful_herbs:sansho"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:loach_soup",
+		"count": 1
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"wants": {
+		"id": "bountiful_fishing:sardine",
+		"count": 30
+	},
+	"gives": {
+		"id": "minecraft:emerald"
+	},
+	"max_uses": 16,
+	"reputation_discount": 0.05,
+	"xp": 2
+}

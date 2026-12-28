@@ -1,0 +1,7 @@
+{
+	"parent": "minecraft:block/cube_column",
+	"textures": {
+		"end": "bountiful_irrigation:block/water_tank_end",
+		"side": "bountiful_irrigation:block/water_tank_5"
+	}
+}

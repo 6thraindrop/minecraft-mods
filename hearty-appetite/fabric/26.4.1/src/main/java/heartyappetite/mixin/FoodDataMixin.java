@@ -1,0 +1,91 @@
+package heartyappetite.mixin;
+
+import heartyappetite.Appetite;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.Difficulty;
+import net.minecraft.world.food.FoodData;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.Unique;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Constant;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.ModifyArg;
+import org.spongepowered.asm.mixin.injection.ModifyConstant;
+import org.spongepowered.asm.mixin.injection.ModifyVariable;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
+@Mixin(FoodData.class)
+public class FoodDataMixin implements Appetite {
+	@Shadow
+	private int foodLevel;
+	@Shadow
+	private float saturationLevel;
+	@Shadow
+	private float exhaustionLevel;
+	@Unique
+	private int maxFood = VANILLA_MAX_FOOD;
+
+	@Override
+	public int heartyAppetite$getMaxFood() {
+		return this.maxFood;
+	}
+
+	@Override
+	public void heartyAppetite$setMaxFood(final int maxFood) {
+		this.maxFood = maxFood;
+	}
+
+	@Unique
+	private float scale() {
+		return (float)this.maxFood / VANILLA_MAX_FOOD;
+	}
+
+	@ModifyConstant(method = "needsFood", constant = @Constant(intValue = 20))
+	private int raiseMaxFood(final int vanilla) {
+		return this.maxFood;
+	}
+
+	/** Right after joining the maximum is not known yet, so eating must not take away the food that is already there. */
+	@ModifyConstant(method = "add", constant = @Constant(intValue = 20))
+	private int raiseMaxFoodForEating(final int vanilla) {
+		return Math.max(this.maxFood, this.foodLevel);
+	}
+
+	/** The game takes at most one food each tick, too slow for a lot of health. This does the rest the same way. */
+	@Inject(method = "tick", at = @At("HEAD"))
+	private void drainMore(final ServerPlayer player, final CallbackInfo info) {
+		boolean peaceful = player.level().getDifficulty() == Difficulty.PEACEFUL;
+		for (float left = this.scale(); left > 1 && this.exhaustionLevel > 4; left--) {
+			this.exhaustionLevel -= 4;
+			if (this.saturationLevel > 0) {
+				this.saturationLevel = Math.max(this.saturationLevel - 1, 0);
+			} else if (!peaceful) {
+				this.foodLevel = Math.max(this.foodLevel - 1, 0);
+			}
+		}
+	}
+
+	/** Everything that makes a player hungry goes through here, natural healing too. */
+	@ModifyVariable(method = "addExhaustion", at = @At("HEAD"), argsOnly = true)
+	private float raiseExhaustion(final float amount) {
+		return amount * this.scale();
+	}
+
+	@ModifyConstant(method = "addExhaustion", constant = @Constant(floatValue = 40.0F))
+	private float raiseMaxExhaustion(final float vanilla) {
+		return vanilla * this.scale();
+	}
+
+	/** Fast healing already needs 20 food. This makes slow healing need as much instead of 18. */
+	@ModifyConstant(method = "tick", constant = @Constant(intValue = 18))
+	private int raiseHealLevel(final int vanilla) {
+		return VANILLA_MAX_FOOD;
+	}
+
+	/** Healing costs more food at once, so it also gives more health: the food for each point of health stays as in the game. */
+	@ModifyArg(method = "tick", at = @At(value = "INVOKE", target = "Lnet/minecraft/server/level/ServerPlayer;healNaturally(F)V"))
+	private float raiseHealing(final float amount) {
+		return amount * this.scale();
+	}
+}

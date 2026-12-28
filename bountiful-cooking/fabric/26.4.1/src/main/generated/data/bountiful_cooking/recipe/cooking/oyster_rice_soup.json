@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_fishing"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_cooking:cooked_rice",
+		"bountiful_fishing:oyster",
+		"bountiful_vegetables:daikon",
+		"bountiful_vegetables:garlic_chives"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:oyster_rice_soup",
+		"count": 1
+	}
+}

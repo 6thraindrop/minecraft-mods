@@ -1,0 +1,13 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#bountiful_cooking:mushrooms",
+		"#bountiful_cooking:neutral_oils"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:stir_fried_mushrooms",
+		"count": 1
+	}
+}

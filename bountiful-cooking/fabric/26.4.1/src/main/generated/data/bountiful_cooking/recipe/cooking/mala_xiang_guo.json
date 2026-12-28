@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#bountiful_cooking:beef_cuts",
+		"bountiful_cooking:glass_noodles",
+		"bountiful_vegetables:lotus_root",
+		"bountiful_cooking:chili_oil",
+		"bountiful_cooking:doubanjiang"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:mala_xiang_guo",
+		"count": 1
+	}
+}

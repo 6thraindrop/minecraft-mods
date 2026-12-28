@@ -1,0 +1,16 @@
+{
+	"type": "bountiful_cooking:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_cooking:chicken_leg",
+		"bountiful_cooking:wheat_flour",
+		"#minecraft:eggs",
+		"bountiful_cooking:vinegar",
+		"bountiful_cooking:mayonnaise"
+	],
+	"time": 160,
+	"result": {
+		"id": "bountiful_cooking:chicken_nanban",
+		"count": 1
+	}
+}

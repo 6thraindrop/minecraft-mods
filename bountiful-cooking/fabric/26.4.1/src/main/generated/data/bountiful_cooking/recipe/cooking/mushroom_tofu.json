@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_mushrooms"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_vegetables"
+			]
+		}
+	],
+	"type": "bountiful_cooking:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_mushrooms:shiitake",
+		"bountiful_cooking:tofu",
+		"bountiful_cooking:soy_sauce",
+		"bountiful_vegetables:bok_choy"
+	],
+	"time": 200,
+	"result": {
+		"id": "bountiful_cooking:mushroom_tofu",
+		"count": 1
+	}
+}
