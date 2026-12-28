@@ -4,8 +4,9 @@
 
 체력과 배고픔을 숫자가 적힌 바로 보기
 
+**마인크래프트:** 26.1~26.4.1 (Fabric)<br>
 **환경:** 클라이언트 (서버에는 없어도 됨)<br>
-**내려받기:** [too-many-hearts-1.1.0.jar](fabric/26.4.1/too-many-hearts-1.1.0.jar)
+**내려받기:** [too-many-hearts-1.2.0.jar](fabric/26.1-26.4/too-many-hearts-1.2.0.jar)
 
 하트와 고기 아이콘 대신 숫자가 적힌 바를 보여 줍니다.
 
@@ -26,9 +27,9 @@
 
 필요한 것:
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.1~26.4.1
 - Fabric Loader 0.20.1 이상
-- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric API](https://modrinth.com/mod/fabric-api): 쓰는 마인크래프트 버전에 맞는 것
 
 내려받은 파일을 `mods` 폴더에 넣습니다.
 

@@ -4,8 +4,9 @@
 
 벽과 천장에 붙는 구리 전선과 한 칸짜리 논리 소자
 
+**마인크래프트:** 26.4~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [patina-circuits-1.1.0.jar](fabric/26.4.1/patina-circuits-1.1.0.jar)
+**내려받기:** [patina-circuits-1.2.0.jar](fabric/26.4/patina-circuits-1.2.0.jar)
 
 구리로 레드스톤 회로를 더 작고 쉽게 만듭니다.
 
@@ -51,9 +52,9 @@ AND, OR, NOT, XOR, 래치, 타이머, 카운터가 있습니다. 소자마다 �
 
 필요한 것:
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.4~26.4.1
 - Fabric Loader 0.20.1 이상
-- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric API](https://modrinth.com/mod/fabric-api): 쓰는 마인크래프트 버전에 맞는 것
 
 내려받은 파일을 `mods` 폴더에 넣습니다.
 

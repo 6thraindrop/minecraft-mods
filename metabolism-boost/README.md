@@ -4,8 +4,9 @@
 
 최대 체력이 늘면 배고픔 최대치도 늘리기
 
+**마인크래프트:** 26.1~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [metabolism-boost-1.1.0.jar](fabric/26.4.1/metabolism-boost-1.1.0.jar)
+**내려받기:** [metabolism-boost-1.2.0.jar](fabric/26.1-26.4/metabolism-boost-1.2.0.jar)
 
 최대 체력이 높을수록 배고픔 최대치와 소모 속도가 함께 올라갑니다. 이 모드가 체력을 늘려 주지는 않습니다. 다른 모드나 명령어로 늘어난 최대 체력에 배고픔을 맞춥니다.
 
@@ -28,7 +29,7 @@
 
 필요한 것:
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.1~26.4.1
 - Fabric Loader 0.20.1 이상
 
 내려받은 파일을 `mods` 폴더에 넣습니다.

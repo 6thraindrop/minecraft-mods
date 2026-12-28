@@ -4,8 +4,9 @@
 
 Growing rules shared by the six crop mods and Farming Season
 
+**Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [picky-climate-1.1.0.jar](fabric/26.4.1/picky-climate-1.1.0.jar)
+**Download:** [picky-climate-1.2.0.jar](fabric/26.3-26.4/picky-climate-1.2.0.jar)
 
 This mod adds no crops on its own. It is required by Orchardist, Garden Patch, Gain Grains, Spice Route, Fungi Folk, Cash Crops and Farming Season.
 
@@ -40,9 +41,9 @@ Under a greenhouse roof, crops ignore climate and season.
 
 You need:
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.3 to 26.4.1
 - Fabric Loader 0.20.1 or later
-- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 
 Put the downloaded file in your `mods` folder.
 

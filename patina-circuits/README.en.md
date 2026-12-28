@@ -4,8 +4,9 @@
 
 Copper wires for walls and ceilings, and one-block logic gates
 
+**Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [patina-circuits-1.1.0.jar](fabric/26.4.1/patina-circuits-1.1.0.jar)
+**Download:** [patina-circuits-1.2.0.jar](fabric/26.4/patina-circuits-1.2.0.jar)
 
 Uses copper to make redstone circuits smaller and simpler.
 
@@ -51,9 +52,9 @@ Right-click a wire or device to list everything connected within 8 blocks and it
 
 You need:
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.4 to 26.4.1
 - Fabric Loader 0.20.1 or later
-- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 
 Put the downloaded file in your `mods` folder.
 

@@ -4,8 +4,9 @@
 
 Register villagers to trade in one place, put them to work and cut lag
 
+**Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [grindset-villager-1.1.0.jar](fabric/26.4.1/grindset-villager-1.1.0.jar)
+**Download:** [grindset-villager-1.2.0.jar](fabric/26.4/grindset-villager-1.2.0.jar)
 
 Gives villagers a place and a job, and cuts needless behavior so the game runs lighter. Works on its own.
 
@@ -48,9 +49,9 @@ Removing the mod removes its blocks and cards from the world.
 
 You need:
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.4 to 26.4.1
 - Fabric Loader 0.20.1 or later
-- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 
 Put the downloaded file in your `mods` folder.
 

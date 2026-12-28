@@ -4,8 +4,9 @@
 
 허브, 향신료, 차와 커피 30종
 
+**마인크래프트:** 26.3~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [spice-route-1.1.0.jar](fabric/26.4.1/spice-route-1.1.0.jar)
+**내려받기:** [spice-route-1.2.0.jar](fabric/26.3-26.4/spice-route-1.2.0.jar)
 
 홉, 후추, 바닐라빈은 지지대에, 와사비는 얕은 물에 심습니다. 향신료나무도 있습니다.
 
@@ -56,9 +57,9 @@
 
 필요한 것:
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.3~26.4.1
 - Fabric Loader 0.20.1 이상
-- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric API](https://modrinth.com/mod/fabric-api): 쓰는 마인크래프트 버전에 맞는 것
 - [Picky Climate](../picky-climate/README.md)
 
 내려받은 파일을 `mods` 폴더에 넣습니다.
@@ -67,4 +68,4 @@
 
 ## 라이선스
 
-이 저장소에는 오픈 소스 라이선스를 붙이지 않았습니다. 코드와 직접 만든 그림의 권리는 만든 사람에게 있습니다(All Rights Reserved). 일부 그림은 MIT 라이선스로 공개된 다른 모드의 것입니다. 출처는 [spice_route-third-party-art.txt](fabric/26.4.1/src/main/generated/spice_route-third-party-art.txt)에 있습니다.
+이 저장소에는 오픈 소스 라이선스를 붙이지 않았습니다. 코드와 직접 만든 그림의 권리는 만든 사람에게 있습니다(All Rights Reserved). 일부 그림은 MIT 라이선스로 공개된 다른 모드의 것입니다. 출처는 [spice_route-third-party-art.txt](fabric/26.3-26.4/src/main/generated/spice_route-third-party-art.txt)에 있습니다.

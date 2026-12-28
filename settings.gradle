@@ -18,5 +18,5 @@ include 'tests'
 include 'season-tests'
 
 // 폴더는 "모드/모드 로더/마인크래프트 버전" 순서다
-[core: 'picky-climate', fruits: 'orchardist', vegetables: 'garden-patch', grains: 'gain-grains', herbs: 'spice-route', mushrooms: 'fungi-folk', others: 'cash-crops', seasons: 'farming-season', irrigation: 'aquaworks', cooking: 'thousand-dishes'].each { folder, name -> project(":$folder").projectDir = file("$name/fabric/26.4.1") }
-['tests', 'season-tests'].each { project(":$it").projectDir = file("shared/fabric/26.4.1/$it") }
+[core: 'picky-climate/fabric/26.3-26.4', fruits: 'orchardist/fabric/26.3-26.4', vegetables: 'garden-patch/fabric/26.3-26.4', grains: 'gain-grains/fabric/26.3-26.4', herbs: 'spice-route/fabric/26.3-26.4', mushrooms: 'fungi-folk/fabric/26.3-26.4', others: 'cash-crops/fabric/26.3-26.4', seasons: 'farming-season/fabric/26.3-26.4', irrigation: 'aquaworks/fabric/26.1-26.4', cooking: 'thousand-dishes/fabric/26.4'].each { folder, path -> project(":$folder").projectDir = file(path) }
+['tests', 'season-tests'].each { project(":$it").projectDir = file("shared/fabric/26.4/$it") }

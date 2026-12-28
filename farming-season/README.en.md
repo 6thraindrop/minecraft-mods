@@ -4,8 +4,9 @@
 
 Four seasons, plus rainy and dry seasons in the tropics
 
+**Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [farming-season-1.1.0.jar](fabric/26.4.1/farming-season-1.1.0.jar)
+**Download:** [farming-season-1.2.0.jar](fabric/26.3-26.4/farming-season-1.2.0.jar)
 
 Crops get growing seasons, and the land changes color and gets snow through the year.
 
@@ -43,9 +44,9 @@ Crops get growing seasons, and the land changes color and gets snow through the 
 
 You need:
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.3 to 26.4.1
 - Fabric Loader 0.20.1 or later
-- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 - [Picky Climate](../picky-climate/README.en.md)
 
 Put the downloaded file in your `mods` folder.

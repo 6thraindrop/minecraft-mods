@@ -4,8 +4,9 @@
 
 사계절과 열대의 우기·건기
 
+**마인크래프트:** 26.3~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [farming-season-1.1.0.jar](fabric/26.4.1/farming-season-1.1.0.jar)
+**내려받기:** [farming-season-1.2.0.jar](fabric/26.3-26.4/farming-season-1.2.0.jar)
 
 작물에 제철이 생기고, 땅의 색과 눈이 계절에 따라 바뀝니다.
 
@@ -43,9 +44,9 @@
 
 필요한 것:
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.3~26.4.1
 - Fabric Loader 0.20.1 이상
-- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric API](https://modrinth.com/mod/fabric-api): 쓰는 마인크래프트 버전에 맞는 것
 - [Picky Climate](../picky-climate/README.md)
 
 내려받은 파일을 `mods` 폴더에 넣습니다.

@@ -2,7 +2,7 @@
 
 한국어 | [English](README.en.md)
 
-직접 만든 마인크래프트 모드 17개를 모아 둔 곳입니다. 모두 Minecraft Java Edition 26.4.1과 Fabric용이고, 함께 깔 수 있습니다.
+직접 만든 마인크래프트 모드 17개를 모아 둔 곳입니다. 모두 Minecraft Java Edition의 Fabric용이고, 26.4와 26.4.1에서는 17개를 함께 깔 수 있습니다. 더 옛 버전에서 되는 모드는 아래 표에 있습니다.
 
 ## 모드
 
@@ -13,40 +13,40 @@
 
 ### 농사와 요리
 
-| 모드 | 하는 일 | 환경 | 내려받기 |
-|---|---|---|---|
-| [Picky Climate](picky-climate/README.md) | 작물 모드 6개와 Farming Season이 함께 쓰는 재배 규칙 | 유니버설 | [1.1.0](picky-climate/fabric/26.4.1/picky-climate-1.1.0.jar) |
-| [Orchardist](orchardist/README.md) | 베리, 과일나무, 견과나무 55종<br>Picky Climate 필요 | 유니버설 | [1.1.0](orchardist/fabric/26.4.1/orchardist-1.1.0.jar) |
-| [Garden Patch](garden-patch/README.md) | 잎채소, 뿌리채소, 열매채소, 나물 49종<br>Picky Climate 필요 | 유니버설 | [1.1.0](garden-patch/fabric/26.4.1/garden-patch-1.1.0.jar) |
-| [Gain Grains](gain-grains/README.md) | 곡물, 콩, 깨 11종<br>Picky Climate 필요 | 유니버설 | [1.1.0](gain-grains/fabric/26.4.1/gain-grains-1.1.0.jar) |
-| [Spice Route](spice-route/README.md) | 허브, 향신료, 차와 커피 30종<br>Picky Climate 필요 | 유니버설 | [1.1.0](spice-route/fabric/26.4.1/spice-route-1.1.0.jar) |
-| [Fungi Folk](fungi-folk/README.md) | 통나무와 배지에서 기르는 버섯 11종<br>Picky Climate 필요 | 유니버설 | [1.1.0](fungi-folk/fabric/26.4.1/fungi-folk-1.1.0.jar) |
-| [Cash Crops](cash-crops/README.md) | 실, 염료, 설탕, 기름을 얻는 작물 8종<br>Picky Climate 필요 | 유니버설 | [1.1.0](cash-crops/fabric/26.4.1/cash-crops-1.1.0.jar) |
-| [Farming Season](farming-season/README.md) | 사계절과 열대의 우기·건기<br>Picky Climate 필요 | 유니버설 | [1.1.0](farming-season/fabric/26.4.1/farming-season-1.1.0.jar) |
-| [Aquaworks](aquaworks/README.md) | 펌프, 파이프, 스프링클러로 밭에 물 주기 | 유니버설 | [1.1.0](aquaworks/fabric/26.4.1/aquaworks-1.1.0.jar) |
-| [Thousand Dishes](thousand-dishes/README.md) | 요리 도구 10가지로 만드는 세계 요리 1183가지 | 유니버설 | [1.1.0](thousand-dishes/fabric/26.4.1/thousand-dishes-1.1.0.jar) |
-| [Bountiful Seas](bountiful-seas/README.md) | 지형마다 다른 물고기와 해산물 78종, 해초 6종 | 유니버설 | [1.1.0](bountiful-seas/fabric/26.4.1/bountiful-seas-1.1.0.jar) |
+| 모드 | 하는 일 | 마인크래프트 | 환경 | 내려받기 |
+|---|---|---|---|---|
+| [Picky Climate](picky-climate/README.md) | 작물 모드 6개와 Farming Season이 함께 쓰는 재배 규칙 | 26.3~26.4.1 | 유니버설 | [1.2.0](picky-climate/fabric/26.3-26.4/picky-climate-1.2.0.jar) |
+| [Orchardist](orchardist/README.md) | 베리, 과일나무, 견과나무 55종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](orchardist/fabric/26.3-26.4/orchardist-1.2.0.jar) |
+| [Garden Patch](garden-patch/README.md) | 잎채소, 뿌리채소, 열매채소, 나물 49종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](garden-patch/fabric/26.3-26.4/garden-patch-1.2.0.jar) |
+| [Gain Grains](gain-grains/README.md) | 곡물, 콩, 깨 11종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](gain-grains/fabric/26.3-26.4/gain-grains-1.2.0.jar) |
+| [Spice Route](spice-route/README.md) | 허브, 향신료, 차와 커피 30종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](spice-route/fabric/26.3-26.4/spice-route-1.2.0.jar) |
+| [Fungi Folk](fungi-folk/README.md) | 통나무와 배지에서 기르는 버섯 11종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](fungi-folk/fabric/26.3-26.4/fungi-folk-1.2.0.jar) |
+| [Cash Crops](cash-crops/README.md) | 실, 염료, 설탕, 기름을 얻는 작물 8종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](cash-crops/fabric/26.3-26.4/cash-crops-1.2.0.jar) |
+| [Farming Season](farming-season/README.md) | 사계절과 열대의 우기·건기<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](farming-season/fabric/26.3-26.4/farming-season-1.2.0.jar) |
+| [Aquaworks](aquaworks/README.md) | 펌프, 파이프, 스프링클러로 밭에 물 주기 | 26.1~26.4.1 | 유니버설 | [1.2.0](aquaworks/fabric/26.1-26.4/aquaworks-1.2.0.jar) |
+| [Thousand Dishes](thousand-dishes/README.md) | 요리 도구 10가지로 만드는 세계 요리 1183가지 | 26.4~26.4.1 | 유니버설 | [1.2.0](thousand-dishes/fabric/26.4/thousand-dishes-1.2.0.jar) |
+| [Bountiful Seas](bountiful-seas/README.md) | 지형마다 다른 물고기와 해산물 78종, 해초 6종 | 26.4~26.4.1 | 유니버설 | [1.2.0](bountiful-seas/fabric/26.4/bountiful-seas-1.2.0.jar) |
 
 ### 주민
 
-| 모드 | 하는 일 | 환경 | 내려받기 |
-|---|---|---|---|
-| [Currency Reform](currency-reform/README.md) | 에메랄드 대신 동전으로 거래하고, 한 번에 여러 번 거래하기 | 유니버설 | [2.1.0](currency-reform/fabric/26.4.1/currency-reform-2.1.0.jar) |
-| [Grindset Villager](grindset-villager/README.md) | 주민을 등록해 한곳에서 거래하고, 일을 맡기고, 렉을 줄이기 | 유니버설 | [1.1.0](grindset-villager/fabric/26.4.1/grindset-villager-1.1.0.jar) |
+| 모드 | 하는 일 | 마인크래프트 | 환경 | 내려받기 |
+|---|---|---|---|---|
+| [Currency Reform](currency-reform/README.md) | 에메랄드 대신 동전으로 거래하고, 한 번에 여러 번 거래하기 | 26.4~26.4.1 | 유니버설 | [2.2.0](currency-reform/fabric/26.4/currency-reform-2.2.0.jar) |
+| [Grindset Villager](grindset-villager/README.md) | 주민을 등록해 한곳에서 거래하고, 일을 맡기고, 렉을 줄이기 | 26.4~26.4.1 | 유니버설 | [1.2.0](grindset-villager/fabric/26.4/grindset-villager-1.2.0.jar) |
 
 ### 회로와 편의
 
-| 모드 | 하는 일 | 환경 | 내려받기 |
-|---|---|---|---|
-| [Patina Circuits](patina-circuits/README.md) | 벽과 천장에 붙는 구리 전선과 한 칸짜리 논리 소자 | 유니버설 | [1.1.0](patina-circuits/fabric/26.4.1/patina-circuits-1.1.0.jar) |
-| [Lightpath](lightpath/README.md) | 신호기 화면에서 다른 신호기로 순간이동 | 유니버설 | [1.1.0](lightpath/fabric/26.4.1/lightpath-1.1.0.jar) |
-| [Metabolism Boost](metabolism-boost/README.md) | 최대 체력이 늘면 배고픔 최대치도 늘리기 | 유니버설 | [1.1.0](metabolism-boost/fabric/26.4.1/metabolism-boost-1.1.0.jar) |
-| [Too Many Hearts](too-many-hearts/README.md) | 체력과 배고픔을 숫자가 적힌 바로 보기 | 클라이언트 | [1.1.0](too-many-hearts/fabric/26.4.1/too-many-hearts-1.1.0.jar) |
+| 모드 | 하는 일 | 마인크래프트 | 환경 | 내려받기 |
+|---|---|---|---|---|
+| [Patina Circuits](patina-circuits/README.md) | 벽과 천장에 붙는 구리 전선과 한 칸짜리 논리 소자 | 26.4~26.4.1 | 유니버설 | [1.2.0](patina-circuits/fabric/26.4/patina-circuits-1.2.0.jar) |
+| [Lightpath](lightpath/README.md) | 신호기 화면에서 다른 신호기로 순간이동 | 26.4~26.4.1 | 유니버설 | [1.2.0](lightpath/fabric/26.4/lightpath-1.2.0.jar) |
+| [Metabolism Boost](metabolism-boost/README.md) | 최대 체력이 늘면 배고픔 최대치도 늘리기 | 26.1~26.4.1 | 유니버설 | [1.2.0](metabolism-boost/fabric/26.1-26.4/metabolism-boost-1.2.0.jar) |
+| [Too Many Hearts](too-many-hearts/README.md) | 체력과 배고픔을 숫자가 적힌 바로 보기 | 26.1~26.4.1 | 클라이언트 | [1.2.0](too-many-hearts/fabric/26.1-26.4/too-many-hearts-1.2.0.jar) |
 
 ## 설치
 
 1. [Fabric](https://fabricmc.net/use/installer/)을 설치합니다. Fabric Loader 0.20.1 이상이 필요합니다.
-2. [Fabric API](https://modrinth.com/mod/fabric-api)를 `mods` 폴더에 넣습니다.
+2. 쓰는 마인크래프트 버전에 맞는 [Fabric API](https://modrinth.com/mod/fabric-api)를 `mods` 폴더에 넣습니다.
 3. 쓰고 싶은 모드 파일을 `mods` 폴더에 넣습니다.
 
 작물 모드 6개와 Farming Season에는 Picky Climate가 꼭 필요합니다. 나머지는 혼자서도 켜집니다.
@@ -86,15 +86,15 @@ flowchart LR
 
 ## 폴더
 
-`모드/모드 로더/마인크래프트 버전/파일` 순서로 나눕니다.
+`모드/모드 로더/마인크래프트 버전/파일` 순서로 나눕니다. 버전 폴더의 이름은 그 파일이 되는 버전입니다. `26.1-26.4`는 26.1부터 26.4.1까지 됩니다.
 
 ```
 bountiful-seas/
   README.md          설명서
   README.en.md       영어 설명서
   fabric/
-    26.4.1/
-      bountiful-seas-1.1.0.jar   모드 파일
+    26.4/
+      bountiful-seas-1.2.0.jar   모드 파일
       src/                          소스 코드
 ```
 
@@ -105,7 +105,7 @@ bountiful-seas/
 Java 25가 필요합니다. Windows에서는 `./gradlew` 대신 `gradlew.bat`을 씁니다.
 
 - Picky Climate, 작물 모드 6개, Farming Season, Aquaworks, Thousand Dishes는 맨 위 폴더에서 `./gradlew build`를 실행합니다.
-- 나머지는 `모드/fabric/26.4.1` 폴더에서 `./gradlew build`를 실행합니다.
+- 나머지는 `모드/fabric/버전` 폴더에서 `./gradlew build`를 실행합니다.
 
 ## 라이선스
 

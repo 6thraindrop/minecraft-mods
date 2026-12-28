@@ -4,8 +4,9 @@
 
 요리 도구 10가지로 만드는 세계 요리 1183가지
 
+**마인크래프트:** 26.4~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [thousand-dishes-1.1.0.jar](fabric/26.4.1/thousand-dishes-1.1.0.jar)
+**내려받기:** [thousand-dishes-1.2.0.jar](fabric/26.4/thousand-dishes-1.2.0.jar)
 
 작물, 물고기, 고기로 요리를 만들고 요리사 주민에게 팝니다. 재료가 되는 모드가 깔려 있을 때만 그 요리가 나옵니다.
 
@@ -61,9 +62,9 @@
 
 필요한 것:
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.4~26.4.1
 - Fabric Loader 0.20.1 이상
-- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric API](https://modrinth.com/mod/fabric-api): 쓰는 마인크래프트 버전에 맞는 것
 
 내려받은 파일을 `mods` 폴더에 넣습니다.
 
@@ -71,4 +72,4 @@
 
 ## 라이선스
 
-이 저장소에는 오픈 소스 라이선스를 붙이지 않았습니다. 코드와 직접 만든 그림의 권리는 만든 사람에게 있습니다(All Rights Reserved). 일부 그림은 MIT 라이선스로 공개된 다른 모드의 것입니다. 출처는 [thousand_dishes-third-party-art.txt](fabric/26.4.1/src/main/generated/thousand_dishes-third-party-art.txt)에 있습니다.
+이 저장소에는 오픈 소스 라이선스를 붙이지 않았습니다. 코드와 직접 만든 그림의 권리는 만든 사람에게 있습니다(All Rights Reserved). 일부 그림은 MIT 라이선스로 공개된 다른 모드의 것입니다. 출처는 [thousand_dishes-third-party-art.txt](fabric/26.4/src/main/generated/thousand_dishes-third-party-art.txt)에 있습니다.

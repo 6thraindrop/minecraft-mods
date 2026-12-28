@@ -4,8 +4,9 @@
 
 11 grains, beans and sesame
 
+**Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [gain-grains-1.1.0.jar](fabric/26.4.1/gain-grains-1.1.0.jar)
+**Download:** [gain-grains-1.2.0.jar](fabric/26.3-26.4/gain-grains-1.2.0.jar)
 
 Rice is planted under water 1 block deep. Everything else grows on farmland.
 
@@ -37,9 +38,9 @@ Climate, harvesting, greenhouses and how to get seeds are explained in the [Pick
 
 You need:
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.3 to 26.4.1
 - Fabric Loader 0.20.1 or later
-- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 - [Picky Climate](../picky-climate/README.en.md)
 
 Put the downloaded file in your `mods` folder.
@@ -48,4 +49,4 @@ On a server, both the server and every player need it.
 
 ## License
 
-This repository has no open source license. All rights to the code and original art are reserved. Some textures come from other mods under the MIT License. See [gain_grains-third-party-art.txt](fabric/26.4.1/src/main/generated/gain_grains-third-party-art.txt) for credits.
+This repository has no open source license. All rights to the code and original art are reserved. Some textures come from other mods under the MIT License. See [gain_grains-third-party-art.txt](fabric/26.3-26.4/src/main/generated/gain_grains-third-party-art.txt) for credits.

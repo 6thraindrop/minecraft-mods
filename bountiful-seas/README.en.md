@@ -4,8 +4,9 @@
 
 78 fish and seafood that depend on where you fish, plus 6 seaweeds
 
+**Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [bountiful-seas-1.1.0.jar](fabric/26.4.1/bountiful-seas-1.1.0.jar)
+**Download:** [bountiful-seas-1.2.0.jar](fabric/26.4/bountiful-seas-1.2.0.jar)
 
 What you catch depends on where you fish: seas, rivers, lakes, swamps, caves and more. Fishing itself works as in vanilla.
 
@@ -54,9 +55,9 @@ Hold bait in the hand opposite the rod. Fish that like it are 4 times as likely.
 
 You need:
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.4 to 26.4.1
 - Fabric Loader 0.20.1 or later
-- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 
 Put the downloaded file in your `mods` folder.
 
@@ -64,4 +65,4 @@ On a server, both the server and every player need it.
 
 ## License
 
-This repository has no open source license. All rights to the code and original art are reserved. Some textures come from other mods under the MIT License. See [bountiful_seas-third-party-art.txt](fabric/26.4.1/src/main/generated/bountiful_seas-third-party-art.txt) for credits.
+This repository has no open source license. All rights to the code and original art are reserved. Some textures come from other mods under the MIT License. See [bountiful_seas-third-party-art.txt](fabric/26.4/src/main/generated/bountiful_seas-third-party-art.txt) for credits.

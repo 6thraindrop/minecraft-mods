@@ -4,8 +4,9 @@
 
 신호기 화면에서 다른 신호기로 순간이동
 
+**마인크래프트:** 26.4~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [lightpath-1.1.0.jar](fabric/26.4.1/lightpath-1.1.0.jar)
+**내려받기:** [lightpath-1.2.0.jar](fabric/26.4/lightpath-1.2.0.jar)
 
 신호기 화면에 `텔레포트` 탭이 생깁니다.
 
@@ -36,9 +37,9 @@
 
 필요한 것:
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.4~26.4.1
 - Fabric Loader 0.20.1 이상
-- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric API](https://modrinth.com/mod/fabric-api): 쓰는 마인크래프트 버전에 맞는 것
 
 내려받은 파일을 `mods` 폴더에 넣습니다.
 

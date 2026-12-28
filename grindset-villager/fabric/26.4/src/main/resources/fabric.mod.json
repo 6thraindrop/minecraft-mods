@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "grindset_villager",
+	"version": "${version}",
+	"name": "Grindset Villager",
+	"description": "Gives villagers a fixed place and job so they stop wasting time: registries, stations and an auto trader, with much lighter villager AI.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["grindset.GrindsetVillager"],
+		"client": ["grindset.client.GrindsetVillagerClient"]
+	},
+	"mixins": ["grindset_villager.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"breaks": {
+		"coin_village_trade": "<2.0.0"
+	}
+}
