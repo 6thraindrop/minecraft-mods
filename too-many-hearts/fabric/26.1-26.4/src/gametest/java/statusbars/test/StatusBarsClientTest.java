@@ -62,6 +62,7 @@ public class StatusBarsClientTest implements FabricClientGameTest {
 		this.server = world.getServer();
 		this.command("gamemode survival @a");
 		this.command("gamerule minecraft:spawn_mobs false");
+		this.command("kill @e[type=!player]");
 		this.command("gamerule minecraft:natural_health_regeneration false");
 		this.command("time set day");
 		// Messages would cover the row above the bars.
@@ -191,6 +192,7 @@ public class StatusBarsClientTest implements FabricClientGameTest {
 		this.set(20, 20, 5);
 		this.context.waitTicks(40);
 		this.command("damage @p 6 minecraft:generic");
+		this.context.waitFor(client -> client.player.getHealth() < 20);
 		// The border blinks white and black, three ticks each.
 		boolean white = false;
 		boolean black = false;

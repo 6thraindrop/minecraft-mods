@@ -1,5 +1,8 @@
 package bountifulcrops.irrigation;
 
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.entity.item.ItemEntity;
 import java.util.List;
 import net.fabricmc.fabric.api.gametest.v1.GameTest;
 import net.minecraft.core.BlockPos;
@@ -438,6 +441,22 @@ public class TankAndPaddyRulesTest {
 		test.useBlock(TANK, player, new BlockHitResult(Vec3.atCenterOf(pipe).relative(Direction.WEST, 0.5), Direction.WEST, pipe, false));
 		expect(test, test.getBlockState(TANK.west()).getValue(PaddyInletBlock.FACING) == Direction.WEST, "급수구는 파이프 반대쪽을 봐야 한다");
 		expect(test, test.getBlockState(TANK).getValue(BlockStateProperties.WEST), "파이프는 급수구 뒤에 이어져야 한다");
+		test.succeed();
+	}
+
+	/** 논물에 밀려난 머리는 바닐라의 물에서처럼 누구의 머리인지 남는다. */
+	@GameTest
+	public void washedHeadKeepsItsOwner(final GameTestHelper test) {
+		BlockPos pos = test.absolutePos(new BlockPos(1, 2, 1));
+		test.getLevel().getServer().getCommands().performPrefixedCommand(
+			test.getLevel().getServer().createCommandSourceStack(),
+			"setblock " + pos.getX() + " " + pos.getY() + " " + pos.getZ() + " minecraft:player_head" + "{profile:{id:[I;1,2,3,4],name:\"Digger\"}}"
+		);
+		expect(test, test.getLevel().getBlockState(pos).is(Blocks.PLAYER_HEAD), "머리가 놓여야 한다");
+		Paddy.flood(test.getLevel(), pos);
+		List<ItemEntity> drops = test.getLevel().getEntitiesOfClass(ItemEntity.class, new AABB(pos).inflate(1));
+		expect(test, drops.size() == 1 && drops.stream().allMatch(drop -> drop.getItem().has(DataComponents.PROFILE)), "주인이 적힌 머리가 하나 나와야 하는데 " + drops);
+		test.getLevel().setBlockAndUpdate(pos, Blocks.AIR.defaultBlockState());
 		test.succeed();
 	}
 

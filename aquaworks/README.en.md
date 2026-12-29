@@ -4,15 +4,16 @@
 
 Water farmland with pumps, pipes and sprinklers
 
-**Minecraft:** 26.1 to 26.4.1, 1.21.11, 1.21 to 1.21.1, 1.20 to 1.20.1 (Fabric)<br>
+**Minecraft:** 26.1 to 26.4.1, 1.21.6 to 1.21.11, 1.21.2 to 1.21.5, 1.20.5 to 1.21.1, 1.20 to 1.20.4 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)
 
 | Minecraft | Download |
 |---|---|
-| 26.1 to 26.4.1 | [aquaworks-0.1.3.jar](fabric/26.1-26.4/aquaworks-0.1.3.jar) |
-| 1.21.11 | [aquaworks-0.1.2+1.21.11.jar](fabric/1.21.11/aquaworks-0.1.2+1.21.11.jar) |
-| 1.21 to 1.21.1 | [aquaworks-0.1.3+1.21.1.jar](fabric/1.21-1.21.1/aquaworks-0.1.3+1.21.1.jar) |
-| 1.20 to 1.20.1 | [aquaworks-0.1.3+1.20.1.jar](fabric/1.20-1.20.1/aquaworks-0.1.3+1.20.1.jar) |
+| 26.1 to 26.4.1 | [aquaworks-0.1.4.jar](fabric/26.1-26.4/aquaworks-0.1.4.jar) |
+| 1.21.6 to 1.21.11 | [aquaworks-0.1.4+1.21.6-1.21.11.jar](fabric/1.21.6-1.21.11/aquaworks-0.1.4+1.21.6-1.21.11.jar) |
+| 1.21.2 to 1.21.5 | [aquaworks-0.1.4+1.21.2-1.21.5.jar](fabric/1.21.2-1.21.5/aquaworks-0.1.4+1.21.2-1.21.5.jar) |
+| 1.20.5 to 1.21.1 | [aquaworks-0.1.4+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/aquaworks-0.1.4+1.20.5-1.21.1.jar) |
+| 1.20 to 1.20.4 | [aquaworks-0.1.4+1.20-1.20.4.jar](fabric/1.20-1.20.4/aquaworks-0.1.4+1.20-1.20.4.jar) |
 
 Keep farmland wet without digging channels, and grow crops a little faster. Vanilla crops benefit too.
 
@@ -61,7 +62,7 @@ On 1.21.1 and older, the light of a running pump does not glow in the dark. The 
 
 You need:
 
-- Minecraft Java Edition 26.1 to 26.4.1, 1.21.11, 1.21 to 1.21.1, 1.20 to 1.20.1. Each has its own file, so pick the one for your version
+- Minecraft Java Edition 26.1 to 26.4.1, 1.21.6 to 1.21.11, 1.21.2 to 1.21.5, 1.20.5 to 1.21.1, 1.20 to 1.20.4. Each has its own file, so pick the one for your version
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 

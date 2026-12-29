@@ -1,0 +1,22 @@
+package bountifulcrops.farmland.mixin;
+
+import bountifulcrops.farmland.TreadLightly;
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
+import com.llamalad7.mixinextras.sugar.Local;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.FarmBlock;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+
+@Mixin(FarmBlock.class)
+abstract class FarmBlockMixin {
+	/** 떨어진 높이가 이 무작위 값보다 커야 경작지가 망가진다. 떨어진 피해는 그대로 받는다. */
+	@WrapOperation(method = "fallOn", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/RandomSource;nextFloat()F"))
+	private float treadLightly$protect(final RandomSource random, final Operation<Float> nextFloat, @Local(argsOnly = true) final Level level) {
+		// 1.21.2부터는 월드에서 규칙을 바로 꺼내지 못해서 서버에서 꺼낸다
+		boolean isProtected = level.getServer() != null && level.getServer().getGameRules().getBoolean(TreadLightly.PROTECT_FARMLAND);
+		return isProtected ? Float.MAX_VALUE : nextFloat.call(random);
+	}
+}

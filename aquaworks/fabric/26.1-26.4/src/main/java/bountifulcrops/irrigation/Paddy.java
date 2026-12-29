@@ -87,7 +87,7 @@ final class Paddy {
 			}
 		} else {
 			// 잠깐이라도 빈칸이 되면 옆의 논물이 둑이 뚫린 줄 안다. 부수지 않고 바로 바꾼다
-			Block.dropResources(state, level, cell);
+			Block.dropResources(state, level, cell, level.getBlockEntity(cell));
 			level.setBlockAndUpdate(cell, water);
 			// 있던 물이 예약해 둔 흐름이 논물을 줄이지 않게 한다
 			level.getFluidTicks().clearArea(new BoundingBox(cell));
@@ -109,7 +109,7 @@ final class Paddy {
 				holder.pickupBlock(null, level, cell, state);
 			} else {
 				// 논물과 흐르는 물, 물에서만 사는 해초와 야생 작물
-				Block.dropResources(state, level, cell);
+				Block.dropResources(state, level, cell, level.getBlockEntity(cell));
 				level.setBlockAndUpdate(cell, Blocks.AIR.defaultBlockState());
 			}
 		}

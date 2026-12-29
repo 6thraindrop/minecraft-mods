@@ -1,0 +1,11 @@
+{
+	"providers": [
+		{
+			"type": "bitmap",
+			"file": "too_many_hearts:font/small.png",
+			"height": 5,
+			"ascent": 5,
+			"chars": ["0123456789+/"]
+		}
+	]
+}

@@ -1,0 +1,64 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+base.archivesName = 'aquaworks'
+
+// 규칙 시험: gradlew runGameTest, 게임 화면 시험: gradlew runScreens
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = 'aquaworks_test'
+		enableGameTests = true
+		enableClientGameTests = false
+	}
+}
+
+loom {
+	// Fabric의 화면 시험 도구는 1.21.4부터 있어서 게임을 그대로 켜고 시험이 직접 움직인다
+	runs {
+		screens {
+			client()
+			source 'gametest'
+			runDir 'build/run/screens'
+			property 'aquaworks.screens', 'true'
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+// 그림과 조합법. tools/old_versions.py가 26.x용에서 바꿔 만든다
+sourceSets.main.resources.srcDir 'src/main/generated'
+
+processResources {
+	def version = project.version
+	inputs.property 'version', version
+
+	filesMatching('fabric.mod.json') {
+		expand 'version': version
+	}
+	// 1.20.6까지는 데이터 폴더의 이름이 복수형이라, 같은 파일을 두 이름으로 넣는다
+	with copySpec {
+		from(sourceSets.main.resources.srcDirs) {
+			include 'data/**'
+			includeEmptyDirs = false
+			eachFile { it.path = it.path.replaceFirst('^(data/[^/]+/(?:recipe|advancement|loot_table|tags/block|tags/item))/', '$1s/') }
+		}
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+	it.options.encoding = 'UTF-8'
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}

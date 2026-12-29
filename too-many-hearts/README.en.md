@@ -4,15 +4,16 @@
 
 Health and hunger as bars with numbers
 
-**Minecraft:** 26.1 to 26.4.1, 1.21.11, 1.21 to 1.21.1, 1.20 to 1.20.1 (Fabric)<br>
+**Minecraft:** 26.1 to 26.4.1, 1.21.8 to 1.21.11, 1.21.2 to 1.21.7, 1.20.5 to 1.21.1, 1.20 to 1.20.4 (Fabric)<br>
 **Environment:** Client (optional on the server)
 
 | Minecraft | Download |
 |---|---|
 | 26.1 to 26.4.1 | [too-many-hearts-0.1.2.jar](fabric/26.1-26.4/too-many-hearts-0.1.2.jar) |
-| 1.21.11 | [too-many-hearts-0.1.2+1.21.11.jar](fabric/1.21.11/too-many-hearts-0.1.2+1.21.11.jar) |
-| 1.21 to 1.21.1 | [too-many-hearts-0.1.2+1.21.1.jar](fabric/1.21-1.21.1/too-many-hearts-0.1.2+1.21.1.jar) |
-| 1.20 to 1.20.1 | [too-many-hearts-0.1.2+1.20.1.jar](fabric/1.20-1.20.1/too-many-hearts-0.1.2+1.20.1.jar) |
+| 1.21.8 to 1.21.11 | [too-many-hearts-0.1.2+1.21.8-1.21.11.jar](fabric/1.21.8-1.21.11/too-many-hearts-0.1.2+1.21.8-1.21.11.jar) |
+| 1.21.2 to 1.21.7 | [too-many-hearts-0.1.2+1.21.2-1.21.7.jar](fabric/1.21.2-1.21.7/too-many-hearts-0.1.2+1.21.2-1.21.7.jar) |
+| 1.20.5 to 1.21.1 | [too-many-hearts-0.1.2+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/too-many-hearts-0.1.2+1.20.5-1.21.1.jar) |
+| 1.20 to 1.20.4 | [too-many-hearts-0.1.2+1.20-1.20.4.jar](fabric/1.20-1.20.4/too-many-hearts-0.1.2+1.20-1.20.4.jar) |
 
 Replaces hearts and drumsticks with bars that show numbers.
 
@@ -33,7 +34,7 @@ It is enough to install it on the client. With the mod on the server too, satura
 
 You need:
 
-- Minecraft Java Edition 26.1 to 26.4.1, 1.21.11, 1.21 to 1.21.1, 1.20 to 1.20.1. Each has its own file, so pick the one for your version
+- Minecraft Java Edition 26.1 to 26.4.1, 1.21.8 to 1.21.11, 1.21.2 to 1.21.7, 1.20.5 to 1.21.1, 1.20 to 1.20.4. Each has its own file, so pick the one for your version
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 

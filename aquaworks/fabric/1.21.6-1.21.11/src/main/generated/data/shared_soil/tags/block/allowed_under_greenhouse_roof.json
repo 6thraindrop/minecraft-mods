@@ -1,0 +1,11 @@
+{
+	"values": [
+		"aquaworks:water_pipe",
+		"aquaworks:valve",
+		"aquaworks:copper_sprinkler",
+		"aquaworks:iron_sprinkler",
+		"aquaworks:golden_sprinkler",
+		"aquaworks:diamond_sprinkler",
+		"aquaworks:netherite_sprinkler"
+	]
+}

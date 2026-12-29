@@ -4,6 +4,8 @@
 예: python tools/old_versions.py irrigation 1.20.1
 <모드 폴더>/src/main/generated를 읽어 <모드 폴더>/<버전>/src/main/generated에 새로 쓴다. 결과는 직접 고치지 않는다.
 
+버전은 폴더 이름이다. 그 폴더로 만든 파일은 이웃 버전에서도 쓴다(1.21.4는 1.21.2~1.21.5, 1.21.1은 1.20.5~1.21.1, 1.20.1은 1.20~1.20.4).
+
 지금은 급수 모드가 쓰는 형식만 안다. 모르는 것이 나오면 멈춘다.
 """
 import json
@@ -12,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-VERSIONS = ("1.21.1", "1.20.1")
+VERSIONS = ("1.21.4", "1.21.1", "1.20.1")
 # 1.21에서 폴더 이름이 바뀌었다
 OLD_FOLDERS = {"recipe": "recipes", "advancement": "advancements", "loot_table": "loot_tables", "tags/block": "tags/blocks", "tags/item": "tags/items"}
 
@@ -25,6 +27,7 @@ def ingredient(value):
 
 
 def recipe(data, before_components):
+    """재료와 결과를 1.21.1까지의 형식으로 적는다."""
     kind = data["type"]
     if kind == "minecraft:crafting_shaped":
         data["key"] = {key: ingredient(value) for key, value in data["key"].items()}
@@ -59,6 +62,11 @@ def item_model(data):
     return {"parent": model["model"]}
 
 
+def write(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent="\t") + "\n", encoding="utf-8", newline="\n")
+
+
 def convert(source, target, version):
     before_components = version == "1.20.1"
     for path in sorted(source.rglob("*")):
@@ -72,7 +80,8 @@ def convert(source, target, version):
                 group, rest = rest.split("/", 1)
                 kind = f"tags/{group}"
             elif kind == "recipe":
-                recipe(data, before_components)
+                if version != "1.21.4":
+                    recipe(data, before_components)
             elif kind == "advancement":
                 advancement(data, before_components)
             elif kind != "loot_table":
@@ -80,13 +89,16 @@ def convert(source, target, version):
             if before_components:
                 kind = OLD_FOLDERS[kind]
         elif kind == "items":
+            if version == "1.21.4":
+                # 1.21.2와 1.21.3은 옛 모델 파일을, 1.21.4와 1.21.5는 새 파일을 읽는다
+                write(target / side / namespace / kind / rest, data)
             kind, data = "models/item", item_model(data)
         out = target / side / namespace / kind / rest
-        out.parent.mkdir(parents=True, exist_ok=True)
         if data is None:
+            out.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(path, out)
         else:
-            out.write_text(json.dumps(data, ensure_ascii=False, indent="\t") + "\n", encoding="utf-8", newline="\n")
+            write(out, data)
 
 
 def main():
