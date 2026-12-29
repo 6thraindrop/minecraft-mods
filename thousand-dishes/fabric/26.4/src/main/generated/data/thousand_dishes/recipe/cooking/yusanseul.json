@@ -11,6 +11,12 @@
 			"values": [
 				"fungi_folk"
 			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
 		}
 	],
 	"type": "thousand_dishes:cooking",

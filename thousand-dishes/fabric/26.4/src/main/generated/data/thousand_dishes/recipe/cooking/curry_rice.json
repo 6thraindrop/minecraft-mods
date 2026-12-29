@@ -11,6 +11,12 @@
 			"values": [
 				"garden_patch"
 			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
 		}
 	],
 	"type": "thousand_dishes:cooking",

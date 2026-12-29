@@ -203,7 +203,7 @@
 		"id": "gochujang",
 		"needs": [
 			[
-				"gain_grains"
+				"garden_patch"
 			]
 		]
 	},
@@ -211,7 +211,7 @@
 		"id": "bulgogi_sauce",
 		"needs": [
 			[
-				"garden_patch"
+				"gain_grains"
 			]
 		],
 		"country": "korean"
@@ -229,7 +229,7 @@
 		"id": "teriyaki_sauce",
 		"needs": [
 			[
-				"garden_patch"
+				"gain_grains"
 			]
 		],
 		"country": "japanese"
@@ -238,7 +238,7 @@
 		"id": "tsuyu",
 		"needs": [
 			[
-				"fungi_folk"
+				"gain_grains"
 			]
 		],
 		"country": "japanese"
@@ -272,7 +272,7 @@
 		"id": "chili_oil",
 		"needs": [
 			[
-				"spice_route"
+				"garden_patch"
 			]
 		],
 		"country": "chinese"
@@ -297,9 +297,6 @@
 				"garden_patch"
 			],
 			[
-				"orchardist"
-			],
-			[
 				"spice_route"
 			]
 		],
@@ -319,9 +316,6 @@
 		"needs": [
 			[
 				"gain_grains"
-			],
-			[
-				"orchardist"
 			]
 		],
 		"country": "indonesian"
@@ -360,12 +354,6 @@
 		"needs": [
 			[
 				"garden_patch"
-			],
-			[
-				"orchardist"
-			],
-			[
-				"spice_route"
 			]
 		],
 		"country": "mexican"
@@ -386,13 +374,7 @@
 		"id": "mole_sauce",
 		"needs": [
 			[
-				"gain_grains"
-			],
-			[
 				"garden_patch"
-			],
-			[
-				"spice_route"
 			]
 		],
 		"country": "mexican"
@@ -426,9 +408,6 @@
 				"garden_patch"
 			],
 			[
-				"orchardist"
-			],
-			[
 				"spice_route"
 			]
 		],
@@ -442,9 +421,6 @@
 	{
 		"id": "herb_butter",
 		"needs": [
-			[
-				"garden_patch"
-			],
 			[
 				"spice_route"
 			]
@@ -492,7 +468,7 @@
 		"id": "oyster_sauce",
 		"needs": [
 			[
-				"bountiful_seas"
+				"gain_grains"
 			]
 		],
 		"country": "chinese"
@@ -511,23 +487,13 @@
 		"needs": [
 			[
 				"orchardist"
-			],
-			[
-				"spice_route"
 			]
 		],
 		"country": "indian"
 	},
 	{
 		"id": "worcestershire_sauce",
-		"needs": [
-			[
-				"garden_patch"
-			],
-			[
-				"orchardist"
-			]
-		],
+		"needs": [],
 		"country": "british_irish"
 	},
 	{
@@ -690,6 +656,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "japanese",
@@ -706,6 +675,9 @@
 			],
 			[
 				"garden_patch"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "japanese",
@@ -813,7 +785,11 @@
 	},
 	{
 		"id": "pumpkin_porridge",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "korean",
 		"grade": "common",
 		"nutrition": 9,
@@ -882,6 +858,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "indonesian",
@@ -1216,6 +1195,9 @@
 	{
 		"id": "xo_fried_rice",
 		"needs": [
+			[
+				"bountiful_seas"
+			],
 			[
 				"gain_grains"
 			],
@@ -1652,6 +1634,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "korean",
@@ -1769,6 +1754,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "italian",
@@ -1841,6 +1829,9 @@
 				"gain_grains"
 			],
 			[
+				"garden_patch"
+			],
+			[
 				"orchardist"
 			]
 		],
@@ -1855,6 +1846,9 @@
 	{
 		"id": "belacan_fried_rice",
 		"needs": [
+			[
+				"bountiful_seas"
+			],
 			[
 				"gain_grains"
 			],
@@ -2021,6 +2015,9 @@
 		"id": "doenjang_stew",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -2033,6 +2030,9 @@
 	{
 		"id": "kimchi_stew",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -2102,6 +2102,9 @@
 		"id": "mugwort_soup",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -2131,6 +2134,9 @@
 				"fungi_folk"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -2147,6 +2153,9 @@
 		"needs": [
 			[
 				"fungi_folk"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -2344,6 +2353,9 @@
 		"id": "miso_soup",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -2358,6 +2370,9 @@
 		"needs": [
 			[
 				"fungi_folk"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"spice_route"
@@ -2386,6 +2401,9 @@
 		"id": "green_curry",
 		"needs": [
 			[
+				"garden_patch"
+			],
+			[
 				"orchardist"
 			],
 			[
@@ -2402,7 +2420,14 @@
 	},
 	{
 		"id": "butter_chicken",
-		"needs": [],
+		"needs": [
+			[
+				"garden_patch"
+			],
+			[
+				"spice_route"
+			]
+		],
 		"country": "indian",
 		"grade": "fine",
 		"nutrition": 10,
@@ -2433,6 +2458,9 @@
 		"needs": [
 			[
 				"garden_patch"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "indian",
@@ -2444,6 +2472,9 @@
 	{
 		"id": "tagine",
 		"needs": [
+			[
+				"garden_patch"
+			],
 			[
 				"orchardist"
 			],
@@ -2537,6 +2568,9 @@
 		"id": "wonton_soup",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -2554,6 +2588,9 @@
 			],
 			[
 				"orchardist"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "indian",
@@ -2726,6 +2763,9 @@
 		"needs": [
 			[
 				"orchardist"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "indian",
@@ -2783,6 +2823,9 @@
 				"bountiful_seas"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			],
 			[
@@ -2802,6 +2845,9 @@
 				"bountiful_seas"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -2816,6 +2862,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -2846,6 +2895,9 @@
 	{
 		"id": "fish_cake_soup",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -2923,6 +2975,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -3240,6 +3295,9 @@
 				"fungi_folk"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -3290,6 +3348,9 @@
 				"bountiful_seas"
 			],
 			[
+				"garden_patch"
+			],
+			[
 				"orchardist"
 			],
 			[
@@ -3328,6 +3389,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"garden_patch"
 			],
 			[
 				"orchardist"
@@ -3404,6 +3468,9 @@
 			],
 			[
 				"orchardist"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"grade": "fine",
@@ -3441,6 +3508,9 @@
 			],
 			[
 				"orchardist"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "indian",
@@ -3473,6 +3543,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -3613,6 +3686,9 @@
 		"id": "gamjatang",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -3659,6 +3735,9 @@
 	{
 		"id": "blood_haejangguk",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -3719,6 +3798,9 @@
 		"needs": [
 			[
 				"garden_patch"
+			],
+			[
+				"orchardist"
 			]
 		],
 		"grade": "fine",
@@ -3800,6 +3882,9 @@
 		"id": "sprout_rice_soup",
 		"needs": [
 			[
+				"bountiful_seas"
+			],
+			[
 				"gain_grains"
 			]
 		],
@@ -3813,6 +3898,9 @@
 		"id": "bulgogi_hot_pot",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -3824,7 +3912,11 @@
 	},
 	{
 		"id": "sukiyaki",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "japanese",
 		"grade": "premium",
 		"nutrition": 13,
@@ -3836,6 +3928,9 @@
 	{
 		"id": "korean_egg_soup",
 		"needs": [
+			[
+				"bountiful_seas"
+			],
 			[
 				"garden_patch"
 			]
@@ -3851,6 +3946,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -3907,6 +4005,9 @@
 		"id": "kaeng_som",
 		"needs": [
 			[
+				"bountiful_seas"
+			],
+			[
 				"garden_patch"
 			],
 			[
@@ -3937,6 +4038,9 @@
 	{
 		"id": "sichuan_hot_pot",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -4014,6 +4118,9 @@
 		"id": "tomato_pasta",
 		"needs": [
 			[
+				"garden_patch"
+			],
+			[
 				"spice_route"
 			]
 		],
@@ -4047,7 +4154,14 @@
 	},
 	{
 		"id": "pesto_pasta",
-		"needs": [],
+		"needs": [
+			[
+				"garden_patch"
+			],
+			[
+				"spice_route"
+			]
+		],
 		"country": "italian",
 		"grade": "fine",
 		"nutrition": 12,
@@ -4087,6 +4201,9 @@
 		"needs": [
 			[
 				"fungi_folk"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -4188,6 +4305,9 @@
 		"id": "pho",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"orchardist"
 			],
 			[
@@ -4204,6 +4324,9 @@
 		"id": "udon",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -4217,6 +4340,9 @@
 		"id": "ramen",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -4229,6 +4355,9 @@
 	{
 		"id": "chow_mein",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -4257,6 +4386,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "chinese",
@@ -4269,7 +4401,13 @@
 		"id": "beef_noodle_soup",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "chinese",
@@ -4326,7 +4464,13 @@
 		"id": "curry_udon",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "japanese",
@@ -4338,6 +4482,9 @@
 	{
 		"id": "jajangmyeon",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -4352,6 +4499,9 @@
 		"needs": [
 			[
 				"orchardist"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "thai",
@@ -4396,6 +4546,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -4543,6 +4696,9 @@
 			],
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "chinese",
@@ -4590,6 +4746,9 @@
 				"bountiful_seas"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -4604,6 +4763,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "japanese",
@@ -4632,6 +4794,9 @@
 			],
 			[
 				"garden_patch"
+			],
+			[
+				"orchardist"
 			]
 		],
 		"country": "japanese",
@@ -4670,7 +4835,11 @@
 	},
 	{
 		"id": "spaghetti_meatballs",
-		"needs": [],
+		"needs": [
+			[
+				"garden_patch"
+			]
+		],
 		"country": "american",
 		"grade": "fine",
 		"nutrition": 12,
@@ -4682,6 +4851,9 @@
 		"needs": [
 			[
 				"garden_patch"
+			],
+			[
+				"orchardist"
 			]
 		],
 		"country": "italian",
@@ -4753,6 +4925,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "korean",
@@ -4764,6 +4939,9 @@
 	{
 		"id": "spicy_glass_noodles",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -4777,6 +4955,9 @@
 	{
 		"id": "ants_climbing_a_tree",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -4804,6 +4985,9 @@
 		"id": "pad_see_ew",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -4816,6 +5000,9 @@
 	{
 		"id": "lo_mein",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -4847,6 +5034,9 @@
 			],
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "korean",
@@ -4857,7 +5047,14 @@
 	},
 	{
 		"id": "rabokki",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			],
+			[
+				"garden_patch"
+			]
+		],
 		"country": "korean",
 		"grade": "fine",
 		"nutrition": 12,
@@ -4867,6 +5064,9 @@
 	{
 		"id": "janchi_noodles",
 		"needs": [
+			[
+				"bountiful_seas"
+			],
 			[
 				"garden_patch"
 			]
@@ -4880,6 +5080,9 @@
 	{
 		"id": "sujebi",
 		"needs": [
+			[
+				"bountiful_seas"
+			],
 			[
 				"garden_patch"
 			]
@@ -4932,6 +5135,9 @@
 		"id": "anchovy_pasta",
 		"needs": [
 			[
+				"bountiful_seas"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -4944,6 +5150,9 @@
 	{
 		"id": "puttanesca",
 		"needs": [
+			[
+				"bountiful_seas"
+			],
 			[
 				"garden_patch"
 			],
@@ -4974,6 +5183,9 @@
 		"id": "assam_laksa",
 		"needs": [
 			[
+				"bountiful_seas"
+			],
+			[
 				"orchardist"
 			]
 		],
@@ -5000,6 +5212,9 @@
 		"id": "bulgogi",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			],
 			[
@@ -5015,6 +5230,9 @@
 	{
 		"id": "galbijjim",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"orchardist"
 			]
@@ -5064,7 +5282,11 @@
 	},
 	{
 		"id": "yangnyeom_chicken",
-		"needs": [],
+		"needs": [
+			[
+				"garden_patch"
+			]
+		],
 		"country": "korean",
 		"grade": "fine",
 		"nutrition": 12,
@@ -5085,7 +5307,14 @@
 	},
 	{
 		"id": "five_spice_pork",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			],
+			[
+				"spice_route"
+			]
+		],
 		"country": "chinese",
 		"grade": "premium",
 		"nutrition": 15,
@@ -5141,6 +5370,9 @@
 	{
 		"id": "steamed_fish",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -5215,6 +5447,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "chinese",
@@ -5226,6 +5461,9 @@
 	{
 		"id": "satay",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"spice_route"
 			]
@@ -5241,6 +5479,9 @@
 		"needs": [
 			[
 				"garden_patch"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "mediterranean",
@@ -5290,6 +5531,9 @@
 		"id": "yakitori",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -5302,6 +5546,9 @@
 	{
 		"id": "karaage",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -5329,6 +5576,9 @@
 		"id": "basil_pork",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			],
 			[
@@ -5344,6 +5594,9 @@
 	{
 		"id": "adobo",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			],
@@ -5365,6 +5618,9 @@
 			],
 			[
 				"orchardist"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "indian",
@@ -5397,6 +5653,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "mexican",
@@ -5409,7 +5668,14 @@
 	},
 	{
 		"id": "chimichurri_steak",
-		"needs": [],
+		"needs": [
+			[
+				"garden_patch"
+			],
+			[
+				"spice_route"
+			]
+		],
 		"country": "south_american",
 		"grade": "fine",
 		"nutrition": 12,
@@ -5419,6 +5685,9 @@
 	{
 		"id": "lomo_saltado",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -5434,6 +5703,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "mexican",
@@ -5468,6 +5740,9 @@
 		"id": "twice_cooked_pork",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -5495,7 +5770,11 @@
 	},
 	{
 		"id": "bobotie",
-		"needs": [],
+		"needs": [
+			[
+				"spice_route"
+			]
+		],
 		"country": "african",
 		"grade": "fine",
 		"nutrition": 12,
@@ -5522,6 +5801,9 @@
 				"bountiful_seas"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -5536,6 +5818,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -5576,6 +5861,9 @@
 				"fungi_folk"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -5590,6 +5878,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -5697,6 +5988,9 @@
 		"id": "stir_fried_fish_cake",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -5724,6 +6018,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"orchardist"
@@ -5808,6 +6105,9 @@
 				"bountiful_seas"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			],
 			[
@@ -5842,6 +6142,12 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"grade": "fine",
@@ -5889,6 +6195,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"garden_patch"
 			],
 			[
 				"orchardist"
@@ -5985,6 +6294,9 @@
 			],
 			[
 				"orchardist"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "indian",
@@ -6108,6 +6420,9 @@
 			],
 			[
 				"orchardist"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"grade": "premium",
@@ -6358,6 +6673,9 @@
 				"gain_grains"
 			],
 			[
+				"garden_patch"
+			],
+			[
 				"orchardist"
 			]
 		],
@@ -6444,6 +6762,9 @@
 				"fungi_folk"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -6460,6 +6781,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"spice_route"
@@ -6518,6 +6842,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"garden_patch"
 			],
 			[
 				"orchardist"
@@ -6653,6 +6980,9 @@
 				"bountiful_seas"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -6683,6 +7013,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "japanese",
@@ -6696,6 +7029,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "japanese",
@@ -6740,6 +7076,9 @@
 				"bountiful_seas"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -6754,6 +7093,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -6823,6 +7165,9 @@
 				"bountiful_seas"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -6874,6 +7219,9 @@
 				"bountiful_seas"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			],
 			[
@@ -6891,6 +7239,12 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"grade": "fine",
@@ -7053,6 +7407,9 @@
 			],
 			[
 				"garden_patch"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "french",
@@ -7172,7 +7529,11 @@
 	},
 	{
 		"id": "kelp_salmon_roll",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "japanese",
 		"grade": "fine",
 		"nutrition": 12,
@@ -7215,7 +7576,11 @@
 	},
 	{
 		"id": "roast_beef",
-		"needs": [],
+		"needs": [
+			[
+				"garden_patch"
+			]
+		],
 		"country": "british_irish",
 		"grade": "fine",
 		"nutrition": 12,
@@ -7225,6 +7590,9 @@
 	{
 		"id": "grilled_galbi",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -7256,6 +7624,9 @@
 	{
 		"id": "yukhoe",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"orchardist"
 			]
@@ -7296,6 +7667,9 @@
 		"id": "samgyeopsal",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -7309,6 +7683,9 @@
 		"id": "bossam",
 		"needs": [
 			[
+				"bountiful_seas"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -7321,6 +7698,9 @@
 	{
 		"id": "dongpo_pork",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -7360,6 +7740,9 @@
 	{
 		"id": "jokbal",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -7448,7 +7831,11 @@
 	},
 	{
 		"id": "currywurst",
-		"needs": [],
+		"needs": [
+			[
+				"spice_route"
+			]
+		],
 		"country": "germanic",
 		"grade": "fine",
 		"nutrition": 12,
@@ -7498,6 +7885,9 @@
 		"id": "braised_wings",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -7521,7 +7911,11 @@
 	},
 	{
 		"id": "cajun_drumsticks",
-		"needs": [],
+		"needs": [
+			[
+				"garden_patch"
+			]
+		],
 		"country": "american",
 		"grade": "fine",
 		"nutrition": 12,
@@ -7530,7 +7924,11 @@
 	},
 	{
 		"id": "spicy_chicken_feet",
-		"needs": [],
+		"needs": [
+			[
+				"garden_patch"
+			]
+		],
 		"country": "korean",
 		"grade": "fine",
 		"nutrition": 12,
@@ -7539,7 +7937,14 @@
 	},
 	{
 		"id": "dim_sum_chicken_feet",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			],
+			[
+				"garden_patch"
+			]
+		],
 		"country": "chinese",
 		"grade": "fine",
 		"nutrition": 12,
@@ -7565,6 +7970,9 @@
 		"id": "roast_lamb_leg",
 		"needs": [
 			[
+				"orchardist"
+			],
+			[
 				"spice_route"
 			]
 		],
@@ -7588,7 +7996,11 @@
 	},
 	{
 		"id": "beef_jerky",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"grade": "common",
 		"nutrition": 9,
 		"saturation": 0.6,
@@ -7618,7 +8030,11 @@
 	},
 	{
 		"id": "bamboo_shoot_beef",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "chinese",
 		"grade": "fine",
 		"nutrition": 12,
@@ -7684,6 +8100,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "korean",
@@ -7744,6 +8163,9 @@
 		"id": "beef_tataki",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			],
 			[
@@ -7791,6 +8213,9 @@
 		"id": "jjimdak",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -7803,6 +8228,9 @@
 	{
 		"id": "mala_xiang_guo",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -7818,6 +8246,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -7836,6 +8267,9 @@
 		"id": "beef_broccoli",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -7848,6 +8282,9 @@
 	{
 		"id": "pepper_japchae",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -7862,6 +8299,9 @@
 		"needs": [
 			[
 				"fungi_folk"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -7880,6 +8320,9 @@
 			],
 			[
 				"fungi_folk"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"grade": "premium",
@@ -7894,6 +8337,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -7911,6 +8357,9 @@
 				"bountiful_seas"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -7923,6 +8372,9 @@
 	{
 		"id": "soy_garlic_chicken",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -7951,6 +8403,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "korean",
@@ -7961,7 +8416,11 @@
 	},
 	{
 		"id": "chicken_tenders",
-		"needs": [],
+		"needs": [
+			[
+				"garden_patch"
+			]
+		],
 		"country": "american",
 		"grade": "fine",
 		"nutrition": 12,
@@ -8042,6 +8501,9 @@
 		"id": "youlinji",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -8103,6 +8565,9 @@
 	{
 		"id": "fish_cake_skewers",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -8169,6 +8634,9 @@
 			],
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "korean",
@@ -8182,6 +8650,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -8235,6 +8706,9 @@
 				"garden_patch"
 			],
 			[
+				"orchardist"
+			],
+			[
 				"spice_route"
 			]
 		],
@@ -8266,6 +8740,9 @@
 				"bountiful_seas"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"orchardist"
 			]
 		],
@@ -8283,6 +8760,9 @@
 			],
 			[
 				"garden_patch"
+			],
+			[
+				"orchardist"
 			]
 		],
 		"grade": "fine",
@@ -8386,6 +8866,9 @@
 				"bountiful_seas"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -8416,6 +8899,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -8568,6 +9054,9 @@
 				"gain_grains"
 			],
 			[
+				"garden_patch"
+			],
+			[
 				"spice_route"
 			]
 		],
@@ -8579,7 +9068,14 @@
 	},
 	{
 		"id": "char_siu",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			],
+			[
+				"spice_route"
+			]
+		],
 		"country": "chinese",
 		"grade": "fine",
 		"nutrition": 12,
@@ -8623,6 +9119,9 @@
 	{
 		"id": "bicol_express",
 		"needs": [
+			[
+				"bountiful_seas"
+			],
 			[
 				"garden_patch"
 			],
@@ -8867,6 +9366,9 @@
 		"id": "bok_choy_stir_fry",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -8879,6 +9381,9 @@
 	{
 		"id": "eggplant_stir_fry",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -8922,6 +9427,9 @@
 		"id": "braised_burdock",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -8934,6 +9442,12 @@
 	{
 		"id": "mapo_tofu",
 		"needs": [
+			[
+				"gain_grains"
+			],
+			[
+				"garden_patch"
+			],
 			[
 				"spice_route"
 			]
@@ -9123,6 +9637,9 @@
 		"needs": [
 			[
 				"garden_patch"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "middle_eastern",
@@ -9150,6 +9667,9 @@
 	{
 		"id": "baba_ghanoush",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			],
@@ -9210,6 +9730,9 @@
 		"needs": [
 			[
 				"fungi_folk"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -9303,6 +9826,9 @@
 		"needs": [
 			[
 				"fungi_folk"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "japanese",
@@ -9331,6 +9857,9 @@
 		"id": "oden",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -9342,7 +9871,11 @@
 	},
 	{
 		"id": "tamagoyaki",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "japanese",
 		"grade": "common",
 		"nutrition": 7,
@@ -9352,6 +9885,9 @@
 	{
 		"id": "yuxiang_eggplant",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -9414,6 +9950,9 @@
 		"id": "salted_shrimp_zucchini",
 		"needs": [
 			[
+				"bountiful_seas"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -9444,6 +9983,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "korean",
@@ -9457,6 +9999,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "korean",
@@ -9470,6 +10015,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "korean",
@@ -9568,6 +10116,9 @@
 		"needs": [
 			[
 				"fungi_folk"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "korean",
@@ -9578,7 +10129,11 @@
 	},
 	{
 		"id": "simmered_bamboo_shoots",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "japanese",
 		"grade": "common",
 		"nutrition": 7,
@@ -9744,6 +10299,9 @@
 		"id": "chilled_tofu",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -9758,6 +10316,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "korean",
@@ -9769,6 +10330,9 @@
 	{
 		"id": "oyster_sauce_lettuce",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -9783,6 +10347,9 @@
 		"id": "oyster_sauce_mushrooms",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -9795,6 +10362,9 @@
 	{
 		"id": "di_san_xian",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -9810,6 +10380,9 @@
 		"needs": [
 			[
 				"fungi_folk"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "chinese",
@@ -9868,7 +10441,11 @@
 	},
 	{
 		"id": "tornado_potato",
-		"needs": [],
+		"needs": [
+			[
+				"garden_patch"
+			]
+		],
 		"country": "korean",
 		"grade": "common",
 		"nutrition": 7,
@@ -9920,7 +10497,11 @@
 	},
 	{
 		"id": "agedashi_tofu",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "japanese",
 		"grade": "fine",
 		"nutrition": 10,
@@ -9932,6 +10513,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "mexican",
@@ -9959,6 +10543,9 @@
 	{
 		"id": "belacan_bokchoy",
 		"needs": [
+			[
+				"bountiful_seas"
+			],
 			[
 				"garden_patch"
 			]
@@ -10011,6 +10598,9 @@
 				"bountiful_seas"
 			],
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -10024,7 +10614,13 @@
 		"id": "bagna_cauda",
 		"needs": [
 			[
+				"bountiful_seas"
+			],
+			[
 				"garden_patch"
+			],
+			[
+				"orchardist"
 			]
 		],
 		"country": "italian",
@@ -10036,6 +10632,9 @@
 	{
 		"id": "janssons_temptation",
 		"needs": [
+			[
+				"bountiful_seas"
+			],
 			[
 				"garden_patch"
 			]
@@ -10049,6 +10648,9 @@
 	{
 		"id": "jianbing",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			],
@@ -10406,6 +11008,9 @@
 		"id": "fresh_spring_rolls",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			],
 			[
@@ -10423,6 +11028,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "mexican",
@@ -10434,6 +11042,9 @@
 	{
 		"id": "gado_gado",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -10449,6 +11060,9 @@
 		"needs": [
 			[
 				"garden_patch"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "middle_eastern",
@@ -10481,6 +11095,9 @@
 		"needs": [
 			[
 				"gain_grains"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "mexican",
@@ -10520,7 +11137,11 @@
 	},
 	{
 		"id": "hot_dog",
-		"needs": [],
+		"needs": [
+			[
+				"garden_patch"
+			]
+		],
 		"country": "american",
 		"grade": "fine",
 		"nutrition": 7,
@@ -10686,6 +11307,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"
@@ -10873,6 +11497,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "japanese",
@@ -10902,6 +11529,9 @@
 		"needs": [
 			[
 				"garden_patch"
+			],
+			[
+				"orchardist"
 			]
 		],
 		"grade": "fine",
@@ -10955,10 +11585,6 @@
 		"id": "charcuterie_board",
 		"needs": [
 			[
-				"gain_grains",
-				"orchardist"
-			],
-			[
 				"orchardist"
 			]
 		],
@@ -10975,6 +11601,9 @@
 		"needs": [
 			[
 				"garden_patch"
+			],
+			[
+				"orchardist"
 			]
 		],
 		"country": "italian",
@@ -11018,7 +11647,6 @@
 				"gain_grains"
 			],
 			[
-				"gain_grains",
 				"orchardist"
 			]
 		],
@@ -11120,6 +11748,9 @@
 		"id": "bulgogi_burger",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			],
 			[
@@ -11186,7 +11817,13 @@
 		"id": "anchovy_toast",
 		"needs": [
 			[
+				"bountiful_seas"
+			],
+			[
 				"garden_patch"
+			],
+			[
+				"orchardist"
 			]
 		],
 		"country": "spanish",
@@ -11218,6 +11855,9 @@
 		"id": "rojak",
 		"needs": [
 			[
+				"bountiful_seas"
+			],
+			[
 				"gain_grains"
 			],
 			[
@@ -11241,6 +11881,9 @@
 			],
 			[
 				"garden_patch"
+			],
+			[
+				"orchardist"
 			],
 			[
 				"spice_route"
@@ -11271,6 +11914,9 @@
 	{
 		"id": "roujiamo",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			],
@@ -11352,6 +11998,9 @@
 		"id": "dumplings",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -11363,7 +12012,11 @@
 	},
 	{
 		"id": "red_bean_bun",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "chinese",
 		"grade": "common",
 		"nutrition": 7,
@@ -11386,6 +12039,9 @@
 	{
 		"id": "mugwort_rice_cake",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -11458,6 +12114,9 @@
 		"id": "strawberry_mochi",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"orchardist"
 			]
 		],
@@ -11469,7 +12128,11 @@
 	},
 	{
 		"id": "samosa",
-		"needs": [],
+		"needs": [
+			[
+				"spice_route"
+			]
+		],
 		"country": "indian",
 		"grade": "fine",
 		"nutrition": 10,
@@ -11512,6 +12175,9 @@
 		"id": "tteokbokki",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -11524,6 +12190,9 @@
 	{
 		"id": "soup_dumplings",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -11550,6 +12219,9 @@
 	{
 		"id": "mugwort_mochi",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			]
@@ -11655,7 +12327,11 @@
 	},
 	{
 		"id": "isobeyaki",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "japanese",
 		"grade": "common",
 		"nutrition": 7,
@@ -11714,6 +12390,9 @@
 		"id": "kimchi_dumplings",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -11737,6 +12416,9 @@
 		"needs": [
 			[
 				"fungi_folk"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "vietnamese",
@@ -11749,6 +12431,9 @@
 		"id": "fried_dumplings",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -11759,7 +12444,14 @@
 	},
 	{
 		"id": "tteok_skewers",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			],
+			[
+				"garden_patch"
+			]
+		],
 		"country": "korean",
 		"grade": "fine",
 		"nutrition": 10,
@@ -11768,7 +12460,11 @@
 	},
 	{
 		"id": "cheese_balls",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "korean",
 		"grade": "common",
 		"nutrition": 7,
@@ -11795,7 +12491,14 @@
 	},
 	{
 		"id": "rose_tteokbokki",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			],
+			[
+				"garden_patch"
+			]
+		],
 		"country": "korean",
 		"grade": "fine",
 		"nutrition": 10,
@@ -11807,6 +12510,9 @@
 		"needs": [
 			[
 				"fungi_folk"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "korean",
@@ -11838,7 +12544,14 @@
 	},
 	{
 		"id": "char_siu_bao",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			],
+			[
+				"spice_route"
+			]
+		],
 		"country": "chinese",
 		"grade": "fine",
 		"nutrition": 10,
@@ -11850,6 +12563,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "chinese",
@@ -11894,6 +12610,9 @@
 		"id": "klepon",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"orchardist"
 			]
 		],
@@ -11905,7 +12624,11 @@
 	},
 	{
 		"id": "puto",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "filipino",
 		"grade": "fine",
 		"nutrition": 10,
@@ -11915,6 +12638,9 @@
 	{
 		"id": "margherita_pizza",
 		"needs": [
+			[
+				"garden_patch"
+			],
 			[
 				"spice_route"
 			]
@@ -12226,10 +12952,6 @@
 		"needs": [
 			[
 				"gain_grains"
-			],
-			[
-				"gain_grains",
-				"orchardist"
 			]
 		],
 		"country": "american",
@@ -12288,8 +13010,7 @@
 		"id": "mooncake",
 		"needs": [
 			[
-				"gain_grains",
-				"orchardist"
+				"gain_grains"
 			]
 		],
 		"country": "chinese",
@@ -12324,7 +13045,11 @@
 	},
 	{
 		"id": "dorayaki",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "japanese",
 		"grade": "fine",
 		"nutrition": 7,
@@ -12347,6 +13072,9 @@
 	{
 		"id": "coconut_pancake",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"orchardist"
 			]
@@ -12462,6 +13190,9 @@
 		"id": "banh_xeo",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"orchardist"
 			],
 			[
@@ -12514,6 +13245,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"garden_patch"
 			]
 		],
 		"country": "italian",
@@ -12527,6 +13261,12 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"garden_patch"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "african",
@@ -13724,7 +14464,11 @@
 	},
 	{
 		"id": "red_bean_bread",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "japanese",
 		"grade": "simple",
 		"nutrition": 3,
@@ -13757,6 +14501,9 @@
 		"id": "walnut_cakes",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"orchardist"
 			]
 		],
@@ -13782,6 +14529,9 @@
 	{
 		"id": "bibingka",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"orchardist"
 			]
@@ -13867,6 +14617,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "japanese",
@@ -13877,7 +14630,11 @@
 	},
 	{
 		"id": "pepperoni_pizza",
-		"needs": [],
+		"needs": [
+			[
+				"garden_patch"
+			]
+		],
 		"country": "american",
 		"grade": "fine",
 		"nutrition": 7,
@@ -13939,7 +14696,11 @@
 	},
 	{
 		"id": "twisted_doughnut",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "korean",
 		"grade": "common",
 		"nutrition": 5,
@@ -13948,7 +14709,11 @@
 	},
 	{
 		"id": "curry_bread",
-		"needs": [],
+		"needs": [
+			[
+				"spice_route"
+			]
+		],
 		"country": "japanese",
 		"grade": "fine",
 		"nutrition": 7,
@@ -13977,6 +14742,9 @@
 		"id": "hawaiian_pizza",
 		"needs": [
 			[
+				"garden_patch"
+			],
+			[
 				"orchardist"
 			]
 		],
@@ -13989,6 +14757,9 @@
 	{
 		"id": "bulgogi_pizza",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"garden_patch"
 			],
@@ -14076,6 +14847,9 @@
 		"id": "pani_puri",
 		"needs": [
 			[
+				"orchardist"
+			],
+			[
 				"spice_route"
 			]
 		],
@@ -14089,6 +14863,12 @@
 		"id": "anchovy_pizza",
 		"needs": [
 			[
+				"bountiful_seas"
+			],
+			[
+				"garden_patch"
+			],
+			[
 				"orchardist"
 			]
 		],
@@ -14101,6 +14881,9 @@
 	{
 		"id": "pissaladiere",
 		"needs": [
+			[
+				"bountiful_seas"
+			],
 			[
 				"garden_patch"
 			],
@@ -14172,6 +14955,9 @@
 		"needs": [
 			[
 				"garden_patch"
+			],
+			[
+				"spice_route"
 			]
 		],
 		"country": "caribbean",
@@ -14224,7 +15010,11 @@
 	},
 	{
 		"id": "roti_canai",
-		"needs": [],
+		"needs": [
+			[
+				"spice_route"
+			]
+		],
 		"country": "malaysian",
 		"grade": "common",
 		"nutrition": 5,
@@ -14328,7 +15118,11 @@
 	},
 	{
 		"id": "patbingsu",
-		"needs": [],
+		"needs": [
+			[
+				"gain_grains"
+			]
+		],
 		"country": "korean",
 		"grade": "fine",
 		"nutrition": 7,
@@ -14507,6 +15301,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"grade": "common",
@@ -14519,6 +15316,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"orchardist"
@@ -14535,6 +15335,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			]
 		],
 		"country": "japanese",
@@ -14883,6 +15686,9 @@
 		"id": "cendol",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"orchardist"
 			]
 		],
@@ -14895,6 +15701,9 @@
 	{
 		"id": "halo_halo",
 		"needs": [
+			[
+				"gain_grains"
+			],
 			[
 				"orchardist"
 			]
@@ -15018,6 +15827,9 @@
 		"id": "perilla_pickles",
 		"needs": [
 			[
+				"gain_grains"
+			],
+			[
 				"garden_patch"
 			]
 		],
@@ -15082,6 +15894,9 @@
 		"needs": [
 			[
 				"bountiful_seas"
+			],
+			[
+				"gain_grains"
 			],
 			[
 				"garden_patch"

@@ -6,15 +6,15 @@
 
 **Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [thousand-dishes-0.1.3.jar](fabric/26.4/thousand-dishes-0.1.3.jar)
+**Download:** [thousand-dishes-0.1.4.jar](fabric/26.4/thousand-dishes-0.1.4.jar)
 
 Cook with crops, fish and meat, and sell the dishes to a cook villager. A dish only appears when the mods that provide its ingredients are installed.
 
 | Also installed | Dishes you can make |
 |---|---|
-| Nothing | 159 |
-| Bountiful Seas | 198 |
-| All six crop mods | 902 |
+| Nothing | 119 |
+| Bountiful Seas | 143 |
+| All six crop mods | 882 |
 | All six crop mods and Bountiful Seas | 1183 |
 
 ## Getting started
@@ -47,11 +47,12 @@ Cook with crops, fish and meat, and sell the dishes to a cook villager. A dish o
 - **Salt:** mine Rock Salt on the ocean floor, or place a Salt Pan by the sea, fill it with a water bucket and let it dry.
 - **Bamboo shoots:** sometimes come up around fully grown bamboo.
 - **Sprouts:** with Gain Grains or Garden Patch you can grow bean sprouts and more in a Sprout Pot.
+- **Sauces and prepared ingredients:** if the mod for the usual ingredients is missing, some are made from something else. Without tomatoes, for example, ketchup is made from beetroot. The Cookbook shows the recipe.
 
 ## Cook villager
 
 - A new profession whose job site is the Oven. Villages can have a restaurant.
-- Cooks buy dishes and sell all 73 prepared ingredients, even those from mods you do not have.
+- Cooks buy dishes and sell the prepared ingredients you can make with your installed mods: 73 with every mod, 34 with only this one.
 - The 74 finest dishes and alcoholic drinks have special effects.
 
 ## Vanilla food changes

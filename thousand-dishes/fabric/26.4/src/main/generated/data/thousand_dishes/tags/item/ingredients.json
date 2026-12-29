@@ -53,6 +53,7 @@
 			"required": false
 		},
 		"thousand_dishes:olive_oil",
+		"#thousand_dishes:cooking_oils",
 		{
 			"id": "garden_patch:chili_pepper",
 			"required": false
@@ -76,6 +77,7 @@
 		"minecraft:apple",
 		"minecraft:wheat",
 		"thousand_dishes:chili_powder",
+		"minecraft:honey_bottle",
 		"thousand_dishes:soy_sauce",
 		{
 			"id": "garden_patch:garlic",
@@ -85,6 +87,7 @@
 			"id": "garden_patch:green_onion",
 			"required": false
 		},
+		"thousand_dishes:sesame_oil",
 		"thousand_dishes:gochujang",
 		{
 			"id": "garden_patch:ginger",
@@ -95,6 +98,7 @@
 			"required": false
 		},
 		"thousand_dishes:ketchup",
+		"thousand_dishes:vinegar",
 		"#thousand_dishes:neutral_oils",
 		{
 			"id": "spice_route:sansho",
@@ -132,7 +136,6 @@
 			"id": "spice_route:cardamom",
 			"required": false
 		},
-		"#thousand_dishes:cooking_oils",
 		{
 			"id": "garden_patch:onion",
 			"required": false
@@ -145,10 +148,10 @@
 			"id": "spice_route:oregano",
 			"required": false
 		},
-		"thousand_dishes:vinegar",
 		"minecraft:cocoa_beans",
+		"minecraft:pumpkin_seeds",
 		"thousand_dishes:tomato_sauce",
-		"minecraft:honey_bottle",
+		"minecraft:beetroot",
 		{
 			"id": "garden_patch:mustard_greens",
 			"required": false
@@ -184,6 +187,7 @@
 			"id": "bountiful_seas:oyster",
 			"required": false
 		},
+		"#thousand_dishes:mushrooms",
 		{
 			"id": "#thousand_dishes:dried_shrimp",
 			"required": false
@@ -193,6 +197,7 @@
 			"required": false
 		},
 		"thousand_dishes:anchovy_fillets",
+		"thousand_dishes:fish_sauce",
 		{
 			"id": "gain_grains:barley",
 			"required": false
@@ -240,7 +245,6 @@
 		},
 		"thousand_dishes:curry_powder",
 		"minecraft:potato",
-		"#thousand_dishes:mushrooms",
 		{
 			"id": "spice_route:saffron",
 			"required": false
@@ -401,7 +405,6 @@
 		"#thousand_dishes:pork_cuts",
 		"thousand_dishes:bamboo_shoot",
 		"thousand_dishes:beef_sirloin",
-		"thousand_dishes:sesame_oil",
 		"thousand_dishes:bacon",
 		{
 			"id": "gain_grains:corn",
@@ -430,7 +433,6 @@
 			"required": false
 		},
 		"thousand_dishes:shrimp_paste",
-		"thousand_dishes:fish_sauce",
 		"thousand_dishes:tofu",
 		{
 			"id": "garden_patch:zucchini",
@@ -489,7 +491,6 @@
 			"id": "garden_patch:broccoli",
 			"required": false
 		},
-		"minecraft:beetroot",
 		{
 			"id": "garden_patch:cabbage",
 			"required": false

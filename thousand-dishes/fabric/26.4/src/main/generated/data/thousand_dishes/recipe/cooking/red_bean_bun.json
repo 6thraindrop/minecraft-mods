@@ -1,4 +1,12 @@
 {
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
 	"type": "thousand_dishes:cooking",
 	"tool": "steamer",
 	"ingredients": [

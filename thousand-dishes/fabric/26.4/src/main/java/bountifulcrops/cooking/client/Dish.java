@@ -11,7 +11,6 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
 import net.minecraft.client.Minecraft;
-import net.minecraft.core.Holder;
 import net.minecraft.network.chat.Component;
 import net.minecraft.util.Util;
 import net.minecraft.world.item.Item;
@@ -68,12 +67,12 @@ record Dish(Optional<Food> food, ItemStack icon, RecipeHolder<CookingRecipe> hol
 
 	/** 여러 가지가 되는 재료는 1초마다 다른 것을 보여 준다. */
 	static ItemStack show(final Ingredient ingredient) {
-		List<Holder<Item>> items = ingredient.items().toList();
+		List<Item> items = BountifulCooking.shown(ingredient);
 		return items.isEmpty() ? ItemStack.EMPTY : new ItemStack(items.get((int)(Util.getMillis() / 1000L % items.size())));
 	}
 
 	static Component name(final Ingredient ingredient) {
-		int others = (int)ingredient.items().count() - 1;
+		int others = BountifulCooking.shown(ingredient).size() - 1;
 		Component shown = show(ingredient).getHoverName();
 		return others > 0 ? Panel.text("any_of", shown, others) : shown;
 	}

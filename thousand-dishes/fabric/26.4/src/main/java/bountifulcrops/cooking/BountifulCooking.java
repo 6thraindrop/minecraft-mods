@@ -9,6 +9,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.function.BiFunction;
 import java.util.function.Function;
+import java.util.stream.Collectors;
 import java.util.stream.Stream;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
@@ -20,6 +21,7 @@ import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import net.fabricmc.fabric.api.recipe.v1.sync.RecipeSynchronization;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.ChatFormatting;
+import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -42,6 +44,7 @@ import net.minecraft.world.item.component.Consumable;
 import net.minecraft.world.item.component.Consumables;
 import net.minecraft.world.item.component.ItemLore;
 import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -117,6 +120,13 @@ public class BountifulCooking implements ModInitializer {
 
 	static {
 		Food.loadAll().forEach(food -> FOODS.put(food, item(food.id(), food.properties())));
+	}
+
+	private static final Set<Item> UNAVAILABLE = FOODS.entrySet().stream().filter(entry -> !entry.getKey().isAvailable()).map(Map.Entry::getValue).collect(Collectors.toUnmodifiableSet());
+
+	/** 이 재료로 보여 줄 아이템들. 깔린 모드로 만들 수 없는 것은 뺀다. 이미 가지고 있다면 넣을 수는 있다. */
+	public static List<Item> shown(final Ingredient ingredient) {
+		return ingredient.items().map(Holder::value).filter(item -> !UNAVAILABLE.contains(item)).toList();
 	}
 
 	/** 요리 도구로 만들지 않고 캐거나 길러서 얻는 재료: 고기 부위, 암염 조각, 죽순. */

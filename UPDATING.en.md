@@ -10,6 +10,12 @@ Skip this page if you are installing the mods for the first time.
 2. Delete the old files from your `mods` folder.
 3. Add the new files. Update the six crop mods, Picky Climate and Farming Season together.
 
+## Thousand Dishes 0.1.4
+
+- Prepared ingredients you cannot make with your installed mods no longer appear, and neither do the dishes that need them. Cooks do not sell those ingredients either. Nothing changes if you have all six crop mods and Bountiful Seas.
+- 18 ingredients, such as ketchup, oyster sauce and gochujang, can be made from something else when the mod for the usual ingredients is missing.
+- Dishes and ingredients you already have stay as they are.
+
 ## The new 0.x.y numbers
 
 On 2026-12-29 the version numbers moved to the `0.x.y` form. 1.3.0 became 0.1.3, 1.2.0 became 0.1.2, and Currency Reform 2.2.0 became 0.2.2. Only the numbers changed; the mods work the same. 1.0.0 is kept for the official release.

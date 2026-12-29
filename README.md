@@ -36,7 +36,7 @@
 | [Cash Crops](cash-crops/README.md) | 실, 염료, 설탕, 기름을 얻는 작물 8종 | 26.3~26.4.1 | 유니버설 | [0.1.3](cash-crops/fabric/26.3-26.4/cash-crops-0.1.3.jar) |
 | [Farming Season](farming-season/README.md) | 사계절과 열대의 우기·건기 | 26.3~26.4.1 | 유니버설 | [0.1.3](farming-season/fabric/26.3-26.4/farming-season-0.1.3.jar) |
 | [Aquaworks](aquaworks/README.md) | 펌프, 파이프, 스프링클러로 밭에 물 주기 | 26.1~26.4.1<br>1.21.11 | 유니버설 | [0.1.3](aquaworks/fabric/26.1-26.4/aquaworks-0.1.3.jar)<br>[1.21.11용](aquaworks/fabric/1.21.11/aquaworks-0.1.2+1.21.11.jar) |
-| [Thousand Dishes](thousand-dishes/README.md) | 요리 도구 10가지로 만드는 세계 요리 1183가지 | 26.4~26.4.1 | 유니버설 | [0.1.3](thousand-dishes/fabric/26.4/thousand-dishes-0.1.3.jar) |
+| [Thousand Dishes](thousand-dishes/README.md) | 요리 도구 10가지로 만드는 세계 요리 1183가지 | 26.4~26.4.1 | 유니버설 | [0.1.4](thousand-dishes/fabric/26.4/thousand-dishes-0.1.4.jar) |
 | [Bountiful Seas](bountiful-seas/README.md) | 지형마다 다른 물고기와 해산물 78종, 해초 6종 | 26.4~26.4.1 | 유니버설 | [0.1.2](bountiful-seas/fabric/26.4/bountiful-seas-0.1.2.jar) |
 
 ### 주민
@@ -98,7 +98,7 @@ flowchart LR
 | Farming Season | 작물 모드 6개 | 제철에만 자랍니다 |
 | Farming Season | Bountiful Seas | 해초가 제철에 1.5배로, 아니면 절반으로 자랍니다 |
 | Aquaworks | 작물 모드 6개 | 스프링클러로 빨리 자랍니다. 나무와 버섯은 빨라지지 않습니다 |
-| 작물 모드 6개, Bountiful Seas | Thousand Dishes | 만들 수 있는 요리가 159가지에서 1183가지로 늘어납니다 |
+| 작물 모드 6개, Bountiful Seas | Thousand Dishes | 만들 수 있는 요리가 119가지에서 1183가지로 늘어납니다 |
 | 작물 모드 6개 | Grindset Villager | 식량창고의 농부가 밭작물을 거둡니다. 나무, 버섯, 물 작물은 거두지 않습니다 |
 | Thousand Dishes | Grindset Villager | 요리사 등록소가 생깁니다 |
 | Currency Reform | 작물 모드 6개, Bountiful Seas, Thousand Dishes, Grindset Villager | 주민과 에메랄드 대신 동전으로 거래합니다 |

@@ -3,7 +3,19 @@
 		{
 			"condition": "fabric:any_mods_loaded",
 			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
 				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
 			]
 		}
 	],

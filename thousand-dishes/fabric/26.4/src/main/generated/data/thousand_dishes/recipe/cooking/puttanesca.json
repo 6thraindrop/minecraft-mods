@@ -3,6 +3,12 @@
 		{
 			"condition": "fabric:any_mods_loaded",
 			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
 				"garden_patch"
 			]
 		},

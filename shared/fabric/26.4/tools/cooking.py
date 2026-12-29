@@ -4,6 +4,8 @@
 결과는 cooking/src/main/generated에 쓰이며, 직접 고치지 않는다.
 """
 import csv
+import functools
+import itertools
 
 import cooking_art as art
 import cooking_blocks
@@ -122,6 +124,27 @@ VANILLA_DISHES = {
     "mushroom_stew": ("냄비", "#버섯, 그릇", 1, ["mushroom_stew"]),
     "beetroot_soup": ("냄비", "비트, 그릇", 1, ["beetroot_soup"]),
     "rabbit_stew": ("냄비", "토끼고기, 감자, 당근, #버섯, 그릇", 1, [f"rabbit_stew_from_{color}_mushroom" for color in ("brown", "red", "shelf")]),
+}
+# 요리.csv의 재료를 구할 수 없을 때만 쓰는 중간 재료의 대체 재료. 실제로도 그렇게 만들어 같은 이름으로 부르는 것만 적고, 나머지는 꺼 둔다
+SUBSTITUTES = {
+    "앤초비": "멸치, 소금, #식용유",
+    "고추장": "고춧가루, 밀, 꿀, 소금",
+    "양념장": "간장, 참기름, 설탕",
+    "데리야키 소스": "간장, 꿀",
+    "쯔유": "간장, 말린 켈프, 설탕",
+    "케첩": "비트, 식초, 설탕",
+    "돈가스 소스": "케첩, 사과, 식초, 설탕",
+    "바비큐 소스": "케첩, 식초, 꿀",
+    "우스터소스": "생선 액젓, 사과, 식초, 설탕",
+    "굴소스": "#버섯, 간장, 설탕, 소금, 전분",
+    "고추기름": "#볶음 기름, 고춧가루, 대파",
+    "그린 커리 페이스트": "레몬그라스, 고추, 고수, 마늘, 소금",
+    "땅콩 소스": "땅콩, 간장, 설탕",
+    "살사": "토마토, 양파, 고추, 식초, 소금",
+    "몰레 소스": "코코아, 고추, 호박씨",
+    "바질 페스토": "바질, 호박씨, 치즈, 마늘, #식용유",
+    "허브 버터": "버터, 파슬리, 소금",
+    "타마린드 처트니": "타마린드, 설탕, 소금",
 }
 MATERIALS = ("가공 재료", "양념·소스")
 DRINKS = ("음료", "술")
@@ -395,34 +418,63 @@ def main():
     for group, members in GROUPS.values():
         module.data(f"tags/item/{group}", {"values": [entry(name) for name in members.split(",")]})
 
-    def needs(row):
-        """조리법이 생기는 데 필요한 모드들. 묶음마다 그 가운데 하나는 있어야 한다. 중간 재료는 요리사에게 살 수 있으므로 따지지 않는다."""
-        found = set()
-        for name in row["재료"].split(", "):
-            if name in foods and foods[name]["분류"] not in MATERIALS:
-                found |= needs(foods[name])
-            elif mods := resolve(name)[1]:
-                found.add(tuple(mods))
-        return found
+    def smallest(found):
+        """다른 묶음이 채워지면 저절로 채워지는 묶음은 뺀다."""
+        found = set(found)
+        return frozenset(mods for mods in found if not any(other < mods for other in found))
+
+    def any_of(choices):
+        """여럿 가운데 하나만 구할 수 있어도 될 때 필요한 모드들. 저마다 묶음을 하나씩 골라 합친다."""
+        return smallest(frozenset().union(*chosen) for chosen in itertools.product(*choices))
+
+    def all_of(names):
+        """재료를 모두 구하는 데 필요한 모드들."""
+        return smallest(frozenset().union(*(sources(name) for name in names.split(", "))))
+
+    @functools.cache
+    def sources(name):
+        """재료를 구하는 데 필요한 모드들. 묶음마다 그 가운데 하나는 있어야 하고, 비었으면 언제나 구할 수 있다. 만들어 쓰는 재료는 그 재료까지 따진다."""
+        if name in GROUPS:
+            return any_of([sources(member) for member in GROUPS[name][1].split(",")])
+        if name in foods:
+            return any_of([all_of(names) for names in (foods[name]["재료"], SUBSTITUTES.get(name)) if names])
+        return frozenset({frozenset(mods)} if (mods := resolve(name)[1]) else ())
+
+    def listed(found):
+        return sorted(sorted(mods) for mods in found)
+
+    def loaded(found):
+        """묶음마다 하나는 깔려 있어야 한다는 데이터 조건들."""
+        return [{"condition": "fabric:any_mods_loaded", "values": mods} for mods in listed(found)]
 
     # 중간 재료와 요리
     ingredients, registered = {}, []
     for row in rows:
         food_id, category, names = row["id"], row["분류"], row["재료"].split(", ")
         ingredients.update(dict.fromkeys(names))
-        mods = sorted(needs(row))
         time = int(row["발효 시간"].removesuffix("분")) * 1200 if row["도구"] == "발효통" else TIMES[row["도구"]]
-        module.data(f"recipe/cooking/{food_id}", {
-            **({"fabric:load_conditions": [{"condition": "fabric:any_mods_loaded", "values": list(any_of)} for any_of in mods]} if mods else {}),
-            "type": f"{ID}:cooking",
-            "tool": TOOLS[row["도구"]],
-            "ingredients": [resolve(name)[0] for name in names],
-            "time": time,
-            **({"by_hand": True} if food_id in BY_HAND else {}),
-            "result": {"id": f"{ID}:{food_id}", "count": SAUCES_AT_ONCE if category == "양념·소스" else MATERIALS_AT_ONCE.get(food_id, 1)},
-        })
+        conditions = loaded(all_of(row["재료"]))
+
+        def recipe(path, names, conditions):
+            module.data(f"recipe/cooking/{path}", {
+                **({"fabric:load_conditions": conditions} if conditions else {}),
+                "type": f"{ID}:cooking",
+                "tool": TOOLS[row["도구"]],
+                "ingredients": [resolve(name)[0] for name in names],
+                "time": time,
+                **({"by_hand": True} if food_id in BY_HAND else {}),
+                "result": {"id": f"{ID}:{food_id}", "count": SAUCES_AT_ONCE if category == "양념·소스" else MATERIALS_AT_ONCE.get(food_id, 1)},
+            })
+
+        recipe(food_id, names, conditions)
+        if substitute := SUBSTITUTES.get(row["이름"]):
+            assert category in MATERIALS and conditions, f"{row['이름']}은 언제나 만들 수 있거나 중간 재료가 아니다"
+            # 조리법은 언제나 하나만 켠다
+            instead = {"condition": "fabric:not", "value": {"condition": "fabric:and", "values": conditions}}
+            ingredients.update(dict.fromkeys(substitute.split(", ")))
+            recipe(f"{food_id}_substitute", substitute.split(", "), [*loaded(all_of(substitute)), instead])
         module.name("item", food_id, english(food_id), row["이름"])
-        food = {"id": food_id, "needs": mods, **({"country": COUNTRIES[row["나라"]][0]} if row["나라"] != "-" else {})}
+        food = {"id": food_id, "needs": listed(sources(row["이름"])), **({"country": COUNTRIES[row["나라"]][0]} if row["나라"] != "-" else {})}
         image, source = art.food_image(food_id)
         module.item_model(food_id, image)
         if source:

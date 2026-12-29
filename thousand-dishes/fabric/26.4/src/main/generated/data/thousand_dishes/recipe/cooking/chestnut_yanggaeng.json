@@ -9,6 +9,12 @@
 		{
 			"condition": "fabric:any_mods_loaded",
 			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
 				"orchardist"
 			]
 		}

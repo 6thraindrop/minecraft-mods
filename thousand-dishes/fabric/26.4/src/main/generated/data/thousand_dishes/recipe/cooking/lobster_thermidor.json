@@ -9,6 +9,12 @@
 		{
 			"condition": "fabric:any_mods_loaded",
 			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
 				"orchardist"
 			]
 		}

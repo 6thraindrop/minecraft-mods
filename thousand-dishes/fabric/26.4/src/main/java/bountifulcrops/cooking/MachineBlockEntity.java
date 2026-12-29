@@ -7,7 +7,6 @@ import java.util.stream.IntStream;
 import java.util.stream.Stream;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.core.Holder;
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -88,8 +87,8 @@ public class MachineBlockEntity extends BaseContainerBlockEntity implements Worl
 			if (id >= View.INGREDIENTS.ordinal()) {
 				return machine.pinnedRecipe().map(CookingRecipe::ingredients)
 					.filter(list -> id - View.INGREDIENTS.ordinal() < list.size())
-					.flatMap(list -> list.get(id - View.INGREDIENTS.ordinal()).items().findFirst())
-					.map(Holder::value).map(BuiltInRegistries.ITEM::getId).orElse(0);
+					.flatMap(list -> BountifulCooking.shown(list.get(id - View.INGREDIENTS.ordinal())).stream().findFirst())
+					.map(BuiltInRegistries.ITEM::getId).orElse(0);
 			}
 			return switch (View.values()[id]) {
 				case PROGRESS -> machine.progress;

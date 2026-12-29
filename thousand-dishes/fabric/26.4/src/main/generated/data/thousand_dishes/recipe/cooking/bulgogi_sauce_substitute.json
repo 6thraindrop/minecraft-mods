@@ -1,0 +1,42 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:not",
+			"value": {
+				"condition": "fabric:and",
+				"values": [
+					{
+						"condition": "fabric:any_mods_loaded",
+						"values": [
+							"gain_grains"
+						]
+					},
+					{
+						"condition": "fabric:any_mods_loaded",
+						"values": [
+							"garden_patch"
+						]
+					}
+				]
+			}
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"thousand_dishes:soy_sauce",
+		"thousand_dishes:sesame_oil",
+		"minecraft:sugar"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:bulgogi_sauce",
+		"count": 2
+	}
+}

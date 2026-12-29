@@ -3,6 +3,12 @@
 		{
 			"condition": "fabric:any_mods_loaded",
 			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
 				"spice_route"
 			]
 		}

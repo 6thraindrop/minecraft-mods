@@ -3,8 +3,7 @@
 		{
 			"condition": "fabric:any_mods_loaded",
 			"values": [
-				"gain_grains",
-				"orchardist"
+				"gain_grains"
 			]
 		}
 	],

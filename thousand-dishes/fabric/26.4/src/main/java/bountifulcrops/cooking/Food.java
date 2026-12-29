@@ -34,7 +34,7 @@ import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
 /**
  * 요리.csv의 중간 재료나 요리 하나.
  *
- * @param needs 만드는 데 필요한 모드. 안쪽 목록마다 하나는 있어야 한다
+ * @param needs 만드는 데 필요한 모드. 만들어 쓰는 재료에 필요한 모드까지 들어 있고, 안쪽 목록마다 하나는 있어야 한다
  * @param country 어느 나라 요리인지. 정하기 애매하면 비어 있다
  * @param grade 중간 재료는 등급이 없다
  * @param nutrition 0이면 먹을 수 없는 중간 재료
@@ -81,9 +81,9 @@ public record Food(
 		return this.nutrition > 0;
 	}
 
-	/** 깔린 모드의 재료로 만들 수 있는지. 중간 재료는 요리사에게 살 수 있으므로 언제나 있다. */
+	/** 깔린 모드의 재료로 만들 수 있는지. 만들 수 없으면 목록에도 나오지 않고 요리사도 다루지 않는다. */
 	public boolean isAvailable() {
-		return !this.isDish() || this.needs.stream().allMatch(anyOf -> anyOf.stream().anyMatch(FabricLoader.getInstance()::isModLoaded));
+		return this.needs.stream().allMatch(anyOf -> anyOf.stream().anyMatch(FabricLoader.getInstance()::isModLoaded));
 	}
 
 	Item.Properties properties() {

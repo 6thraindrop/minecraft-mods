@@ -73,13 +73,26 @@ public class CookingRulesTest {
 		expect(test, BountifulCooking.FOODS.size() == 1183 + 73, "요리 1183가지와 중간 재료 73가지가 있어야 한다: " + BountifulCooking.FOODS.size());
 		FabricLoader loader = FabricLoader.getInstance();
 		BountifulCooking.FOODS.forEach((food, item) -> {
-			boolean makeable = food.needs().stream().allMatch(anyOf -> anyOf.stream().anyMatch(loader::isModLoaded));
-			expect(test, recipes.stream().filter(recipe -> recipe.result().typeHolder().value() == item).count() == (makeable ? 1 : 0),
-				item + "의 조리법은 재료를 주는 모드가 있을 때만 하나여야 한다");
+			expect(test, recipes.stream().filter(recipe -> recipe.result().typeHolder().value() == item).count() == (food.isAvailable() ? 1 : 0),
+				item + "의 조리법은 재료를 구할 수 있을 때만 하나여야 한다");
 		});
 		long shown = BountifulCooking.FOODS.keySet().stream().filter(food -> food.isDish() && food.isAvailable()).count();
-		expect(test, shown == (loader.isModLoaded("bountiful_seas") ? 1183 : 902), "깔린 모드로 만들 수 있는 요리의 수가 규칙 문서와 다르다: " + shown);
+		expect(test, shown == (loader.isModLoaded("bountiful_seas") ? 1183 : 882), "깔린 모드로 만들 수 있는 요리의 수가 규칙 문서와 다르다: " + shown);
+		long materials = BountifulCooking.FOODS.keySet().stream().filter(food -> !food.isDish() && food.isAvailable()).count();
+		expect(test, materials == (loader.isModLoaded("bountiful_seas") ? 73 : 68), "깔린 모드로 만들 수 있는 중간 재료의 수가 규칙 문서와 다르다: " + materials);
+		// 대신 쓸 재료가 마땅하지 않은 것은 낚시 모드가 있을 때만 켜진다
+		boolean fishing = loader.isModLoaded("bountiful_seas");
+		for (String id : List.of("salted_shrimp", "xo_sauce", "anchovy_broth", "shrimp_paste")) {
+			expect(test, BountifulCooking.FOODS.keySet().stream().filter(food -> food.id().equals(id)).allMatch(food -> food.isAvailable() == fishing), id + "은(는) 낚시 모드가 있을 때만 켜져야 한다");
+		}
+		// 굴이 없으면 버섯으로 굴소스를, 앤초비가 없으면 생선 액젓으로 우스터소스를 만든다
+		usesInstead(test, recipes, "oyster_sauce", Items.BROWN_MUSHROOM, !fishing);
+		usesInstead(test, recipes, "worcestershire_sauce", Items.APPLE, !fishing);
+		// 원래 재료를 구할 수 있으면 대체 재료는 쓰지 않는다
+		usesInstead(test, recipes, "ketchup", Items.BEETROOT, false);
+		usesInstead(test, recipes, "tsuyu", Items.DRIED_KELP, false);
 		for (CookingRecipe recipe : recipes) {
+			expect(test, recipe.ingredients().stream().noneMatch(ingredient -> BountifulCooking.shown(ingredient).isEmpty()), recipe.result() + "에 구할 수 없는 재료가 있다");
 			// 재료마다 보기 아이템을 하나씩 넣으면 다른 요리가 아니라 바로 그 요리가 나와야 한다
 			List<ItemStack> stacks = recipe.ingredients().stream().map(ingredient -> new ItemStack(ingredient.items().findFirst().orElseThrow())).toList();
 			expect(test, stacks.stream().allMatch(stack -> stack.is(BountifulCooking.INGREDIENTS)), recipe.result() + "의 재료를 도구가 받지 않는다");
@@ -87,6 +100,12 @@ public class CookingRulesTest {
 			expect(test, found.isPresent() && found.get().value() == recipe, recipe.result() + "의 재료로 다른 요리가 나온다");
 		}
 		test.succeed();
+	}
+
+	private static void usesInstead(final GameTestHelper test, final List<CookingRecipe> recipes, final String id, final Item substitute, final boolean expected) {
+		List<CookingRecipe> found = recipes.stream().filter(recipe -> recipe.result().typeHolder().is(BountifulCooking.id(id))).toList();
+		expect(test, found.size() == 1 && found.getFirst().ingredients().stream().anyMatch(ingredient -> ingredient.test(new ItemStack(substitute))) == expected,
+			id + (expected ? "은(는) 대체 재료로 만들어야 한다" : "은(는) 원래 재료로 만들어야 한다"));
 	}
 
 	@GameTest

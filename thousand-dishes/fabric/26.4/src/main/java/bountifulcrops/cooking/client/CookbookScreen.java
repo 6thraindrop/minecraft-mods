@@ -133,7 +133,7 @@ public class CookbookScreen extends Screen {
 
 	/** 이 재료를 만드는 법. 만들어 쓰는 재료가 아니면 없다. */
 	private @Nullable Dish recipeFor(final Ingredient ingredient) {
-		return ingredient.items().count() == 1 ? this.dishes.get(Dish.show(ingredient).getItem()) : null;
+		return BountifulCooking.shown(ingredient).size() == 1 ? this.dishes.get(Dish.show(ingredient).getItem()) : null;
 	}
 
 	/** 마우스가 가리키는 재료의 번호. 없으면 -1이다. */

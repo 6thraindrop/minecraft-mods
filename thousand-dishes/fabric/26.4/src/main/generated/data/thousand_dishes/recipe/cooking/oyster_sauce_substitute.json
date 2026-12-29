@@ -1,0 +1,44 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:not",
+			"value": {
+				"condition": "fabric:and",
+				"values": [
+					{
+						"condition": "fabric:any_mods_loaded",
+						"values": [
+							"bountiful_seas"
+						]
+					},
+					{
+						"condition": "fabric:any_mods_loaded",
+						"values": [
+							"gain_grains"
+						]
+					}
+				]
+			}
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:mushrooms",
+		"thousand_dishes:soy_sauce",
+		"minecraft:sugar",
+		"thousand_dishes:salt",
+		"thousand_dishes:starch"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:oyster_sauce",
+		"count": 2
+	}
+}

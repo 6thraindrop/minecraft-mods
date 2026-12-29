@@ -5,6 +5,18 @@
 			"values": [
 				"bountiful_seas"
 			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
 		}
 	],
 	"type": "thousand_dishes:cooking",

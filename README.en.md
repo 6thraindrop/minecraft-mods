@@ -36,7 +36,7 @@ Environment says where a mod must be installed for multiplayer. In single player
 | [Cash Crops](cash-crops/README.en.md) | 8 crops for string, dye, sugar and oil | 26.3 to 26.4.1 | Universal | [0.1.3](cash-crops/fabric/26.3-26.4/cash-crops-0.1.3.jar) |
 | [Farming Season](farming-season/README.en.md) | Four seasons, plus rainy and dry seasons in the tropics | 26.3 to 26.4.1 | Universal | [0.1.3](farming-season/fabric/26.3-26.4/farming-season-0.1.3.jar) |
 | [Aquaworks](aquaworks/README.en.md) | Water farmland with pumps, pipes and sprinklers | 26.1 to 26.4.1<br>1.21.11 | Universal | [0.1.3](aquaworks/fabric/26.1-26.4/aquaworks-0.1.3.jar)<br>[for 1.21.11](aquaworks/fabric/1.21.11/aquaworks-0.1.2+1.21.11.jar) |
-| [Thousand Dishes](thousand-dishes/README.en.md) | 1183 dishes from around the world, made with 10 kitchen tools | 26.4 to 26.4.1 | Universal | [0.1.3](thousand-dishes/fabric/26.4/thousand-dishes-0.1.3.jar) |
+| [Thousand Dishes](thousand-dishes/README.en.md) | 1183 dishes from around the world, made with 10 kitchen tools | 26.4 to 26.4.1 | Universal | [0.1.4](thousand-dishes/fabric/26.4/thousand-dishes-0.1.4.jar) |
 | [Bountiful Seas](bountiful-seas/README.en.md) | 78 fish and seafood that depend on where you fish, plus 6 seaweeds | 26.4 to 26.4.1 | Universal | [0.1.2](bountiful-seas/fabric/26.4/bountiful-seas-0.1.2.jar) |
 
 ### Villagers
@@ -98,7 +98,7 @@ flowchart LR
 | Farming Season | Six crop mods | Crops grow only in season |
 | Farming Season | Bountiful Seas | Seaweed grows 1.5 times as fast in season and half as fast out of season |
 | Aquaworks | Six crop mods | Sprinklers make crops grow faster, except trees and mushrooms |
-| Six crop mods, Bountiful Seas | Thousand Dishes | The number of dishes you can make goes from 159 to 1183 |
+| Six crop mods, Bountiful Seas | Thousand Dishes | The number of dishes you can make goes from 119 to 1183 |
 | Six crop mods | Grindset Villager | Farmers at the Granary harvest field crops, but not trees, mushrooms or water crops |
 | Thousand Dishes | Grindset Villager | Adds a registry for cooks |
 | Currency Reform | Six crop mods, Bountiful Seas, Thousand Dishes, Grindset Villager | Villagers trade with coins instead of emeralds |
