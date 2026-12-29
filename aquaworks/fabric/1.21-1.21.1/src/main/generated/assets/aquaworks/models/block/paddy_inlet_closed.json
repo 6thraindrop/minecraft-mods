@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/orientable_with_bottom",
+	"textures": {
+		"front": "aquaworks:block/paddy_inlet_closed",
+		"side": "aquaworks:block/paddy_inlet_side",
+		"top": "aquaworks:block/paddy_inlet_side",
+		"bottom": "aquaworks:block/paddy_inlet_side"
+	}
+}

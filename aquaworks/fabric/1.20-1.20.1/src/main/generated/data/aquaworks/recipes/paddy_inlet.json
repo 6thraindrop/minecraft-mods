@@ -1,0 +1,23 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"CCC",
+		" V ",
+		" P "
+	],
+	"key": {
+		"C": {
+			"item": "minecraft:copper_ingot"
+		},
+		"V": {
+			"item": "aquaworks:valve"
+		},
+		"P": {
+			"item": "aquaworks:water_pipe"
+		}
+	},
+	"result": {
+		"item": "aquaworks:paddy_inlet",
+		"count": 1
+	}
+}

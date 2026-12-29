@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"MMM",
+		" B "
+	],
+	"key": {
+		"M": {
+			"item": "minecraft:diamond"
+		},
+		"B": {
+			"item": "aquaworks:golden_sprinkler"
+		}
+	},
+	"result": {
+		"id": "aquaworks:diamond_sprinkler",
+		"count": 1
+	}
+}

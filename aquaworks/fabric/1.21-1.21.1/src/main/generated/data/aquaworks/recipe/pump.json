@@ -1,0 +1,23 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"CTC",
+		"CBC",
+		"CCC"
+	],
+	"key": {
+		"C": {
+			"item": "minecraft:copper_ingot"
+		},
+		"T": {
+			"item": "minecraft:piston"
+		},
+		"B": {
+			"item": "minecraft:bucket"
+		}
+	},
+	"result": {
+		"id": "aquaworks:pump",
+		"count": 1
+	}
+}

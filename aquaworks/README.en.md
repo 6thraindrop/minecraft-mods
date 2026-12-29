@@ -4,10 +4,15 @@
 
 Water farmland with pumps, pipes and sprinklers
 
-**Minecraft:** 26.1 to 26.4.1 and 1.21.11 (Fabric)<br>
-**Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [aquaworks-0.1.3.jar](fabric/26.1-26.4/aquaworks-0.1.3.jar)<br>
-**Download for 1.21.11:** [aquaworks-0.1.2+1.21.11.jar](fabric/1.21.11/aquaworks-0.1.2+1.21.11.jar)
+**Minecraft:** 26.1 to 26.4.1, 1.21.11, 1.21 to 1.21.1, 1.20 to 1.20.1 (Fabric)<br>
+**Environment:** Universal (needed on both the server and the client)
+
+| Minecraft | Download |
+|---|---|
+| 26.1 to 26.4.1 | [aquaworks-0.1.3.jar](fabric/26.1-26.4/aquaworks-0.1.3.jar) |
+| 1.21.11 | [aquaworks-0.1.2+1.21.11.jar](fabric/1.21.11/aquaworks-0.1.2+1.21.11.jar) |
+| 1.21 to 1.21.1 | [aquaworks-0.1.3+1.21.1.jar](fabric/1.21-1.21.1/aquaworks-0.1.3+1.21.1.jar) |
+| 1.20 to 1.20.1 | [aquaworks-0.1.3+1.20.1.jar](fabric/1.20-1.20.1/aquaworks-0.1.3+1.20.1.jar) |
 
 Keep farmland wet without digging channels, and grow crops a little faster. Vanilla crops benefit too.
 
@@ -37,6 +42,8 @@ Keep farmland wet without digging channels, and grow crops a little faster. Vani
 - **Water Tank:** holds 120 blocks of water from rain, pumps or buckets and never freezes. A pump next to it uses the stored water.
 - **Paddy Inlet:** floods and drains a closed paddy of up to 256 blocks, for water crops such as rice.
 
+On 1.21.1 and older, the light of a running pump does not glow in the dark. The texture still changes.
+
 ## Recipes
 
 | Result | Ingredients |
@@ -54,7 +61,7 @@ Keep farmland wet without digging channels, and grow crops a little faster. Vani
 
 You need:
 
-- Minecraft Java Edition 26.1 to 26.4.1, or 1.21.11. These are two different files, so pick the one for your version
+- Minecraft Java Edition 26.1 to 26.4.1, 1.21.11, 1.21 to 1.21.1, 1.20 to 1.20.1. Each has its own file, so pick the one for your version
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 

@@ -1,0 +1,274 @@
+package heartyappetite.test;
+
+import com.mojang.authlib.GameProfile;
+import heartyappetite.Appetite;
+import java.util.UUID;
+import net.fabricmc.fabric.api.gametest.v1.FabricGameTest;
+import net.minecraft.gametest.framework.GameTest;
+import net.minecraft.gametest.framework.GameTestAssertException;
+import net.minecraft.gametest.framework.GameTestHelper;
+import net.minecraft.network.Connection;
+import net.minecraft.network.protocol.PacketFlow;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.network.ServerGamePacketListenerImpl;
+import net.minecraft.world.Difficulty;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.food.FoodData;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.GameType;
+import net.minecraft.world.phys.Vec3;
+
+public class AppetiteTest {
+	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
+	public void maxFoodFollowsMaxHealth(final GameTestHelper test) {
+		int[][] cases = {{20, 20}, {10, 20}, {24, 24}, {40, 40}, {45, 45}, {100, 100}, {1024, 1024}};
+		for (int[] c : cases) {
+			ServerPlayer player = player(test, c[0]);
+			FoodData food = player.getFoodData();
+			equal(test, c[1], ((Appetite)food).heartyAppetite$getMaxFood(), "max food at " + c[0] + " max health");
+			food.setFoodLevel(c[1] - 1);
+			expect(test, player.canEat(false), "can eat just below the maximum at " + c[0]);
+			food.eat(8, 1.0F);
+			equal(test, c[1], food.getFoodLevel(), "eating fills up to the maximum at " + c[0]);
+			expect(test, !player.canEat(false), "cannot eat when full at " + c[0]);
+		}
+
+		test.succeed();
+	}
+
+	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
+	public void hungerSpeedFollowsMaxHealth(final GameTestHelper test) {
+		equal(test, 9, foodUsed(test, 20), "food used at 20 max health, as in the game");
+		equal(test, 19, foodUsed(test, 40), "food used at 40 max health");
+		equal(test, 49, foodUsed(test, 100), "food used at 100 max health");
+		equal(test, 99, foodUsed(test, 200), "food used at 200 max health");
+		int most = foodUsed(test, 1024);
+		expect(test, most == 511 || most == 512, "food used at 1024 max health, got " + most);
+		test.succeed();
+	}
+
+	/** Every point of health costs 1.5 food whatever the maximum is. */
+	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
+	public void healingCostStaysAtManyHearts(final GameTestHelper test) {
+		for (int maxHealth : new int[] {40, 100, 200, 400, 1024}) {
+			ServerPlayer player = player(test, maxHealth);
+			FoodData food = set(player, 1, maxHealth, maxHealth);
+			for (int i = 0; i < 2000; i++) {
+				food.tick(player);
+			}
+
+			equal(test, maxHealth, player.getHealth(), "fully healed at " + maxHealth);
+			float cost = (2 * maxHealth - food.getFoodLevel() - food.getSaturationLevel()) / (maxHealth - 1);
+			expect(test, cost > 1.4F && cost < 1.6F, "a point of health costs 1.5 food at " + maxHealth + ", got " + cost);
+		}
+
+		test.succeed();
+	}
+
+	/** The same 40 exhaustion, of which 4 always stays below the limit. */
+	private static int foodUsed(final GameTestHelper test, final int maxHealth) {
+		ServerPlayer player = player(test, maxHealth);
+		FoodData food = set(player, maxHealth, maxHealth, 0);
+		for (int i = 0; i < 40; i++) {
+			player.causeFoodExhaustion(1);
+			food.tick(player);
+		}
+
+		// Little time, because the food has to go as fast as the player gets hungry.
+		for (int i = 0; i < 5; i++) {
+			food.tick(player);
+		}
+
+		return maxHealth - food.getFoodLevel();
+	}
+
+	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
+	public void healsFrom20Food(final GameTestHelper test) {
+		equal(test, 2, healed(test, 40, 20, 0, 80), "slow healing at 20 of 40 food");
+		equal(test, 0, healed(test, 40, 19, 0, 200), "no healing at 19 of 40 food");
+		equal(test, 2, healed(test, 40, 30, 6, 10), "fast healing at 30 of 40 food");
+		equal(test, 1, healed(test, 40, 30, 3, 10), "fast healing with half the saturation");
+		equal(test, 1, healed(test, 20, 20, 6, 10), "fast healing at 20 of 20 food, as in the game");
+		equal(test, 5, healed(test, 100, 20, 0, 80), "slow healing at 20 of 100 food");
+		equal(test, 0, healed(test, 40, 19, 6, 200), "no fast healing at 19 of 40 food");
+		equal(test, 1, healed(test, 20, 20, 0, 80), "slow healing at 20 of 20 food");
+		equal(test, 0, healed(test, 20, 19, 0, 200), "no healing at 19 of 20 food, unlike the game");
+		test.succeed();
+	}
+
+	private static float healed(final GameTestHelper test, final int maxHealth, final int food, final float saturation, final int ticks) {
+		ServerPlayer player = player(test, maxHealth);
+		FoodData data = set(player, 10, food, saturation);
+		for (int i = 0; i < ticks; i++) {
+			data.tick(player);
+		}
+
+		return player.getHealth() - 10;
+	}
+
+	/** Healing makes hungry too, at the same higher speed, but heals as much more. */
+	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
+	public void healingCostFollowsMaxHealth(final GameTestHelper test) {
+		ServerPlayer player = player(test, 40);
+		FoodData food = set(player, 10, 40, 0);
+		for (int i = 0; i < 80 * 4 + 20; i++) {
+			food.tick(player);
+		}
+
+		// 4 times x 6 exhaustion x 2 = 48, minus the 4 that stays: 11 food.
+		equal(test, 18, player.getHealth(), "health after healing four times");
+		equal(test, 40 - 11, food.getFoodLevel(), "food after healing four times at 40 max health");
+
+		// At 20 max health one slow heal takes the food to 19, which stops the healing.
+		player = player(test, 20);
+		food = set(player, 10, 20, 0);
+		for (int i = 0; i < 400; i++) {
+			food.tick(player);
+		}
+
+		equal(test, 11, player.getHealth(), "health with 20 of 20 food and no saturation");
+		equal(test, 19, food.getFoodLevel(), "food with 20 of 20 food and no saturation");
+		test.succeed();
+	}
+
+	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
+	public void losingMaxHealthTakesFood(final GameTestHelper test) {
+		ServerPlayer player = player(test, 40);
+		FoodData food = set(player, 40, 38, 30);
+		player.getAttribute(Attributes.MAX_HEALTH).setBaseValue(20);
+		player.doTick();
+		equal(test, 20, food.getFoodLevel(), "food after losing max health");
+		expect(test, food.getSaturationLevel() <= 20, "saturation fits too");
+		test.succeed();
+	}
+
+	/** After joining, the health from armor is counted only during the first tick. */
+	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
+	public void armorHealthKeepsFoodAfterJoining(final GameTestHelper test) {
+		ItemStack chestplate = new ItemStack(Items.IRON_CHESTPLATE);
+		chestplate.addAttributeModifier(Attributes.MAX_HEALTH, new AttributeModifier("health", 20, AttributeModifier.Operation.ADDITION), EquipmentSlot.CHEST);
+		ServerPlayer player = newPlayer(test);
+		player.setItemSlot(EquipmentSlot.CHEST, chestplate);
+		player.getFoodData().setFoodLevel(38);
+		player.doTick();
+		equal(test, 40, player.getMaxHealth(), "max health with the armor");
+		equal(test, 38, player.getFoodData().getFoodLevel(), "food after the first tick");
+		test.succeed();
+	}
+
+	/** The saturation effect feeds the player before the first tick has found the new maximum. */
+	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
+	public void effectsKeepFoodAfterJoining(final GameTestHelper test) {
+		ServerPlayer player = newPlayer(test);
+		player.getAttribute(Attributes.MAX_HEALTH).setBaseValue(40);
+		player.getFoodData().setFoodLevel(38);
+		player.addEffect(new MobEffectInstance(MobEffects.SATURATION, 100));
+		player.doTick();
+		equal(test, 38, player.getFoodData().getFoodLevel(), "food after the first tick with the saturation effect");
+		player.doTick();
+		equal(test, 39, player.getFoodData().getFoodLevel(), "food after the second tick with the saturation effect");
+		test.succeed();
+	}
+
+	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
+	public void returningFromTheEndKeepsFood(final GameTestHelper test) {
+		ServerPlayer old = player(test, 40);
+		set(old, 40, 38, 30);
+		ServerPlayer player = newPlayer(test);
+		player.restoreFrom(old, true);
+		// The game forgets the maximum health of the old body before 1.21, so mods that raise it do it again.
+		player.getAttribute(Attributes.MAX_HEALTH).setBaseValue(40);
+		player.doTick();
+		equal(test, 38, player.getFoodData().getFoodLevel(), "food after returning from the End");
+		equal(test, 30, player.getFoodData().getSaturationLevel(), "saturation after returning from the End");
+		test.succeed();
+	}
+
+	/** The difficulty is the same for all tests, so it is changed only within this one tick. */
+	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
+	public void peacefulFillsFood(final GameTestHelper test) {
+		Difficulty difficulty = test.getLevel().getDifficulty();
+		test.getLevel().getServer().setDifficulty(Difficulty.PEACEFUL, true);
+		try {
+			ServerPlayer player = player(test, 40);
+			FoodData food = set(player, 40, 30, 15);
+			for (int i = 0; i < 600; i++) {
+				player.tickCount++;
+				player.doTick();
+			}
+
+			equal(test, 40, food.getFoodLevel(), "food in peaceful");
+			// Before 1.20.2 the game does not fill saturation.
+			equal(test, 15, food.getSaturationLevel(), "saturation in peaceful, as in the game");
+		} finally {
+			test.getLevel().getServer().setDifficulty(difficulty, true);
+		}
+
+		test.succeed();
+	}
+
+	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
+	public void fractionsOfHealthAreDropped(final GameTestHelper test) {
+		ServerPlayer player = newPlayer(test);
+		player.getAttribute(Attributes.MAX_HEALTH).setBaseValue(25.5);
+		player.doTick();
+		equal(test, 25, ((Appetite)player.getFoodData()).heartyAppetite$getMaxFood(), "max food at 25.5 max health");
+		test.succeed();
+	}
+
+	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
+	public void respawnStartsWith20Food(final GameTestHelper test) {
+		ServerPlayer old = player(test, 40);
+		set(old, 40, 5, 0);
+		ServerPlayer player = newPlayer(test);
+		player.restoreFrom(old, false);
+		player.getAttribute(Attributes.MAX_HEALTH).setBaseValue(40);
+		player.doTick();
+		equal(test, 40, ((Appetite)player.getFoodData()).heartyAppetite$getMaxFood(), "max food after respawning");
+		equal(test, 20, player.getFoodData().getFoodLevel(), "food after respawning");
+		test.succeed();
+	}
+
+	private static ServerPlayer player(final GameTestHelper test, final int maxHealth) {
+		ServerPlayer player = newPlayer(test);
+		player.getAttribute(Attributes.MAX_HEALTH).setBaseValue(maxHealth);
+		player.setHealth(maxHealth);
+		player.doTick();
+		return player;
+	}
+
+	private static ServerPlayer newPlayer(final GameTestHelper test) {
+		ServerPlayer player = new ServerPlayer(
+			test.getLevel().getServer(), test.getLevel(), new GameProfile(UUID.randomUUID(), "test-mock-player")
+		);
+		// A connection that only keeps the packets.
+		player.connection = new ServerGamePacketListenerImpl(test.getLevel().getServer(), new Connection(PacketFlow.SERVERBOUND), player);
+		player.setGameMode(GameType.SURVIVAL);
+		player.setPos(test.absoluteVec(new Vec3(1.5, 2, 1.5)));
+		return player;
+	}
+
+	private static FoodData set(final ServerPlayer player, final float health, final int food, final float saturation) {
+		player.setHealth(health);
+		player.getFoodData().setFoodLevel(food);
+		player.getFoodData().setSaturation(saturation);
+		return player.getFoodData();
+	}
+
+	private static void equal(final GameTestHelper test, final float expected, final float actual, final String what) {
+		expect(test, Math.abs(expected - actual) < 0.001F, what + ", expected " + expected + " and got " + actual);
+	}
+
+	private static void expect(final GameTestHelper test, final boolean condition, final String what) {
+		if (!condition) {
+			throw new GameTestAssertException("FAILED: " + what);
+		}
+
+		System.out.println("[hearty-appetite-test] ok: " + what);
+	}
+}

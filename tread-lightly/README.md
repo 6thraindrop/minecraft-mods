@@ -4,9 +4,14 @@
 
 경작지가 밟혀도 망가지지 않게 하기
 
-**마인크래프트:** 26.1~26.4.1 (Fabric)<br>
-**환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [tread-lightly-0.1.0.jar](fabric/26.1-26.4/tread-lightly-0.1.0.jar)
+**마인크래프트:** 26.1~26.4.1, 1.21~1.21.1, 1.20~1.20.1 (Fabric)<br>
+**환경:** 유니버설 (서버와 클라이언트 모두 필요)
+
+| 마인크래프트 | 내려받기 |
+|---|---|
+| 26.1~26.4.1 | [tread-lightly-0.1.0.jar](fabric/26.1-26.4/tread-lightly-0.1.0.jar) |
+| 1.21~1.21.1 | [tread-lightly-0.1.0+1.21.1.jar](fabric/1.21-1.21.1/tread-lightly-0.1.0+1.21.1.jar) |
+| 1.20~1.20.1 | [tread-lightly-0.1.0+1.20.1.jar](fabric/1.20-1.20.1/tread-lightly-0.1.0+1.20.1.jar) |
 
 플레이어나 동물이 뛰거나 떨어져도 경작지가 흙으로 바뀌지 않습니다. 다른 모드의 작물을 심은 밭에도 똑같이 듣습니다.
 
@@ -24,7 +29,7 @@
 
 필요한 것:
 
-- Minecraft Java Edition 26.1~26.4.1
+- Minecraft Java Edition 26.1~26.4.1, 1.21~1.21.1, 1.20~1.20.1. 파일이 서로 다르므로 위의 표에서 버전에 맞는 것을 받으세요
 - Fabric Loader 0.20.1 이상
 - [Fabric API](https://modrinth.com/mod/fabric-api): 쓰는 마인크래프트 버전에 맞는 것
 

@@ -4,9 +4,14 @@
 
 Farmland is no longer trampled
 
-**Minecraft:** 26.1 to 26.4.1 (Fabric)<br>
-**Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [tread-lightly-0.1.0.jar](fabric/26.1-26.4/tread-lightly-0.1.0.jar)
+**Minecraft:** 26.1 to 26.4.1, 1.21 to 1.21.1, 1.20 to 1.20.1 (Fabric)<br>
+**Environment:** Universal (needed on both the server and the client)
+
+| Minecraft | Download |
+|---|---|
+| 26.1 to 26.4.1 | [tread-lightly-0.1.0.jar](fabric/26.1-26.4/tread-lightly-0.1.0.jar) |
+| 1.21 to 1.21.1 | [tread-lightly-0.1.0+1.21.1.jar](fabric/1.21-1.21.1/tread-lightly-0.1.0+1.21.1.jar) |
+| 1.20 to 1.20.1 | [tread-lightly-0.1.0+1.20.1.jar](fabric/1.20-1.20.1/tread-lightly-0.1.0+1.20.1.jar) |
 
 Farmland does not turn into dirt when players or animals jump or fall on it. Fields with crops from other mods are protected too.
 
@@ -24,7 +29,7 @@ To turn it off, enter `/gamerule tread_lightly:protect_farmland false`.
 
 You need:
 
-- Minecraft Java Edition 26.1 to 26.4.1
+- Minecraft Java Edition 26.1 to 26.4.1, 1.21 to 1.21.1, 1.20 to 1.20.1. Each has its own file, so pick the one for your version
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 

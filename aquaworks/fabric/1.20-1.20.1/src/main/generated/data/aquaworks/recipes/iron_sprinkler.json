@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"MMM",
+		" B "
+	],
+	"key": {
+		"M": {
+			"item": "minecraft:iron_ingot"
+		},
+		"B": {
+			"item": "aquaworks:copper_sprinkler"
+		}
+	},
+	"result": {
+		"item": "aquaworks:iron_sprinkler",
+		"count": 1
+	}
+}

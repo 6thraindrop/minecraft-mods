@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"M",
+		"B"
+	],
+	"key": {
+		"M": {
+			"item": "minecraft:netherite_ingot"
+		},
+		"B": {
+			"item": "aquaworks:diamond_sprinkler"
+		}
+	},
+	"result": {
+		"id": "aquaworks:netherite_sprinkler",
+		"count": 1
+	}
+}

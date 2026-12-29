@@ -1,0 +1,7 @@
+{
+	"parent": "minecraft:block/cube_column",
+	"textures": {
+		"end": "aquaworks:block/water_tank_end",
+		"side": "aquaworks:block/water_tank_8"
+	}
+}

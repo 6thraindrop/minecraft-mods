@@ -35,8 +35,8 @@ Environment says where a mod must be installed for multiplayer. In single player
 | [Fungi Folk](fungi-folk/README.en.md) | 11 mushrooms grown on logs and substrate | 26.3 to 26.4.1 | Universal | [0.1.6](fungi-folk/fabric/26.3-26.4/fungi-folk-0.1.6.jar) |
 | [Cash Crops](cash-crops/README.en.md) | 8 crops for string, dye, sugar and oil | 26.3 to 26.4.1 | Universal | [0.1.6](cash-crops/fabric/26.3-26.4/cash-crops-0.1.6.jar) |
 | [Farming Season](farming-season/README.en.md) | Four seasons, plus rainy and dry seasons in the tropics | 26.3 to 26.4.1 | Universal | [0.1.6](farming-season/fabric/26.3-26.4/farming-season-0.1.6.jar) |
-| [Aquaworks](aquaworks/README.en.md) | Water farmland with pumps, pipes and sprinklers | 26.1 to 26.4.1<br>1.21.11 | Universal | [0.1.3](aquaworks/fabric/26.1-26.4/aquaworks-0.1.3.jar)<br>[for 1.21.11](aquaworks/fabric/1.21.11/aquaworks-0.1.2+1.21.11.jar) |
-| [Tread Lightly](tread-lightly/README.en.md) | Farmland is no longer trampled | 26.1 to 26.4.1 | Universal | [0.1.0](tread-lightly/fabric/26.1-26.4/tread-lightly-0.1.0.jar) |
+| [Aquaworks](aquaworks/README.en.md) | Water farmland with pumps, pipes and sprinklers | 26.1 to 26.4.1<br>1.21.11<br>1.21 to 1.21.1<br>1.20 to 1.20.1 | Universal | [0.1.3](aquaworks/fabric/26.1-26.4/aquaworks-0.1.3.jar)<br>[for 1.21.11](aquaworks/fabric/1.21.11/aquaworks-0.1.2+1.21.11.jar)<br>[for 1.21 to 1.21.1](aquaworks/fabric/1.21-1.21.1/aquaworks-0.1.3+1.21.1.jar)<br>[for 1.20 to 1.20.1](aquaworks/fabric/1.20-1.20.1/aquaworks-0.1.3+1.20.1.jar) |
+| [Tread Lightly](tread-lightly/README.en.md) | Farmland is no longer trampled | 26.1 to 26.4.1<br>1.21 to 1.21.1<br>1.20 to 1.20.1 | Universal | [0.1.0](tread-lightly/fabric/26.1-26.4/tread-lightly-0.1.0.jar)<br>[for 1.21 to 1.21.1](tread-lightly/fabric/1.21-1.21.1/tread-lightly-0.1.0+1.21.1.jar)<br>[for 1.20 to 1.20.1](tread-lightly/fabric/1.20-1.20.1/tread-lightly-0.1.0+1.20.1.jar) |
 | [Thousand Dishes](thousand-dishes/README.en.md) | 1183 dishes from around the world, made with 10 kitchen tools | 26.4 to 26.4.1 | Universal | [0.1.6](thousand-dishes/fabric/26.4/thousand-dishes-0.1.6.jar) |
 | [Bountiful Seas](bountiful-seas/README.en.md) | 78 fish and seafood that depend on where you fish, plus 6 seaweeds | 26.4 to 26.4.1 | Universal | [0.1.3](bountiful-seas/fabric/26.4/bountiful-seas-0.1.3.jar) |
 
@@ -53,8 +53,8 @@ Environment says where a mod must be installed for multiplayer. In single player
 |---|---|---|---|---|
 | [Patina Circuits](patina-circuits/README.en.md) | Copper wires for walls and ceilings, and one-block logic gates | 26.4 to 26.4.1 | Universal | [0.1.4](patina-circuits/fabric/26.4/patina-circuits-0.1.4.jar) |
 | [Lightpath](lightpath/README.en.md) | Teleport between beacons from the beacon screen | 26.4 to 26.4.1 | Universal | [0.1.2](lightpath/fabric/26.4/lightpath-0.1.2.jar) |
-| [Metabolism Boost](metabolism-boost/README.en.md) | More maximum health means a bigger appetite | 26.1 to 26.4.1<br>1.21.11 | Universal | [0.1.2](metabolism-boost/fabric/26.1-26.4/metabolism-boost-0.1.2.jar)<br>[for 1.21.11](metabolism-boost/fabric/1.21.11/metabolism-boost-0.1.2+1.21.11.jar) |
-| [Too Many Hearts](too-many-hearts/README.en.md) | Health and hunger as bars with numbers | 26.1 to 26.4.1<br>1.21.11 | Client | [0.1.2](too-many-hearts/fabric/26.1-26.4/too-many-hearts-0.1.2.jar)<br>[for 1.21.11](too-many-hearts/fabric/1.21.11/too-many-hearts-0.1.2+1.21.11.jar) |
+| [Metabolism Boost](metabolism-boost/README.en.md) | More maximum health means a bigger appetite | 26.1 to 26.4.1<br>1.21.11<br>1.21 to 1.21.1<br>1.20 to 1.20.1 | Universal | [0.1.2](metabolism-boost/fabric/26.1-26.4/metabolism-boost-0.1.2.jar)<br>[for 1.21.11](metabolism-boost/fabric/1.21.11/metabolism-boost-0.1.2+1.21.11.jar)<br>[for 1.21 to 1.21.1](metabolism-boost/fabric/1.21-1.21.1/metabolism-boost-0.1.2+1.21.1.jar)<br>[for 1.20 to 1.20.1](metabolism-boost/fabric/1.20-1.20.1/metabolism-boost-0.1.2+1.20.1.jar) |
+| [Too Many Hearts](too-many-hearts/README.en.md) | Health and hunger as bars with numbers | 26.1 to 26.4.1<br>1.21.11<br>1.21 to 1.21.1<br>1.20 to 1.20.1 | Client | [0.1.2](too-many-hearts/fabric/26.1-26.4/too-many-hearts-0.1.2.jar)<br>[for 1.21.11](too-many-hearts/fabric/1.21.11/too-many-hearts-0.1.2+1.21.11.jar)<br>[for 1.21 to 1.21.1](too-many-hearts/fabric/1.21-1.21.1/too-many-hearts-0.1.2+1.21.1.jar)<br>[for 1.20 to 1.20.1](too-many-hearts/fabric/1.20-1.20.1/too-many-hearts-0.1.2+1.20.1.jar) |
 
 ## Installation
 
@@ -126,7 +126,7 @@ If that does not help, open an [issue](../../issues) with your Minecraft version
 
 ### Folders
 
-Everything is sorted by `mod/mod loader/Minecraft version/files`. A version folder is named after the versions its file runs on: `26.1-26.4` means 26.1 to 26.4.1, and `1.21.11` means only 1.21.11.
+Everything is sorted by `mod/mod loader/Minecraft version/files`. A version folder is named after the versions its file runs on: `26.1-26.4` means 26.1 to 26.4.1, `1.21-1.21.1` means 1.21 and 1.21.1, and `1.21.11` means only 1.21.11.
 
 ```
 bountiful-seas/
@@ -145,7 +145,7 @@ bountiful-seas/
 You need Java 25. On Windows use `gradlew.bat` instead of `./gradlew`.
 
 - For Picky Climate, the six crop mods, Farming Season, Aquaworks, Tread Lightly and Thousand Dishes, run `./gradlew build` in the top folder.
-- For the others and the 1.21.11 versions, run `./gradlew build` in `<mod>/fabric/<version>`.
+- For the others and every version older than 26.1, run `./gradlew build` in `<mod>/fabric/<version>`.
 
 ## License
 

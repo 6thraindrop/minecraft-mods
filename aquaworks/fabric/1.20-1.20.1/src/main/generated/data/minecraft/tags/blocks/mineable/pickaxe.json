@@ -1,0 +1,14 @@
+{
+	"values": [
+		"aquaworks:pump",
+		"aquaworks:water_pipe",
+		"aquaworks:valve",
+		"aquaworks:water_tank",
+		"aquaworks:paddy_inlet",
+		"aquaworks:copper_sprinkler",
+		"aquaworks:iron_sprinkler",
+		"aquaworks:golden_sprinkler",
+		"aquaworks:diamond_sprinkler",
+		"aquaworks:netherite_sprinkler"
+	]
+}

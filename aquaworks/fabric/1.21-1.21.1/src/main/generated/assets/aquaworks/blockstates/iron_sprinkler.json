@@ -1,0 +1,30 @@
+{
+	"variants": {
+		"facing=up": {
+			"model": "aquaworks:block/iron_sprinkler"
+		},
+		"facing=down": {
+			"model": "aquaworks:block/iron_sprinkler",
+			"x": 180
+		},
+		"facing=north": {
+			"model": "aquaworks:block/iron_sprinkler",
+			"x": 90
+		},
+		"facing=south": {
+			"model": "aquaworks:block/iron_sprinkler",
+			"x": 90,
+			"y": 180
+		},
+		"facing=west": {
+			"model": "aquaworks:block/iron_sprinkler",
+			"x": 90,
+			"y": 270
+		},
+		"facing=east": {
+			"model": "aquaworks:block/iron_sprinkler",
+			"x": 90,
+			"y": 90
+		}
+	}
+}

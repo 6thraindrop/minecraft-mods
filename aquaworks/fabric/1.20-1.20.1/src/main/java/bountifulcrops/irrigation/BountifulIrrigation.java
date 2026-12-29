@@ -1,0 +1,111 @@
+package bountifulcrops.irrigation;
+
+import java.util.List;
+import java.util.function.Function;
+import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityTypeBuilder;
+import net.minecraft.ChatFormatting;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
+import org.jetbrains.annotations.Nullable;
+
+/** 펌프, 파이프, 밸브, 물탱크, 논 급수구, 스프링클러를 등록한다. */
+public class BountifulIrrigation implements ModInitializer {
+	public static final String ID = "aquaworks";
+
+	public static final Block PUMP = register(
+		"pump", PumpBlock::new, metal(MapColor.COLOR_ORANGE).pushReaction(PushReaction.BLOCK), "pump", PumpBlockEntity.REACH
+	);
+	public static final Block PIPE = register("water_pipe", WaterPipeBlock::new, metal(MapColor.COLOR_ORANGE), null);
+	public static final Block VALVE = register("valve", ValveBlock::new, metal(MapColor.COLOR_ORANGE), "valve");
+	public static final Block TANK = register(
+		"water_tank", WaterTankBlock::new, metal(MapColor.COLOR_ORANGE).pushReaction(PushReaction.BLOCK), "water_tank", WaterTankBlockEntity.CAPACITY
+	);
+	public static final Block INLET = register(
+		"paddy_inlet", PaddyInletBlock::new, metal(MapColor.COLOR_ORANGE).pushReaction(PushReaction.BLOCK), "paddy_inlet", Paddy.LARGEST
+	);
+	/** 급수구만 놓을 수 있어 아이템이 없다. */
+	public static final Block PADDY_WATER = Registry.register(
+		BuiltInRegistries.BLOCK, id("paddy_water"), new PaddyWaterBlock(BlockBehaviour.Properties.copy(Blocks.WATER))
+	);
+	public static final Block COPPER_SPRINKLER = sprinkler("copper_sprinkler", 1, 10, MapColor.COLOR_ORANGE);
+	public static final Block IRON_SPRINKLER = sprinkler("iron_sprinkler", 2, 20, MapColor.METAL);
+	public static final Block GOLDEN_SPRINKLER = sprinkler("golden_sprinkler", 3, 30, MapColor.GOLD);
+	public static final Block DIAMOND_SPRINKLER = sprinkler("diamond_sprinkler", 4, 40, MapColor.DIAMOND);
+	public static final Block NETHERITE_SPRINKLER = sprinkler("netherite_sprinkler", 7, 50, MapColor.COLOR_BLACK);
+	private static final List<Block> SPRINKLERS = List.of(COPPER_SPRINKLER, IRON_SPRINKLER, GOLDEN_SPRINKLER, DIAMOND_SPRINKLER, NETHERITE_SPRINKLER);
+
+	public static final BlockEntityType<PumpBlockEntity> PUMP_ENTITY = Registry.register(
+		BuiltInRegistries.BLOCK_ENTITY_TYPE, id("pump"), FabricBlockEntityTypeBuilder.create(PumpBlockEntity::new, PUMP).build()
+	);
+	public static final BlockEntityType<WaterTankBlockEntity> TANK_ENTITY = Registry.register(
+		BuiltInRegistries.BLOCK_ENTITY_TYPE, id("water_tank"), FabricBlockEntityTypeBuilder.create(WaterTankBlockEntity::new, TANK).build()
+	);
+	public static final BlockEntityType<PaddyInletBlockEntity> INLET_ENTITY = Registry.register(
+		BuiltInRegistries.BLOCK_ENTITY_TYPE, id("paddy_inlet"), FabricBlockEntityTypeBuilder.create(PaddyInletBlockEntity::new, INLET).build()
+	);
+	public static final BlockEntityType<SprinklerBlockEntity> SPRINKLER_ENTITY = Registry.register(
+		BuiltInRegistries.BLOCK_ENTITY_TYPE,
+		id("sprinkler"),
+		FabricBlockEntityTypeBuilder.create(SprinklerBlockEntity::new, SPRINKLERS.toArray(Block[]::new)).build()
+	);
+
+	@Override
+	public void onInitialize() {
+		ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS).register(output -> {
+			List.of(PUMP, PIPE, VALVE, TANK, INLET).forEach(output::accept);
+			SPRINKLERS.forEach(output::accept);
+		});
+	}
+
+	private static ResourceLocation id(final String path) {
+		return new ResourceLocation(ID, path);
+	}
+
+	private static BlockBehaviour.Properties metal(final MapColor color) {
+		return BlockBehaviour.Properties.of().mapColor(color).strength(1.5F, 6.0F).sound(SoundType.COPPER).noOcclusion();
+	}
+
+	/** faster는 작물이 몇 % 더 빨리 자라는지. */
+	private static Block sprinkler(final String name, final int radius, final int faster, final MapColor color) {
+		int width = 2 * radius + 1;
+		// 단단한 블록이 아니면 흐르는 물에 떨어져 나간다
+		BlockBehaviour.Properties metal = metal(color).pushReaction(PushReaction.BLOCK).forceSolidOn();
+		return register(name, properties -> new SprinklerBlock(radius, faster / 100.0F, properties), metal, "sprinkler", width, width, faster);
+	}
+
+	/** tooltip이 있으면 아이템 이름 아래에 그 설명을 붙인다. */
+	private static Block register(
+		final String name, final Function<BlockBehaviour.Properties, Block> factory, final BlockBehaviour.Properties properties, final String tooltip, final Object... numbers
+	) {
+		Block block = Registry.register(BuiltInRegistries.BLOCK, id(name), factory.apply(properties));
+		BlockItem blockItem = new BlockItem(block, new Item.Properties()) {
+			@Override
+			public void appendHoverText(final ItemStack stack, final @Nullable Level level, final List<Component> lines, final TooltipFlag flag) {
+				if (tooltip != null) {
+					lines.add(Component.translatable("tooltip." + ID + "." + tooltip, numbers).withStyle(ChatFormatting.GRAY));
+				}
+				super.appendHoverText(stack, level, lines, flag);
+			}
+		};
+		blockItem.registerBlocks(Item.BY_BLOCK, blockItem);
+		Registry.register(BuiltInRegistries.ITEM, id(name), blockItem);
+		return block;
+	}
+}

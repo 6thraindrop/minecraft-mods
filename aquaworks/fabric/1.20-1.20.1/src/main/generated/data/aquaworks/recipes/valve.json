@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		" L ",
+		"PIP"
+	],
+	"key": {
+		"L": {
+			"item": "minecraft:lever"
+		},
+		"P": {
+			"item": "aquaworks:water_pipe"
+		},
+		"I": {
+			"item": "minecraft:iron_ingot"
+		}
+	},
+	"result": {
+		"item": "aquaworks:valve",
+		"count": 1
+	}
+}

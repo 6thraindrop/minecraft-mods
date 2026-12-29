@@ -1,0 +1,10 @@
+{
+	"schemaVersion": 1,
+	"id": "too_many_hearts_test",
+	"version": "1.0.0",
+	"name": "Too Many Hearts Test",
+	"environment": "*",
+	"entrypoints": {
+		"client": ["statusbars.test.StatusBarsScreens"]
+	}
+}

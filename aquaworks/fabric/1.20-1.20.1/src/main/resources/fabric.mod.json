@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"id": "aquaworks",
+	"version": "${version}",
+	"name": "Aquaworks",
+	"description": "Pumps, pipes, valves and sprinklers that keep farmland wet and help crops grow.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": { "main": ["bountifulcrops.irrigation.BountifulIrrigation"], "client": ["bountifulcrops.irrigation.BountifulIrrigationClient"] },
+	"mixins": ["aquaworks.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": ">=1.20 <1.20.2",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

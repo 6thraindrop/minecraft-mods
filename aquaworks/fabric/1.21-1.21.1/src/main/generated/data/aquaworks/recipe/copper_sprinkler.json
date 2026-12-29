@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"MMM",
+		" B "
+	],
+	"key": {
+		"M": {
+			"item": "minecraft:copper_ingot"
+		},
+		"B": {
+			"item": "aquaworks:water_pipe"
+		}
+	},
+	"result": {
+		"id": "aquaworks:copper_sprinkler",
+		"count": 1
+	}
+}

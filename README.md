@@ -35,8 +35,8 @@
 | [Fungi Folk](fungi-folk/README.md) | 통나무와 배지에서 기르는 버섯 11종 | 26.3~26.4.1 | 유니버설 | [0.1.6](fungi-folk/fabric/26.3-26.4/fungi-folk-0.1.6.jar) |
 | [Cash Crops](cash-crops/README.md) | 실, 염료, 설탕, 기름을 얻는 작물 8종 | 26.3~26.4.1 | 유니버설 | [0.1.6](cash-crops/fabric/26.3-26.4/cash-crops-0.1.6.jar) |
 | [Farming Season](farming-season/README.md) | 사계절과 열대의 우기·건기 | 26.3~26.4.1 | 유니버설 | [0.1.6](farming-season/fabric/26.3-26.4/farming-season-0.1.6.jar) |
-| [Aquaworks](aquaworks/README.md) | 펌프, 파이프, 스프링클러로 밭에 물 주기 | 26.1~26.4.1<br>1.21.11 | 유니버설 | [0.1.3](aquaworks/fabric/26.1-26.4/aquaworks-0.1.3.jar)<br>[1.21.11용](aquaworks/fabric/1.21.11/aquaworks-0.1.2+1.21.11.jar) |
-| [Tread Lightly](tread-lightly/README.md) | 경작지가 밟혀도 망가지지 않게 하기 | 26.1~26.4.1 | 유니버설 | [0.1.0](tread-lightly/fabric/26.1-26.4/tread-lightly-0.1.0.jar) |
+| [Aquaworks](aquaworks/README.md) | 펌프, 파이프, 스프링클러로 밭에 물 주기 | 26.1~26.4.1<br>1.21.11<br>1.21~1.21.1<br>1.20~1.20.1 | 유니버설 | [0.1.3](aquaworks/fabric/26.1-26.4/aquaworks-0.1.3.jar)<br>[1.21.11용](aquaworks/fabric/1.21.11/aquaworks-0.1.2+1.21.11.jar)<br>[1.21~1.21.1용](aquaworks/fabric/1.21-1.21.1/aquaworks-0.1.3+1.21.1.jar)<br>[1.20~1.20.1용](aquaworks/fabric/1.20-1.20.1/aquaworks-0.1.3+1.20.1.jar) |
+| [Tread Lightly](tread-lightly/README.md) | 경작지가 밟혀도 망가지지 않게 하기 | 26.1~26.4.1<br>1.21~1.21.1<br>1.20~1.20.1 | 유니버설 | [0.1.0](tread-lightly/fabric/26.1-26.4/tread-lightly-0.1.0.jar)<br>[1.21~1.21.1용](tread-lightly/fabric/1.21-1.21.1/tread-lightly-0.1.0+1.21.1.jar)<br>[1.20~1.20.1용](tread-lightly/fabric/1.20-1.20.1/tread-lightly-0.1.0+1.20.1.jar) |
 | [Thousand Dishes](thousand-dishes/README.md) | 요리 도구 10가지로 만드는 세계 요리 1183가지 | 26.4~26.4.1 | 유니버설 | [0.1.6](thousand-dishes/fabric/26.4/thousand-dishes-0.1.6.jar) |
 | [Bountiful Seas](bountiful-seas/README.md) | 지형마다 다른 물고기와 해산물 78종, 해초 6종 | 26.4~26.4.1 | 유니버설 | [0.1.3](bountiful-seas/fabric/26.4/bountiful-seas-0.1.3.jar) |
 
@@ -53,8 +53,8 @@
 |---|---|---|---|---|
 | [Patina Circuits](patina-circuits/README.md) | 벽과 천장에 붙는 구리 전선과 한 칸짜리 논리 소자 | 26.4~26.4.1 | 유니버설 | [0.1.4](patina-circuits/fabric/26.4/patina-circuits-0.1.4.jar) |
 | [Lightpath](lightpath/README.md) | 신호기 화면에서 다른 신호기로 순간이동 | 26.4~26.4.1 | 유니버설 | [0.1.2](lightpath/fabric/26.4/lightpath-0.1.2.jar) |
-| [Metabolism Boost](metabolism-boost/README.md) | 최대 체력이 늘면 배고픔 최대치도 늘리기 | 26.1~26.4.1<br>1.21.11 | 유니버설 | [0.1.2](metabolism-boost/fabric/26.1-26.4/metabolism-boost-0.1.2.jar)<br>[1.21.11용](metabolism-boost/fabric/1.21.11/metabolism-boost-0.1.2+1.21.11.jar) |
-| [Too Many Hearts](too-many-hearts/README.md) | 체력과 배고픔을 숫자가 적힌 바로 보기 | 26.1~26.4.1<br>1.21.11 | 클라이언트 | [0.1.2](too-many-hearts/fabric/26.1-26.4/too-many-hearts-0.1.2.jar)<br>[1.21.11용](too-many-hearts/fabric/1.21.11/too-many-hearts-0.1.2+1.21.11.jar) |
+| [Metabolism Boost](metabolism-boost/README.md) | 최대 체력이 늘면 배고픔 최대치도 늘리기 | 26.1~26.4.1<br>1.21.11<br>1.21~1.21.1<br>1.20~1.20.1 | 유니버설 | [0.1.2](metabolism-boost/fabric/26.1-26.4/metabolism-boost-0.1.2.jar)<br>[1.21.11용](metabolism-boost/fabric/1.21.11/metabolism-boost-0.1.2+1.21.11.jar)<br>[1.21~1.21.1용](metabolism-boost/fabric/1.21-1.21.1/metabolism-boost-0.1.2+1.21.1.jar)<br>[1.20~1.20.1용](metabolism-boost/fabric/1.20-1.20.1/metabolism-boost-0.1.2+1.20.1.jar) |
+| [Too Many Hearts](too-many-hearts/README.md) | 체력과 배고픔을 숫자가 적힌 바로 보기 | 26.1~26.4.1<br>1.21.11<br>1.21~1.21.1<br>1.20~1.20.1 | 클라이언트 | [0.1.2](too-many-hearts/fabric/26.1-26.4/too-many-hearts-0.1.2.jar)<br>[1.21.11용](too-many-hearts/fabric/1.21.11/too-many-hearts-0.1.2+1.21.11.jar)<br>[1.21~1.21.1용](too-many-hearts/fabric/1.21-1.21.1/too-many-hearts-0.1.2+1.21.1.jar)<br>[1.20~1.20.1용](too-many-hearts/fabric/1.20-1.20.1/too-many-hearts-0.1.2+1.20.1.jar) |
 
 ## 설치하는 법
 
@@ -126,7 +126,7 @@ Patina Circuits, Lightpath, Tread Lightly는 다른 모드와 이어지는 기�
 
 ### 폴더
 
-`모드/모드 로더/마인크래프트 버전/파일` 순서로 나눕니다. 버전 폴더의 이름은 그 파일이 되는 버전입니다. `26.1-26.4`는 26.1부터 26.4.1까지, `1.21.11`은 1.21.11에서만 됩니다.
+`모드/모드 로더/마인크래프트 버전/파일` 순서로 나눕니다. 버전 폴더의 이름은 그 파일이 되는 버전입니다. `26.1-26.4`는 26.1부터 26.4.1까지, `1.21-1.21.1`은 1.21과 1.21.1에서, `1.21.11`은 1.21.11에서만 됩니다.
 
 ```
 bountiful-seas/
@@ -145,7 +145,7 @@ bountiful-seas/
 Java 25가 필요합니다. Windows에서는 `./gradlew` 대신 `gradlew.bat`을 씁니다.
 
 - Picky Climate, 작물 모드 6개, Farming Season, Aquaworks, Tread Lightly, Thousand Dishes는 맨 위 폴더에서 `./gradlew build`를 실행합니다.
-- 나머지와 1.21.11용은 `모드/fabric/버전` 폴더에서 `./gradlew build`를 실행합니다.
+- 나머지와, 26.1보다 옛 버전용은 `모드/fabric/버전` 폴더에서 `./gradlew build`를 실행합니다.
 
 ## 라이선스
 
