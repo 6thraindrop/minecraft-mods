@@ -1,0 +1,49 @@
+# 옛 파일에서 올릴 때
+
+한국어 | [English](UPDATING.en.md) | [처음으로](README.md)
+
+처음 깔았다면 읽지 않아도 됩니다.
+
+## 올리는 순서
+
+1. 월드를 백업합니다.
+2. `mods` 폴더에서 옛 파일을 지웁니다.
+3. 새 파일을 넣습니다. 작물 모드 6개, Picky Climate, Farming Season은 모두 함께 바꿉니다.
+
+## 0.x.y로 바뀐 번호
+
+2026-12-29에 번호를 `0.x.y` 형식으로 바꿨습니다. 1.3.0은 0.1.3, 1.2.0은 0.1.2, Currency Reform의 2.2.0은 0.2.2가 되었습니다. 번호만 바뀌었고 기능은 같습니다. 1.0.0은 정식으로 공개할 때 씁니다.
+
+- **옛 파일은 `mods` 폴더에서 지워 주세요.** 함께 두면 게임이 번호가 큰 옛 파일을 고릅니다.
+- 작물 모드 6개, Picky Climate, Farming Season은 모두 새 번호로 함께 바꿔 주세요. 옛 번호의 파일과 섞으면 게임이 켜지지 않습니다.
+
+## 옛 1.2.0에서 올릴 때
+
+- 작물 모드와 Farming Season에 Picky Climate가 더는 필요하지 않습니다. 빼면 작물이 어디서나 자랍니다.
+- **옛 1.2.0으로 하던 월드에 놓은 지지대, 온실 블록, 시든 작물은 사라집니다.** ID가 바뀌었기 때문입니다. 가지고 있던 지지대와 온실 블록도 사라집니다.
+- 바닐라 작물 규칙을 켰다면 `shared_soil:vanilla_crop_rules`로 다시 켜 주세요.
+
+## 바뀐 이름
+
+2026-12-28에 Grindset Villager를 뺀 모든 모드의 이름과 ID를 바꿨습니다. 옛 이름의 파일은 지우고 새 파일을 넣어 주세요.
+
+**옛 이름으로 하던 월드는 이어지지 않습니다.** 옛 모드의 블록과 아이템이 사라지므로 새 월드에서 시작하세요.
+
+| 옛 이름 | 새 이름 |
+|---|---|
+| Bountiful Core | Picky Climate |
+| Bountiful Fruits | Orchardist |
+| Bountiful Vegetables | Garden Patch |
+| Bountiful Grains | Gain Grains |
+| Bountiful Herbs | Spice Route |
+| Bountiful Mushrooms | Fungi Folk |
+| Bountiful Other Crops | Cash Crops |
+| Bountiful Seasons | Farming Season |
+| Bountiful Irrigation | Aquaworks |
+| Bountiful Cooking | Thousand Dishes |
+| Bountiful Fishing | Bountiful Seas |
+| Coin & Village Trade | Currency Reform |
+| Useful Copper & Easy Redstone | Patina Circuits |
+| Beacon Teleport | Lightpath |
+| Hearty Appetite | Metabolism Boost |
+| Number Status Bars | Too Many Hearts |

@@ -6,8 +6,8 @@
 
 **마인크래프트:** 26.1~26.4.1, 1.21.11 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [metabolism-boost-1.2.0.jar](fabric/26.1-26.4/metabolism-boost-1.2.0.jar)<br>
-**1.21.11용 내려받기:** [metabolism-boost-1.2.0+1.21.11.jar](fabric/1.21.11/metabolism-boost-1.2.0+1.21.11.jar)
+**내려받기:** [metabolism-boost-0.1.2.jar](fabric/26.1-26.4/metabolism-boost-0.1.2.jar)<br>
+**1.21.11용 내려받기:** [metabolism-boost-0.1.2+1.21.11.jar](fabric/1.21.11/metabolism-boost-0.1.2+1.21.11.jar)
 
 최대 체력이 높을수록 배고픔 최대치와 소모 속도가 함께 올라갑니다. 이 모드가 체력을 늘려 주지는 않습니다. 다른 모드나 명령어로 늘어난 최대 체력에 배고픔을 맞춥니다.
 
@@ -33,7 +33,7 @@
 - Minecraft Java Edition 26.1~26.4.1 또는 1.21.11. 두 파일이 다르므로 버전에 맞는 것을 받으세요
 - Fabric Loader 0.20.1 이상
 
-내려받은 파일을 `mods` 폴더에 넣습니다.
+내려받은 파일을 `mods` 폴더에 넣습니다. 모드를 처음 깐다면 [설치하는 법](../README.md#설치하는-법)을 따라 하세요.
 
 서버에서 쓰려면 서버와 접속하는 사람 모두 깔아야 합니다.
 

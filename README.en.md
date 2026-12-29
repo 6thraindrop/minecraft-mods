@@ -1,105 +1,144 @@
-# Minecraft mods
+# Minecraft Mods Manual
 
 [한국어](README.md) | English
 
-A home for 17 Minecraft mods I made. All of them are for Minecraft Java Edition with Fabric. On 26.4 and 26.4.1 all of them can be installed together; the tables below show which mods also run on older versions.
+The manual and downloads for 17 homemade Minecraft mods. All of them are for Fabric on Minecraft Java Edition. Each mod works on its own, and they work with each other when installed together.
 
-## Mods
+**Contents**
 
-Click a mod for its guide. Environment says where to install a mod for multiplayer. For singleplayer, just install everything on your own computer.
+1. [Choose your mods](#choose-your-mods)
+2. [Installation](#installation)
+3. [What the mods do together](#what-the-mods-do-together)
+4. [Troubleshooting](#troubleshooting)
+5. [Updating from old files](UPDATING.en.md)
+6. [How to grow crops](shared/GROWING.en.md)
+7. [Source code and building](#source-code-and-building)
+
+## Choose your mods
+
+Select a mod's name to open its manual, or its number to get the file.
+
+Environment says where a mod must be installed for multiplayer. In single player, you only install mods on your own computer.
 
 - **Universal:** the server and every player need it.
-- **Client:** only players who want it need it. The server can go without.
+- **Client:** only the players who want it need it. The server does not.
 
 ### Farming and cooking
 
 | Mod | What it does | Minecraft | Environment | Download |
 |---|---|---|---|---|
-| [Picky Climate](picky-climate/README.en.md) | Makes crops grow only in biomes with the right climate | 26.3 to 26.4.1 | Universal | [1.3.0](picky-climate/fabric/26.3-26.4/picky-climate-1.3.0.jar) |
-| [Orchardist](orchardist/README.en.md) | 55 berries, fruit trees and nut trees | 26.3 to 26.4.1 | Universal | [1.3.0](orchardist/fabric/26.3-26.4/orchardist-1.3.0.jar) |
-| [Garden Patch](garden-patch/README.en.md) | 49 leafy greens, roots, fruiting vegetables and wild greens | 26.3 to 26.4.1 | Universal | [1.3.0](garden-patch/fabric/26.3-26.4/garden-patch-1.3.0.jar) |
-| [Gain Grains](gain-grains/README.en.md) | 11 grains, beans and sesame | 26.3 to 26.4.1 | Universal | [1.3.0](gain-grains/fabric/26.3-26.4/gain-grains-1.3.0.jar) |
-| [Spice Route](spice-route/README.en.md) | 30 herbs, spices, tea and coffee | 26.3 to 26.4.1 | Universal | [1.3.0](spice-route/fabric/26.3-26.4/spice-route-1.3.0.jar) |
-| [Fungi Folk](fungi-folk/README.en.md) | 11 mushrooms grown on logs and substrate | 26.3 to 26.4.1 | Universal | [1.3.0](fungi-folk/fabric/26.3-26.4/fungi-folk-1.3.0.jar) |
-| [Cash Crops](cash-crops/README.en.md) | 8 crops for string, dye, sugar and oil | 26.3 to 26.4.1 | Universal | [1.3.0](cash-crops/fabric/26.3-26.4/cash-crops-1.3.0.jar) |
-| [Farming Season](farming-season/README.en.md) | Four seasons, plus rainy and dry seasons in the tropics | 26.3 to 26.4.1 | Universal | [1.3.0](farming-season/fabric/26.3-26.4/farming-season-1.3.0.jar) |
-| [Aquaworks](aquaworks/README.en.md) | Water farmland with pumps, pipes and sprinklers | 26.1 to 26.4.1<br>1.21.11 | Universal | [1.3.0](aquaworks/fabric/26.1-26.4/aquaworks-1.3.0.jar)<br>[for 1.21.11](aquaworks/fabric/1.21.11/aquaworks-1.2.0+1.21.11.jar) |
-| [Thousand Dishes](thousand-dishes/README.en.md) | 1183 dishes from around the world, made with 10 kitchen tools | 26.4 to 26.4.1 | Universal | [1.3.0](thousand-dishes/fabric/26.4/thousand-dishes-1.3.0.jar) |
-| [Bountiful Seas](bountiful-seas/README.en.md) | 78 fish and seafood that depend on where you fish, plus 6 seaweeds | 26.4 to 26.4.1 | Universal | [1.2.0](bountiful-seas/fabric/26.4/bountiful-seas-1.2.0.jar) |
+| [Picky Climate](picky-climate/README.en.md) | Makes crops grow only in biomes with the right climate | 26.3 to 26.4.1 | Universal | [0.1.3](picky-climate/fabric/26.3-26.4/picky-climate-0.1.3.jar) |
+| [Orchardist](orchardist/README.en.md) | 55 berries, fruit trees and nut trees | 26.3 to 26.4.1 | Universal | [0.1.3](orchardist/fabric/26.3-26.4/orchardist-0.1.3.jar) |
+| [Garden Patch](garden-patch/README.en.md) | 49 leafy greens, roots, fruiting vegetables and wild greens | 26.3 to 26.4.1 | Universal | [0.1.3](garden-patch/fabric/26.3-26.4/garden-patch-0.1.3.jar) |
+| [Gain Grains](gain-grains/README.en.md) | 11 grains, beans and sesame | 26.3 to 26.4.1 | Universal | [0.1.3](gain-grains/fabric/26.3-26.4/gain-grains-0.1.3.jar) |
+| [Spice Route](spice-route/README.en.md) | 30 herbs, spices, tea and coffee | 26.3 to 26.4.1 | Universal | [0.1.3](spice-route/fabric/26.3-26.4/spice-route-0.1.3.jar) |
+| [Fungi Folk](fungi-folk/README.en.md) | 11 mushrooms grown on logs and substrate | 26.3 to 26.4.1 | Universal | [0.1.3](fungi-folk/fabric/26.3-26.4/fungi-folk-0.1.3.jar) |
+| [Cash Crops](cash-crops/README.en.md) | 8 crops for string, dye, sugar and oil | 26.3 to 26.4.1 | Universal | [0.1.3](cash-crops/fabric/26.3-26.4/cash-crops-0.1.3.jar) |
+| [Farming Season](farming-season/README.en.md) | Four seasons, plus rainy and dry seasons in the tropics | 26.3 to 26.4.1 | Universal | [0.1.3](farming-season/fabric/26.3-26.4/farming-season-0.1.3.jar) |
+| [Aquaworks](aquaworks/README.en.md) | Water farmland with pumps, pipes and sprinklers | 26.1 to 26.4.1<br>1.21.11 | Universal | [0.1.3](aquaworks/fabric/26.1-26.4/aquaworks-0.1.3.jar)<br>[for 1.21.11](aquaworks/fabric/1.21.11/aquaworks-0.1.2+1.21.11.jar) |
+| [Thousand Dishes](thousand-dishes/README.en.md) | 1183 dishes from around the world, made with 10 kitchen tools | 26.4 to 26.4.1 | Universal | [0.1.3](thousand-dishes/fabric/26.4/thousand-dishes-0.1.3.jar) |
+| [Bountiful Seas](bountiful-seas/README.en.md) | 78 fish and seafood that depend on where you fish, plus 6 seaweeds | 26.4 to 26.4.1 | Universal | [0.1.2](bountiful-seas/fabric/26.4/bountiful-seas-0.1.2.jar) |
 
 ### Villagers
 
 | Mod | What it does | Minecraft | Environment | Download |
 |---|---|---|---|---|
-| [Currency Reform](currency-reform/README.en.md) | Trade with coins instead of emeralds, many trades at a click | 26.4 to 26.4.1 | Universal | [2.2.0](currency-reform/fabric/26.4/currency-reform-2.2.0.jar) |
-| [Grindset Villager](grindset-villager/README.en.md) | Register villagers to trade in one place, put them to work and cut lag | 26.4 to 26.4.1 | Universal | [1.2.0](grindset-villager/fabric/26.4/grindset-villager-1.2.0.jar) |
+| [Currency Reform](currency-reform/README.en.md) | Trade with coins instead of emeralds, many trades at a click | 26.4 to 26.4.1 | Universal | [0.2.2](currency-reform/fabric/26.4/currency-reform-0.2.2.jar) |
+| [Grindset Villager](grindset-villager/README.en.md) | Register villagers to trade in one place, put them to work and cut lag | 26.4 to 26.4.1 | Universal | [0.1.2](grindset-villager/fabric/26.4/grindset-villager-0.1.2.jar) |
 
 ### Redstone and utilities
 
 | Mod | What it does | Minecraft | Environment | Download |
 |---|---|---|---|---|
-| [Patina Circuits](patina-circuits/README.en.md) | Copper wires for walls and ceilings, and one-block logic gates | 26.4 to 26.4.1 | Universal | [1.2.0](patina-circuits/fabric/26.4/patina-circuits-1.2.0.jar) |
-| [Lightpath](lightpath/README.en.md) | Teleport between beacons from the beacon screen | 26.4 to 26.4.1 | Universal | [1.2.0](lightpath/fabric/26.4/lightpath-1.2.0.jar) |
-| [Metabolism Boost](metabolism-boost/README.en.md) | More maximum health means a bigger appetite | 26.1 to 26.4.1<br>1.21.11 | Universal | [1.2.0](metabolism-boost/fabric/26.1-26.4/metabolism-boost-1.2.0.jar)<br>[for 1.21.11](metabolism-boost/fabric/1.21.11/metabolism-boost-1.2.0+1.21.11.jar) |
-| [Too Many Hearts](too-many-hearts/README.en.md) | Health and hunger as bars with numbers | 26.1 to 26.4.1<br>1.21.11 | Client | [1.2.0](too-many-hearts/fabric/26.1-26.4/too-many-hearts-1.2.0.jar)<br>[for 1.21.11](too-many-hearts/fabric/1.21.11/too-many-hearts-1.2.0+1.21.11.jar) |
+| [Patina Circuits](patina-circuits/README.en.md) | Copper wires for walls and ceilings, and one-block logic gates | 26.4 to 26.4.1 | Universal | [0.1.2](patina-circuits/fabric/26.4/patina-circuits-0.1.2.jar) |
+| [Lightpath](lightpath/README.en.md) | Teleport between beacons from the beacon screen | 26.4 to 26.4.1 | Universal | [0.1.2](lightpath/fabric/26.4/lightpath-0.1.2.jar) |
+| [Metabolism Boost](metabolism-boost/README.en.md) | More maximum health means a bigger appetite | 26.1 to 26.4.1<br>1.21.11 | Universal | [0.1.2](metabolism-boost/fabric/26.1-26.4/metabolism-boost-0.1.2.jar)<br>[for 1.21.11](metabolism-boost/fabric/1.21.11/metabolism-boost-0.1.2+1.21.11.jar) |
+| [Too Many Hearts](too-many-hearts/README.en.md) | Health and hunger as bars with numbers | 26.1 to 26.4.1<br>1.21.11 | Client | [0.1.2](too-many-hearts/fabric/26.1-26.4/too-many-hearts-0.1.2.jar)<br>[for 1.21.11](too-many-hearts/fabric/1.21.11/too-many-hearts-0.1.2+1.21.11.jar) |
 
 ## Installation
 
-1. Install [Fabric](https://fabricmc.net/use/installer/). Fabric Loader 0.20.1 or later is required.
-2. Put [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version in your `mods` folder.
-3. Put the mods you want in your `mods` folder.
+1. In the tables above, pick mods that support your Minecraft version. To use all 17 together, you need 26.4 or 26.4.1.
+2. Install [Fabric](https://fabricmc.net/use/installer/) for that version. Fabric Loader 0.20.1 or later is required.
+3. Open your `mods` folder. Create it if it is not there.
+   - Windows: `%APPDATA%\.minecraft\mods`
+   - macOS: `~/Library/Application Support/minecraft/mods`
+   - Linux: `~/.minecraft/mods`
+4. Add [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version. Metabolism Boost alone does not need it.
+5. Add the mod files you downloaded. Delete any older file of the same mod.
+6. Choose the Fabric profile in the launcher and start the game.
 
-All 17 mods work on their own. Installed together, they work with each other. The crop mods are Orchardist, Garden Patch, Gain Grains, Spice Route, Fungi Folk and Cash Crops. See [How to grow crops](shared/GROWING.en.md).
+For multiplayer, put Fabric API and the same universal mods in the server's `mods` folder too.
 
-### Updating from 1.2.0 to 1.3.0
+> Back up your world before adding mods to it. If you remove a mod, its blocks and items disappear.
 
-- Update the six crop mods, Picky Climate and Farming Season to 1.3.0 together. The game does not start if you mix them with 1.2.0.
-- The crop mods and Farming Season no longer need Picky Climate. Without it, crops grow anywhere.
-- **Trellises, Greenhouse Blocks and withered crops placed in a 1.2.0 world disappear**, because their IDs changed. The ones you carry or store disappear too.
-- If you turned on the vanilla crop rule, turn it on again as `shared_soil:vanilla_crop_rules`.
+## What the mods do together
 
-## New names
+No mod needs another one of these mods. The features below appear by themselves when you install both. The six crop mods are Orchardist, Garden Patch, Gain Grains, Spice Route, Fungi Folk and Cash Crops.
 
-On 2026-12-28 every mod except Grindset Villager got a new name and ID. Remove the old files and add the new ones.
+```mermaid
+flowchart LR
+  PC[Picky Climate] -.-> CROPS[Six crop mods]
+  FS[Farming Season] -.-> CROPS
+  AQ[Aquaworks] -.-> CROPS
+  FS -.-> BS[Bountiful Seas]
+  CROPS -.-> TD[Thousand Dishes]
+  BS -.-> TD
+  TD -.-> GV[Grindset Villager]
+  CROPS -.-> GV
+  CR[Currency Reform] -.-> CROPS
+  CR -.-> BS
+  CR -.-> TD
+  CR -.-> GV
+  MB[Metabolism Boost] -.-> TMH[Too Many Hearts]
+```
 
-**Worlds made with the old names do not carry over.** Blocks and items from the old mods disappear, so start a new world.
+| Install | And this mod | Changes like this |
+|---|---|---|
+| Picky Climate | Six crop mods | Crops grow only in biomes with the right climate |
+| Farming Season | Six crop mods | Crops grow only in season |
+| Farming Season | Bountiful Seas | Seaweed grows 1.5 times as fast in season and half as fast out of season |
+| Aquaworks | Six crop mods | Sprinklers make crops grow faster, except trees and mushrooms |
+| Six crop mods, Bountiful Seas | Thousand Dishes | The number of dishes you can make goes from 159 to 1183 |
+| Six crop mods | Grindset Villager | Farmers at the Granary harvest field crops, but not trees, mushrooms or water crops |
+| Thousand Dishes | Grindset Villager | Adds a registry for cooks |
+| Currency Reform | Six crop mods, Bountiful Seas, Thousand Dishes, Grindset Villager | Villagers trade with coins instead of emeralds |
+| Metabolism Boost | Too Many Hearts | The raised food maximum is shown as a number |
 
-| Old name | New name |
+Patina Circuits and Lightpath have no features that depend on other mods.
+
+## Troubleshooting
+
+| Problem | What to do |
 |---|---|
-| Bountiful Core | Picky Climate |
-| Bountiful Fruits | Orchardist |
-| Bountiful Vegetables | Garden Patch |
-| Bountiful Grains | Gain Grains |
-| Bountiful Herbs | Spice Route |
-| Bountiful Mushrooms | Fungi Folk |
-| Bountiful Other Crops | Cash Crops |
-| Bountiful Seasons | Farming Season |
-| Bountiful Irrigation | Aquaworks |
-| Bountiful Cooking | Thousand Dishes |
-| Bountiful Fishing | Bountiful Seas |
-| Coin & Village Trade | Currency Reform |
-| Useful Copper & Easy Redstone | Patina Circuits |
-| Beacon Teleport | Lightpath |
-| Hearty Appetite | Metabolism Boost |
-| Number Status Bars | Too Many Hearts |
+| The game stops with `Incompatible mods found!` | Check that the mods support your Minecraft version and that Fabric API is installed. The crop mods, Picky Climate and Farming Season cannot be mixed with [files that have the old numbers](UPDATING.en.md) |
+| You added a new file, but the game still uses the old version | Delete the older file of that mod from your `mods` folder. Old numbers are higher, so the game picks the old file |
+| Crops do not grow, or they wither | With Picky Climate, check the climate. With Farming Season, check the season. If they do not match, use a [greenhouse](shared/GROWING.en.md#greenhouse) |
+| Mushrooms do not grow | Move them somewhere dark, with a light level of 12 or lower |
+| You cannot craft Greenhouse Blocks | They can be crafted only with Picky Climate or Farming Season |
+| Bread or cake cannot be made in a crafting table | With Thousand Dishes, you make them with [kitchen tools](thousand-dishes/README.en.md) |
+| Villagers do not take emeralds | With Currency Reform, they trade with [coins](currency-reform/README.en.md) |
 
-## Folders
+If that does not help, open an [issue](../../issues) with your Minecraft version, your list of mods and the `logs/latest.log` file.
+
+## Source code and building
+
+### Folders
 
 Everything is sorted by `mod/mod loader/Minecraft version/files`. A version folder is named after the versions its file runs on: `26.1-26.4` means 26.1 to 26.4.1, and `1.21.11` means only 1.21.11.
 
 ```
 bountiful-seas/
-  README.md          Korean guide
-  README.en.md       English guide
+  README.md                      Korean guide
+  README.en.md                   English guide
   fabric/
     26.4/
-      bountiful-seas-1.2.0.jar   the mod
-      src/                          source code
+      bountiful-seas-0.1.2.jar   the mod
+      src/                       source code
 ```
 
 `shared` is not a mod. It holds lists, art tools and automated tests shared by the farming and cooking mods. [How to grow crops](shared/GROWING.en.md) is there too.
 
-## Building
+### Building
 
 You need Java 25. On Windows use `gradlew.bat` instead of `./gradlew`.
 

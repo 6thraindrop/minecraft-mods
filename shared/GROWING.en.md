@@ -4,6 +4,12 @@
 
 These rules are the same in all six crop mods (Orchardist, Garden Patch, Gain Grains, Spice Route, Fungi Folk and Cash Crops). You can install just one of them.
 
+## Getting started
+
+1. Look for wild crops and trees, or break grass to get seeds.
+2. Plant the seeds in farmland. Water crops, climbing crops and mushrooms go [somewhere else](#planting-and-harvesting).
+3. Right-click a grown crop to harvest it.
+
 ## Where and when crops grow
 
 | Installed | Where and when crops grow |

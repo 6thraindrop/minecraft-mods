@@ -6,7 +6,7 @@
 
 **Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [cash-crops-1.3.0.jar](fabric/26.3-26.4/cash-crops-1.3.0.jar)
+**Download:** [cash-crops-0.1.3.jar](fabric/26.3-26.4/cash-crops-0.1.3.jar)
 
 Cotton, flax, ramie and jute become string, indigo becomes blue dye, and sugar beet and stevia become sugar, one for one.
 
@@ -40,9 +40,9 @@ You need:
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 
-Put the downloaded file in your `mods` folder.
+Put the downloaded file in your `mods` folder. New to mods? Follow the [installation steps](../README.en.md#installation).
 
-On a server, both the server and every player need it. When you use it with other crop mods, Picky Climate or Farming Season, all of them must be 1.3.0 or later.
+On a server, both the server and every player need it. When you use it with other crop mods, Picky Climate or Farming Season, all of them must be 0.1.3 or later.
 
 ## License
 

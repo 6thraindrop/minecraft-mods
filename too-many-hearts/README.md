@@ -6,8 +6,8 @@
 
 **마인크래프트:** 26.1~26.4.1, 1.21.11 (Fabric)<br>
 **환경:** 클라이언트 (서버에는 없어도 됨)<br>
-**내려받기:** [too-many-hearts-1.2.0.jar](fabric/26.1-26.4/too-many-hearts-1.2.0.jar)<br>
-**1.21.11용 내려받기:** [too-many-hearts-1.2.0+1.21.11.jar](fabric/1.21.11/too-many-hearts-1.2.0+1.21.11.jar)
+**내려받기:** [too-many-hearts-0.1.2.jar](fabric/26.1-26.4/too-many-hearts-0.1.2.jar)<br>
+**1.21.11용 내려받기:** [too-many-hearts-0.1.2+1.21.11.jar](fabric/1.21.11/too-many-hearts-0.1.2+1.21.11.jar)
 
 하트와 고기 아이콘 대신 숫자가 적힌 바를 보여 줍니다.
 
@@ -32,7 +32,7 @@
 - Fabric Loader 0.20.1 이상
 - [Fabric API](https://modrinth.com/mod/fabric-api): 쓰는 마인크래프트 버전에 맞는 것
 
-내려받은 파일을 `mods` 폴더에 넣습니다.
+내려받은 파일을 `mods` 폴더에 넣습니다. 모드를 처음 깐다면 [설치하는 법](../README.md#설치하는-법)을 따라 하세요.
 
 클라이언트에만 깔면 됩니다. 서버에는 깔아도 되고 안 깔아도 됩니다.
 

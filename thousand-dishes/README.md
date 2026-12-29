@@ -6,7 +6,7 @@
 
 **마인크래프트:** 26.4~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [thousand-dishes-1.3.0.jar](fabric/26.4/thousand-dishes-1.3.0.jar)
+**내려받기:** [thousand-dishes-0.1.3.jar](fabric/26.4/thousand-dishes-0.1.3.jar)
 
 작물, 물고기, 고기로 요리를 만들고 요리사 주민에게 팝니다. 재료가 되는 모드가 깔려 있을 때만 그 요리가 나옵니다.
 
@@ -66,7 +66,7 @@
 - Fabric Loader 0.20.1 이상
 - [Fabric API](https://modrinth.com/mod/fabric-api): 쓰는 마인크래프트 버전에 맞는 것
 
-내려받은 파일을 `mods` 폴더에 넣습니다.
+내려받은 파일을 `mods` 폴더에 넣습니다. 모드를 처음 깐다면 [설치하는 법](../README.md#설치하는-법)을 따라 하세요.
 
 서버에서 쓰려면 서버와 접속하는 사람 모두 깔아야 합니다.
 

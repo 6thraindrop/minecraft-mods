@@ -6,7 +6,7 @@
 
 **마인크래프트:** 26.4~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [grindset-villager-1.2.0.jar](fabric/26.4/grindset-villager-1.2.0.jar)
+**내려받기:** [grindset-villager-0.1.2.jar](fabric/26.4/grindset-villager-0.1.2.jar)
 
 주민에게 자리와 일을 정해 주고, 쓸데없는 행동을 줄여 게임을 가볍게 합니다. 이 모드만으로도 쓸 수 있습니다.
 
@@ -53,7 +53,7 @@
 - Fabric Loader 0.20.1 이상
 - [Fabric API](https://modrinth.com/mod/fabric-api): 쓰는 마인크래프트 버전에 맞는 것
 
-내려받은 파일을 `mods` 폴더에 넣습니다.
+내려받은 파일을 `mods` 폴더에 넣습니다. 모드를 처음 깐다면 [설치하는 법](../README.md#설치하는-법)을 따라 하세요.
 
 서버에서 쓰려면 서버와 접속하는 사람 모두 깔아야 합니다.
 

@@ -6,7 +6,7 @@
 
 **Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [thousand-dishes-1.3.0.jar](fabric/26.4/thousand-dishes-1.3.0.jar)
+**Download:** [thousand-dishes-0.1.3.jar](fabric/26.4/thousand-dishes-0.1.3.jar)
 
 Cook with crops, fish and meat, and sell the dishes to a cook villager. A dish only appears when the mods that provide its ingredients are installed.
 
@@ -66,7 +66,7 @@ You need:
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 
-Put the downloaded file in your `mods` folder.
+Put the downloaded file in your `mods` folder. New to mods? Follow the [installation steps](../README.en.md#installation).
 
 On a server, both the server and every player need it.
 

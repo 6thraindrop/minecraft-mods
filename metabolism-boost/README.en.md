@@ -6,8 +6,8 @@ More maximum health means a bigger appetite
 
 **Minecraft:** 26.1 to 26.4.1 and 1.21.11 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [metabolism-boost-1.2.0.jar](fabric/26.1-26.4/metabolism-boost-1.2.0.jar)<br>
-**Download for 1.21.11:** [metabolism-boost-1.2.0+1.21.11.jar](fabric/1.21.11/metabolism-boost-1.2.0+1.21.11.jar)
+**Download:** [metabolism-boost-0.1.2.jar](fabric/26.1-26.4/metabolism-boost-0.1.2.jar)<br>
+**Download for 1.21.11:** [metabolism-boost-0.1.2+1.21.11.jar](fabric/1.21.11/metabolism-boost-0.1.2+1.21.11.jar)
 
 The more maximum health you have, the more food you can hold and the faster you get hungry. This mod does not raise your health; it matches hunger to health raised by other mods or commands.
 
@@ -33,7 +33,7 @@ You need:
 - Minecraft Java Edition 26.1 to 26.4.1, or 1.21.11. These are two different files, so pick the one for your version
 - Fabric Loader 0.20.1 or later
 
-Put the downloaded file in your `mods` folder.
+Put the downloaded file in your `mods` folder. New to mods? Follow the [installation steps](../README.en.md#installation).
 
 On a server, both the server and every player need it.
 

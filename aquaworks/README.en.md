@@ -6,8 +6,8 @@ Water farmland with pumps, pipes and sprinklers
 
 **Minecraft:** 26.1 to 26.4.1 and 1.21.11 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [aquaworks-1.3.0.jar](fabric/26.1-26.4/aquaworks-1.3.0.jar)<br>
-**Download for 1.21.11:** [aquaworks-1.2.0+1.21.11.jar](fabric/1.21.11/aquaworks-1.2.0+1.21.11.jar)
+**Download:** [aquaworks-0.1.3.jar](fabric/26.1-26.4/aquaworks-0.1.3.jar)<br>
+**Download for 1.21.11:** [aquaworks-0.1.2+1.21.11.jar](fabric/1.21.11/aquaworks-0.1.2+1.21.11.jar)
 
 Keep farmland wet without digging channels, and grow crops a little faster. Vanilla crops benefit too.
 
@@ -58,7 +58,7 @@ You need:
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 
-Put the downloaded file in your `mods` folder.
+Put the downloaded file in your `mods` folder. New to mods? Follow the [installation steps](../README.en.md#installation).
 
 On a server, both the server and every player need it.
 

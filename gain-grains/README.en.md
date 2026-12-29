@@ -6,7 +6,7 @@
 
 **Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [gain-grains-1.3.0.jar](fabric/26.3-26.4/gain-grains-1.3.0.jar)
+**Download:** [gain-grains-0.1.3.jar](fabric/26.3-26.4/gain-grains-0.1.3.jar)
 
 Rice is planted under water 1 block deep. Everything else grows on farmland.
 
@@ -43,9 +43,9 @@ You need:
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 
-Put the downloaded file in your `mods` folder.
+Put the downloaded file in your `mods` folder. New to mods? Follow the [installation steps](../README.en.md#installation).
 
-On a server, both the server and every player need it. When you use it with other crop mods, Picky Climate or Farming Season, all of them must be 1.3.0 or later.
+On a server, both the server and every player need it. When you use it with other crop mods, Picky Climate or Farming Season, all of them must be 0.1.3 or later.
 
 ## License
 

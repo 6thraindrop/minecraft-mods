@@ -1,0 +1,49 @@
+# Updating from old files
+
+[한국어](UPDATING.md) | English | [Back to start](README.en.md)
+
+Skip this page if you are installing the mods for the first time.
+
+## Steps
+
+1. Back up your world.
+2. Delete the old files from your `mods` folder.
+3. Add the new files. Update the six crop mods, Picky Climate and Farming Season together.
+
+## The new 0.x.y numbers
+
+On 2026-12-29 the version numbers moved to the `0.x.y` form. 1.3.0 became 0.1.3, 1.2.0 became 0.1.2, and Currency Reform 2.2.0 became 0.2.2. Only the numbers changed; the mods work the same. 1.0.0 is kept for the official release.
+
+- **Remove the old files from your `mods` folder.** If both are there, the game picks the old file because its number is higher.
+- Update the six crop mods, Picky Climate and Farming Season to the new numbers together. The game does not start if you mix them with files that have the old numbers.
+
+## Updating from the old 1.2.0
+
+- The crop mods and Farming Season no longer need Picky Climate. Without it, crops grow anywhere.
+- **Trellises, Greenhouse Blocks and withered crops placed in an old 1.2.0 world disappear**, because their IDs changed. The ones you carry or store disappear too.
+- If you turned on the vanilla crop rule, turn it on again as `shared_soil:vanilla_crop_rules`.
+
+## New names
+
+On 2026-12-28 every mod except Grindset Villager got a new name and ID. Remove the old files and add the new ones.
+
+**Worlds made with the old names do not carry over.** Blocks and items from the old mods disappear, so start a new world.
+
+| Old name | New name |
+|---|---|
+| Bountiful Core | Picky Climate |
+| Bountiful Fruits | Orchardist |
+| Bountiful Vegetables | Garden Patch |
+| Bountiful Grains | Gain Grains |
+| Bountiful Herbs | Spice Route |
+| Bountiful Mushrooms | Fungi Folk |
+| Bountiful Other Crops | Cash Crops |
+| Bountiful Seasons | Farming Season |
+| Bountiful Irrigation | Aquaworks |
+| Bountiful Cooking | Thousand Dishes |
+| Bountiful Fishing | Bountiful Seas |
+| Coin & Village Trade | Currency Reform |
+| Useful Copper & Easy Redstone | Patina Circuits |
+| Beacon Teleport | Lightpath |
+| Hearty Appetite | Metabolism Boost |
+| Number Status Bars | Too Many Hearts |
