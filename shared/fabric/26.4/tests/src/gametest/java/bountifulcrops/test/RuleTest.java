@@ -23,6 +23,8 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.crafting.CraftingInput;
+import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -93,6 +95,16 @@ abstract class RuleTest {
 
 	static int drops(final GameTestHelper test, final Item item) {
 		return test.getEntities(EntityTypes.ITEM, CROP, 6.0).stream().map(ItemEntity::getItem).filter(stack -> stack.is(item)).mapToInt(ItemStack::getCount).sum();
+	}
+
+	/** 조합대의 왼쪽 위부터 차례로 놓고 만든다. 빈칸은 {@code Items.AIR}로 적는다. */
+	static ItemStack craft(final GameTestHelper test, final Item... items) {
+		List<ItemStack> stacks = new ArrayList<>(Stream.of(items).map(ItemStack::new).toList());
+		while (stacks.size() < 9) {
+			stacks.add(ItemStack.EMPTY);
+		}
+		CraftingInput input = CraftingInput.of(3, 3, stacks);
+		return test.getLevel().recipeAccess().getRecipeFor(RecipeType.CRAFTING, input, test.getLevel()).map(recipe -> recipe.value().assemble(input)).orElse(ItemStack.EMPTY);
 	}
 
 	static int age(final GameTestHelper test, final BlockPos pos) {

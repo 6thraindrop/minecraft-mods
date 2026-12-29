@@ -6,7 +6,7 @@
 
 **Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [orchardist-0.1.3.jar](fabric/26.3-26.4/orchardist-0.1.3.jar)
+**Download:** [orchardist-0.1.4.jar](fabric/26.3-26.4/orchardist-0.1.4.jar)
 
 - Tree fruit grows on the leaves: flower, unripe, ripe. Right-click to pick it and it grows again.
 - Fruit appears on leaves with nothing below them, never on leaves you placed yourself.

@@ -10,6 +10,14 @@ Skip this page if you are installing the mods for the first time.
 2. Delete the old files from your `mods` folder.
 3. Add the new files. Update the six crop mods, Picky Climate and Farming Season together.
 
+## Crop mods, Picky Climate and Farming Season 0.1.4
+
+- 1 magma cream, 1 packed ice and 1 glass now make 2 Greenhouse Blocks. 4 sticks make 2 trellises.
+- A Greenhouse Block now reaches 2 blocks up and down instead of 1. Blocks that do not cover their whole space, such as torches and lanterns, are fine inside a greenhouse.
+- Mushrooms grow twice as fast on substrate.
+- Trellises can only be crafted with Orchardist or Spice Route, because Greenhouse Blocks no longer need them.
+- Greenhouse Blocks and trellises you already placed stay as they are.
+
 ## Thousand Dishes 0.1.4
 
 - Prepared ingredients you cannot make with your installed mods no longer appear, and neither do the dishes that need them. Cooks do not sell those ingredients either. Nothing changes if you have all six crop mods and Bountiful Seas.

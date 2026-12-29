@@ -531,21 +531,22 @@ def generate_core(rows):
     core.asset("blockstates/trellis", {"variants": {"": core.cross("trellis", drawings.trellis())}})
     core.item_model("trellis", drawings.trellis())
     core.data("loot_table/blocks/trellis", table("block", item(f"{CORE}:trellis")))
-    core.recipe("trellis", "minecraft:stick", {"type": "minecraft:crafting_shaped", "pattern": ["# #", " # ", "# #"], "key": {"#": "minecraft:stick"}, "result": {"id": f"{CORE}:trellis", "count": 2}}, mods=trellis_mods + GREENHOUSE_MODS)
+    core.recipe("trellis", "minecraft:stick", {"type": "minecraft:crafting_shaped", "pattern": ["# #", "   ", "# #"], "key": {"#": "minecraft:stick"}, "result": {"id": f"{CORE}:trellis", "count": 2}}, mods=trellis_mods)
     core.name("block", "withered_crop", "Withered Crop", "시든 작물")
     core.asset("blockstates/withered_crop", {"variants": {"": core.cross("withered_crop", drawings.withered())}})
     # 바닐라 작물처럼, 심은 것이 있으면 밭이 말라도 흙으로 돌아가지 않는다
     core.name("block", "greenhouse", "Greenhouse Block", "온실 블록")
-    core.en[f"tooltip.{CORE}.greenhouse"] = "Turns glass blocks within %s×%s, up to 1 block higher or lower, into a greenhouse roof"
-    core.ko[f"tooltip.{CORE}.greenhouse"] = "%s×%s 안에서 위아래 1칸까지의 유리 블록을 온실 지붕으로 만든다"
+    core.en[f"tooltip.{CORE}.greenhouse"] = "Turns glass blocks within %s×%s, up to %s blocks higher or lower, into a greenhouse roof"
+    core.ko[f"tooltip.{CORE}.greenhouse"] = "%s×%s 안에서 위아래 %s칸까지의 유리 블록을 온실 지붕으로 만든다"
     core.texture("block/greenhouse", drawings.greenhouse())
     core.asset("models/block/greenhouse", {"parent": "minecraft:block/cube_all", "textures": {"all": f"{CORE}:block/greenhouse"}})
     core.asset("blockstates/greenhouse", {"variants": {"": {"model": f"{CORE}:block/greenhouse"}}})
     core.asset("items/greenhouse", {"model": {"type": "minecraft:model", "model": f"{CORE}:block/greenhouse"}})
     core.data("loot_table/blocks/greenhouse", table("block", item(f"{CORE}:greenhouse")))
-    core.recipe("greenhouse", f"{CORE}:trellis", {
-        "type": "minecraft:crafting_shaped", "pattern": ["#G#", "GTG", "#G#"],
-        "key": {"#": "#minecraft:planks", "G": "minecraft:glass", "T": f"{CORE}:trellis"}, "result": {"id": f"{CORE}:greenhouse"},
+    # 뜨겁고 투명한 것과 차갑고 투명한 것을 유리에 넣는다
+    core.recipe("greenhouse", "minecraft:magma_cream", {
+        "type": "minecraft:crafting_shapeless", "ingredients": ["minecraft:magma_cream", "minecraft:packed_ice", "minecraft:glass"],
+        "result": {"id": f"{CORE}:greenhouse", "count": 2},
     }, mods=GREENHOUSE_MODS)
     core.data("tags/block/mineable/axe", {"values": [f"{CORE}:greenhouse"]}, "minecraft")
     core.data("tags/block/maintains_farmland", {"values": [f"{CORE}:withered_crop", f"{CORE}:trellis"]}, "minecraft")
@@ -592,6 +593,7 @@ def add_substrate(module):
     module.data("loot_table/blocks/mushroom_substrate", table("block", item(name)))
     module.recipe("mushroom_substrate", "minecraft:bone_meal", {"type": "minecraft:crafting_shapeless", "ingredients": ["#minecraft:logs"] * 4 + ["minecraft:bone_meal"], "result": {"id": name, "count": 4}})
     module.tag(f"{CORE}:block/supports_mushrooms", name)
+    module.tag(f"{CORE}:block/speeds_up_mushrooms", name)
     module.tag("minecraft:block/shovel", name)
 
 

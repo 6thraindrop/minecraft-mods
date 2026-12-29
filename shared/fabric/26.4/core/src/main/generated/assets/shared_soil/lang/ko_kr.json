@@ -2,7 +2,7 @@
 	"block.shared_soil.trellis": "지지대",
 	"block.shared_soil.withered_crop": "시든 작물",
 	"block.shared_soil.greenhouse": "온실 블록",
-	"tooltip.shared_soil.greenhouse": "%s×%s 안에서 위아래 1칸까지의 유리 블록을 온실 지붕으로 만든다",
+	"tooltip.shared_soil.greenhouse": "%s×%s 안에서 위아래 %s칸까지의 유리 블록을 온실 지붕으로 만든다",
 	"climate.shared_soil.temperate": "온대",
 	"climate.shared_soil.cold": "추움",
 	"climate.shared_soil.hot": "더움",

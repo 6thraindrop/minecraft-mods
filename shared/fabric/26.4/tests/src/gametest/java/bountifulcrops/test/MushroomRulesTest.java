@@ -1,20 +1,15 @@
 package bountifulcrops.test;
 
 import bountifulcrops.core.MushroomCropBlock;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.stream.Stream;
 import net.fabricmc.fabric.api.gametest.v1.GameTest;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.resources.Identifier;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.crafting.CraftingInput;
-import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.GameType;
 import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.world.level.block.Block;
@@ -57,21 +52,45 @@ public class MushroomRulesTest extends RuleTest {
 		});
 	}
 
+	@GameTest(maxTicks = 60)
+	public void mushroomGrowsTwiceAsFastOnSubstrate(final GameTestHelper test) {
+		biome(test, Biomes.PLAINS);
+		for (Direction side : Direction.values()) {
+			if (side != Direction.DOWN) {
+				test.setBlock(CROP.relative(side), Blocks.STONE);
+			}
+		}
+		test.setBlock(SOIL, Blocks.OAK_LOG);
+		test.runAfterDelay(20, () -> {
+			int onLog = growths(test);
+			test.setBlock(SOIL, block("mushroom_substrate"));
+			int onSubstrate = growths(test);
+			double ratio = (double)onSubstrate / onLog;
+			expect(test, ratio > 1.7 && ratio < 2.3, "배지에서 2배 빨리 자라야 하는데 통나무 " + onLog + "번, 배지 " + onSubstrate + "번");
+			test.succeed();
+		});
+	}
+
+	/** 갓 심은 버섯에 무작위 틱을 여러 번 주어 몇 번 자라는지 센다. */
+	private static int growths(final GameTestHelper test) {
+		ServerLevel level = test.getLevel();
+		BlockPos pos = test.absolutePos(CROP);
+		BlockState young = mushroom(0, Direction.DOWN);
+		int grown = 0;
+		for (int i = 0; i < 4 * MANY_TICKS; i++) {
+			level.setBlock(pos, young, 2);
+			young.randomTick(level, pos, level.getRandom());
+			grown += mushroomAge(test);
+		}
+		return grown;
+	}
+
 	@GameTest
 	public void substrateIsMadeFromLogs(final GameTestHelper test) {
 		ItemStack substrate = craft(test, Items.OAK_LOG, Items.BIRCH_LOG, Items.OAK_LOG, Items.OAK_LOG, Items.BONE_MEAL);
 		expect(test, substrate.is(item("mushroom_substrate")) && substrate.getCount() == 4, "통나무 4개와 뼛가루로 배지 4개가 나와야 하는데 " + substrate);
 		expect(test, craft(test, Items.OAK_PLANKS, Items.OAK_PLANKS, Items.OAK_PLANKS, Items.OAK_PLANKS, Items.BONE_MEAL).isEmpty(), "판자로는 배지를 만들 수 없어야 한다");
 		test.succeed();
-	}
-
-	private static ItemStack craft(final GameTestHelper test, final Item... items) {
-		List<ItemStack> stacks = new ArrayList<>(Stream.of(items).map(ItemStack::new).toList());
-		while (stacks.size() < 9) {
-			stacks.add(ItemStack.EMPTY);
-		}
-		CraftingInput input = CraftingInput.of(3, 3, stacks);
-		return test.getLevel().recipeAccess().getRecipeFor(RecipeType.CRAFTING, input, test.getLevel()).map(recipe -> recipe.value().assemble(input)).orElse(ItemStack.EMPTY);
 	}
 
 	@GameTest

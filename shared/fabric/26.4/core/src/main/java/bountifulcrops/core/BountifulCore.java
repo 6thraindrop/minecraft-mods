@@ -53,7 +53,7 @@ public class BountifulCore implements ModInitializer {
 		Identifier.fromNamespaceAndPath(ID, "trellis"), p -> new BlockItem(TRELLIS, p.useBlockDescriptionPrefix()), new Item.Properties()
 	);
 
-	/** 9x9 안에서 높이가 1칸까지 다른 유리 블록을 온실 지붕으로 만든다. */
+	/** 9x9 안에서 높이가 2칸까지 다른 유리 블록을 온실 지붕으로 만든다. */
 	public static final Block GREENHOUSE = Blocks.register(
 		ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(ID, "greenhouse")),
 		Block::new,
@@ -63,7 +63,7 @@ public class BountifulCore implements ModInitializer {
 		Identifier.fromNamespaceAndPath(ID, "greenhouse"),
 		p -> new BlockItem(GREENHOUSE, p.useBlockDescriptionPrefix()),
 		new Item.Properties().component(DataComponents.LORE, new ItemLore(List.of(
-			Component.translatable("tooltip." + ID + ".greenhouse", 2 * Growing.GREENHOUSE_RANGE + 1, 2 * Growing.GREENHOUSE_RANGE + 1)
+			Component.translatable("tooltip." + ID + ".greenhouse", 2 * Growing.GREENHOUSE_RANGE + 1, 2 * Growing.GREENHOUSE_RANGE + 1, Growing.GREENHOUSE_HEIGHT)
 				.withStyle(style -> style.withColor(ChatFormatting.GRAY).withItalic(false))
 		)))
 	);
@@ -77,7 +77,7 @@ public class BountifulCore implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS).register(output -> {
-			if (CropPack.hasTrellisCrops() || Growing.GREENHOUSE_IS_USEFUL) {
+			if (CropPack.hasTrellisCrops()) {
 				output.accept(TRELLIS_ITEM);
 			}
 			if (Growing.GREENHOUSE_IS_USEFUL) {

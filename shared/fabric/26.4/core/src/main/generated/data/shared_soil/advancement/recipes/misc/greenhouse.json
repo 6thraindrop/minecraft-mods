@@ -15,7 +15,7 @@
 			"conditions": {
 				"items": [
 					{
-						"items": "shared_soil:trellis"
+						"items": "minecraft:magma_cream"
 					}
 				]
 			}

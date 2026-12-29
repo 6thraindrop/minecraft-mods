@@ -33,12 +33,17 @@ import org.jspecify.annotations.Nullable;
 public class MushroomCropBlock extends VegetationBlock implements BonemealableBlock {
 	public static final TagKey<Block> SUPPORTS_MUSHROOMS =
 		TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(BountifulCore.ID, "supports_mushrooms"));
+	/** 통나무보다 버섯이 빨리 자라는 블록. */
+	private static final TagKey<Block> SPEEDS_UP_MUSHROOMS =
+		TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(BountifulCore.ID, "speeds_up_mushrooms"));
 	public static final int MAX_AGE = 3;
 	public static final int AGE_AFTER_HARVEST = 1;
 	public static final IntegerProperty AGE = BlockStateProperties.AGE_3;
 	/** 버섯이 붙어 있는 블록의 방향. */
 	public static final EnumProperty<Direction> SUPPORT = EnumProperty.create("support", Direction.class, direction -> direction != Direction.UP);
 	private static final float GROWTH_CHANCE = 6.0F;
+	/** 배지에서 통나무보다 몇 배 빨리 자라는지. */
+	private static final int SPEED_UP = 2;
 	private final GrowingNeeds needs;
 	private final float slowness;
 
@@ -67,9 +72,13 @@ public class MushroomCropBlock extends VegetationBlock implements BonemealableBl
 
 	@Override
 	protected void randomTick(final BlockState state, final ServerLevel level, final BlockPos pos, final RandomSource random) {
-		if (state.getValue(AGE) < MAX_AGE && Growing.isDarkEnough(level, pos) && Growing.canGrow(level, pos, this.needs) && random.nextInt((int)(GROWTH_CHANCE * this.slowness)) == 0) {
+		if (state.getValue(AGE) < MAX_AGE && Growing.isDarkEnough(level, pos) && Growing.canGrow(level, pos, this.needs) && random.nextInt((int)(GROWTH_CHANCE * this.slowness)) < speed(state, level, pos)) {
 			level.setBlock(pos, state.cycle(AGE), 2);
 		}
+	}
+
+	private static int speed(final BlockState state, final LevelReader level, final BlockPos pos) {
+		return level.getBlockState(pos.relative(state.getValue(SUPPORT))).is(SPEEDS_UP_MUSHROOMS) ? SPEED_UP : 1;
 	}
 
 	@Override

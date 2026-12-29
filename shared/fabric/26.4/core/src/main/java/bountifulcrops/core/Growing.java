@@ -1,7 +1,10 @@
 package bountifulcrops.core;
 
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
@@ -13,17 +16,22 @@ import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.EmptyBlockGetter;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.gameevent.GameEvent;
 import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.shapes.BooleanOp;
+import net.minecraft.world.phys.shapes.Shapes;
+import net.minecraft.world.phys.shapes.VoxelShape;
 
 /** 모든 작물이 함께 쓰는 재배 규칙. */
 public final class Growing {
 	public static final TagKey<Block> GREENHOUSE_ROOF =
 		TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(BountifulCore.ID, "greenhouse_roof"));
-	/** 온실 지붕과 작물 사이에 있어도 되는 블록. 급수 모드의 파이프처럼 다른 모드가 채운다. */
+	/** 자리를 꽉 채우더라도 온실 지붕과 작물 사이에 있어도 되는 블록. 다른 모드가 채운다. */
 	private static final TagKey<Block> ALLOWED_UNDER_ROOF =
 		TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(BountifulCore.ID, "allowed_under_greenhouse_roof"));
 	/** 온실은 기후나 계절이 작물을 막을 때만 쓸모가 있다. */
@@ -32,8 +40,11 @@ public final class Growing {
 	private static final int ROOF_HEIGHT = 24;
 	/** 온실 블록이 온실 지붕으로 만드는 유리의 옆 거리와 위아래 거리. */
 	public static final int GREENHOUSE_RANGE = 4;
-	private static final int GREENHOUSE_HEIGHT = 1;
+	public static final int GREENHOUSE_HEIGHT = 2;
 	private static final int WITHER_CHANCE = 4;
+	/** 이보다 얇은 양탄자나 다락문은 온실 지붕을 가리지 않는다. */
+	private static final double THICK = 0.5;
+	private static final Map<BlockState, Boolean> COVERS_SPACE = new ConcurrentHashMap<>();
 
 	private Growing() {
 	}
@@ -104,8 +115,20 @@ public final class Growing {
 			|| state.is(BlockTags.LEAVES)
 			|| state.is(BlockTags.LOGS)
 			|| state.is(ALLOWED_UNDER_ROOF)
-			|| state.getBlock() instanceof TrellisCropBlock
-			|| state.getBlock() instanceof TrellisBlock;
+			|| !COVERS_SPACE.computeIfAbsent(state, Growing::coversSpace);
+	}
+
+	/** 온전한 블록, 반 블록, 계단, 경작지처럼 위에서 볼 때 칸을 빈틈없이 덮는 두꺼운 블록인지 본다. */
+	private static boolean coversSpace(final BlockState state) {
+		VoxelShape shape = state.getCollisionShape(EmptyBlockGetter.INSTANCE, BlockPos.ZERO);
+		if (shape.isEmpty() || shape.max(Direction.Axis.Y) - shape.min(Direction.Axis.Y) < THICK) {
+			return false;
+		}
+		VoxelShape shadow = Shapes.empty();
+		for (AABB box : shape.toAabbs()) {
+			shadow = Shapes.or(shadow, Shapes.box(box.minX, 0.0, box.minZ, box.maxX, 1.0, box.maxZ));
+		}
+		return !Shapes.joinIsNotEmpty(Shapes.block(), shadow, BooleanOp.ONLY_FIRST);
 	}
 
 	/** 수확물을 떨어뜨리고 블록을 수확 뒤 상태로 되돌린다. 수확물은 전리품 표 {@code harvest/<블록 id>}가 정한다. */

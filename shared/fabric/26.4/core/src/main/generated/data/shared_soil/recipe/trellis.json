@@ -4,16 +4,14 @@
 			"condition": "fabric:any_mods_loaded",
 			"values": [
 				"orchardist",
-				"spice_route",
-				"picky_climate",
-				"farming_season"
+				"spice_route"
 			]
 		}
 	],
 	"type": "minecraft:crafting_shaped",
 	"pattern": [
 		"# #",
-		" # ",
+		"   ",
 		"# #"
 	],
 	"key": {

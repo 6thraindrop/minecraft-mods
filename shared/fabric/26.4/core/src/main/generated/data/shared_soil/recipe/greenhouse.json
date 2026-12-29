@@ -8,18 +8,14 @@
 			]
 		}
 	],
-	"type": "minecraft:crafting_shaped",
-	"pattern": [
-		"#G#",
-		"GTG",
-		"#G#"
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		"minecraft:magma_cream",
+		"minecraft:packed_ice",
+		"minecraft:glass"
 	],
-	"key": {
-		"#": "#minecraft:planks",
-		"G": "minecraft:glass",
-		"T": "shared_soil:trellis"
-	},
 	"result": {
-		"id": "shared_soil:greenhouse"
+		"id": "shared_soil:greenhouse",
+		"count": 2
 	}
 }

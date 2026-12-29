@@ -83,7 +83,7 @@ public class FruitRulesTest extends RuleTest {
 	}
 
 	@GameTest
-	public void greenhouseBlockReachesFourBlocksAndOneUpOrDown(final GameTestHelper test) {
+	public void greenhouseBlockReachesFourBlocksAndTwoUpOrDown(final GameTestHelper test) {
 		test.setBlock(ROOF, Blocks.GLASS);
 		for (int x = 0; x <= 5; x++) {
 			for (int z = 0; z <= 5; z++) {
@@ -92,8 +92,8 @@ public class FruitRulesTest extends RuleTest {
 				}
 			}
 		}
-		for (int y = -2; y <= 2; y++) {
-			expectGreenhouse(test, ROOF.offset(4, y, 4), Math.abs(y) <= 1);
+		for (int y = -3; y <= 3; y++) {
+			expectGreenhouse(test, ROOF.offset(4, y, 4), Math.abs(y) <= 2);
 			expectGreenhouse(test, ROOF.offset(5, y, 0), false);
 		}
 		// 온실 블록 바로 아래도 온실이다
@@ -107,6 +107,36 @@ public class FruitRulesTest extends RuleTest {
 		boolean found = Growing.isInGreenhouse(test.getLevel(), test.absolutePos(CROP));
 		test.setBlock(greenhouse, before);
 		expect(test, found == expected, "온실 블록이 유리에서 " + greenhouse.subtract(ROOF).toShortString() + " 떨어져 있을 때 온실 판정이 " + found);
+	}
+
+	@GameTest
+	public void onlyBlocksCoveringTheirSpaceHideGreenhouseRoof(final GameTestHelper test) {
+		test.setBlock(ROOF, BountifulCore.GREENHOUSE);
+		for (String name : List.of("torch", "lantern", "iron_chain", "white_carpet", "oak_trapdoor", "oak_fence", "cobblestone_wall", "glass_pane", "chest", "ladder", "snow")) {
+			expectRoofSeenThrough(test, name, true);
+		}
+		for (String name : List.of("stone", "stone_slab", "oak_stairs", "farmland", "dirt_path", "ice")) {
+			expectRoofSeenThrough(test, name, false);
+		}
+		test.succeed();
+	}
+
+	private static void expectRoofSeenThrough(final GameTestHelper test, final String name, final boolean expected) {
+		test.setBlock(ROOF.below(), BuiltInRegistries.BLOCK.getOptional(Identifier.withDefaultNamespace(name)).orElseThrow());
+		boolean found = Growing.isInGreenhouse(test.getLevel(), test.absolutePos(CROP));
+		expect(test, found == expected, "지붕 아래에 " + name + " 블록이 있을 때 온실 판정이 " + found);
+	}
+
+	@GameTest
+	public void helperBlocksAreCrafted(final GameTestHelper test) {
+		Item stick = Items.STICK;
+		Item none = Items.AIR;
+		ItemStack trellis = craft(test, stick, none, stick, none, none, none, stick, none, stick);
+		expect(test, trellis.is(item("trellis")) && trellis.getCount() == 2, "네 모서리의 막대기로 지지대 2개가 나와야 하는데 " + trellis);
+		expect(test, craft(test, stick, none, stick, none, stick, none, stick, none, stick).isEmpty(), "막대기 5개로는 만들 수 없어야 한다");
+		ItemStack greenhouse = craft(test, Items.MAGMA_CREAM, Items.PACKED_ICE, Items.GLASS);
+		expect(test, greenhouse.is(item("greenhouse")) && greenhouse.getCount() == 2, "마그마 크림, 꽁꽁 언 얼음, 유리로 온실 블록 2개가 나와야 하는데 " + greenhouse);
+		test.succeed();
 	}
 
 	@GameTest

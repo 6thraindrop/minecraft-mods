@@ -2,7 +2,7 @@
 	"block.shared_soil.trellis": "Trellis",
 	"block.shared_soil.withered_crop": "Withered Crop",
 	"block.shared_soil.greenhouse": "Greenhouse Block",
-	"tooltip.shared_soil.greenhouse": "Turns glass blocks within %s×%s, up to 1 block higher or lower, into a greenhouse roof",
+	"tooltip.shared_soil.greenhouse": "Turns glass blocks within %s×%s, up to %s blocks higher or lower, into a greenhouse roof",
 	"climate.shared_soil.temperate": "Temperate",
 	"climate.shared_soil.cold": "Cold",
 	"climate.shared_soil.hot": "Hot",

@@ -23,8 +23,8 @@ These rules are the same in all six crop mods (Orchardist, Garden Patch, Gain Gr
 
 - **Harvest:** Right-click a ripe crop. Some crops grow back, others are used up.
 - **Water crops:** Rice, lotus root and others are planted on dirt or mud under water exactly 1 block deep.
-- **Climbing crops:** Grapes, hops and others need a trellis made of sticks. Stack a second trellis to let them grow all the way.
-- **Mushrooms:** Plant them on logs or mushroom substrate and keep them in the dark.
+- **Climbing crops:** Grapes, hops and others need a trellis. Put 4 sticks in the four corners of a crafting table to make 2. Stack a second trellis to let them grow all the way.
+- **Mushrooms:** Plant them on logs or mushroom substrate and keep them in the dark. They grow twice as fast on substrate.
 
 ## Getting seeds and saplings
 
@@ -38,9 +38,10 @@ Every crop has a home climate. It is listed in the guide of each mod.
 
 With Picky Climate or Farming Season you can craft a Greenhouse Block. Under a greenhouse roof, crops ignore climate and season.
 
-- Craft a Greenhouse Block from 4 planks, 4 glass and 1 trellis.
-- Glass blocks in the 9×9 area around it, up to 1 block higher or lower, become greenhouse roof. Glass panes do not count.
+- 1 magma cream, 1 packed ice and 1 glass make 2 Greenhouse Blocks.
+- Glass blocks in the 9×9 area around it, up to 2 blocks higher or lower, become greenhouse roof. Glass panes do not count.
 - The roof must be within 24 blocks above the crop. Walls are not needed.
+- Blocks that cover their whole space, such as full blocks, slabs, stairs and farmland, must not be between the roof and the crop. Torches, lanterns, fences, pipes, carpets, leaves and logs are fine.
 
 ## Game rule
 
