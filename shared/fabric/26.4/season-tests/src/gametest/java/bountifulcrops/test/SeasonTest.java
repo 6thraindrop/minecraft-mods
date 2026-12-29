@@ -222,7 +222,7 @@ public class SeasonTest extends RuleTest {
 
 	private static void expectTooltip(final GameTestHelper test, final String name, final String climate, final String season) {
 		List<String> shown = tooltip(test, item(name));
-		expect(test, shown.containsAll(List.of("tooltip.picky_climate.climate=" + climate, "tooltip.picky_climate." + season)), name + "의 설명: " + shown);
+		expect(test, shown.containsAll(List.of("tooltip.shared_soil.climate=" + climate, "tooltip.shared_soil." + season)), name + "의 설명: " + shown);
 	}
 
 	@GameTest

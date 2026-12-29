@@ -176,7 +176,7 @@ public class AllCropsRulesTest extends RuleTest {
 		for (Crop crop : crops()) {
 			String suffix = crop.kind().equals("tree") ? "_sapling" : crop.kind().equals("mushroom") ? "_spawn" : crop.separateSeed() ? "_seeds" : "";
 			List<String> shown = tooltip(test, item(crop.id() + suffix));
-			expect(test, shown.contains("tooltip.picky_climate.climate=[" + crop.climate() + "]"), crop.id() + "의 설명에 기후가 없다: " + shown);
+			expect(test, shown.contains("tooltip.shared_soil.climate=[" + crop.climate() + "]"), crop.id() + "의 설명에 기후가 없다: " + shown);
 			expect(test, shown.stream().noneMatch(line -> line.contains("season")), crop.id() + "의 설명에 제철이 나온다: " + shown);
 		}
 		test.succeed();

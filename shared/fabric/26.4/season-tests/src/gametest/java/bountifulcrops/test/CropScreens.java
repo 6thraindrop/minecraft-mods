@@ -421,7 +421,7 @@ public class CropScreens implements FabricClientGameTest {
 		this.server.runCommand("tp @a 0 -58 " + (z - 4));
 		this.server.runCommand("gamemode survival @a");
 		for (boolean on : new boolean[] {true, false}) {
-			this.server.runCommand("gamerule picky_climate:vanilla_crop_rules " + on);
+			this.server.runCommand("gamerule shared_soil:vanilla_crop_rules " + on);
 			this.context.waitTicks(20);
 			boolean same = this.context.computeOnClient(client -> {
 				BlockHitResult hit = new BlockHitResult(Vec3.atCenterOf(wheat), Direction.UP, wheat, false);

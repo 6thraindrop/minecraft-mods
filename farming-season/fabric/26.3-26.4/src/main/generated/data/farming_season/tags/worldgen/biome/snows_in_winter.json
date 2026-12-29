@@ -1,7 +1,7 @@
 {
 	"values": [
-		"#picky_climate:climate/temperate",
-		"#picky_climate:climate/cold",
+		"#shared_soil:climate/temperate",
+		"#shared_soil:climate/cold",
 		"minecraft:swamp"
 	]
 }

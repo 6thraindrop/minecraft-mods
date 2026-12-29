@@ -1,0 +1,22 @@
+{
+	"block.shared_soil.trellis": "지지대",
+	"block.shared_soil.withered_crop": "시든 작물",
+	"block.shared_soil.greenhouse": "온실 블록",
+	"tooltip.shared_soil.greenhouse": "%s×%s 안에서 위아래 1칸까지의 유리 블록을 온실 지붕으로 만든다",
+	"climate.shared_soil.temperate": "온대",
+	"climate.shared_soil.cold": "추움",
+	"climate.shared_soil.hot": "더움",
+	"climate.shared_soil.dry": "건조",
+	"climate.shared_soil.wet": "습지",
+	"tooltip.shared_soil.climate": "기후: %s",
+	"tooltip.shared_soil.season": "제철: %s",
+	"tooltip.shared_soil.fruit_season": "열매 철: %s",
+	"tooltip.shared_soil.tropics": "열대에서는: %s",
+	"season.shared_soil.spring": "봄",
+	"season.shared_soil.summer": "여름",
+	"season.shared_soil.autumn": "가을",
+	"season.shared_soil.winter": "겨울",
+	"season.shared_soil.rainy": "우기",
+	"season.shared_soil.dry": "건기",
+	"gamerule.shared_soil.vanilla_crop_rules": "바닐라 작물에도 기후, 제철, 우클릭 수확 적용"
+}

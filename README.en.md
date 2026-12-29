@@ -15,16 +15,16 @@ Click a mod for its guide. Environment says where to install a mod for multiplay
 
 | Mod | What it does | Minecraft | Environment | Download |
 |---|---|---|---|---|
-| [Picky Climate](picky-climate/README.en.md) | Growing rules shared by the six crop mods and Farming Season | 26.3 to 26.4.1 | Universal | [1.2.0](picky-climate/fabric/26.3-26.4/picky-climate-1.2.0.jar) |
-| [Orchardist](orchardist/README.en.md) | 55 berries, fruit trees and nut trees<br>Needs Picky Climate | 26.3 to 26.4.1 | Universal | [1.2.0](orchardist/fabric/26.3-26.4/orchardist-1.2.0.jar) |
-| [Garden Patch](garden-patch/README.en.md) | 49 leafy greens, roots, fruiting vegetables and wild greens<br>Needs Picky Climate | 26.3 to 26.4.1 | Universal | [1.2.0](garden-patch/fabric/26.3-26.4/garden-patch-1.2.0.jar) |
-| [Gain Grains](gain-grains/README.en.md) | 11 grains, beans and sesame<br>Needs Picky Climate | 26.3 to 26.4.1 | Universal | [1.2.0](gain-grains/fabric/26.3-26.4/gain-grains-1.2.0.jar) |
-| [Spice Route](spice-route/README.en.md) | 30 herbs, spices, tea and coffee<br>Needs Picky Climate | 26.3 to 26.4.1 | Universal | [1.2.0](spice-route/fabric/26.3-26.4/spice-route-1.2.0.jar) |
-| [Fungi Folk](fungi-folk/README.en.md) | 11 mushrooms grown on logs and substrate<br>Needs Picky Climate | 26.3 to 26.4.1 | Universal | [1.2.0](fungi-folk/fabric/26.3-26.4/fungi-folk-1.2.0.jar) |
-| [Cash Crops](cash-crops/README.en.md) | 8 crops for string, dye, sugar and oil<br>Needs Picky Climate | 26.3 to 26.4.1 | Universal | [1.2.0](cash-crops/fabric/26.3-26.4/cash-crops-1.2.0.jar) |
-| [Farming Season](farming-season/README.en.md) | Four seasons, plus rainy and dry seasons in the tropics<br>Needs Picky Climate | 26.3 to 26.4.1 | Universal | [1.2.0](farming-season/fabric/26.3-26.4/farming-season-1.2.0.jar) |
-| [Aquaworks](aquaworks/README.en.md) | Water farmland with pumps, pipes and sprinklers | 26.1 to 26.4.1<br>1.21.11 | Universal | [1.2.0](aquaworks/fabric/26.1-26.4/aquaworks-1.2.0.jar)<br>[for 1.21.11](aquaworks/fabric/1.21.11/aquaworks-1.2.0+1.21.11.jar) |
-| [Thousand Dishes](thousand-dishes/README.en.md) | 1183 dishes from around the world, made with 10 kitchen tools | 26.4 to 26.4.1 | Universal | [1.2.0](thousand-dishes/fabric/26.4/thousand-dishes-1.2.0.jar) |
+| [Picky Climate](picky-climate/README.en.md) | Makes crops grow only in biomes with the right climate | 26.3 to 26.4.1 | Universal | [1.3.0](picky-climate/fabric/26.3-26.4/picky-climate-1.3.0.jar) |
+| [Orchardist](orchardist/README.en.md) | 55 berries, fruit trees and nut trees | 26.3 to 26.4.1 | Universal | [1.3.0](orchardist/fabric/26.3-26.4/orchardist-1.3.0.jar) |
+| [Garden Patch](garden-patch/README.en.md) | 49 leafy greens, roots, fruiting vegetables and wild greens | 26.3 to 26.4.1 | Universal | [1.3.0](garden-patch/fabric/26.3-26.4/garden-patch-1.3.0.jar) |
+| [Gain Grains](gain-grains/README.en.md) | 11 grains, beans and sesame | 26.3 to 26.4.1 | Universal | [1.3.0](gain-grains/fabric/26.3-26.4/gain-grains-1.3.0.jar) |
+| [Spice Route](spice-route/README.en.md) | 30 herbs, spices, tea and coffee | 26.3 to 26.4.1 | Universal | [1.3.0](spice-route/fabric/26.3-26.4/spice-route-1.3.0.jar) |
+| [Fungi Folk](fungi-folk/README.en.md) | 11 mushrooms grown on logs and substrate | 26.3 to 26.4.1 | Universal | [1.3.0](fungi-folk/fabric/26.3-26.4/fungi-folk-1.3.0.jar) |
+| [Cash Crops](cash-crops/README.en.md) | 8 crops for string, dye, sugar and oil | 26.3 to 26.4.1 | Universal | [1.3.0](cash-crops/fabric/26.3-26.4/cash-crops-1.3.0.jar) |
+| [Farming Season](farming-season/README.en.md) | Four seasons, plus rainy and dry seasons in the tropics | 26.3 to 26.4.1 | Universal | [1.3.0](farming-season/fabric/26.3-26.4/farming-season-1.3.0.jar) |
+| [Aquaworks](aquaworks/README.en.md) | Water farmland with pumps, pipes and sprinklers | 26.1 to 26.4.1<br>1.21.11 | Universal | [1.3.0](aquaworks/fabric/26.1-26.4/aquaworks-1.3.0.jar)<br>[for 1.21.11](aquaworks/fabric/1.21.11/aquaworks-1.2.0+1.21.11.jar) |
+| [Thousand Dishes](thousand-dishes/README.en.md) | 1183 dishes from around the world, made with 10 kitchen tools | 26.4 to 26.4.1 | Universal | [1.3.0](thousand-dishes/fabric/26.4/thousand-dishes-1.3.0.jar) |
 | [Bountiful Seas](bountiful-seas/README.en.md) | 78 fish and seafood that depend on where you fish, plus 6 seaweeds | 26.4 to 26.4.1 | Universal | [1.2.0](bountiful-seas/fabric/26.4/bountiful-seas-1.2.0.jar) |
 
 ### Villagers
@@ -49,15 +49,14 @@ Click a mod for its guide. Environment says where to install a mod for multiplay
 2. Put [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version in your `mods` folder.
 3. Put the mods you want in your `mods` folder.
 
-The six crop mods and Farming Season need Picky Climate. All others work on their own.
+All 17 mods work on their own. Installed together, they work with each other. The crop mods are Orchardist, Garden Patch, Gain Grains, Spice Route, Fungi Folk and Cash Crops. See [How to grow crops](shared/GROWING.en.md).
 
-```mermaid
-flowchart LR
-  crops["Six crop mods"] --> core["Picky Climate"]
-  seasons["Farming Season"] --> core
-```
+### Updating from 1.2.0 to 1.3.0
 
-The crop mods are Orchardist, Garden Patch, Gain Grains, Spice Route, Fungi Folk and Cash Crops.
+- Update the six crop mods, Picky Climate and Farming Season to 1.3.0 together. The game does not start if you mix them with 1.2.0.
+- The crop mods and Farming Season no longer need Picky Climate. Without it, crops grow anywhere.
+- **Trellises, Greenhouse Blocks and withered crops placed in a 1.2.0 world disappear**, because their IDs changed. The ones you carry or store disappear too.
+- If you turned on the vanilla crop rule, turn it on again as `shared_soil:vanilla_crop_rules`.
 
 ## New names
 
@@ -98,7 +97,7 @@ bountiful-seas/
       src/                          source code
 ```
 
-`shared` is not a mod. It holds lists, art tools and automated tests shared by the farming and cooking mods.
+`shared` is not a mod. It holds lists, art tools and automated tests shared by the farming and cooking mods. [How to grow crops](shared/GROWING.en.md) is there too.
 
 ## Building
 

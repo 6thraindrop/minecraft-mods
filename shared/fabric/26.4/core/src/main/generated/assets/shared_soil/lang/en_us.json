@@ -1,0 +1,22 @@
+{
+	"block.shared_soil.trellis": "Trellis",
+	"block.shared_soil.withered_crop": "Withered Crop",
+	"block.shared_soil.greenhouse": "Greenhouse Block",
+	"tooltip.shared_soil.greenhouse": "Turns glass blocks within %s×%s, up to 1 block higher or lower, into a greenhouse roof",
+	"climate.shared_soil.temperate": "Temperate",
+	"climate.shared_soil.cold": "Cold",
+	"climate.shared_soil.hot": "Hot",
+	"climate.shared_soil.dry": "Dry",
+	"climate.shared_soil.wet": "Wet",
+	"tooltip.shared_soil.climate": "Climate: %s",
+	"tooltip.shared_soil.season": "Season: %s",
+	"tooltip.shared_soil.fruit_season": "Bears fruit in: %s",
+	"tooltip.shared_soil.tropics": "In the tropics: %s",
+	"season.shared_soil.spring": "Spring",
+	"season.shared_soil.summer": "Summer",
+	"season.shared_soil.autumn": "Autumn",
+	"season.shared_soil.winter": "Winter",
+	"season.shared_soil.rainy": "Rainy Season",
+	"season.shared_soil.dry": "Dry Season",
+	"gamerule.shared_soil.vanilla_crop_rules": "Climate, season and harvest rules for vanilla crops"
+}

@@ -1,0 +1,5 @@
+{
+	"trades": "#shared_soil:farmer/wet/1",
+	"amount": 4,
+	"random_sequence": "shared_soil:trade_set/farmer/swamp/1"
+}

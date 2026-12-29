@@ -38,7 +38,7 @@ public class TankAndPaddyRulesTest {
 	private static final BlockState WATER_BLOCK = Blocks.MANGROVE_ROOTS.defaultBlockState().setValue(BlockStateProperties.WATERLOGGED, true);
 	/** 안쪽이 4x4칸인 논의 동쪽 둑에 끼운 급수구. */
 	private static final BlockPos INLET = new BlockPos(5, 1, 2);
-	private static final Identifier WITHERED = Identifier.fromNamespaceAndPath("picky_climate", "withered_crop");
+	private static final Identifier WITHERED = Identifier.fromNamespaceAndPath("shared_soil", "withered_crop");
 
 	// ---- 물탱크 ----
 

@@ -1,0 +1,19 @@
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = 'bountiful_plain_tests'
+		enableGameTests = true
+		enableClientGameTests = false
+	}
+}
+
+// 시험 도우미(RuleTest)는 tests의 것을 함께 쓴다
+sourceSets.gametest.java {
+	srcDir rootProject.file('shared/fabric/26.4/tests/src/gametest/java')
+	exclude '**/AllCropsRulesTest.java', '**/FruitRulesTest.java', '**/GrainRulesTest.java', '**/MushroomRulesTest.java', '**/VanillaCropRulesTest.java', '**/cooking/**', '**/irrigation/**'
+}
+
+dependencies {
+	implementation project(':core')
+	rootProject.cropMods.each { implementation project(":$it") }
+}

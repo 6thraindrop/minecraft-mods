@@ -1,0 +1,45 @@
+# How to grow crops
+
+[한국어](GROWING.md) | English
+
+These rules are the same in all six crop mods (Orchardist, Garden Patch, Gain Grains, Spice Route, Fungi Folk and Cash Crops). You can install just one of them.
+
+## Where and when crops grow
+
+| Installed | Where and when crops grow |
+|---|---|
+| Only crop mods | Anywhere, all year |
+| With [Picky Climate](../picky-climate/README.en.md) | Only in biomes with the right climate |
+| With [Farming Season](../farming-season/README.en.md) | Only in season |
+| With both | Only when climate and season are both right |
+
+## Planting and harvesting
+
+- **Harvest:** Right-click a ripe crop. Some crops grow back, others are used up.
+- **Water crops:** Rice, lotus root and others are planted on dirt or mud under water exactly 1 block deep.
+- **Climbing crops:** Grapes, hops and others need a trellis made of sticks. Stack a second trellis to let them grow all the way.
+- **Mushrooms:** Plant them on logs or mushroom substrate and keep them in the dark.
+
+## Getting seeds and saplings
+
+Every crop has a home climate. It is listed in the guide of each mod.
+
+- Find wild crops and trees in biomes with that climate.
+- Breaking grass has a 3% chance to drop a seed that suits the climate of the biome. Mushroom spawn and saplings do not drop from grass.
+- Buy them from farmers and wandering traders. Farmers only trade crops from the climate of their home.
+
+## Greenhouse
+
+With Picky Climate or Farming Season you can craft a Greenhouse Block. Under a greenhouse roof, crops ignore climate and season.
+
+- Craft a Greenhouse Block from 4 planks, 4 glass and 1 trellis.
+- Glass blocks in the 9×9 area around it, up to 1 block higher or lower, become greenhouse roof. Glass panes do not count.
+- The roof must be within 24 blocks above the crop. Walls are not needed.
+
+## Game rule
+
+| Rule | Default | When on |
+|---|---|---|
+| `shared_soil:vanilla_crop_rules` | off | Vanilla crops such as wheat, carrots and potatoes are also harvested with a right-click. They follow climate with Picky Climate, and season with Farming Season |
+
+`shared_soil` is the common code inside the crop mods, Picky Climate and Farming Season. You do not need to install it.

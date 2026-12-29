@@ -6,7 +6,7 @@ Four seasons, plus rainy and dry seasons in the tropics
 
 **Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [farming-season-1.2.0.jar](fabric/26.3-26.4/farming-season-1.2.0.jar)
+**Download:** [farming-season-1.3.0.jar](fabric/26.3-26.4/farming-season-1.3.0.jar)
 
 Crops get growing seasons, and the land changes color and gets snow through the year.
 
@@ -19,10 +19,11 @@ Crops get growing seasons, and the land changes color and gets snow through the 
 
 ## Crops
 
-- A crop needs both the right climate and the right season. Out of season it stops growing.
+- Crops grow only in season and stop out of season. With [Picky Climate](../picky-climate/README.en.md) they also need the right climate.
+- Without Picky Climate, tropical crops planted where there are four seasons grow in summer and autumn instead of the rainy season, and in winter and spring instead of the dry season. Other crops planted in the tropics do the opposite.
 - Crops that are not in season wither in winter, and in the tropical dry season. In dry biomes such as deserts they only stop in winter.
 - Trees and mushrooms never wither. A tree's season is when it bears fruit.
-- Under a greenhouse roof the season does not matter.
+- Under a [greenhouse](../shared/GROWING.en.md#greenhouse) roof the season does not matter.
 
 ## Landscape
 
@@ -38,6 +39,7 @@ Crops get growing seasons, and the land changes color and gets snow through the 
 ## Works well with
 
 - **The six crop mods:** every crop has its own season.
+- **Picky Climate:** crops grow only in biomes with the right climate.
 - **Bountiful Seas:** seaweed grows faster in season.
 
 ## Installation
@@ -47,11 +49,10 @@ You need:
 - Minecraft Java Edition 26.3 to 26.4.1
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
-- [Picky Climate](../picky-climate/README.en.md)
 
 Put the downloaded file in your `mods` folder.
 
-On a server, both the server and every player need it.
+On a server, both the server and every player need it. When you use it with the crop mods or Picky Climate, all of them must be 1.3.0 or later.
 
 ## License
 

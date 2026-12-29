@@ -1,0 +1,7 @@
+{
+	"variants": {
+		"": {
+			"model": "shared_soil:block/withered_crop"
+		}
+	}
+}

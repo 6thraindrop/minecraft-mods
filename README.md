@@ -15,16 +15,16 @@
 
 | 모드 | 하는 일 | 마인크래프트 | 환경 | 내려받기 |
 |---|---|---|---|---|
-| [Picky Climate](picky-climate/README.md) | 작물 모드 6개와 Farming Season이 함께 쓰는 재배 규칙 | 26.3~26.4.1 | 유니버설 | [1.2.0](picky-climate/fabric/26.3-26.4/picky-climate-1.2.0.jar) |
-| [Orchardist](orchardist/README.md) | 베리, 과일나무, 견과나무 55종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](orchardist/fabric/26.3-26.4/orchardist-1.2.0.jar) |
-| [Garden Patch](garden-patch/README.md) | 잎채소, 뿌리채소, 열매채소, 나물 49종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](garden-patch/fabric/26.3-26.4/garden-patch-1.2.0.jar) |
-| [Gain Grains](gain-grains/README.md) | 곡물, 콩, 깨 11종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](gain-grains/fabric/26.3-26.4/gain-grains-1.2.0.jar) |
-| [Spice Route](spice-route/README.md) | 허브, 향신료, 차와 커피 30종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](spice-route/fabric/26.3-26.4/spice-route-1.2.0.jar) |
-| [Fungi Folk](fungi-folk/README.md) | 통나무와 배지에서 기르는 버섯 11종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](fungi-folk/fabric/26.3-26.4/fungi-folk-1.2.0.jar) |
-| [Cash Crops](cash-crops/README.md) | 실, 염료, 설탕, 기름을 얻는 작물 8종<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](cash-crops/fabric/26.3-26.4/cash-crops-1.2.0.jar) |
-| [Farming Season](farming-season/README.md) | 사계절과 열대의 우기·건기<br>Picky Climate 필요 | 26.3~26.4.1 | 유니버설 | [1.2.0](farming-season/fabric/26.3-26.4/farming-season-1.2.0.jar) |
-| [Aquaworks](aquaworks/README.md) | 펌프, 파이프, 스프링클러로 밭에 물 주기 | 26.1~26.4.1<br>1.21.11 | 유니버설 | [1.2.0](aquaworks/fabric/26.1-26.4/aquaworks-1.2.0.jar)<br>[1.21.11용](aquaworks/fabric/1.21.11/aquaworks-1.2.0+1.21.11.jar) |
-| [Thousand Dishes](thousand-dishes/README.md) | 요리 도구 10가지로 만드는 세계 요리 1183가지 | 26.4~26.4.1 | 유니버설 | [1.2.0](thousand-dishes/fabric/26.4/thousand-dishes-1.2.0.jar) |
+| [Picky Climate](picky-climate/README.md) | 기후가 맞는 바이옴에서만 작물이 자라게 하기 | 26.3~26.4.1 | 유니버설 | [1.3.0](picky-climate/fabric/26.3-26.4/picky-climate-1.3.0.jar) |
+| [Orchardist](orchardist/README.md) | 베리, 과일나무, 견과나무 55종 | 26.3~26.4.1 | 유니버설 | [1.3.0](orchardist/fabric/26.3-26.4/orchardist-1.3.0.jar) |
+| [Garden Patch](garden-patch/README.md) | 잎채소, 뿌리채소, 열매채소, 나물 49종 | 26.3~26.4.1 | 유니버설 | [1.3.0](garden-patch/fabric/26.3-26.4/garden-patch-1.3.0.jar) |
+| [Gain Grains](gain-grains/README.md) | 곡물, 콩, 깨 11종 | 26.3~26.4.1 | 유니버설 | [1.3.0](gain-grains/fabric/26.3-26.4/gain-grains-1.3.0.jar) |
+| [Spice Route](spice-route/README.md) | 허브, 향신료, 차와 커피 30종 | 26.3~26.4.1 | 유니버설 | [1.3.0](spice-route/fabric/26.3-26.4/spice-route-1.3.0.jar) |
+| [Fungi Folk](fungi-folk/README.md) | 통나무와 배지에서 기르는 버섯 11종 | 26.3~26.4.1 | 유니버설 | [1.3.0](fungi-folk/fabric/26.3-26.4/fungi-folk-1.3.0.jar) |
+| [Cash Crops](cash-crops/README.md) | 실, 염료, 설탕, 기름을 얻는 작물 8종 | 26.3~26.4.1 | 유니버설 | [1.3.0](cash-crops/fabric/26.3-26.4/cash-crops-1.3.0.jar) |
+| [Farming Season](farming-season/README.md) | 사계절과 열대의 우기·건기 | 26.3~26.4.1 | 유니버설 | [1.3.0](farming-season/fabric/26.3-26.4/farming-season-1.3.0.jar) |
+| [Aquaworks](aquaworks/README.md) | 펌프, 파이프, 스프링클러로 밭에 물 주기 | 26.1~26.4.1<br>1.21.11 | 유니버설 | [1.3.0](aquaworks/fabric/26.1-26.4/aquaworks-1.3.0.jar)<br>[1.21.11용](aquaworks/fabric/1.21.11/aquaworks-1.2.0+1.21.11.jar) |
+| [Thousand Dishes](thousand-dishes/README.md) | 요리 도구 10가지로 만드는 세계 요리 1183가지 | 26.4~26.4.1 | 유니버설 | [1.3.0](thousand-dishes/fabric/26.4/thousand-dishes-1.3.0.jar) |
 | [Bountiful Seas](bountiful-seas/README.md) | 지형마다 다른 물고기와 해산물 78종, 해초 6종 | 26.4~26.4.1 | 유니버설 | [1.2.0](bountiful-seas/fabric/26.4/bountiful-seas-1.2.0.jar) |
 
 ### 주민
@@ -49,15 +49,14 @@
 2. 쓰는 마인크래프트 버전에 맞는 [Fabric API](https://modrinth.com/mod/fabric-api)를 `mods` 폴더에 넣습니다.
 3. 쓰고 싶은 모드 파일을 `mods` 폴더에 넣습니다.
 
-작물 모드 6개와 Farming Season에는 Picky Climate가 꼭 필요합니다. 나머지는 혼자서도 켜집니다.
+17개 모두 다른 모드 없이 혼자 켜집니다. 함께 깔면 기능이 이어집니다. 작물 모드는 Orchardist, Garden Patch, Gain Grains, Spice Route, Fungi Folk, Cash Crops입니다. 기르는 법은 [작물 기르는 법](shared/GROWING.md)에 있습니다.
 
-```mermaid
-flowchart LR
-  crops["작물 모드 6개"] --> core["Picky Climate"]
-  seasons["Farming Season"] --> core
-```
+### 1.2.0에서 1.3.0으로 올릴 때
 
-작물 모드는 Orchardist, Garden Patch, Gain Grains, Spice Route, Fungi Folk, Cash Crops입니다.
+- 작물 모드 6개, Picky Climate, Farming Season은 모두 1.3.0으로 함께 바꿔 주세요. 1.2.0과 섞으면 게임이 켜지지 않습니다.
+- 작물 모드와 Farming Season에 Picky Climate가 더는 필요하지 않습니다. 빼면 작물이 어디서나 자랍니다.
+- **1.2.0으로 하던 월드에 놓은 지지대, 온실 블록, 시든 작물은 사라집니다.** ID가 바뀌었기 때문입니다. 가지고 있던 지지대와 온실 블록도 사라집니다.
+- 바닐라 작물 규칙을 켰다면 `shared_soil:vanilla_crop_rules`로 다시 켜 주세요.
 
 ## 이름을 바꿨습니다
 
@@ -98,7 +97,7 @@ bountiful-seas/
       src/                          소스 코드
 ```
 
-`shared`는 모드가 아니라, 농사와 요리 모드들이 함께 쓰는 목록, 그림 도구, 자동 시험입니다.
+`shared`는 모드가 아니라, 농사와 요리 모드들이 함께 쓰는 목록, 그림 도구, 자동 시험입니다. [작물 기르는 법](shared/GROWING.md)도 여기에 있습니다.
 
 ## 직접 빌드하기
 

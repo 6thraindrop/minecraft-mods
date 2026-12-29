@@ -13,6 +13,6 @@
 		"minecraft": ">=26.3 <26.5",
 		"java": ">=25",
 		"fabric-api": "*",
-		"picky_climate": ">=${version}"
+		"shared_soil": ">=${version}"
 	}
 }

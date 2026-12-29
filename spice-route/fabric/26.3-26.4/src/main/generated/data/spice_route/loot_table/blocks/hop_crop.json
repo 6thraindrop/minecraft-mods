@@ -6,7 +6,7 @@
 			"entries": [
 				{
 					"type": "minecraft:item",
-					"name": "picky_climate:trellis"
+					"name": "shared_soil:trellis"
 				}
 			]
 		},

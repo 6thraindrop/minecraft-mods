@@ -16,9 +16,11 @@ import mushroom_models
 import textures
 
 ROOT = Path(__file__).resolve().parent.parent
-CORE = "picky_climate"
+CORE = "shared_soil"
 # 폴더마다 공개한 곳
-PUBLIC = {'core': 'picky-climate/fabric/26.3-26.4', 'fruits': 'orchardist/fabric/26.3-26.4', 'vegetables': 'garden-patch/fabric/26.3-26.4', 'grains': 'gain-grains/fabric/26.3-26.4', 'herbs': 'spice-route/fabric/26.3-26.4', 'mushrooms': 'fungi-folk/fabric/26.3-26.4', 'others': 'cash-crops/fabric/26.3-26.4', 'seasons': 'farming-season/fabric/26.3-26.4', 'irrigation': 'aquaworks/fabric/26.1-26.4', 'cooking': 'thousand-dishes/fabric/26.4'}
+PUBLIC = {'core': 'shared/fabric/26.4/core', 'climate': 'picky-climate/fabric/26.3-26.4', 'fruits': 'orchardist/fabric/26.3-26.4', 'vegetables': 'garden-patch/fabric/26.3-26.4', 'grains': 'gain-grains/fabric/26.3-26.4', 'herbs': 'spice-route/fabric/26.3-26.4', 'mushrooms': 'fungi-folk/fabric/26.3-26.4', 'others': 'cash-crops/fabric/26.3-26.4', 'seasons': 'farming-season/fabric/26.3-26.4', 'irrigation': 'aquaworks/fabric/26.1-26.4', 'cooking': 'thousand-dishes/fabric/26.4'}
+# 온실은 기후나 계절이 작물을 막을 때만 쓸모가 있다
+GREENHOUSE_MODS = ["picky_climate", "farming_season"]
 
 MODULES = {
     "과일": ("fruits", "orchardist", "Orchardist", "Orchardist"),
@@ -219,12 +221,14 @@ class Module:
             self.borrowed[path] = source
         return Image.alpha_composite(behind, image) if behind else image
 
-    def recipe(self, name, ingredient, data, before_26_3=False):
-        """조합법과, 재료를 얻으면 조합법 책에 나타나게 하는 발전 과제. before_26_3이면 26.2까지의 형식도 함께 적는다."""
+    def recipe(self, name, ingredient, data, before_26_3=False, mods=()):
+        """조합법과, 재료를 얻으면 조합법 책에 나타나게 하는 발전 과제. before_26_3이면 26.2까지의 형식도 함께 적는다. mods가 있으면 그 가운데 하나라도 있을 때만 쓴다."""
         recipe_id = f"{self.id}:{name}"
         unlocked = {"recipes": recipe_id, "recipe": recipe_id} if before_26_3 else {"recipes": recipe_id}
-        self.data(f"recipe/{name}", data)
+        only = with_mods(*mods) if mods else {}
+        self.data(f"recipe/{name}", {**only, **data})
         self.data(f"advancement/recipes/misc/{name}", {
+            **only,
             "parent": "minecraft:recipes/root",
             "criteria": {
                 "has_ingredient": {"trigger": "minecraft:inventory_changed", "conditions": {"items": [{"items": ingredient}]}},
@@ -486,6 +490,11 @@ class Module:
             (self.out / f"{self.id}-third-party-art.txt").write_text(textures.credits(self.borrowed), encoding="utf-8", newline="\n")
 
 
+def with_mods(*mods):
+    """이 모드 가운데 하나라도 있을 때만 읽는 데이터."""
+    return {"fabric:load_conditions": [{"condition": "fabric:any_mods_loaded", "values": list(mods)}]}
+
+
 def farmer_buys(produce, count):
     return {"wants": {"id": produce, "count": count}, "gives": {"id": "minecraft:emerald"}, "max_uses": 16, "reputation_discount": 0.05, "xp": 2}
 
@@ -514,14 +523,15 @@ def fruit_leaves_model(texture, leaves):
     }
 
 
-def generate_core():
-    core = Module("core", CORE, "Picky Climate", "Picky Climate")
+def generate_core(rows):
+    core = Module("core", CORE, "Shared Soil", "Shared Soil")
     core.en, core.ko = {}, {}
+    trellis_mods = [mod_id for name, (_, mod_id, *_) in MODULES.items() if any(row["모드"] == name and row["키우는 곳"] == "지지대" for row in rows)]
     core.name("block", "trellis", "Trellis", "지지대")
     core.asset("blockstates/trellis", {"variants": {"": core.cross("trellis", drawings.trellis())}})
     core.item_model("trellis", drawings.trellis())
     core.data("loot_table/blocks/trellis", table("block", item(f"{CORE}:trellis")))
-    core.recipe("trellis", "minecraft:stick", {"type": "minecraft:crafting_shaped", "pattern": ["# #", " # ", "# #"], "key": {"#": "minecraft:stick"}, "result": {"id": f"{CORE}:trellis", "count": 2}})
+    core.recipe("trellis", "minecraft:stick", {"type": "minecraft:crafting_shaped", "pattern": ["# #", " # ", "# #"], "key": {"#": "minecraft:stick"}, "result": {"id": f"{CORE}:trellis", "count": 2}}, mods=trellis_mods + GREENHOUSE_MODS)
     core.name("block", "withered_crop", "Withered Crop", "시든 작물")
     core.asset("blockstates/withered_crop", {"variants": {"": core.cross("withered_crop", drawings.withered())}})
     # 바닐라 작물처럼, 심은 것이 있으면 밭이 말라도 흙으로 돌아가지 않는다
@@ -536,7 +546,7 @@ def generate_core():
     core.recipe("greenhouse", f"{CORE}:trellis", {
         "type": "minecraft:crafting_shaped", "pattern": ["#G#", "GTG", "#G#"],
         "key": {"#": "#minecraft:planks", "G": "minecraft:glass", "T": f"{CORE}:trellis"}, "result": {"id": f"{CORE}:greenhouse"},
-    })
+    }, mods=GREENHOUSE_MODS)
     core.data("tags/block/mineable/axe", {"values": [f"{CORE}:greenhouse"]}, "minecraft")
     core.data("tags/block/maintains_farmland", {"values": [f"{CORE}:withered_crop", f"{CORE}:trellis"]}, "minecraft")
     for ko, climate in CLIMATES.items():
@@ -548,8 +558,8 @@ def generate_core():
     for ko, season in (SEASONS | TROPICAL_SEASONS).items():
         core.en[f"season.{CORE}.{season}"] = season.title() + (" Season" if ko in TROPICAL_SEASONS else "")
         core.ko[f"season.{CORE}.{season}"] = ko
-    core.en["gamerule.picky_climate.vanilla_crop_rules"] = "Climate, season and harvest rules for vanilla crops"
-    core.ko["gamerule.picky_climate.vanilla_crop_rules"] = "바닐라 작물에도 기후, 제철, 우클릭 수확 적용"
+    core.en[f"gamerule.{CORE}.vanilla_crop_rules"] = "Climate, season and harvest rules for vanilla crops"
+    core.ko[f"gamerule.{CORE}.vanilla_crop_rules"] = "바닐라 작물에도 기후, 제철, 우클릭 수확 적용"
     trade_set = lambda name, trades, amount: core.data(f"trade_set/{name}", {"trades": f"#{CORE}:{trades}", "amount": amount, "random_sequence": f"{CORE}:trade_set/{name}"})
     core.data("tags/villager_trade/wandering_trader", {"values": []})
     trade_set("wandering_trader", "wandering_trader", 3)
@@ -605,10 +615,10 @@ def generate_seasons():
 
 
 def main():
-    generate_core()
-    generate_seasons()
     with open(ROOT / "crops.csv", encoding="utf-8-sig", newline="") as file:
         rows = [row for row in csv.DictReader(file) if row["상태"] == "확정"]
+    generate_core(rows)
+    generate_seasons()
     rarity = wild_rarity(rows)
     for name, module_args in MODULES.items():
         module = Module(*module_args)

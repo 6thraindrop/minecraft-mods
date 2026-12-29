@@ -6,14 +6,15 @@
 
 **Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [spice-route-1.2.0.jar](fabric/26.3-26.4/spice-route-1.2.0.jar)
+**Download:** [spice-route-1.3.0.jar](fabric/26.3-26.4/spice-route-1.3.0.jar)
 
 Hops, black pepper and vanilla climb a trellis, wasabi grows in shallow water, and some spices grow on trees.
 
-Climate, harvesting, greenhouses and how to get seeds are explained in the [Picky Climate guide](../picky-climate/README.en.md). Seasons only matter when [Farming Season](../farming-season/README.en.md) is installed.
+Planting, harvesting and how to get seeds are explained in [How to grow crops](../shared/GROWING.en.md). With only this mod installed, crops grow anywhere, all year.
 
 ## Works well with
 
+- **[Picky Climate](../picky-climate/README.en.md):** crops grow only in biomes with the right climate.
 - **Farming Season:** adds growing seasons.
 - **Aquaworks:** sprinklers make crops grow faster. Trees are not affected.
 - **Thousand Dishes:** turns the harvest into dishes.
@@ -60,11 +61,10 @@ You need:
 - Minecraft Java Edition 26.3 to 26.4.1
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
-- [Picky Climate](../picky-climate/README.en.md)
 
 Put the downloaded file in your `mods` folder.
 
-On a server, both the server and every player need it.
+On a server, both the server and every player need it. When you use it with other crop mods, Picky Climate or Farming Season, all of them must be 1.3.0 or later.
 
 ## License
 

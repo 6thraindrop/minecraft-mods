@@ -6,7 +6,7 @@
 
 **Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [thousand-dishes-1.2.0.jar](fabric/26.4/thousand-dishes-1.2.0.jar)
+**Download:** [thousand-dishes-1.3.0.jar](fabric/26.4/thousand-dishes-1.3.0.jar)
 
 Cook with crops, fish and meat, and sell the dishes to a cook villager. A dish only appears when the mods that provide its ingredients are installed.
 

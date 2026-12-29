@@ -4,12 +4,12 @@ plugins {
 
 // 폴더마다 모드 파일의 이름
 ext.fileNames = [
-	core: 'picky-climate', fruits: 'orchardist', vegetables: 'garden-patch', grains: 'gain-grains', herbs: 'spice-route', mushrooms: 'fungi-folk', others: 'cash-crops',
+	core: 'shared-soil', climate: 'picky-climate', fruits: 'orchardist', vegetables: 'garden-patch', grains: 'gain-grains', herbs: 'spice-route', mushrooms: 'fungi-folk', others: 'cash-crops',
 	seasons: 'farming-season', irrigation: 'aquaworks', cooking: 'thousand-dishes'
 ]
 ext.cropMods = ['fruits', 'vegetables', 'grains', 'herbs', 'mushrooms', 'others']
 // 플레이어가 따로 설치하는 모드
-ext.releasedMods = cropMods + ['seasons']
+ext.releasedMods = cropMods + ['climate', 'seasons']
 
 subprojects {
 	apply plugin: 'net.fabricmc.fabric-loom'
@@ -36,8 +36,9 @@ subprojects {
 
 	if (project.name in rootProject.releasedMods) {
 		dependencies {
-			// 공통 모드는 파일 안에 넣지 않는다. 플레이어가 따로 설치한다
+			// 재배 코드는 모드 파일마다 안에 넣는다. 여러 모드를 깔면 게임이 가장 새 것 하나만 읽는다
 			implementation project(':core')
+			include project(':core')
 		}
 	}
 

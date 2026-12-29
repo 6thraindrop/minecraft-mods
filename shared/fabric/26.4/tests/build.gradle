@@ -10,6 +10,7 @@ fabricApi {
 
 dependencies {
 	implementation project(':core')
+	implementation project(':climate')
 	rootProject.cropMods.each { implementation project(":$it") }
 	implementation project(':irrigation')
 	implementation project(':cooking')
@@ -27,7 +28,7 @@ dependencies {
 	}
 }
 
-// 완성된 모드 파일만 넣은 실제 서버를 켜서, 공통 모드에 하나씩만 더해도 되는지 확인한다
+// 완성된 모드 파일을 하나씩만 넣은 실제 서버를 켜서, 다른 모드 없이도 되는지 확인한다
 configurations { standaloneFabricApi { transitive = false } }
 
 dependencies {
@@ -36,17 +37,7 @@ dependencies {
 	standaloneFabricApi fabricApi.module('fabric-gametest-api-v1', project.fabric_api_version)
 }
 
-def standaloneRuns = rootProject.releasedMods.collect { name ->
-	tasks.register("runAlone_$name", net.fabricmc.loom.task.prod.ServerProductionRunTask) {
-		installerVersion = '2.0.1'
-		mods.setFrom(configurations.standaloneFabricApi, project(':core').tasks.named('jar'), project(":$name").tasks.named('jar'))
-		runDir = layout.buildDirectory.dir("standalone/$name")
-		jvmArgs.addAll('-Dfabric-api.gametest=true', '-Xmx1G')
-	}
-}
-
-// 급수 모드와 요리 모드는 공통 모드 없이도 켜져야 한다
-def coreless = ['irrigation', 'cooking'].collect { name ->
+def standaloneRuns = (rootProject.releasedMods + ['irrigation', 'cooking']).collect { name ->
 	tasks.register("runAlone_$name", net.fabricmc.loom.task.prod.ServerProductionRunTask) {
 		installerVersion = '2.0.1'
 		mods.setFrom(configurations.standaloneFabricApi, project(":$name").tasks.named('jar'))
@@ -55,6 +46,14 @@ def coreless = ['irrigation', 'cooking'].collect { name ->
 	}
 }
 
+// 재배 코드가 든 모드 파일을 한꺼번에 넣어도 하나만 골라 읽는지 확인한다
+def together = tasks.register('runTogether', net.fabricmc.loom.task.prod.ServerProductionRunTask) {
+	installerVersion = '2.0.1'
+	mods.setFrom(configurations.standaloneFabricApi, (rootProject.releasedMods + ['irrigation', 'cooking']).collect { project(":$it").tasks.named('jar') })
+	runDir = layout.buildDirectory.dir('standalone/together')
+	jvmArgs.addAll('-Dfabric-api.gametest=true', '-Xmx1G')
+}
+
 tasks.register('checkStandalone') {
-	dependsOn standaloneRuns, coreless
+	dependsOn standaloneRuns, together
 }

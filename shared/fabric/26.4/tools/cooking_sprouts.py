@@ -2,7 +2,7 @@
 from PIL import Image, ImageColor
 
 from drawings import STYLE, shifted
-from generate import CORE, farmer_buys, item, state, table
+from generate import CORE, farmer_buys, item, state, table, with_mods
 from pixel import Canvas
 
 GRAINS, VEGETABLES = "gain_grains", "garden_patch"
@@ -16,11 +16,6 @@ SPROUTS = {
 }
 # 농부가 에메랄드 1개에 사 가는 수. 씨앗 하나에서 여러 개가 나오므로 씨앗보다 많이 받는다
 SOLD_COUNT = 40
-
-
-def with_mods(*mods):
-    """이 모드 가운데 하나라도 있을 때만 읽는다. 씨앗이 다른 모드의 작물이라, 그 모드가 없으면 쓸 데가 없다."""
-    return {"fabric:load_conditions": [{"condition": "fabric:any_mods_loaded", "values": list(mods)}]}
 
 
 def source(name):

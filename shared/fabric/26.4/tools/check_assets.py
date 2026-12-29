@@ -8,7 +8,7 @@ from pathlib import Path
 
 from generate import MODULES, PUBLIC, ROOT
 
-FOLDERS = {"picky_climate": "core", "farming_season": "seasons", "aquaworks": "irrigation", "thousand_dishes": "cooking"} | {mod_id: folder for folder, mod_id, *_ in MODULES.values()}
+FOLDERS = {"shared_soil": "core", "farming_season": "seasons", "aquaworks": "irrigation", "thousand_dishes": "cooking"} | {mod_id: folder for folder, mod_id, *_ in MODULES.values()}
 problems = []
 
 

@@ -1,0 +1,25 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"picky_climate",
+				"farming_season"
+			]
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"#G#",
+		"GTG",
+		"#G#"
+	],
+	"key": {
+		"#": "#minecraft:planks",
+		"G": "minecraft:glass",
+		"T": "shared_soil:trellis"
+	},
+	"result": {
+		"id": "shared_soil:greenhouse"
+	}
+}

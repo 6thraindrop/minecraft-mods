@@ -1,0 +1,10 @@
+{
+	"schemaVersion": 1,
+	"id": "bountiful_plain_tests",
+	"version": "1.0.0",
+	"name": "Plain Tests",
+	"environment": "*",
+	"entrypoints": { "fabric-gametest": ["bountifulcrops.test.PlainRulesTest"] },
+	"depends": { "orchardist": "*", "garden_patch": "*", "gain_grains": "*", "spice_route": "*", "cash_crops": "*", "fungi_folk": "*" },
+	"breaks": { "picky_climate": "*", "farming_season": "*" }
+}

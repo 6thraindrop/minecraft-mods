@@ -6,17 +6,18 @@
 
 **Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [orchardist-1.2.0.jar](fabric/26.3-26.4/orchardist-1.2.0.jar)
+**Download:** [orchardist-1.3.0.jar](fabric/26.3-26.4/orchardist-1.3.0.jar)
 
 - Tree fruit grows on the leaves: flower, unripe, ripe. Right-click to pick it and it grows again.
 - Fruit appears on leaves with nothing below them, never on leaves you placed yourself.
 - Trees use logs of similar vanilla trees. There are no new wood types.
 - In newly generated land, wild blueberries and raspberries replace sweet berry bushes.
 
-Climate, harvesting, greenhouses and how to get seeds are explained in the [Picky Climate guide](../picky-climate/README.en.md). Seasons only matter when [Farming Season](../farming-season/README.en.md) is installed.
+Planting, harvesting and how to get seeds are explained in [How to grow crops](../shared/GROWING.en.md). With only this mod installed, crops grow anywhere, all year.
 
 ## Works well with
 
+- **[Picky Climate](../picky-climate/README.en.md):** crops grow only in biomes with the right climate.
 - **Farming Season:** adds growing seasons.
 - **Aquaworks:** sprinklers make crops grow faster. Trees are not affected.
 - **Thousand Dishes:** turns the harvest into dishes.
@@ -88,11 +89,10 @@ You need:
 - Minecraft Java Edition 26.3 to 26.4.1
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
-- [Picky Climate](../picky-climate/README.en.md)
 
 Put the downloaded file in your `mods` folder.
 
-On a server, both the server and every player need it.
+On a server, both the server and every player need it. When you use it with other crop mods, Picky Climate or Farming Season, all of them must be 1.3.0 or later.
 
 ## License
 
