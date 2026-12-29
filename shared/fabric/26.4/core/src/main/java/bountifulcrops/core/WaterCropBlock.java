@@ -4,7 +4,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.FluidTags;
-import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
@@ -80,12 +79,6 @@ public class WaterCropBlock extends FieldCropBlock implements LiquidBlockContain
 			// 그 자리에 있던 흐르는 물의 예약이 남아 있으면 심은 작물까지 쓸려 없어진다
 			serverLevel.getFluidTicks().clearArea(new BoundingBox(pos));
 		}
-	}
-
-	/** 농부는 물속에 다시 심지 못하므로 맡기지 않는다. */
-	@Override
-	public boolean harvestByFarmer(final ServerLevel level, final BlockPos pos, final BlockState state, final Entity farmer) {
-		return false;
 	}
 
 	@Override

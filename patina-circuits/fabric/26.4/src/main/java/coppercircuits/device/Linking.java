@@ -66,16 +66,17 @@ public final class Linking {
 		}
 
 		WireNetwork.Node node = picked.node();
-		Direction direction = Direction.getNearest(pos.subtract(node.pos()), null);
-		if (direction == null || !node.pos().relative(direction).equals(pos)) {
-			player.sendOverlayMessage(message("not_touching"));
+		// 멀리 두고 온 전선의 청크는 불러오지 않는다
+		boolean loaded = level.isLoaded(node.pos());
+		Strand strand = loaded ? WireNetwork.strandAt(level, node.pos(), node.face()) : null;
+		if (loaded && strand == null) {
+			player.sendOverlayMessage(message("pick_first"));
 			return;
 		}
 
-		// 닿아 있는지 먼저 보아야 멀리 두고 온 전선의 청크를 불러오지 않는다
-		Strand strand = WireNetwork.strandAt(level, node.pos(), node.face());
-		if (strand == null) {
-			player.sendOverlayMessage(message("pick_first"));
+		Direction direction = Direction.getNearest(pos.subtract(node.pos()), null);
+		if (strand == null || direction == null || !node.pos().relative(direction).equals(pos)) {
+			player.sendOverlayMessage(message("not_touching"));
 			return;
 		}
 

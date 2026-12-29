@@ -1,5 +1,6 @@
 package coppercircuits.wire;
 
+import java.util.function.UnaryOperator;
 import net.minecraft.core.Direction;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.WeatheringCopper.WeatherState;
@@ -93,6 +94,23 @@ public final class Strand {
 	/** 색이 다른 피복끼리는 이어지지 않고, 피복이 없으면 모두와 이어진다. */
 	static boolean fits(final @Nullable DyeColor one, final @Nullable DyeColor other) {
 		return one == null || other == null || one == other;
+	}
+
+	void turn(final UnaryOperator<Direction> turn) {
+		this.links = turn(this.links, turn);
+		this.joined = turn(this.joined, turn);
+		this.wrapped = turn(this.wrapped, turn);
+		this.arms = turn(this.arms, turn);
+		this.from = WireNetwork.turnCode(this.from, turn);
+	}
+
+	private static int turn(final int mask, final UnaryOperator<Direction> turn) {
+		int turned = 0;
+		for (Direction direction : Direction.values()) {
+			turned |= has(mask, direction) ? bit(turn.apply(direction)) : 0;
+		}
+
+		return turned;
 	}
 
 	void save(final ValueOutput output) {

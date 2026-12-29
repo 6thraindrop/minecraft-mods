@@ -10,6 +10,19 @@ Skip this page if you are installing the mods for the first time.
 2. Delete the old files from your `mods` folder.
 3. Add the new files. Update the six crop mods, Picky Climate and Farming Season together.
 
+## Crop mods, Picky Climate and Farming Season 0.1.6
+
+- Farmer villagers no longer break ripe water crops such as rice and wasabi. They now leave water crops alone.
+
+## Patina Circuits 0.1.4
+
+- Circuits placed rotated or mirrored with a structure block now keep the color, oxidation and links of their wires. Circuits you already placed that way with an older file are not repaired, so place them again.
+- Corrected the messages shown by the circuit meter and when linking wires.
+
+## Grindset Villager 0.1.4
+
+- Unregistering a villager from a block far away no longer shows the wrong limit. A Granary with a newly registered farmer no longer says that the composter is missing.
+
 ## Crop mods, Picky Climate and Farming Season 0.1.5
 
 - **Fruit trees you planted before no longer bear fruit.** Fruit now grows only below leaves with blossoms, and old trees have none. Plant new saplings.

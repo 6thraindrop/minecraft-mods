@@ -6,7 +6,7 @@
 
 **Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [fungi-folk-0.1.5.jar](fabric/26.3-26.4/fungi-folk-0.1.5.jar)
+**Download:** [fungi-folk-0.1.6.jar](fabric/26.3-26.4/fungi-folk-0.1.6.jar)
 
 - Plant spawn on the top or side of a log, or on a substrate block.
 - Mushrooms only grow in the dark, at light level 12 or lower.

@@ -14,6 +14,7 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.function.UnaryOperator;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.SectionPos;
@@ -85,6 +86,11 @@ public final class WireNetwork {
 	}
 
 	private static final Way[] WAYS = Way.values();
+
+	/** {@link Strand#from}의 방향을 돌린다. */
+	static int turnCode(final int from, final UnaryOperator<Direction> turn) {
+		return from == 0 ? 0 : WAYS[(from - 1) / 6].code(turn.apply(Direction.from3DDataValue((from - 1) % 6)));
+	}
 
 	private record Joint(Node node, Way way, CopperWireBlockEntity wire, Strand strand) {
 	}
@@ -477,10 +483,11 @@ public final class WireNetwork {
 			.toList();
 	}
 
-	/** 불러오지 않은 곳의 전선과 이어져 있는지. */
+	/** 불러오지 않은 곳의 전선이나 기기와 이어져 있는지. */
 	public static boolean reachesUnloaded(final Level level, final Node node) {
 		Strand strand = strandAt(level, node.pos(), node.face());
-		return sides(node.face()).stream().anyMatch(direction -> strand.isJoined(direction) && joint(level, node.pos(), node.face(), strand.coat, direction) == null);
+		return sides(node.face()).stream().anyMatch(direction -> strand.isJoined(direction) && joint(level, node.pos(), node.face(), strand.coat, direction) == null
+			|| strand.isLinked(direction) && !level.isLoaded(node.pos().relative(direction)));
 	}
 
 	// ---- 신호 계산 ----

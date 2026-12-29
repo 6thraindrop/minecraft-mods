@@ -6,7 +6,7 @@
 
 **마인크래프트:** 26.4~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [grindset-villager-0.1.3.jar](fabric/26.4/grindset-villager-0.1.3.jar)
+**내려받기:** [grindset-villager-0.1.4.jar](fabric/26.4/grindset-villager-0.1.4.jar)
 
 주민에게 자리와 일을 정해 주고, 쓸데없는 행동을 줄여 게임을 가볍게 합니다. 이 모드만으로도 쓸 수 있습니다.
 

@@ -6,7 +6,7 @@ Register villagers to trade in one place, put them to work and cut lag
 
 **Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [grindset-villager-0.1.3.jar](fabric/26.4/grindset-villager-0.1.3.jar)
+**Download:** [grindset-villager-0.1.4.jar](fabric/26.4/grindset-villager-0.1.4.jar)
 
 Gives villagers a place and a job, and cuts needless behavior so the game runs lighter. Works on its own.
 

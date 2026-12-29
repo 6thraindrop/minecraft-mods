@@ -43,7 +43,8 @@ public class GranaryBlockEntity extends StationBlockEntity {
 			return Status.FULL;
 		}
 
-		return this.works.values().stream().allMatch(FarmWork::lacksComposter) ? Status.NEEDS_COMPOSTER : Status.WORKING;
+		// 농부가 막 등록했거나 월드를 막 열었으면 아직 퇴비통을 찾아보지 않았다
+		return !this.works.isEmpty() && this.works.values().stream().allMatch(FarmWork::lacksComposter) ? Status.NEEDS_COMPOSTER : Status.WORKING;
 	}
 
 	/** 다른 농부가 이미 가고 있는 칸인지. */

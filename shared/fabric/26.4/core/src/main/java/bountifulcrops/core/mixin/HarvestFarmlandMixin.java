@@ -4,6 +4,7 @@ import bountifulcrops.core.BountifulCore;
 import bountifulcrops.core.FieldCropBlock;
 import bountifulcrops.core.Growing;
 import bountifulcrops.core.TrellisCropBlock;
+import bountifulcrops.core.WaterCropBlock;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.llamalad7.mixinextras.sugar.Local;
@@ -35,14 +36,18 @@ abstract class HarvestFarmlandMixin {
 	@WrapOperation(method = TICK, at = @At(value = "INVOKE", target = "Lnet/minecraft/server/level/ServerLevel;destroyBlock(Lnet/minecraft/core/BlockPos;ZLnet/minecraft/world/entity/Entity;)Z"))
 	private boolean bountiful$harvest(final ServerLevel level, final BlockPos pos, final boolean drop, final Entity farmer, final Operation<Boolean> destroy) {
 		BlockState state = level.getBlockState(pos);
-		return state.getBlock() instanceof FieldCropBlock crop && crop.harvestByFarmer(level, pos, state, farmer) || destroy.call(level, pos, drop, farmer);
+		if (state.getBlock() instanceof FieldCropBlock crop) {
+			crop.harvestByFarmer(level, pos, state, farmer);
+			return true;
+		}
+		return destroy.call(level, pos, drop, farmer);
 	}
 
-	/** 덩굴의 위 칸은 농부의 손이 닿지 않으므로 아래 칸만 거둘 자리로 본다. */
+	/** 덩굴의 위 칸은 농부의 손이 닿지 않으므로 아래 칸만 거둘 자리로 본다. 물 작물은 물속에 다시 심지 못하므로 맡기지 않는다. */
 	@WrapOperation(method = "validPos", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/block/CropBlock;isMaxAge(Lnet/minecraft/world/level/block/state/BlockState;)Z"))
-	private boolean bountiful$skipUpperHalf(final CropBlock crop, final BlockState state, final Operation<Boolean> isMaxAge) {
+	private boolean bountiful$skipOutOfReach(final CropBlock crop, final BlockState state, final Operation<Boolean> isMaxAge) {
 		boolean upper = crop instanceof TrellisCropBlock && state.getValue(TrellisCropBlock.HALF) == DoubleBlockHalf.UPPER;
-		return !upper && isMaxAge.call(crop, state);
+		return !upper && !(crop instanceof WaterCropBlock) && isMaxAge.call(crop, state);
 	}
 
 	/** 시든 작물이 있는 밭도 빈 밭으로 본다. */

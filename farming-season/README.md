@@ -6,7 +6,7 @@
 
 **마인크래프트:** 26.3~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [farming-season-0.1.5.jar](fabric/26.3-26.4/farming-season-0.1.5.jar)
+**내려받기:** [farming-season-0.1.6.jar](fabric/26.3-26.4/farming-season-0.1.6.jar)
 
 작물에 제철이 생기고, 땅의 색과 눈이 계절에 따라 바뀝니다.
 

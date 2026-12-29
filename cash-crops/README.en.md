@@ -6,7 +6,7 @@
 
 **Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [cash-crops-0.1.5.jar](fabric/26.3-26.4/cash-crops-0.1.5.jar)
+**Download:** [cash-crops-0.1.6.jar](fabric/26.3-26.4/cash-crops-0.1.6.jar)
 
 Cotton, flax, ramie and jute become string, indigo becomes blue dye, and sugar beet and stevia become sugar, one for one.
 

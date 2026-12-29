@@ -4,7 +4,7 @@
 	"version": "1.0.0",
 	"environment": "*",
 	"entrypoints": {
-		"fabric-gametest": ["coppercircuits.test.SignalTest", "coppercircuits.test.CareTest", "coppercircuits.test.DeviceTest", "coppercircuits.test.GateTest", "coppercircuits.test.MeterTest", "coppercircuits.test.RadioTest", "coppercircuits.test.WireAnswerTest"],
+		"fabric-gametest": ["coppercircuits.test.SignalTest", "coppercircuits.test.CareTest", "coppercircuits.test.DeviceTest", "coppercircuits.test.GateTest", "coppercircuits.test.MeterTest", "coppercircuits.test.RadioTest", "coppercircuits.test.StructureTest", "coppercircuits.test.WireAnswerTest"],
 		"fabric-client-gametest": ["coppercircuits.test.LookTest", "coppercircuits.test.GateLookTest", "coppercircuits.test.MeterLookTest", "coppercircuits.test.RadioLookTest"]
 	},
 	"depends": { "patina_circuits": "*" }

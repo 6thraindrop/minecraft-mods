@@ -3,6 +3,7 @@ package coppercircuits.wire;
 import coppercircuits.Content;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.function.UnaryOperator;
 import net.fabricmc.fabric.api.blockgetter.v2.RenderDataBlockEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -20,7 +21,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jspecify.annotations.Nullable;
 
 /** 한 칸의 여섯 면에 붙은 전선들. 어느 면에 있는지는 블록 상태가, 나머지는 여기가 맡는다. */
-public class CopperWireBlockEntity extends BlockEntity implements RenderDataBlockEntity {
+public class CopperWireBlockEntity extends BlockEntity implements RenderDataBlockEntity, Turnable {
 	private final @Nullable Strand[] strands = new Strand[6];
 	private @Nullable VoxelShape shape;
 
@@ -44,6 +45,21 @@ public class CopperWireBlockEntity extends BlockEntity implements RenderDataBloc
 
 	void put(final Direction face, final @Nullable Strand strand) {
 		this.strands[face.get3DDataValue()] = strand;
+		this.changed();
+	}
+
+	@Override
+	public void turn(final UnaryOperator<Direction> turn) {
+		@Nullable Strand[] before = this.strands.clone();
+		for (Direction face : Direction.values()) {
+			Strand strand = before[face.get3DDataValue()];
+			if (strand != null) {
+				strand.turn(turn);
+			}
+
+			this.strands[turn.apply(face).get3DDataValue()] = strand;
+		}
+
 		this.changed();
 	}
 

@@ -27,14 +27,14 @@ Environment says where a mod must be installed for multiplayer. In single player
 
 | Mod | What it does | Minecraft | Environment | Download |
 |---|---|---|---|---|
-| [Picky Climate](picky-climate/README.en.md) | Makes crops grow only in biomes with the right climate | 26.3 to 26.4.1 | Universal | [0.1.5](picky-climate/fabric/26.3-26.4/picky-climate-0.1.5.jar) |
-| [Orchardist](orchardist/README.en.md) | 55 berries, fruit trees and nut trees | 26.3 to 26.4.1 | Universal | [0.1.5](orchardist/fabric/26.3-26.4/orchardist-0.1.5.jar) |
-| [Garden Patch](garden-patch/README.en.md) | 49 leafy greens, roots, fruiting vegetables and wild greens | 26.3 to 26.4.1 | Universal | [0.1.5](garden-patch/fabric/26.3-26.4/garden-patch-0.1.5.jar) |
-| [Gain Grains](gain-grains/README.en.md) | 11 grains, beans and sesame | 26.3 to 26.4.1 | Universal | [0.1.5](gain-grains/fabric/26.3-26.4/gain-grains-0.1.5.jar) |
-| [Spice Route](spice-route/README.en.md) | 30 herbs, spices, tea and coffee | 26.3 to 26.4.1 | Universal | [0.1.5](spice-route/fabric/26.3-26.4/spice-route-0.1.5.jar) |
-| [Fungi Folk](fungi-folk/README.en.md) | 11 mushrooms grown on logs and substrate | 26.3 to 26.4.1 | Universal | [0.1.5](fungi-folk/fabric/26.3-26.4/fungi-folk-0.1.5.jar) |
-| [Cash Crops](cash-crops/README.en.md) | 8 crops for string, dye, sugar and oil | 26.3 to 26.4.1 | Universal | [0.1.5](cash-crops/fabric/26.3-26.4/cash-crops-0.1.5.jar) |
-| [Farming Season](farming-season/README.en.md) | Four seasons, plus rainy and dry seasons in the tropics | 26.3 to 26.4.1 | Universal | [0.1.5](farming-season/fabric/26.3-26.4/farming-season-0.1.5.jar) |
+| [Picky Climate](picky-climate/README.en.md) | Makes crops grow only in biomes with the right climate | 26.3 to 26.4.1 | Universal | [0.1.6](picky-climate/fabric/26.3-26.4/picky-climate-0.1.6.jar) |
+| [Orchardist](orchardist/README.en.md) | 55 berries, fruit trees and nut trees | 26.3 to 26.4.1 | Universal | [0.1.6](orchardist/fabric/26.3-26.4/orchardist-0.1.6.jar) |
+| [Garden Patch](garden-patch/README.en.md) | 49 leafy greens, roots, fruiting vegetables and wild greens | 26.3 to 26.4.1 | Universal | [0.1.6](garden-patch/fabric/26.3-26.4/garden-patch-0.1.6.jar) |
+| [Gain Grains](gain-grains/README.en.md) | 11 grains, beans and sesame | 26.3 to 26.4.1 | Universal | [0.1.6](gain-grains/fabric/26.3-26.4/gain-grains-0.1.6.jar) |
+| [Spice Route](spice-route/README.en.md) | 30 herbs, spices, tea and coffee | 26.3 to 26.4.1 | Universal | [0.1.6](spice-route/fabric/26.3-26.4/spice-route-0.1.6.jar) |
+| [Fungi Folk](fungi-folk/README.en.md) | 11 mushrooms grown on logs and substrate | 26.3 to 26.4.1 | Universal | [0.1.6](fungi-folk/fabric/26.3-26.4/fungi-folk-0.1.6.jar) |
+| [Cash Crops](cash-crops/README.en.md) | 8 crops for string, dye, sugar and oil | 26.3 to 26.4.1 | Universal | [0.1.6](cash-crops/fabric/26.3-26.4/cash-crops-0.1.6.jar) |
+| [Farming Season](farming-season/README.en.md) | Four seasons, plus rainy and dry seasons in the tropics | 26.3 to 26.4.1 | Universal | [0.1.6](farming-season/fabric/26.3-26.4/farming-season-0.1.6.jar) |
 | [Aquaworks](aquaworks/README.en.md) | Water farmland with pumps, pipes and sprinklers | 26.1 to 26.4.1<br>1.21.11 | Universal | [0.1.3](aquaworks/fabric/26.1-26.4/aquaworks-0.1.3.jar)<br>[for 1.21.11](aquaworks/fabric/1.21.11/aquaworks-0.1.2+1.21.11.jar) |
 | [Tread Lightly](tread-lightly/README.en.md) | Farmland is no longer trampled | 26.1 to 26.4.1 | Universal | [0.1.0](tread-lightly/fabric/26.1-26.4/tread-lightly-0.1.0.jar) |
 | [Thousand Dishes](thousand-dishes/README.en.md) | 1183 dishes from around the world, made with 10 kitchen tools | 26.4 to 26.4.1 | Universal | [0.1.6](thousand-dishes/fabric/26.4/thousand-dishes-0.1.6.jar) |
@@ -45,13 +45,13 @@ Environment says where a mod must be installed for multiplayer. In single player
 | Mod | What it does | Minecraft | Environment | Download |
 |---|---|---|---|---|
 | [Currency Reform](currency-reform/README.en.md) | Trade with coins instead of emeralds, many trades at a click | 26.4 to 26.4.1 | Universal | [0.2.3](currency-reform/fabric/26.4/currency-reform-0.2.3.jar) |
-| [Grindset Villager](grindset-villager/README.en.md) | Register villagers to trade in one place, put them to work and cut lag | 26.4 to 26.4.1 | Universal | [0.1.3](grindset-villager/fabric/26.4/grindset-villager-0.1.3.jar) |
+| [Grindset Villager](grindset-villager/README.en.md) | Register villagers to trade in one place, put them to work and cut lag | 26.4 to 26.4.1 | Universal | [0.1.4](grindset-villager/fabric/26.4/grindset-villager-0.1.4.jar) |
 
 ### Redstone and utilities
 
 | Mod | What it does | Minecraft | Environment | Download |
 |---|---|---|---|---|
-| [Patina Circuits](patina-circuits/README.en.md) | Copper wires for walls and ceilings, and one-block logic gates | 26.4 to 26.4.1 | Universal | [0.1.3](patina-circuits/fabric/26.4/patina-circuits-0.1.3.jar) |
+| [Patina Circuits](patina-circuits/README.en.md) | Copper wires for walls and ceilings, and one-block logic gates | 26.4 to 26.4.1 | Universal | [0.1.4](patina-circuits/fabric/26.4/patina-circuits-0.1.4.jar) |
 | [Lightpath](lightpath/README.en.md) | Teleport between beacons from the beacon screen | 26.4 to 26.4.1 | Universal | [0.1.2](lightpath/fabric/26.4/lightpath-0.1.2.jar) |
 | [Metabolism Boost](metabolism-boost/README.en.md) | More maximum health means a bigger appetite | 26.1 to 26.4.1<br>1.21.11 | Universal | [0.1.2](metabolism-boost/fabric/26.1-26.4/metabolism-boost-0.1.2.jar)<br>[for 1.21.11](metabolism-boost/fabric/1.21.11/metabolism-boost-0.1.2+1.21.11.jar) |
 | [Too Many Hearts](too-many-hearts/README.en.md) | Health and hunger as bars with numbers | 26.1 to 26.4.1<br>1.21.11 | Client | [0.1.2](too-many-hearts/fabric/26.1-26.4/too-many-hearts-0.1.2.jar)<br>[for 1.21.11](too-many-hearts/fabric/1.21.11/too-many-hearts-0.1.2+1.21.11.jar) |

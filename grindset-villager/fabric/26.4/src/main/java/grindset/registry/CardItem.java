@@ -38,7 +38,7 @@ public class CardItem extends Item {
 			this.changed = changed;
 		}
 
-		private Component message(final Villager villager, final int members, final int limit) {
+		private Component message(final Villager villager, final int members, final Object limit) {
 			String key = "message.grindset_villager.card." + this.name().toLowerCase(java.util.Locale.ROOT);
 			return Component.translatable(key, villager.getDisplayName(), members, limit);
 		}
@@ -74,7 +74,7 @@ public class CardItem extends Item {
 			int members = link == null ? 0 : RegistryBook.get(level.getServer()).members(link).size();
 			// 멀리 있는 등록소 때문에 그곳의 청크를 불러오지 않는다
 			boolean visible = link != null && link.dimension() == level.dimension() && level.isLoaded(link.pos());
-			int limit = visible && level.getBlockState(link.pos()).getBlock() instanceof VillagerHome home ? home.limit() : RegistryBook.LIMIT;
+			Object limit = !visible ? "?" : level.getBlockState(link.pos()).getBlock() instanceof VillagerHome home ? home.limit() : RegistryBook.LIMIT;
 			player.sendOverlayMessage(result.message(villager, members, limit));
 			level.playSound(
 				null, villager.blockPosition(), result.changed ? SoundEvents.VILLAGER_YES : SoundEvents.VILLAGER_NO, SoundSource.NEUTRAL, 1.0F, 1.0F

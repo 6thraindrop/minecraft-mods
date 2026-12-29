@@ -6,7 +6,7 @@
 
 **Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [garden-patch-0.1.5.jar](fabric/26.3-26.4/garden-patch-0.1.5.jar)
+**Download:** [garden-patch-0.1.6.jar](fabric/26.3-26.4/garden-patch-0.1.6.jar)
 
 Vegetables for farmland, plus water dropwort, lotus root and water chestnut for shallow water.
 

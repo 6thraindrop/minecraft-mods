@@ -1,12 +1,14 @@
 package coppercircuits.device;
 
 import coppercircuits.Content;
+import coppercircuits.wire.Turnable;
 import coppercircuits.wire.WireNetwork;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.function.UnaryOperator;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
@@ -22,7 +24,7 @@ import net.minecraft.world.level.storage.ValueOutput;
  * 소자의 입력을 계산하고 기억한다.
  * 결과는 0.1초 뒤의 출력으로 예약하므로, 같은 틱에 여러 신호가 바뀌어도 순서와 상관없이 답이 같다.
  */
-public class GateBlockEntity extends BlockEntity {
+public class GateBlockEntity extends BlockEntity implements Turnable {
 	private static final int PULSE = 2;
 	private static final int FULL = 15;
 
@@ -234,6 +236,17 @@ public class GateBlockEntity extends BlockEntity {
 
 		this.setChanged();
 		this.evaluate(level);
+	}
+
+	@Override
+	public void turn(final UnaryOperator<Direction> turn) {
+		for (Set<GateLink> links : List.of(this.second, this.known, this.wasOn)) {
+			List<GateLink> turned = links.stream().map(link -> new GateLink(turn.apply(link.side()), turn.apply(link.face()))).toList();
+			links.clear();
+			links.addAll(turned);
+		}
+
+		this.setChanged();
 	}
 
 	// ---- 저장 ----

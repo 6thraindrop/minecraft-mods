@@ -6,7 +6,7 @@
 
 **Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [spice-route-0.1.5.jar](fabric/26.3-26.4/spice-route-0.1.5.jar)
+**Download:** [spice-route-0.1.6.jar](fabric/26.3-26.4/spice-route-0.1.6.jar)
 
 Hops, black pepper and vanilla climb a trellis, wasabi grows in shallow water, and some spices grow on trees.
 

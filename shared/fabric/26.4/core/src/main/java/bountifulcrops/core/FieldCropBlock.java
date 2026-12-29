@@ -94,18 +94,13 @@ public class FieldCropBlock extends CropBlock {
 		Growing.harvest(level, pos, state, after, harvester);
 	}
 
-	/**
-	 * 농부 주민이 다 자란 작물을 거둔다. 없어지는 작물은 나온 씨앗 하나로 그 자리에 다시 심는다.
-	 *
-	 * @return 농부가 이 방법으로 거두지 않는 작물이면 {@code false}
-	 */
-	public boolean harvestByFarmer(final ServerLevel level, final BlockPos pos, final BlockState state, final Entity farmer) {
+	/** 농부 주민이 다 자란 작물을 거둔다. 없어지는 작물은 나온 씨앗 하나로 그 자리에 다시 심는다. */
+	public void harvestByFarmer(final ServerLevel level, final BlockPos pos, final BlockState state, final Entity farmer) {
 		if (this.regrows || !Growing.canSurvive(level, pos, this.needs)) {
 			this.harvest(level, pos, state, farmer);
 		} else if (Growing.harvest(level, pos, state, Blocks.AIR.defaultBlockState(), farmer, this.asItem())) {
 			level.setBlockAndUpdate(pos, this.defaultBlockState());
 		}
-		return true;
 	}
 
 	@Override

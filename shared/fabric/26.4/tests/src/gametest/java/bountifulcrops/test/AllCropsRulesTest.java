@@ -171,6 +171,25 @@ public class AllCropsRulesTest extends RuleTest {
 	}
 
 	@GameTest
+	public void farmersLeaveEveryWaterCrop(final GameTestHelper test) {
+		int left = 0;
+		for (Crop crop : crops()) {
+			if (!crop.kind().equals("water")) {
+				continue;
+			}
+			farm(test, BIOMES.get(crop.climate()).getFirst());
+			BlockState ripe = crop.block("_crop").defaultBlockState().setValue(CropBlock.AGE, 7);
+			test.setBlock(CROP, ripe);
+			letFarmerWork(test, CROP);
+			expect(test, test.getBlockState(CROP).equals(ripe), "농부가 " + crop.id() + "을 건드렸다: " + test.getBlockState(CROP));
+			test.setBlock(CROP, Blocks.AIR);
+			left++;
+		}
+		expect(test, left == 5, "물 작물이 5종이어야 하는데 " + left);
+		test.succeed();
+	}
+
+	@GameTest
 	public void waterWashesAwayEverythingButWaterCrops(final GameTestHelper test) {
 		for (Crop crop : crops()) {
 			if (crop.kind().equals("tree")) {
