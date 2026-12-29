@@ -1,7 +1,6 @@
 package bountifulcrops.test;
 
 import bountifulcrops.core.BountifulCore;
-import bountifulcrops.core.FruitLeavesBlock;
 import bountifulcrops.core.MushroomCropBlock;
 import bountifulcrops.core.Season;
 import bountifulcrops.core.TrellisCropBlock;
@@ -12,7 +11,6 @@ import java.util.List;
 import net.fabricmc.fabric.api.gametest.v1.GameTest;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.core.registries.Registries;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.clock.WorldClocks;
@@ -21,7 +19,6 @@ import net.minecraft.world.level.GameType;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.SnowLayerBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
@@ -237,6 +234,17 @@ public class SeasonTest extends RuleTest {
 	}
 
 	@GameTest
+	public void farmerWaitsForSpringToReplant(final GameTestHelper test) {
+		farm(test, Biomes.PLAINS);
+		test.setBlock(CROP, block("withered_crop"));
+		in(test, Season.WINTER, () -> letFarmerWork(test, CROP, item("strawberry_seeds")));
+		test.assertBlockPresent(block("withered_crop"), CROP);
+		in(test, Season.SPRING, () -> letFarmerWork(test, CROP, item("strawberry_seeds")));
+		test.assertBlockPresent(block("strawberry_crop"), CROP);
+		test.succeed();
+	}
+
+	@GameTest
 	public void fieldCropsWitherInWinter(final GameTestHelper test) {
 		farm(test, Biomes.PLAINS);
 		test.setBlock(CROP, aged("strawberry_crop", 7));
@@ -303,23 +311,16 @@ public class SeasonTest extends RuleTest {
 	@GameTest
 	public void treesSurviveWinter(final GameTestHelper test) {
 		biome(test, Biomes.PLAINS);
-		BlockPos leaf = null;
-		for (BlockPos pos : BlockPos.betweenClosed(new BlockPos(1, 3, 1), new BlockPos(6, 3, 6))) {
-			if (FruitLeavesBlock.bearsFruit(test.getLevel(), test.absolutePos(pos))) {
-				leaf = pos.immutable();
-				break;
-			}
-		}
-		expect(test, leaf != null, "열매가 열릴 자리를 찾지 못했다");
-		BlockPos bearing = leaf;
-		test.setBlock(leaf, block("apple_leaves").defaultBlockState().setValue(LeavesBlock.DISTANCE, 1));
-		in(test, Season.SUMMER, () -> tick(test, bearing));
-		expect(test, fruit(test, leaf) == 0, "사과는 여름에 열리지 않아야 한다");
-		in(test, Season.AUTUMN, () -> tick(test, bearing));
-		expect(test, fruit(test, leaf) == FruitLeavesBlock.RIPE, "사과는 가을에 익어야 한다");
-		in(test, Season.WINTER, () -> tick(test, bearing));
-		expect(test, fruit(test, leaf) == FruitLeavesBlock.RIPE, "익은 사과는 겨울에도 남아야 한다");
+		BlockPos leaf = new BlockPos(4, 4, 4);
+		fruitLeaves(test, leaf, "apple", Blocks.OAK_LOG);
+		in(test, Season.SUMMER, () -> bearFruit(test, leaf));
+		test.assertBlockPresent(Blocks.AIR, leaf.below());
+		in(test, Season.AUTUMN, () -> bearFruit(test, leaf));
+		expect(test, isRipe(test, leaf), "사과는 가을에 익어야 한다");
+		in(test, Season.WINTER, () -> bearFruit(test, leaf));
+		expect(test, isRipe(test, leaf), "익은 사과는 겨울에도 남아야 한다");
 
+		test.setBlock(leaf.west(), Blocks.AIR);
 		test.setBlock(leaf, Blocks.AIR);
 		test.setBlock(SOIL, Blocks.DIRT);
 		test.setBlock(CROP, block("apple_sapling"));
@@ -472,10 +473,6 @@ public class SeasonTest extends RuleTest {
 		for (Direction side : Direction.Plane.HORIZONTAL) {
 			test.setBlock(CROP.relative(side), Blocks.DIRT);
 		}
-	}
-
-	private static int fruit(final GameTestHelper test, final BlockPos pos) {
-		return test.getBlockState(pos).getValue(FruitLeavesBlock.FRUIT);
 	}
 
 	private static void expectDate(final GameTestHelper test, final long days, final Season season, final int day) {

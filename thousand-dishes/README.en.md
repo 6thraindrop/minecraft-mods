@@ -6,7 +6,7 @@
 
 **Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [thousand-dishes-0.1.5.jar](fabric/26.4/thousand-dishes-0.1.5.jar)
+**Download:** [thousand-dishes-0.1.6.jar](fabric/26.4/thousand-dishes-0.1.6.jar)
 
 Cook with crops, fish and meat, and sell the dishes to a cook villager. A dish only appears when the mods that provide its ingredients are installed.
 
@@ -44,7 +44,7 @@ Cook with crops, fish and meat, and sell the dishes to a cook villager. A dish o
 ## Finding ingredients
 
 - **Cuts of meat:** animals killed with the Butcher Knife also drop cuts such as sirloin, pork belly and drumsticks.
-- **Salt:** mine Rock Salt on the ocean floor, or place a Salt Pan by the sea, fill it with a water bucket and let it dry.
+- **Salt:** mine Rock Salt on the ocean floor, or place a Salt Pan within 16 blocks of an ocean or beach, fill it with a water bucket and let it dry.
 - **Bamboo shoots:** sometimes come up around fully grown bamboo.
 - **Sprouts:** with Gain Grains or Garden Patch you can grow bean sprouts and more in a Sprout Pot.
 - **Sauces and prepared ingredients:** if the mod for the usual ingredients is missing, some are made from something else. Without tomatoes, for example, ketchup is made from beetroot. The Cookbook shows the recipe.

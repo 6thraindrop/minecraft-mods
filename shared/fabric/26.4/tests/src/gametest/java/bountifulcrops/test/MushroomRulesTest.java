@@ -86,6 +86,13 @@ public class MushroomRulesTest extends RuleTest {
 	}
 
 	@GameTest
+	public void shovelDigsSubstrateFaster(final GameTestHelper test) {
+		BlockState substrate = block("mushroom_substrate").defaultBlockState();
+		expect(test, new ItemStack(Items.IRON_SHOVEL).getDestroySpeed(substrate) > 1, "버섯 배지는 삽으로 더 빨리 캐져야 한다");
+		test.succeed();
+	}
+
+	@GameTest
 	public void substrateIsMadeFromLogs(final GameTestHelper test) {
 		ItemStack substrate = craft(test, Items.OAK_LOG, Items.BIRCH_LOG, Items.OAK_LOG, Items.OAK_LOG, Items.BONE_MEAL);
 		expect(test, substrate.is(item("mushroom_substrate")) && substrate.getCount() == 4, "통나무 4개와 뼛가루로 배지 4개가 나와야 하는데 " + substrate);

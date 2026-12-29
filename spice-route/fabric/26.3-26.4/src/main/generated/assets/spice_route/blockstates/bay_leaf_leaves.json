@@ -1,16 +1,7 @@
 {
 	"variants": {
-		"fruit=0": {
+		"": {
 			"model": "minecraft:block/oak_leaves"
-		},
-		"fruit=1": {
-			"model": "spice_route:block/bay_leaf_leaves_flower"
-		},
-		"fruit=2": {
-			"model": "spice_route:block/bay_leaf_leaves_unripe"
-		},
-		"fruit=3": {
-			"model": "spice_route:block/bay_leaf_leaves_ripe"
 		}
 	}
 }

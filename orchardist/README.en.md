@@ -6,10 +6,10 @@
 
 **Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [orchardist-0.1.4.jar](fabric/26.3-26.4/orchardist-0.1.4.jar)
+**Download:** [orchardist-0.1.5.jar](fabric/26.3-26.4/orchardist-0.1.5.jar)
 
-- Tree fruit grows on the leaves: flower, unripe, ripe. Right-click to pick it and it grows again.
-- Fruit appears on leaves with nothing below them, never on leaves you placed yourself.
+- Tree fruit hangs below **leaves with blossoms** and grows in stages: flower, unripe, ripe. Right-click to pick it and it grows again.
+- Flowing water knocks ripe fruit down, so you can harvest it automatically. See [Fruit trees](../shared/GROWING.en.md#fruit-trees).
 - Trees use logs of similar vanilla trees. There are no new wood types.
 - In newly generated land, wild blueberries and raspberries replace sweet berry bushes.
 

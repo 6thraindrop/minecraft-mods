@@ -1,0 +1,13 @@
+{
+	"variants": {
+		"age=0": {
+			"model": "orchardist:block/ginkgo_nut_blossom"
+		},
+		"age=1": {
+			"model": "orchardist:block/ginkgo_nut_unripe"
+		},
+		"age=2": {
+			"model": "orchardist:block/ginkgo_nut_ripe"
+		}
+	}
+}

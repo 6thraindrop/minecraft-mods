@@ -73,22 +73,6 @@
 					}
 				}
 			]
-		},
-		{
-			"rolls": 1,
-			"entries": [
-				{
-					"type": "minecraft:item",
-					"name": "orchardist:grapefruit",
-					"condition": {
-						"type": "minecraft:match_block",
-						"blocks": "orchardist:grapefruit_leaves",
-						"state": {
-							"fruit": "3"
-						}
-					}
-				}
-			]
 		}
 	]
 }

@@ -94,12 +94,19 @@ public final class VanillaCrops {
 	/** {@link #isBlocked}인 밭작물이 살 수 없는 곳에 있으면 시들게 한다. 막힌 작물은 온실 밖에 있으므로 온실은 다시 찾지 않는다. 달콤한 열매 덤불과 나무에 열리는 코코아는 시들지 않는다. */
 	public static void witherIfUnsuited(final ServerLevel level, final BlockPos pos, final BlockState state, final RandomSource random) {
 		GrowingNeeds needs = NEEDS.get(state.getBlock());
-		if (needs != null
-			&& (state.getBlock() instanceof CropBlock || state.getBlock() instanceof StemBlock)
-			&& !Growing.canSurviveOutside(level, pos, needs)
-			&& Growing.withersNow(random)) {
+		if (needs != null && canWither(state) && !Growing.canSurviveOutside(level, pos, needs) && Growing.withersNow(random)) {
 			level.setBlockAndUpdate(pos, BountifulCore.WITHERED_CROP.defaultBlockState());
 		}
+	}
+
+	private static boolean canWither(final BlockState state) {
+		return state.getBlock() instanceof CropBlock || state.getBlock() instanceof StemBlock;
+	}
+
+	/** 이 바닐라 작물을 여기에 심으면 시드는지 본다. */
+	static boolean wouldWither(final LevelReader level, final BlockPos pos, final BlockState state) {
+		GrowingNeeds needs = NEEDS.get(state.getBlock());
+		return needs != null && canWither(state) && level instanceof Level realLevel && isEnabled(realLevel) && !Growing.canSurvive(level, pos, needs);
 	}
 
 	/** 밀, 당근, 감자, 비트는 한 번 수확하면 없어지고 코코아는 다시 열린다. 달콤한 열매는 바닐라에 이미 있는 수확을 쓴다. */

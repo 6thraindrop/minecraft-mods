@@ -1,10 +1,12 @@
 package bountifulcrops.test;
 
+import bountifulcrops.core.HangingFruitBlock;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Stream;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.GlobalPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -17,8 +19,13 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.commands.FillBiomeCommand;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionHand;
+import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.entity.ai.behavior.HarvestFarmland;
+import net.minecraft.world.entity.ai.memory.MemoryModuleType;
 import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.world.entity.npc.villager.Villager;
+import net.minecraft.world.entity.npc.villager.VillagerProfession;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -29,6 +36,7 @@ import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.CropBlock;
+import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
@@ -105,6 +113,53 @@ abstract class RuleTest {
 		}
 		CraftingInput input = CraftingInput.of(3, 3, stacks);
 		return test.getLevel().recipeAccess().getRecipeFor(RecipeType.CRAFTING, input, test.getLevel()).map(recipe -> recipe.value().assemble(input)).orElse(ItemStack.EMPTY);
+	}
+
+	/** 그 자리에 선 바닐라 농부가 거두고 심는 일을 하게 한다. */
+	static void letFarmerWork(final GameTestHelper test, final BlockPos pos, final Item... seeds) {
+		ServerLevel level = test.getLevel();
+		BlockPos absolute = test.absolutePos(pos);
+		Villager farmer = EntityTypes.VILLAGER.create(level, EntitySpawnReason.MOB_SUMMONED);
+		farmer.setPos(Vec3.atBottomCenterOf(absolute));
+		farmer.setVillagerData(farmer.getVillagerData().withProfession(level.registryAccess(), VillagerProfession.FARMER));
+		farmer.getBrain().setMemory(MemoryModuleType.SECONDARY_JOB_SITE, List.of(GlobalPos.of(level.dimension(), absolute.below())));
+		Stream.of(seeds).forEach(seed -> farmer.getInventory().addItem(new ItemStack(seed)));
+		HarvestFarmland work = new HarvestFarmland();
+		if (work.tryStart(level, farmer, 1)) {
+			for (int time = 2; time < 60; time++) {
+				work.tickOrStop(level, farmer, time);
+			}
+		}
+	}
+
+	/** CROP 옆에서 물을 흘려보낸다. 물은 가장 가까운 낭떠러지로만 흐르므로, CROP 쪽만 비우고 막는다. */
+	static void pourOnto(final GameTestHelper test) {
+		BlockPos spring = CROP.east();
+		test.setBlock(spring.below(), Blocks.STONE);
+		for (Direction side : Direction.Plane.HORIZONTAL) {
+			if (side != Direction.WEST) {
+				test.setBlock(spring.relative(side), Blocks.STONE);
+			}
+		}
+		test.setBlock(spring, Blocks.WATER);
+	}
+
+	/** 원목 옆에 붙은, 열매를 맺는 잎을 놓는다. 열매는 그 아래에 열린다. */
+	static void fruitLeaves(final GameTestHelper test, final BlockPos leaf, final String tree, final Block log) {
+		test.setBlock(leaf.below(), Blocks.AIR);
+		test.setBlock(leaf.west(), log);
+		test.setBlock(leaf, block(tree + "_fruit_leaves").defaultBlockState().setValue(LeavesBlock.DISTANCE, 1));
+	}
+
+	/** 잎에 틱을 주어 꽃을 피우고, 꽃에 틱을 주어 익힌다. */
+	static void bearFruit(final GameTestHelper test, final BlockPos leaf) {
+		tick(test, leaf);
+		tick(test, leaf.below());
+	}
+
+	static boolean isRipe(final GameTestHelper test, final BlockPos leaf) {
+		BlockState state = test.getBlockState(leaf.below());
+		return state.getBlock() instanceof HangingFruitBlock && state.getValue(HangingFruitBlock.AGE) == HangingFruitBlock.RIPE;
 	}
 
 	static int age(final GameTestHelper test, final BlockPos pos) {

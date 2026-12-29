@@ -73,22 +73,6 @@
 					}
 				}
 			]
-		},
-		{
-			"rolls": 1,
-			"entries": [
-				{
-					"type": "minecraft:item",
-					"name": "orchardist:green_plum",
-					"condition": {
-						"type": "minecraft:match_block",
-						"blocks": "orchardist:green_plum_leaves",
-						"state": {
-							"fruit": "3"
-						}
-					}
-				}
-			]
 		}
 	]
 }

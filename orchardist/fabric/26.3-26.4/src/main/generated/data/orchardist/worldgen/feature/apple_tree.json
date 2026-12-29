@@ -9,13 +9,17 @@
 		"radius": 2
 	},
 	"foliage_provider": {
-		"id": "orchardist:apple_leaves",
-		"properties": {
-			"distance": "7",
-			"persistent": "false",
-			"waterlogged": "false",
-			"fruit": "0"
-		}
+		"type": "minecraft:weighted",
+		"entries": [
+			{
+				"data": "orchardist:apple_leaves",
+				"weight": 2
+			},
+			{
+				"data": "orchardist:apple_fruit_leaves",
+				"weight": 1
+			}
+		]
 	},
 	"ignore_vines": true,
 	"minimum_size": {

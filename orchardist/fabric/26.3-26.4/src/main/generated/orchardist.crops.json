@@ -147,7 +147,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "minecraft:apple"
+		"fruit": "minecraft:apple",
+		"logs": "minecraft:oak_logs"
 	},
 	{
 		"id": "pear",
@@ -160,7 +161,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:pear"
+		"fruit": "orchardist:pear",
+		"logs": "minecraft:oak_logs"
 	},
 	{
 		"id": "peach",
@@ -173,7 +175,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:peach"
+		"fruit": "orchardist:peach",
+		"logs": "minecraft:cherry_logs"
 	},
 	{
 		"id": "plum",
@@ -186,7 +189,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:plum"
+		"fruit": "orchardist:plum",
+		"logs": "minecraft:cherry_logs"
 	},
 	{
 		"id": "cherry",
@@ -199,7 +203,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:cherry"
+		"fruit": "orchardist:cherry",
+		"logs": "minecraft:cherry_logs"
 	},
 	{
 		"id": "apricot",
@@ -212,7 +217,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:apricot"
+		"fruit": "orchardist:apricot",
+		"logs": "minecraft:cherry_logs"
 	},
 	{
 		"id": "persimmon",
@@ -225,7 +231,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:persimmon"
+		"fruit": "orchardist:persimmon",
+		"logs": "minecraft:oak_logs"
 	},
 	{
 		"id": "jujube",
@@ -238,7 +245,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:jujube"
+		"fruit": "orchardist:jujube",
+		"logs": "minecraft:oak_logs"
 	},
 	{
 		"id": "chestnut",
@@ -251,7 +259,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:chestnut"
+		"fruit": "orchardist:chestnut",
+		"logs": "minecraft:dark_oak_logs"
 	},
 	{
 		"id": "walnut",
@@ -264,7 +273,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:walnut"
+		"fruit": "orchardist:walnut",
+		"logs": "minecraft:dark_oak_logs"
 	},
 	{
 		"id": "almond",
@@ -278,7 +288,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:almond"
+		"fruit": "orchardist:almond",
+		"logs": "minecraft:cherry_logs"
 	},
 	{
 		"id": "tangerine",
@@ -291,7 +302,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:tangerine"
+		"fruit": "orchardist:tangerine",
+		"logs": "minecraft:oak_logs"
 	},
 	{
 		"id": "orange",
@@ -304,7 +316,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:orange"
+		"fruit": "orchardist:orange",
+		"logs": "minecraft:oak_logs"
 	},
 	{
 		"id": "lemon",
@@ -319,7 +332,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 0,
-		"fruit": "orchardist:lemon"
+		"fruit": "orchardist:lemon",
+		"logs": "minecraft:oak_logs"
 	},
 	{
 		"id": "fig",
@@ -334,7 +348,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:fig"
+		"fruit": "orchardist:fig",
+		"logs": "minecraft:acacia_logs"
 	},
 	{
 		"id": "pomegranate",
@@ -348,7 +363,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:pomegranate"
+		"fruit": "orchardist:pomegranate",
+		"logs": "minecraft:acacia_logs"
 	},
 	{
 		"id": "olive",
@@ -362,7 +378,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 0,
-		"fruit": "orchardist:olive"
+		"fruit": "orchardist:olive",
+		"logs": "minecraft:acacia_logs"
 	},
 	{
 		"id": "avocado",
@@ -376,7 +393,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:avocado"
+		"fruit": "orchardist:avocado",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "banana",
@@ -390,7 +408,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:banana"
+		"fruit": "orchardist:banana",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "mango",
@@ -403,7 +422,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:mango"
+		"fruit": "orchardist:mango",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "coconut",
@@ -417,7 +437,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:coconut"
+		"fruit": "orchardist:coconut",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "papaya",
@@ -431,7 +452,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:papaya"
+		"fruit": "orchardist:papaya",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "lychee",
@@ -444,7 +466,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:lychee"
+		"fruit": "orchardist:lychee",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "durian",
@@ -457,7 +480,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:durian"
+		"fruit": "orchardist:durian",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "loquat",
@@ -470,7 +494,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:loquat"
+		"fruit": "orchardist:loquat",
+		"logs": "minecraft:birch_logs"
 	},
 	{
 		"id": "pine_nut",
@@ -483,7 +508,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:pine_nut"
+		"fruit": "orchardist:pine_nut",
+		"logs": "minecraft:spruce_logs"
 	},
 	{
 		"id": "ginkgo_nut",
@@ -496,7 +522,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 0,
-		"fruit": "orchardist:ginkgo_nut"
+		"fruit": "orchardist:ginkgo_nut",
+		"logs": "minecraft:birch_logs"
 	},
 	{
 		"id": "quince",
@@ -509,7 +536,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 0,
-		"fruit": "orchardist:quince"
+		"fruit": "orchardist:quince",
+		"logs": "minecraft:oak_logs"
 	},
 	{
 		"id": "guava",
@@ -522,7 +550,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:guava"
+		"fruit": "orchardist:guava",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "mangosteen",
@@ -535,7 +564,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:mangosteen"
+		"fruit": "orchardist:mangosteen",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "rambutan",
@@ -548,7 +578,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:rambutan"
+		"fruit": "orchardist:rambutan",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "jackfruit",
@@ -561,7 +592,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:jackfruit"
+		"fruit": "orchardist:jackfruit",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "starfruit",
@@ -574,7 +606,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:starfruit"
+		"fruit": "orchardist:starfruit",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "date",
@@ -588,7 +621,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:date"
+		"fruit": "orchardist:date",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "pecan",
@@ -601,7 +635,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:pecan"
+		"fruit": "orchardist:pecan",
+		"logs": "minecraft:dark_oak_logs"
 	},
 	{
 		"id": "hazelnut",
@@ -614,7 +649,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:hazelnut"
+		"fruit": "orchardist:hazelnut",
+		"logs": "minecraft:birch_logs"
 	},
 	{
 		"id": "pistachio",
@@ -628,7 +664,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:pistachio"
+		"fruit": "orchardist:pistachio",
+		"logs": "minecraft:acacia_logs"
 	},
 	{
 		"id": "cashew",
@@ -641,7 +678,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 0,
-		"fruit": "orchardist:cashew"
+		"fruit": "orchardist:cashew",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "macadamia",
@@ -654,7 +692,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:macadamia"
+		"fruit": "orchardist:macadamia",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "blackberry",
@@ -694,7 +733,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 0,
-		"fruit": "orchardist:green_plum"
+		"fruit": "orchardist:green_plum",
+		"logs": "minecraft:cherry_logs"
 	},
 	{
 		"id": "lime",
@@ -707,7 +747,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 0,
-		"fruit": "orchardist:lime"
+		"fruit": "orchardist:lime",
+		"logs": "minecraft:oak_logs"
 	},
 	{
 		"id": "grapefruit",
@@ -720,7 +761,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:grapefruit"
+		"fruit": "orchardist:grapefruit",
+		"logs": "minecraft:oak_logs"
 	},
 	{
 		"id": "tamarind",
@@ -733,6 +775,7 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 2,
-		"fruit": "orchardist:tamarind"
+		"fruit": "orchardist:tamarind",
+		"logs": "minecraft:jungle_logs"
 	}
 ]

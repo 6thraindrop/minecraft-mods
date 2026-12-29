@@ -14,6 +14,7 @@ dependencies {
 	rootProject.cropMods.each { implementation project(":$it") }
 	implementation project(':irrigation')
 	implementation project(':cooking')
+	implementation project(':farmland')
 	// 동전 주민 거래 모드와 함께 시험할 때: gradlew :tests:runGameTest -PcoinMod=<모드 파일 경로>
 	if (project.hasProperty('coinMod')) {
 		runtimeOnly files(project.property('coinMod'))
@@ -37,7 +38,7 @@ dependencies {
 	standaloneFabricApi fabricApi.module('fabric-gametest-api-v1', project.fabric_api_version)
 }
 
-def standaloneRuns = (rootProject.releasedMods + ['irrigation', 'cooking']).collect { name ->
+def standaloneRuns = (rootProject.releasedMods + ['irrigation', 'cooking', 'farmland']).collect { name ->
 	tasks.register("runAlone_$name", net.fabricmc.loom.task.prod.ServerProductionRunTask) {
 		installerVersion = '2.0.1'
 		mods.setFrom(configurations.standaloneFabricApi, project(":$name").tasks.named('jar'))
@@ -49,7 +50,7 @@ def standaloneRuns = (rootProject.releasedMods + ['irrigation', 'cooking']).coll
 // 재배 코드가 든 모드 파일을 한꺼번에 넣어도 하나만 골라 읽는지 확인한다
 def together = tasks.register('runTogether', net.fabricmc.loom.task.prod.ServerProductionRunTask) {
 	installerVersion = '2.0.1'
-	mods.setFrom(configurations.standaloneFabricApi, (rootProject.releasedMods + ['irrigation', 'cooking']).collect { project(":$it").tasks.named('jar') })
+	mods.setFrom(configurations.standaloneFabricApi, (rootProject.releasedMods + ['irrigation', 'cooking', 'farmland']).collect { project(":$it").tasks.named('jar') })
 	runDir = layout.buildDirectory.dir('standalone/together')
 	jvmArgs.addAll('-Dfabric-api.gametest=true', '-Xmx1G')
 }

@@ -1,0 +1,13 @@
+{
+	"variants": {
+		"age=0": {
+			"model": "orchardist:block/loquat_blossom"
+		},
+		"age=1": {
+			"model": "orchardist:block/loquat_unripe"
+		},
+		"age=2": {
+			"model": "orchardist:block/loquat_ripe"
+		}
+	}
+}

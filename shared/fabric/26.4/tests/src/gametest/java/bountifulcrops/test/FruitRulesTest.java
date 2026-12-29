@@ -2,17 +2,16 @@ package bountifulcrops.test;
 
 import bountifulcrops.core.BountifulCore;
 import bountifulcrops.core.FieldCropBlock;
-import bountifulcrops.core.FruitLeavesBlock;
 import bountifulcrops.core.Growing;
 import bountifulcrops.core.TrellisCropBlock;
 import java.util.List;
 import java.util.Map;
 import net.fabricmc.fabric.api.gametest.v1.GameTest;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.gametest.framework.GameTestHelper;
-import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
@@ -125,6 +124,49 @@ public class FruitRulesTest extends RuleTest {
 		test.setBlock(ROOF.below(), BuiltInRegistries.BLOCK.getOptional(Identifier.withDefaultNamespace(name)).orElseThrow());
 		boolean found = Growing.isInGreenhouse(test.getLevel(), test.absolutePos(CROP));
 		expect(test, found == expected, "지붕 아래에 " + name + " 블록이 있을 때 온실 판정이 " + found);
+	}
+
+	@GameTest
+	public void farmerPlantsOnlySeedsThatSurvive(final GameTestHelper test) {
+		farm(test, Biomes.DESERT);
+		test.setBlock(CROP, block("withered_crop"));
+		letFarmerWork(test, CROP, item("strawberry_seeds"));
+		test.assertBlockPresent(block("withered_crop"), CROP);
+		farm(test, Biomes.PLAINS);
+		letFarmerWork(test, CROP, item("strawberry_seeds"));
+		test.assertBlockPresent(block("strawberry_crop"), CROP);
+		test.setBlock(CROP, Blocks.AIR);
+		letFarmerWork(test, CROP, item("strawberry_seeds"));
+		test.assertBlockPresent(block("strawberry_crop"), CROP);
+		test.setBlock(CROP, Blocks.AIR);
+		letFarmerWork(test, CROP, Items.WHEAT_SEEDS);
+		test.assertBlockPresent(Blocks.WHEAT, CROP);
+		test.succeed();
+	}
+
+	@GameTest(maxTicks = 100)
+	public void waterHarvestsFieldCrop(final GameTestHelper test) {
+		plantStrawberry(test, Biomes.PLAINS, 7);
+		pourOnto(test);
+		test.succeedWhen(() -> {
+			test.assertBlockPresent(Blocks.WATER, CROP);
+			expect(test, drops(test, item("strawberry")) >= 2, "물에 쓸린 딸기가 떨어져야 한다: " + drops(test, item("strawberry")));
+		});
+	}
+
+	@GameTest(maxTicks = 100)
+	public void waterHarvestsTrellisCropOnce(final GameTestHelper test) {
+		farm(test, Biomes.PLAINS);
+		test.setBlock(CROP, aged("grape_crop", 7));
+		test.setBlock(CROP.above(), aged("grape_crop", 7).setValue(TrellisCropBlock.HALF, DoubleBlockHalf.UPPER));
+		pourOnto(test);
+		test.succeedWhen(() -> {
+			test.assertBlockPresent(Blocks.WATER, CROP);
+			test.assertBlockPresent(Blocks.AIR, CROP.above());
+			int grapes = drops(test, item("grape"));
+			int trellises = drops(test, item("trellis"));
+			expect(test, grapes >= 2 && grapes <= 4 && trellises == 2, "포도 2~4개와 지지대 2개가 떨어져야 한다: " + grapes + ", " + trellises);
+		});
 	}
 
 	@GameTest
@@ -294,31 +336,101 @@ public class FruitRulesTest extends RuleTest {
 		for (BlockPos pos : BlockPos.betweenClosed(CROP.offset(-3, 0, -3), CROP.offset(3, 8, 3))) {
 			BlockState state = test.getBlockState(pos);
 			expect(test, !state.is(Blocks.OAK_LEAVES), "바닐라 참나무 잎이 섞이면 안 된다");
-			leaves += state.is(block("apple_leaves")) ? 1 : 0;
+			leaves += state.is(block("apple_leaves")) || state.is(block("apple_fruit_leaves")) ? 1 : 0;
 		}
 		expect(test, leaves > 20, "사과나무 잎이 달려야 하는데 " + leaves + "개");
 		test.succeed();
 	}
 
+	private static final BlockPos LEAF = new BlockPos(3, 4, 3);
+
 	@GameTest
 	public void appleRipensAndRegrows(final GameTestHelper test) {
-		BlockPos leaf = bearingLeaf(test);
-		BlockState empty = block("apple_leaves").defaultBlockState().setValue(LeavesBlock.DISTANCE, 1);
-		test.setBlock(leaf, empty);
 		biome(test, Biomes.DESERT);
-		tick(test, leaf);
-		expect(test, fruit(test, leaf) == 0, "사막에서는 사과가 열리지 않아야 한다");
+		fruitLeaves(test, LEAF, "apple", Blocks.OAK_LOG);
+		bearFruit(test, LEAF);
+		test.assertBlockPresent(Blocks.AIR, LEAF.below());
 		biome(test, Biomes.PLAINS);
-		tick(test, leaf);
-		expect(test, fruit(test, leaf) == FruitLeavesBlock.RIPE, "평원에서는 사과가 익어야 한다");
-		test.useBlock(leaf);
-		expect(test, drops(test, Items.APPLE) >= 1 && fruit(test, leaf) == 0, "사과를 따면 잎은 남고 열매만 없어져야 한다");
-		tick(test, leaf);
-		expect(test, fruit(test, leaf) == FruitLeavesBlock.RIPE, "딴 자리에 사과가 다시 열려야 한다");
-
-		test.setBlock(leaf, empty.setValue(LeavesBlock.PERSISTENT, true));
-		expect(test, !test.getBlockState(leaf).isRandomlyTicking(), "직접 놓은 잎에는 열매가 열리지 않아야 한다");
+		tick(test, LEAF);
+		expect(test, test.getBlockState(LEAF.below()).equals(block("apple_fruit").defaultBlockState()), "잎 아래에 사과꽃이 먼저 피어야 한다");
+		test.useBlock(LEAF.below());
+		expect(test, drops(test, Items.APPLE) == 0, "덜 익은 것은 딸 수 없어야 한다");
+		tick(test, LEAF.below());
+		expect(test, isRipe(test, LEAF), "평원에서는 사과가 익어야 한다");
+		test.useBlock(LEAF.below());
+		expect(test, drops(test, Items.APPLE) >= 1 && test.getBlockState(LEAF.below()).isAir(), "사과를 따면 잎은 남고 열매만 없어져야 한다");
+		bearFruit(test, LEAF);
+		expect(test, isRipe(test, LEAF), "딴 자리에 사과가 다시 열려야 한다");
 		test.succeed();
+	}
+
+	@GameTest
+	public void onlyFruitingLeavesNearMatchingLogBear(final GameTestHelper test) {
+		biome(test, Biomes.PLAINS);
+		// 사람이 놓은 잎도 알맞은 원목에 이어져 있으면 열매를 맺는다
+		BlockState placed = block("apple_fruit_leaves").defaultBlockState().setValue(LeavesBlock.PERSISTENT, true);
+		test.setBlock(LEAF, placed);
+		bearFruit(test, LEAF);
+		test.assertBlockPresent(Blocks.AIR, LEAF.below());
+		test.setBlock(LEAF.west(), Blocks.BIRCH_LOG);
+		bearFruit(test, LEAF);
+		test.assertBlockPresent(Blocks.AIR, LEAF.below());
+		test.setBlock(LEAF.west(), Blocks.STRIPPED_OAK_LOG);
+		bearFruit(test, LEAF);
+		expect(test, isRipe(test, LEAF), "참나무 원목에 붙은 잎에는 사과가 열려야 한다");
+		test.setBlock(LEAF, block("apple_leaves").defaultBlockState().setValue(LeavesBlock.PERSISTENT, true));
+		bearFruit(test, LEAF);
+		test.assertBlockPresent(Blocks.AIR, LEAF.below());
+
+		// 다른 잎을 거쳐도 되지만 원목에서 다섯 칸까지다
+		BlockPos log = new BlockPos(0, 5, 6);
+		test.setBlock(log, Blocks.OAK_LOG);
+		for (int i = 1; i < 7; i++) {
+			test.setBlock(log.east(i), i < 5 ? Blocks.OAK_LEAVES.defaultBlockState().setValue(LeavesBlock.PERSISTENT, true) : placed);
+		}
+		bearFruit(test, log.east(5));
+		bearFruit(test, log.east(6));
+		expect(test, isRipe(test, log.east(5)), "원목에서 다섯 칸 떨어진 잎에는 열매가 열려야 한다");
+		test.assertBlockPresent(Blocks.AIR, log.east(6).below());
+		test.succeed();
+	}
+
+	@GameTest
+	public void hangingFruitFallsWithItsLeaf(final GameTestHelper test) {
+		biome(test, Biomes.PLAINS);
+		fruitLeaves(test, LEAF, "apple", Blocks.OAK_LOG);
+		bearFruit(test, LEAF);
+		test.setBlock(LEAF, Blocks.AIR);
+		test.assertBlockPresent(Blocks.AIR, LEAF.below());
+		int apples = drops(test, Items.APPLE);
+		expect(test, apples >= 1 && apples <= 2, "잎이 없어지면 사과가 1~2개 떨어져야 한다: " + apples);
+		test.succeed();
+	}
+
+	@GameTest(maxTicks = 100)
+	public void waterKnocksFruitOff(final GameTestHelper test) {
+		biome(test, Biomes.PLAINS);
+		BlockPos leaf = new BlockPos(4, 3, 3);
+		for (BlockPos pos : BlockPos.betweenClosed(2, 1, 2, 6, 1, 4)) {
+			test.setBlock(pos, Blocks.STONE);
+		}
+		fruitLeaves(test, leaf, "apple", Blocks.OAK_LOG);
+		bearFruit(test, leaf);
+		expect(test, isRipe(test, leaf), "사과가 익어야 한다");
+		// 물은 가장 가까운 낭떠러지로만 흐르므로, 열매 쪽으로만 흐르게 막는다
+		BlockPos spring = leaf.below().east();
+		for (Direction side : Direction.Plane.HORIZONTAL) {
+			if (side != Direction.WEST) {
+				test.setBlock(spring.relative(side), Blocks.STONE);
+			}
+		}
+		test.setBlock(spring, Blocks.WATER);
+		test.succeedWhen(() -> {
+			test.assertBlockPresent(Blocks.WATER, leaf.below());
+			test.assertBlockPresent(block("apple_fruit_leaves"), leaf);
+			int apples = drops(test, Items.APPLE);
+			expect(test, apples >= 1 && apples <= 2, "물이 흘러 들면 사과가 1~2개 떨어져야 한다: " + apples);
+		});
 	}
 
 	@GameTest
@@ -326,7 +438,7 @@ public class FruitRulesTest extends RuleTest {
 		ServerLevel level = test.getLevel();
 		int saplings = 0;
 		for (int i = 0; i < 2000; i++) {
-			for (ItemStack stack : Block.getDrops(block("apple_leaves").defaultBlockState(), level, test.absolutePos(CROP), null, null, ItemStack.EMPTY)) {
+			for (ItemStack stack : Block.getDrops(block(i % 2 == 0 ? "apple_leaves" : "apple_fruit_leaves").defaultBlockState(), level, test.absolutePos(CROP), null, null, ItemStack.EMPTY)) {
 				expect(test, !stack.is(Items.OAK_SAPLING), "참나무 묘목이 나오면 안 된다");
 				saplings += stack.is(item("apple_sapling")) ? 1 : 0;
 			}
@@ -403,15 +515,6 @@ public class FruitRulesTest extends RuleTest {
 		test.setBlock(CROP, aged("strawberry_crop", age));
 	}
 
-	private static BlockPos bearingLeaf(final GameTestHelper test) {
-		for (BlockPos pos : BlockPos.betweenClosed(new BlockPos(1, 4, 1), new BlockPos(6, 4, 6))) {
-			if (FruitLeavesBlock.bearsFruit(test.getLevel(), test.absolutePos(pos))) {
-				return pos.immutable();
-			}
-		}
-		throw test.assertionException(Component.literal("열매가 열리는 자리가 없다"));
-	}
-
 	/** 우리 모드의 씨앗이면 모두 센다. */
 	private static final String ANY_CROP = "";
 
@@ -432,10 +535,6 @@ public class FruitRulesTest extends RuleTest {
 			}
 		}
 		return seeds;
-	}
-
-	private static int fruit(final GameTestHelper test, final BlockPos pos) {
-		return test.getBlockState(pos).getValue(FruitLeavesBlock.FRUIT);
 	}
 
 	private static Identifier fruits(final String path) {

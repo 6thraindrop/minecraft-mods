@@ -73,22 +73,6 @@
 					}
 				}
 			]
-		},
-		{
-			"rolls": 1,
-			"entries": [
-				{
-					"type": "minecraft:item",
-					"name": "orchardist:persimmon",
-					"condition": {
-						"type": "minecraft:match_block",
-						"blocks": "orchardist:persimmon_leaves",
-						"state": {
-							"fruit": "3"
-						}
-					}
-				}
-			]
 		}
 	]
 }

@@ -30,6 +30,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.TintedParticleLeavesBlock;
 import net.minecraft.world.level.block.grower.TreeGrower;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.levelgen.GenerationStep;
@@ -40,7 +41,7 @@ import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntPr
 public final class CropPack {
 	/** 풀을 부술 때 나올 수 있는 씨앗. 설치한 모든 작물 모드의 것을 모은다. */
 	static final List<GrassSeed> GRASS_SEEDS = new ArrayList<>();
-	static final List<Block> FRUIT_LEAVES = new ArrayList<>();
+	static final List<Block> TREE_LEAVES = new ArrayList<>();
 
 	private static boolean trellisCrops;
 
@@ -97,7 +98,8 @@ public final class CropPack {
 						crop.get("separate_seed").getAsBoolean(),
 						crop.get("slowness").getAsFloat(),
 						crop.get("nutrition").getAsInt(),
-						crop.get("fruit").getAsString()
+						crop.get("fruit").getAsString(),
+						crop.has("logs") ? crop.get("logs").getAsString() : null
 					)
 				);
 			}
@@ -162,15 +164,28 @@ public final class CropPack {
 			BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)
 		);
 		Block leaves = this.block(
-			crop.id() + "_leaves", properties -> new FruitLeavesBlock(crop.needs(), properties), BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)
+			crop.id() + "_leaves",
+			properties -> new TintedParticleLeavesBlock(FruitLeavesBlock.FALLING_LEAVES, properties),
+			BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)
 		);
-		FRUIT_LEAVES.add(leaves);
+		Block fruit = this.block(
+			crop.id() + "_fruit",
+			properties -> new HangingFruitBlock(crop.needs(), () -> BuiltInRegistries.ITEM.getValue(Identifier.parse(crop.fruit())), properties),
+			BlockBehaviour.Properties.ofFullCopy(Blocks.SWEET_BERRY_BUSH)
+		);
+		Block fruitLeaves = this.block(
+			crop.id() + "_fruit_leaves",
+			properties -> new FruitLeavesBlock((HangingFruitBlock)fruit, crop.logTag(), properties),
+			BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)
+		);
+		TREE_LEAVES.addAll(List.of(leaves, fruitLeaves));
 		this.item(
 			crop.id() + "_sapling",
 			p -> new SeedItem(crop, sapling, p.useBlockDescriptionPrefix()),
 			new Item.Properties().compostable(ContextIntProviders.COMPOSTABLE_LOW)
 		);
 		this.blockItem(leaves);
+		this.blockItem(fruitLeaves);
 	}
 
 	/** 26.3까지는 나무마다 이름도 붙여야 했다. */

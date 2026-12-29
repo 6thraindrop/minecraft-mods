@@ -307,6 +307,10 @@ public class CookingRulesTest {
 		biome(test, Biomes.BEACH);
 		use(test, player, new ItemStack(Items.WATER_BUCKET));
 		expect(test, salt(test) == 1 && player.getMainHandItem().is(Items.BUCKET), "해변에서는 물 양동이로 채울 수 있어야 한다");
+		// 위에서 바꾼 해변은 동쪽으로 8칸까지다. 바이옴의 경계는 몇 칸 어긋날 수 있다
+		BlockPos edge = test.absolutePos(TOOL).east(8);
+		expect(test, SaltPanBlock.isNearSea(test.getLevel(), edge.east(SaltPanBlock.SEA_DISTANCE - 6)), "해변에서 가까운 곳도 바다 근처여야 한다");
+		expect(test, !SaltPanBlock.isNearSea(test.getLevel(), edge.east(SaltPanBlock.SEA_DISTANCE + 8)), "해변에서 먼 곳은 바다 근처가 아니어야 한다");
 		// 시험 월드가 밤일 수 있으므로 낮으로 바꾼다. 밝기는 다음 틱에 계산된다
 		test.setTime(6000);
 		test.runAfterDelay(5, () -> this.saltDries(test, player));

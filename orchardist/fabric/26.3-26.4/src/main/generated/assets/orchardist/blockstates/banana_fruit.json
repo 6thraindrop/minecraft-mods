@@ -1,0 +1,13 @@
+{
+	"variants": {
+		"age=0": {
+			"model": "orchardist:block/banana_blossom"
+		},
+		"age=1": {
+			"model": "orchardist:block/banana_unripe"
+		},
+		"age=2": {
+			"model": "orchardist:block/banana_ripe"
+		}
+	}
+}

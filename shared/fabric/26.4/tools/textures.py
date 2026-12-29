@@ -173,6 +173,9 @@ BLOSSOMS = {
 }
 
 
+STEM = (92, 74, 40, 255)
+
+
 def source_of(path):
     """우리 그림 자리(item/pear, block/pear_ripe 등)에 쓸 원본 경로. 없으면 None."""
     if path in EXACT:
@@ -207,6 +210,29 @@ def recolor(image, color, mask=None):
     index = ((light - low) / max(high - low, 1) * 5).round().clip(0, 5).astype(int)
     pixels[chosen, :3] = steps[index[chosen]]
     return Image.fromarray(pixels)
+
+
+def hang(image, drop):
+    """흩어져 있는 열매나 꽃을 맨 위에서 꼭지로 매단다. drop은 원래 높이에서 얼마나 내려올지의 비율."""
+    pixels, hung = np.array(image), np.zeros_like(np.array(image))
+    left = pixels[..., 3] > 0
+    while left.any():
+        # 대각선까지 맞닿은 점을 한 송이로 본다
+        bunch = np.zeros_like(left)
+        bunch[tuple(np.argwhere(left)[0])] = True
+        while True:
+            grown = np.pad(bunch, 1)
+            grown = sum(np.roll(grown, (dy, dx), (0, 1)) for dy in (-1, 0, 1) for dx in (-1, 0, 1))[1:-1, 1:-1].astype(bool) & left
+            if (grown == bunch).all():
+                break
+            bunch = grown
+        left &= ~bunch
+        rows, columns = np.nonzero(bunch)
+        top = max(1, round(rows.min() * drop))
+        stem = round(columns[rows == rows.min()].mean())
+        hung[:top, stem] = STEM
+        hung[rows - rows.min() + top, columns] = pixels[rows, columns]
+    return Image.fromarray(hung)
 
 
 def sapling(color):

@@ -6,7 +6,7 @@ Makes crops grow only in biomes with the right climate
 
 **Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [picky-climate-0.1.4.jar](fabric/26.3-26.4/picky-climate-0.1.4.jar)
+**Download:** [picky-climate-0.1.5.jar](fabric/26.3-26.4/picky-climate-0.1.5.jar)
 
 Use this together with the crop mods. It adds no crops on its own. The crop mods also work without it; crops then grow anywhere.
 

@@ -318,7 +318,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 0,
-		"fruit": "spice_route:cinnamon"
+		"fruit": "spice_route:cinnamon",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "hibiscus",
@@ -375,7 +376,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 0,
-		"fruit": "spice_route:bay_leaf"
+		"fruit": "spice_route:bay_leaf",
+		"logs": "minecraft:oak_logs"
 	},
 	{
 		"id": "sansho",
@@ -388,7 +390,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 0,
-		"fruit": "spice_route:sansho"
+		"fruit": "spice_route:sansho",
+		"logs": "minecraft:oak_logs"
 	},
 	{
 		"id": "star_anise",
@@ -401,7 +404,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 0,
-		"fruit": "spice_route:star_anise"
+		"fruit": "spice_route:star_anise",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "clove",
@@ -414,7 +418,8 @@
 		"separate_seed": true,
 		"slowness": 1.6,
 		"nutrition": 0,
-		"fruit": "spice_route:clove"
+		"fruit": "spice_route:clove",
+		"logs": "minecraft:jungle_logs"
 	},
 	{
 		"id": "oregano",

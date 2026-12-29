@@ -18,7 +18,7 @@ import textures
 ROOT = Path(__file__).resolve().parent.parent
 CORE = "shared_soil"
 # 폴더마다 공개한 곳
-PUBLIC = {'core': 'shared/fabric/26.4/core', 'climate': 'picky-climate/fabric/26.3-26.4', 'fruits': 'orchardist/fabric/26.3-26.4', 'vegetables': 'garden-patch/fabric/26.3-26.4', 'grains': 'gain-grains/fabric/26.3-26.4', 'herbs': 'spice-route/fabric/26.3-26.4', 'mushrooms': 'fungi-folk/fabric/26.3-26.4', 'others': 'cash-crops/fabric/26.3-26.4', 'seasons': 'farming-season/fabric/26.3-26.4', 'irrigation': 'aquaworks/fabric/26.1-26.4', 'cooking': 'thousand-dishes/fabric/26.4'}
+PUBLIC = {'core': 'shared/fabric/26.4/core', 'climate': 'picky-climate/fabric/26.3-26.4', 'fruits': 'orchardist/fabric/26.3-26.4', 'vegetables': 'garden-patch/fabric/26.3-26.4', 'grains': 'gain-grains/fabric/26.3-26.4', 'herbs': 'spice-route/fabric/26.3-26.4', 'mushrooms': 'fungi-folk/fabric/26.3-26.4', 'others': 'cash-crops/fabric/26.3-26.4', 'seasons': 'farming-season/fabric/26.3-26.4', 'irrigation': 'aquaworks/fabric/26.1-26.4', 'cooking': 'thousand-dishes/fabric/26.4', 'farmland': 'tread-lightly/fabric/26.1-26.4'}
 # 온실은 기후나 계절이 작물을 막을 때만 쓸모가 있다
 GREENHOUSE_MODS = ["picky_climate", "farming_season"]
 
@@ -292,6 +292,8 @@ class Module:
             "nutrition": NUTRITION if row["날로 먹기"] == "예" else 0,
             "fruit": produce,
         }
+        if kind == "tree":
+            crop["logs"] = f"minecraft:{tree_shape(crop_id)[0]}_logs"
         self.crops.append(crop)
         if produce.startswith(self.id):
             self.name("item", crop_id, en, ko)
@@ -374,8 +376,14 @@ class Module:
         if not mushroom:
             self.tag("minecraft:block/crops", block)
             self.tag("minecraft:block/bee_growables", block)
+        if not water:
+            for plant in (block, wild):
+                self.tag("minecraft:block/washed_away_by_fluids", plant)
         if not mushroom and not water:
             self.tag("minecraft:block/maintains_farmland", block)
+        if crop["kind"] == "field":
+            # 바닐라 농부가 씨앗을 줍고 빈 밭에 심는다. 지지대와 물이 필요한 것은 맡기지 않는다
+            self.tag("minecraft:item/villager_plantable_seeds", planted)
         self.trade(crop, planted, produce)
         self.data(f"worldgen/feature/wild_{crop_id}", {"type": "minecraft:simple_block", "to_place": {"id": wild}})
         spread = lambda n: {"type": "minecraft:trapezoid", "min": -n, "max": n, "plateau": 0}
@@ -422,46 +430,56 @@ class Module:
     def add_tree(self, crop, en, ko, produce, rarity):
         wood, leaf, trunk, foliage = tree_shape(crop["id"])
         crop_id = crop["id"]
-        sapling, leaves, tree = (f"{self.id}:{crop_id}_{part}" for part in ("sapling", "leaves", "tree"))
+        sapling, leaves, fruit_leaves, fruit, tree = (f"{self.id}:{crop_id}_{part}" for part in ("sapling", "leaves", "fruit_leaves", "fruit", "tree"))
         self.name("block", f"{crop_id}_sapling", f"{en} Sapling", f"{ko}나무 묘목")
         self.name("block", f"{crop_id}_leaves", f"{en} Leaves", f"{ko}나무 잎")
+        self.name("block", f"{crop_id}_fruit_leaves", f"Fruiting {en} Leaves", f"열매 맺는 {ko}나무 잎")
+        self.name("block", f"{crop_id}_fruit", f"Hanging {en}", f"매달린 {ko}")
 
         sapling_art = self.art(f"block/{crop_id}_sapling", crop_id)
         self.asset(f"blockstates/{crop_id}_sapling", {"variants": {"": self.cross(f"{crop_id}_sapling", sapling_art)}})
         self.item_model(f"{crop_id}_sapling", sapling_art)
-        # 잎은 바닐라 잎과 같고, 열매 그림만 위에 겹친다
-        models = {"fruit=0": {"model": f"minecraft:block/{leaf}"}}
-        for i, part in enumerate(("flower", "unripe", "ripe"), start=1):
-            self.texture(f"block/{crop_id}_{part}", self.art(f"block/{crop_id}_{part}", crop_id))
-            self.asset(f"models/block/{crop_id}_leaves_{part}", fruit_leaves_model(f"{self.id}:block/{crop_id}_{part}", f"minecraft:block/{leaf}"))
-            models[f"fruit={i}"] = {"model": f"{self.id}:block/{crop_id}_leaves_{part}"}
-        self.asset(f"blockstates/{crop_id}_leaves", {"variants": models})
-        self.asset(f"items/{crop_id}_leaves", {"model": {"type": "minecraft:model", "model": f"minecraft:block/{leaf}", "tints": [{"type": "minecraft:constant", "value": -12012264}]}})
+        # 잎은 바닐라 잎과 같고, 열매를 맺는 잎에만 꽃을 겹친다
+        flower = self.art(f"block/{crop_id}_flower", crop_id)
+        self.texture(f"block/{crop_id}_flower", flower)
+        self.asset(f"models/block/{crop_id}_fruit_leaves", flowering_leaves_model(f"{self.id}:block/{crop_id}_flower", f"minecraft:block/{leaf}"))
+        for block, model in ((f"{crop_id}_leaves", f"minecraft:block/{leaf}"), (f"{crop_id}_fruit_leaves", f"{self.id}:block/{crop_id}_fruit_leaves")):
+            self.asset(f"blockstates/{block}", {"variants": {"": {"model": model}}})
+            self.asset(f"items/{block}", {"model": {"type": "minecraft:model", "model": model, "tints": [{"type": "minecraft:constant", "value": -12012264}]}})
+        stages = {
+            f"{crop_id}_blossom": textures.hang(flower, 0.25),
+            f"{crop_id}_unripe": textures.hang(self.art(f"block/{crop_id}_unripe", crop_id), 0.6),
+            f"{crop_id}_ripe": textures.hang(self.art(f"block/{crop_id}_ripe", crop_id), 1),
+        }
+        self.asset(f"blockstates/{crop_id}_fruit", {"variants": {f"age={age}": self.cross(name, image) for age, (name, image) in enumerate(stages.items())}})
 
         bonus = lambda *chances: {"type": "minecraft:table_bonus", "enchantment": "minecraft:fortune", "chances": list(chances)}
         self.data(f"loot_table/blocks/{crop_id}_sapling", table("block", item(sapling)))
-        self.data(f"loot_table/blocks/{crop_id}_leaves", table(
-            "block",
-            {"rolls": 1, "entries": [{"type": "minecraft:alternatives", "children": [
-                {"type": "minecraft:item", "name": leaves, "condition": NO_SHEARS["term"]},
-                {"type": "minecraft:item", "name": sapling, "condition": bonus(0.05, 0.0625, 0.083333336, 0.1)},
-            ]}]},
-            {"rolls": 1, "condition": NO_SHEARS, "entries": item("minecraft:stick", 1, 2, bonus(0.02, 0.022222223, 0.025, 0.033333335, 0.1))["entries"]},
-            item(produce, condition=state(leaves, fruit="3")),
-        ))
-        self.data(f"loot_table/harvest/{crop_id}_leaves", table("block_interact", item(produce, 1, 2)))
+        for block in (leaves, fruit_leaves):
+            self.data(f"loot_table/blocks/{block.split(':')[1]}", table(
+                "block",
+                {"rolls": 1, "entries": [{"type": "minecraft:alternatives", "children": [
+                    {"type": "minecraft:item", "name": block, "condition": NO_SHEARS["term"]},
+                    {"type": "minecraft:item", "name": sapling, "condition": bonus(0.05, 0.0625, 0.083333336, 0.1)},
+                ]}]},
+                {"rolls": 1, "condition": NO_SHEARS, "entries": item("minecraft:stick", 1, 2, bonus(0.02, 0.022222223, 0.025, 0.033333335, 0.1))["entries"]},
+            ))
+        self.tag("minecraft:block/washed_away_by_fluids", fruit)
+        # 손으로 따도 물이나 피스톤에 떨어져도 나오는 양은 같다
+        self.data(f"loot_table/blocks/{crop_id}_fruit", table("block", item(produce, 1, 2, state(fruit, age="2"))))
+        self.data(f"loot_table/harvest/{crop_id}_fruit", table("block_interact", item(produce, 1, 2)))
 
         for registry in ("block", "item"):
             self.tag(f"minecraft:{registry}/saplings", sapling)
-            self.tag(f"minecraft:{registry}/leaves", leaves)
-        self.tag("minecraft:block/hoe", leaves)
+            for block in (leaves, fruit_leaves):
+                self.tag(f"minecraft:{registry}/leaves", block)
         self.trade(crop, sapling, produce)
         self.data(f"worldgen/feature/{crop_id}_tree", {
             "type": "minecraft:tree",
             "below_trunk_provider": "minecraft:soil_beneath_tree",
             "decorators": [],
             "foliage_placer": foliage,
-            "foliage_provider": {"id": leaves, "properties": {"distance": "7", "persistent": "false", "waterlogged": "false", "fruit": "0"}},
+            "foliage_provider": {"type": "minecraft:weighted", "entries": [{"data": leaves, "weight": 2}, {"data": fruit_leaves, "weight": 1}]},
             "ignore_vines": True,
             "minimum_size": {"type": "minecraft:two_layers_feature_size"},
             "trunk_placer": trunk,
@@ -513,13 +531,13 @@ def water_crop_shape():
             for low, high, faces in (([0.8, bottom, 8], [15.2, top, 8], ("north", "south")), ([8, bottom, 0.8], [8, top, 15.2], ("west", "east")))]
 
 
-def fruit_leaves_model(texture, leaves):
+def flowering_leaves_model(texture, leaves):
     faces = ("down", "up", "north", "south", "west", "east")
     cube = lambda ref, **extra: {"from": [0, 0, 0], "to": [16, 16, 16], "faces": {f: {"uv": [0, 0, 16, 16], "texture": ref, "cullface": f, **extra} for f in faces}}
     return {
         "parent": "minecraft:block/block",
-        "textures": {"particle": leaves, "leaves": leaves, "fruit": texture},
-        "elements": [cube("#leaves", tintindex=0), cube("#fruit")],
+        "textures": {"particle": leaves, "leaves": leaves, "flower": texture},
+        "elements": [cube("#leaves", tintindex=0), cube("#flower")],
     }
 
 
@@ -549,7 +567,8 @@ def generate_core(rows):
         "result": {"id": f"{CORE}:greenhouse", "count": 2},
     }, mods=GREENHOUSE_MODS)
     core.data("tags/block/mineable/axe", {"values": [f"{CORE}:greenhouse"]}, "minecraft")
-    core.data("tags/block/maintains_farmland", {"values": [f"{CORE}:withered_crop", f"{CORE}:trellis"]}, "minecraft")
+    for tag in ("maintains_farmland", "washed_away_by_fluids"):
+        core.data(f"tags/block/{tag}", {"values": [f"{CORE}:withered_crop", f"{CORE}:trellis"]}, "minecraft")
     for ko, climate in CLIMATES.items():
         core.en[f"climate.{CORE}.{climate}"] = climate.title()
         core.ko[f"climate.{CORE}.{climate}"] = ko
@@ -594,7 +613,7 @@ def add_substrate(module):
     module.recipe("mushroom_substrate", "minecraft:bone_meal", {"type": "minecraft:crafting_shapeless", "ingredients": ["#minecraft:logs"] * 4 + ["minecraft:bone_meal"], "result": {"id": name, "count": 4}})
     module.tag(f"{CORE}:block/supports_mushrooms", name)
     module.tag(f"{CORE}:block/speeds_up_mushrooms", name)
-    module.tag("minecraft:block/shovel", name)
+    module.tag("minecraft:block/mineable/shovel", name)
 
 
 def generate_seasons():

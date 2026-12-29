@@ -1,0 +1,29 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "orchardist:cherry",
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 2
+						}
+					},
+					"condition": {
+						"type": "minecraft:match_block",
+						"blocks": "orchardist:cherry_fruit",
+						"state": {
+							"age": "2"
+						}
+					}
+				}
+			]
+		}
+	]
+}

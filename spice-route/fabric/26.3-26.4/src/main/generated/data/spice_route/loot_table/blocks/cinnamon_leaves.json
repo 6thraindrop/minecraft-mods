@@ -73,22 +73,6 @@
 					}
 				}
 			]
-		},
-		{
-			"rolls": 1,
-			"entries": [
-				{
-					"type": "minecraft:item",
-					"name": "spice_route:cinnamon",
-					"condition": {
-						"type": "minecraft:match_block",
-						"blocks": "spice_route:cinnamon_leaves",
-						"state": {
-							"fruit": "3"
-						}
-					}
-				}
-			]
 		}
 	]
 }

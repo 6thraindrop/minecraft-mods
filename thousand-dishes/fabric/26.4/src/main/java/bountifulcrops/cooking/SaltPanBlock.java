@@ -35,8 +35,12 @@ public class SaltPanBlock extends Block {
 	static final int EMPTY = 0;
 	static final int FILLED = 1;
 	static final int SALT = 4;
-	/** 바닷물을 얻을 수 있는 곳. */
+	/** 바다와 바닷가. */
 	private static final TagKey<Biome> SEASIDE = TagKey.create(Registries.BIOME, BountifulCooking.id("seaside"));
+	/** 바다나 바닷가에서 이만큼 떨어진 곳까지 바닷물을 얻을 수 있다. */
+	static final int SEA_DISTANCE = 16;
+	/** 바이옴은 네 칸마다 정해진다. */
+	private static final int BIOME_SIZE = 4;
 	private static final VoxelShape SHAPE = Block.column(16.0, 0.0, 4.0);
 	/** 한 단계 마르는 데 걸리는 랜덤 틱의 평균. 세 단계를 지나 소금이 되기까지 10분쯤이다. */
 	private static final int SLOWNESS = 3;
@@ -62,7 +66,7 @@ public class SaltPanBlock extends Block {
 	protected void randomTick(final BlockState state, final ServerLevel level, final BlockPos pos, final RandomSource random) {
 		int stage = state.getValue(STAGE);
 		if (stage == EMPTY) {
-			if (isSeaside(level, pos) && touchesWater(level, pos)) {
+			if (touchesWater(level, pos) && isNearSea(level, pos)) {
 				level.setBlockAndUpdate(pos, state.setValue(STAGE, FILLED));
 			}
 		} else if (level.isRainingAt(pos.above())) {
@@ -75,8 +79,15 @@ public class SaltPanBlock extends Block {
 		}
 	}
 
-	private static boolean isSeaside(final Level level, final BlockPos pos) {
-		return level.getBiome(pos).is(SEASIDE);
+	static boolean isNearSea(final Level level, final BlockPos pos) {
+		for (int x = -SEA_DISTANCE; x <= SEA_DISTANCE; x += BIOME_SIZE) {
+			for (int z = -SEA_DISTANCE; z <= SEA_DISTANCE; z += BIOME_SIZE) {
+				if (x * x + z * z <= SEA_DISTANCE * SEA_DISTANCE && level.getBiome(pos.offset(x, 0, z)).is(SEASIDE)) {
+					return true;
+				}
+			}
+		}
+		return false;
 	}
 
 	private static boolean touchesWater(final Level level, final BlockPos pos) {
@@ -91,7 +102,7 @@ public class SaltPanBlock extends Block {
 			return super.useItemOn(stack, state, level, pos, player, hand, hit);
 		}
 		if (!level.isClientSide()) {
-			if (isSeaside(level, pos)) {
+			if (isNearSea(level, pos)) {
 				player.setItemInHand(hand, ItemUtils.createFilledResult(stack, player, new ItemStack(Items.BUCKET)));
 				level.setBlockAndUpdate(pos, state.setValue(STAGE, FILLED));
 				level.playSound(null, pos, SoundEvents.BUCKET_EMPTY, SoundSource.BLOCKS, 1.0F, 1.0F);

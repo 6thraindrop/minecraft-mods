@@ -10,6 +10,18 @@ Skip this page if you are installing the mods for the first time.
 2. Delete the old files from your `mods` folder.
 3. Add the new files. Update the six crop mods, Picky Climate and Farming Season together.
 
+## Crop mods, Picky Climate and Farming Season 0.1.5
+
+- **Fruit trees you planted before no longer bear fruit.** Fruit now grows only below leaves with blossoms, and old trees have none. Plant new saplings.
+- Fruit hangs below the leaves as its own block. It falls when water flows into it.
+- Flowing water washes crops away, as it does with vanilla crops. If you used crops to hold back water, it will flow through. Water crops stay.
+- Farmers harvest field crops and plant them again. They do not break crops that grow back or climbing crops.
+- A shovel digs mushroom substrate faster.
+
+## Thousand Dishes 0.1.6
+
+- Salt Pans also work outside ocean and beach biomes, up to 16 blocks away.
+
 ## Fixes released on 2026-12-29
 
 These files only fix problems. The rules are the same and your worlds carry over.

@@ -9,13 +9,17 @@
 		"radius": 2
 	},
 	"foliage_provider": {
-		"id": "spice_route:cinnamon_leaves",
-		"properties": {
-			"distance": "7",
-			"persistent": "false",
-			"waterlogged": "false",
-			"fruit": "0"
-		}
+		"type": "minecraft:weighted",
+		"entries": [
+			{
+				"data": "spice_route:cinnamon_leaves",
+				"weight": 2
+			},
+			{
+				"data": "spice_route:cinnamon_fruit_leaves",
+				"weight": 1
+			}
+		]
 	},
 	"ignore_vines": true,
 	"minimum_size": {

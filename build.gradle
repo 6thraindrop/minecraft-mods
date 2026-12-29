@@ -5,7 +5,7 @@ plugins {
 // 폴더마다 모드 파일의 이름
 ext.fileNames = [
 	core: 'shared-soil', climate: 'picky-climate', fruits: 'orchardist', vegetables: 'garden-patch', grains: 'gain-grains', herbs: 'spice-route', mushrooms: 'fungi-folk', others: 'cash-crops',
-	seasons: 'farming-season', irrigation: 'aquaworks', cooking: 'thousand-dishes'
+	seasons: 'farming-season', irrigation: 'aquaworks', cooking: 'thousand-dishes', farmland: 'tread-lightly'
 ]
 ext.cropMods = ['fruits', 'vegetables', 'grains', 'herbs', 'mushrooms', 'others']
 // 플레이어가 따로 설치하는 모드

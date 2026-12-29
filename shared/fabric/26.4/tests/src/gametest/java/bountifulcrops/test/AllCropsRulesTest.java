@@ -3,6 +3,7 @@ package bountifulcrops.test;
 import bountifulcrops.core.CropTrades;
 import bountifulcrops.core.FruitLeavesBlock;
 import bountifulcrops.core.MushroomCropBlock;
+import bountifulcrops.core.TrellisCropBlock;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
@@ -29,6 +30,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.item.ItemEntity;
@@ -54,6 +56,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.CropBlock;
 import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import net.minecraft.world.level.levelgen.placement.PlacementModifier;
 import net.minecraft.world.level.levelgen.placement.RarityFilter;
@@ -113,6 +116,73 @@ public class AllCropsRulesTest extends RuleTest {
 			}
 		});
 		return crops;
+	}
+
+	@GameTest
+	public void farmersHarvestAndReplantEveryFieldCrop(final GameTestHelper test) {
+		int replanted = 0;
+		for (Crop crop : crops()) {
+			boolean field = crop.kind().equals("field");
+			if (!crop.kind().equals("tree")) {
+				boolean plantable = new ItemStack(crop.block("_crop")).is(ItemTags.VILLAGER_PLANTABLE_SEEDS);
+				expect(test, plantable == field, crop.id() + "의 씨앗을 농부가 심는지: " + plantable);
+			}
+			if (!field) {
+				continue;
+			}
+			farm(test, BIOMES.get(crop.climate()).getFirst());
+			Block block = crop.block("_crop");
+			test.setBlock(CROP, block.defaultBlockState().setValue(CropBlock.AGE, 7));
+			letFarmerWork(test, CROP);
+			BlockState left = test.getBlockState(CROP);
+			expect(test, left.is(block) && left.getValue(CropBlock.AGE) == (crop.regrows() ? 4 : 0), crop.id() + "을 거둔 자리: " + left);
+			expect(test, drops(test, crop.fruit()) >= crop.least(), crop.id() + "의 수확물이 모자라다: " + drops(test, crop.fruit()));
+			test.killAllEntities();
+			replanted++;
+		}
+		expect(test, replanted == 93, "밭작물이 93종이어야 하는데 " + replanted);
+		test.succeed();
+	}
+
+	@GameTest
+	public void farmersKeepEveryTrellisCrop(final GameTestHelper test) {
+		int kept = 0;
+		for (Crop crop : crops()) {
+			if (!crop.kind().equals("trellis")) {
+				continue;
+			}
+			farm(test, BIOMES.get(crop.climate()).getFirst());
+			BlockState ripe = crop.block("_crop").defaultBlockState().setValue(CropBlock.AGE, 7);
+			test.setBlock(CROP.above(), Blocks.AIR);
+			test.setBlock(CROP, ripe);
+			test.setBlock(CROP.above(), ripe.setValue(TrellisCropBlock.HALF, DoubleBlockHalf.UPPER));
+			letFarmerWork(test, CROP);
+			for (BlockPos half : List.of(CROP, CROP.above())) {
+				BlockState left = test.getBlockState(half);
+				expect(test, left.is(ripe.getBlock()) && left.getValue(CropBlock.AGE) == 4, crop.id() + "을 거둔 자리: " + left);
+			}
+			expect(test, drops(test, crop.fruit()) >= crop.least(), crop.id() + "의 수확물이 모자라다: " + drops(test, crop.fruit()));
+			expect(test, drops(test, item("trellis")) == 0, crop.id() + "의 지지대가 떨어졌다");
+			test.killAllEntities();
+			kept++;
+		}
+		expect(test, kept == 7, "덩굴이 7종이어야 하는데 " + kept);
+		test.succeed();
+	}
+
+	@GameTest
+	public void waterWashesAwayEverythingButWaterCrops(final GameTestHelper test) {
+		for (Crop crop : crops()) {
+			if (crop.kind().equals("tree")) {
+				expect(test, crop.block("_fruit").defaultBlockState().is(BlockTags.WASHED_AWAY_BY_FLUIDS), crop.id() + " 열매가 물에 쓸려야 한다");
+				continue;
+			}
+			boolean washed = !crop.kind().equals("water");
+			for (Block plant : List.of(crop.block("_crop"), BuiltInRegistries.BLOCK.getValue(crop.key("wild_" + crop.id())))) {
+				expect(test, plant.defaultBlockState().is(BlockTags.WASHED_AWAY_BY_FLUIDS) == washed, plant + "이 물에 쓸리는지");
+			}
+		}
+		test.succeed();
 	}
 
 	@GameTest
@@ -225,22 +295,26 @@ public class AllCropsRulesTest extends RuleTest {
 			boneMealSapling(test, crop.block("_sapling"));
 			expect(test, test.getBlockState(CROP).is(BlockTags.LOGS), crop.id() + " 묘목이 나무로 자라지 않았다");
 
-			Block leaves = crop.block("_leaves");
-			int bearing = 0;
-			BlockPos ripe = null;
+			FruitLeavesBlock leaves = (FruitLeavesBlock)crop.block("_fruit_leaves");
+			BlockPos bearing = null;
+			int plain = 0;
 			for (BlockPos pos : BlockPos.betweenClosed(CROP.offset(-5, 0, -5), CROP.offset(5, 14, 5))) {
 				BlockState state = test.getBlockState(pos);
-				if (state.is(leaves)) {
+				if (state.is(BlockTags.LEAVES)) {
 					expect(test, state.getValue(LeavesBlock.DISTANCE) < LeavesBlock.DECAY_DISTANCE, crop.id() + " 잎이 통나무에서 너무 멀어 시든다");
-					if (FruitLeavesBlock.bearsFruit(level, test.absolutePos(pos))) {
-						bearing++;
-						ripe = pos.immutable();
-					}
+				}
+				if (state.is(leaves)) {
+					expect(test, leaves.isConnectedToLog(level, test.absolutePos(pos)), crop.id() + "의 열매 맺는 잎이 원목과 이어지지 않았다");
+					bearing = pos.immutable();
+				} else if (state.is(crop.block("_leaves"))) {
+					plain++;
 				}
 			}
-			expect(test, bearing > 0, crop.id() + " 나무에 열매가 열릴 잎이 없다");
-			tick(test, ripe);
-			expect(test, test.getBlockState(ripe).getValue(FruitLeavesBlock.FRUIT) == FruitLeavesBlock.RIPE, crop.id() + " 열매가 익지 않았다");
+			expect(test, bearing != null && plain > 0, crop.id() + " 나무에 두 가지 잎이 섞여야 한다");
+			test.setBlock(bearing.below(), Blocks.AIR);
+			bearFruit(test, bearing);
+			expect(test, isRipe(test, bearing), crop.id() + " 열매가 익지 않았다");
+			BlockPos ripe = bearing.below();
 			clearItems(test);
 			test.useBlock(ripe);
 			// 높은 가지에서 떨어진 것까지 센다

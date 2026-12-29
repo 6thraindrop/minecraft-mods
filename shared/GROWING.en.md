@@ -25,6 +25,22 @@ These rules are the same in all six crop mods (Orchardist, Garden Patch, Gain Gr
 - **Water crops:** Rice, lotus root and others are planted on dirt or mud under water exactly 1 block deep.
 - **Climbing crops:** Grapes, hops and others need a trellis. Put 4 sticks in the four corners of a crafting table to make 2. Stack a second trellis to let them grow all the way.
 - **Mushrooms:** Plant them on logs or mushroom substrate and keep them in the dark. They grow twice as fast on substrate.
+- **Water:** Flowing water washes crops away and drops them, as it does with vanilla crops. Water crops stay.
+
+## Fruit trees
+
+- Fruit hangs in the empty space right below leaves with blossoms and grows in stages: flower, unripe, ripe. About 1 in 3 leaves of a new tree has blossoms.
+- Those leaves must be connected to a log of that tree within 5 blocks, counted along the leaves. They also bear fruit when you get them with shears and place them yourself.
+- Right-click ripe fruit to pick it. It grows again in the same place.
+- Fruit also falls when water flows into its space. Only ripe fruit drops anything.
+
+## Farmers
+
+Farmers harvest field crops and plant them again. They do not plant where the crop would soon wither because of climate or season.
+
+- Crops that grow back and climbing crops are harvested without breaking them. Farmers do not plant empty trellises.
+- They do not replant water crops, and they leave mushrooms and fruit trees alone.
+- The harvest drops on the ground.
 
 ## Getting seeds and saplings
 

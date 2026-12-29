@@ -1,16 +1,7 @@
 {
 	"variants": {
-		"fruit=0": {
+		"": {
 			"model": "minecraft:block/jungle_leaves"
-		},
-		"fruit=1": {
-			"model": "orchardist:block/lychee_leaves_flower"
-		},
-		"fruit=2": {
-			"model": "orchardist:block/lychee_leaves_unripe"
-		},
-		"fruit=3": {
-			"model": "orchardist:block/lychee_leaves_ripe"
 		}
 	}
 }

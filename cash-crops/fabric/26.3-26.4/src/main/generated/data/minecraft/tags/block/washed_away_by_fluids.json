@@ -1,0 +1,20 @@
+{
+	"values": [
+		"cash_crops:rapeseed_crop",
+		"cash_crops:wild_rapeseed",
+		"cash_crops:cotton_crop",
+		"cash_crops:wild_cotton",
+		"cash_crops:flax_crop",
+		"cash_crops:wild_flax",
+		"cash_crops:ramie_crop",
+		"cash_crops:wild_ramie",
+		"cash_crops:indigo_crop",
+		"cash_crops:wild_indigo",
+		"cash_crops:sugar_beet_crop",
+		"cash_crops:wild_sugar_beet",
+		"cash_crops:jute_crop",
+		"cash_crops:wild_jute",
+		"cash_crops:stevia_crop",
+		"cash_crops:wild_stevia"
+	]
+}

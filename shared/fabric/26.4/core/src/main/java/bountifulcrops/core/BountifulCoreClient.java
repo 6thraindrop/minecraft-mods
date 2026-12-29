@@ -11,7 +11,7 @@ import net.minecraft.world.level.block.Block;
 public class BountifulCoreClient implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
-		BlockColorRegistry.register(List.of(BlockTintSources.foliage()), CropPack.FRUIT_LEAVES.toArray(Block[]::new));
+		BlockColorRegistry.register(List.of(BlockTintSources.foliage()), CropPack.TREE_LEAVES.toArray(Block[]::new));
 		ClientPlayNetworking.registerGlobalReceiver(VanillaRulesPayload.TYPE, (payload, context) -> VanillaCrops.enabledOnServer = payload.enabled());
 		ClientPlayConnectionEvents.DISCONNECT.register((listener, client) -> VanillaCrops.enabledOnServer = false);
 	}

@@ -15,7 +15,8 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.util.RandomSource;
-import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.level.EmptyBlockGetter;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
@@ -26,6 +27,7 @@ import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.shapes.BooleanOp;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import org.jspecify.annotations.Nullable;
 
 /** 모든 작물이 함께 쓰는 재배 규칙. */
 public final class Growing {
@@ -70,6 +72,11 @@ public final class Growing {
 		boolean harsh = now == Season.DRY || now == Season.WINTER && !Climate.DRY.matches(level.getBiome(pos));
 		boolean tooHarsh = harsh && !now.suits(needs.seasons());
 		return !tooHarsh && suitsClimate(level, pos, needs);
+	}
+
+	/** 이 작물을 여기에 심으면 시드는지 본다. */
+	public static boolean wouldWither(final LevelReader level, final BlockPos pos, final BlockState crop) {
+		return crop.getBlock() instanceof FieldCropBlock field ? !canSurvive(level, pos, field.needs) : VanillaCrops.wouldWither(level, pos, crop);
 	}
 
 	private static boolean suitsClimate(final LevelReader level, final BlockPos pos, final GrowingNeeds needs) {
@@ -132,16 +139,34 @@ public final class Growing {
 	}
 
 	/** 수확물을 떨어뜨리고 블록을 수확 뒤 상태로 되돌린다. 수확물은 전리품 표 {@code harvest/<블록 id>}가 정한다. */
-	static void harvest(final ServerLevel level, final BlockPos pos, final BlockState state, final BlockState after, final Player player) {
+	static void harvest(final ServerLevel level, final BlockPos pos, final BlockState state, final BlockState after, final Entity harvester) {
+		harvest(level, pos, state, after, harvester, null);
+	}
+
+	/**
+	 * @param seed 떨어뜨리지 않고 하나 남겨 둘 씨앗. 없으면 {@code null}
+	 * @return 씨앗을 남겼는지
+	 */
+	static boolean harvest(
+		final ServerLevel level, final BlockPos pos, final BlockState state, final BlockState after, final Entity harvester, final @Nullable Item seed
+	) {
+		boolean[] kept = {false};
 		Identifier id = BuiltInRegistries.BLOCK.getKey(state.getBlock());
 		ResourceKey<LootTable> table = ResourceKey.create(Registries.LOOT_TABLE, id.withPrefix("harvest/"));
 		Block.dropFromBlockInteractLootTable(
-			level, table, pos, state, null, null, player, (dropLevel, stack) -> Block.popResource(dropLevel, pos, stack)
+			level, table, pos, state, null, null, harvester, (dropLevel, stack) -> {
+				if (seed != null && !kept[0] && stack.is(seed)) {
+					stack.shrink(1);
+					kept[0] = true;
+				}
+				Block.popResource(dropLevel, pos, stack);
+			}
 		);
 		level.playSound(
 			null, pos, SoundEvents.SWEET_BERRY_BUSH_PICK_BERRIES, SoundSource.BLOCKS, 1.0F, 0.8F + level.getRandom().nextFloat() * 0.4F
 		);
 		level.setBlock(pos, after, 2);
-		level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(player, after));
+		level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(harvester, after));
+		return kept[0];
 	}
 }

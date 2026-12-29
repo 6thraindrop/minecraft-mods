@@ -9,13 +9,17 @@
 		"radius": 2
 	},
 	"foliage_provider": {
-		"id": "orchardist:pear_leaves",
-		"properties": {
-			"distance": "7",
-			"persistent": "false",
-			"waterlogged": "false",
-			"fruit": "0"
-		}
+		"type": "minecraft:weighted",
+		"entries": [
+			{
+				"data": "orchardist:pear_leaves",
+				"weight": 2
+			},
+			{
+				"data": "orchardist:pear_fruit_leaves",
+				"weight": 1
+			}
+		]
 	},
 	"ignore_vines": true,
 	"minimum_size": {

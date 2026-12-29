@@ -1,0 +1,14 @@
+{
+	"values": [
+		"gain_grains:barley",
+		"gain_grains:oat",
+		"gain_grains:corn",
+		"gain_grains:buckwheat",
+		"gain_grains:soybean",
+		"gain_grains:red_bean",
+		"gain_grains:peanut",
+		"gain_grains:sesame",
+		"gain_grains:rye",
+		"gain_grains:mung_bean"
+	]
+}

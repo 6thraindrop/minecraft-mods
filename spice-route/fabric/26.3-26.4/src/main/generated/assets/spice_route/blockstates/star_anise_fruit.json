@@ -1,0 +1,13 @@
+{
+	"variants": {
+		"age=0": {
+			"model": "spice_route:block/star_anise_blossom"
+		},
+		"age=1": {
+			"model": "spice_route:block/star_anise_unripe"
+		},
+		"age=2": {
+			"model": "spice_route:block/star_anise_ripe"
+		}
+	}
+}

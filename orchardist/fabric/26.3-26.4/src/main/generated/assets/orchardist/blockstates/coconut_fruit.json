@@ -1,0 +1,13 @@
+{
+	"variants": {
+		"age=0": {
+			"model": "orchardist:block/coconut_blossom"
+		},
+		"age=1": {
+			"model": "orchardist:block/coconut_unripe"
+		},
+		"age=2": {
+			"model": "orchardist:block/coconut_ripe"
+		}
+	}
+}

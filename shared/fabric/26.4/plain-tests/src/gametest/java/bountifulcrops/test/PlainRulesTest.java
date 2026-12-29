@@ -1,7 +1,7 @@
 package bountifulcrops.test;
 
 import bountifulcrops.core.FieldCropBlock;
-import bountifulcrops.core.FruitLeavesBlock;
+import bountifulcrops.core.Growing;
 import bountifulcrops.core.MushroomCropBlock;
 import bountifulcrops.core.Season;
 import bountifulcrops.core.VanillaCrops;
@@ -26,7 +26,6 @@ import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.LeavesBlock;
 import org.jspecify.annotations.Nullable;
 
 /** 기후 모드와 계절 모드가 없을 때의 규칙. 작물은 어디서나 자라고, 기후와 온실은 드러나지 않는다. */
@@ -95,17 +94,11 @@ public class PlainRulesTest extends RuleTest {
 			expectGrown(test, block("grape_crop"));
 
 			test.setBlock(CROP.above(), Blocks.AIR);
-			test.setBlock(CROP, block("mango_leaves").defaultBlockState().setValue(LeavesBlock.DISTANCE, 1));
-			test.setBlock(SOIL, Blocks.AIR);
-			boolean bears = false;
-			// 잎은 자리에 따라 3개 중 1개꼴로만 열매가 열리므로 둘레의 잎도 함께 본다
-			for (BlockPos leaf : BlockPos.betweenClosed(CROP.offset(-2, 0, -2), CROP.offset(2, 0, 2))) {
-				test.setBlock(leaf.below(), Blocks.AIR);
-				test.setBlock(leaf, block("mango_leaves").defaultBlockState().setValue(LeavesBlock.DISTANCE, 1));
-				tick(test, leaf);
-				bears |= test.getBlockState(leaf).getValue(FruitLeavesBlock.FRUIT) == FruitLeavesBlock.RIPE;
-			}
-			expect(test, bears, biome.identifier() + "의 망고나무에 열매가 열리지 않는다");
+			test.setBlock(CROP, Blocks.AIR);
+			BlockPos leaf = CROP.above(2);
+			fruitLeaves(test, leaf, "mango", Blocks.JUNGLE_LOG);
+			bearFruit(test, leaf);
+			expect(test, isRipe(test, leaf), biome.identifier() + "의 망고나무에 열매가 열리지 않는다");
 		}
 		test.succeed();
 	}
@@ -124,7 +117,7 @@ public class PlainRulesTest extends RuleTest {
 		test.succeed();
 	}
 
-	@GameTest(maxTicks = 60)
+	@GameTest(maxTicks = 300)
 	public void mushroomsOnlyNeedDark(final GameTestHelper test) {
 		test.setBlock(SOIL, Blocks.OAK_LOG);
 		test.setBlock(CROP, block("shiitake_crop"));
@@ -136,14 +129,16 @@ public class PlainRulesTest extends RuleTest {
 				test.setBlock(CROP.relative(side), Blocks.STONE);
 			}
 		}
-		// 빛이 다시 계산될 때까지 기다린다
-		test.runAfterDelay(20, () -> {
-			biome(test, Biomes.DESERT);
-			tick(test, CROP);
-			int age = test.getBlockState(CROP).getValue(MushroomCropBlock.AGE);
-			expect(test, age == MushroomCropBlock.MAX_AGE, "어두우면 사막에서도 다 자라야 하는데 나이가 " + age);
-			test.succeed();
-		});
+		// 빛은 다른 스레드가 계산하므로 바뀔 때까지 기다린다
+		test.startSequence()
+			.thenWaitUntil(() -> expect(test, Growing.isDarkEnough(test.getLevel(), test.absolutePos(CROP)), "어두워져야 한다"))
+			.thenExecute(() -> {
+				biome(test, Biomes.DESERT);
+				tick(test, CROP);
+				int age = test.getBlockState(CROP).getValue(MushroomCropBlock.AGE);
+				expect(test, age == MushroomCropBlock.MAX_AGE, "어두우면 사막에서도 다 자라야 하는데 나이가 " + age);
+			})
+			.thenSucceed();
 	}
 
 	@GameTest

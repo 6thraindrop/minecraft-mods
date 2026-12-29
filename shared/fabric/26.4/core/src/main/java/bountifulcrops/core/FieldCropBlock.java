@@ -4,11 +4,13 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.BonemealSource;
 import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.BonemealSource;
 import net.minecraft.world.level.block.CropBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
@@ -82,10 +84,28 @@ public class FieldCropBlock extends CropBlock {
 			return super.useWithoutItem(state, level, pos, player, hitResult);
 		}
 		if (level instanceof ServerLevel serverLevel) {
-			BlockState after = this.regrows ? state.setValue(AGE, AGE_AFTER_HARVEST) : state.getFluidState().createLegacyBlock();
-			Growing.harvest(serverLevel, pos, state, after, player);
+			this.harvest(serverLevel, pos, state, player);
 		}
 		return InteractionResult.SUCCESS;
+	}
+
+	protected void harvest(final ServerLevel level, final BlockPos pos, final BlockState state, final Entity harvester) {
+		BlockState after = this.regrows ? state.setValue(AGE, AGE_AFTER_HARVEST) : state.getFluidState().createLegacyBlock();
+		Growing.harvest(level, pos, state, after, harvester);
+	}
+
+	/**
+	 * 농부 주민이 다 자란 작물을 거둔다. 없어지는 작물은 나온 씨앗 하나로 그 자리에 다시 심는다.
+	 *
+	 * @return 농부가 이 방법으로 거두지 않는 작물이면 {@code false}
+	 */
+	public boolean harvestByFarmer(final ServerLevel level, final BlockPos pos, final BlockState state, final Entity farmer) {
+		if (this.regrows || !Growing.canSurvive(level, pos, this.needs)) {
+			this.harvest(level, pos, state, farmer);
+		} else if (Growing.harvest(level, pos, state, Blocks.AIR.defaultBlockState(), farmer, this.asItem())) {
+			level.setBlockAndUpdate(pos, this.defaultBlockState());
+		}
+		return true;
 	}
 
 	@Override

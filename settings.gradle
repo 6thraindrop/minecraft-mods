@@ -11,7 +11,7 @@ pluginManagement {
 
 rootProject.name = 'bountifulcrops'
 
-include 'core', 'climate', 'fruits', 'vegetables', 'grains', 'herbs', 'mushrooms', 'others', 'seasons', 'irrigation', 'cooking'
+include 'core', 'climate', 'fruits', 'vegetables', 'grains', 'herbs', 'mushrooms', 'others', 'seasons', 'irrigation', 'cooking', 'farmland'
 // 모든 모드를 함께 켜고 규칙을 확인하는 자동 시험
 include 'tests'
 // 계절 모드까지 켠 자동 시험. 계절이 없을 때의 규칙과 섞이지 않도록 따로 돌린다
@@ -20,5 +20,5 @@ include 'season-tests'
 include 'plain-tests'
 
 // 폴더는 "모드/모드 로더/마인크래프트 버전" 순서다
-[climate: 'picky-climate/fabric/26.3-26.4', fruits: 'orchardist/fabric/26.3-26.4', vegetables: 'garden-patch/fabric/26.3-26.4', grains: 'gain-grains/fabric/26.3-26.4', herbs: 'spice-route/fabric/26.3-26.4', mushrooms: 'fungi-folk/fabric/26.3-26.4', others: 'cash-crops/fabric/26.3-26.4', seasons: 'farming-season/fabric/26.3-26.4', irrigation: 'aquaworks/fabric/26.1-26.4', cooking: 'thousand-dishes/fabric/26.4'].each { folder, path -> project(":$folder").projectDir = file(path) }
+[climate: 'picky-climate/fabric/26.3-26.4', fruits: 'orchardist/fabric/26.3-26.4', vegetables: 'garden-patch/fabric/26.3-26.4', grains: 'gain-grains/fabric/26.3-26.4', herbs: 'spice-route/fabric/26.3-26.4', mushrooms: 'fungi-folk/fabric/26.3-26.4', others: 'cash-crops/fabric/26.3-26.4', seasons: 'farming-season/fabric/26.3-26.4', irrigation: 'aquaworks/fabric/26.1-26.4', cooking: 'thousand-dishes/fabric/26.4', farmland: 'tread-lightly/fabric/26.1-26.4'].each { folder, path -> project(":$folder").projectDir = file(path) }
 ['core', 'tests', 'season-tests', 'plain-tests'].each { project(":$it").projectDir = file("shared/fabric/26.4/$it") }

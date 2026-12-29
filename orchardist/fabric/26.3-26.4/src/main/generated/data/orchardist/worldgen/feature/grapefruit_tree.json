@@ -9,13 +9,17 @@
 		"radius": 2
 	},
 	"foliage_provider": {
-		"id": "orchardist:grapefruit_leaves",
-		"properties": {
-			"distance": "7",
-			"persistent": "false",
-			"waterlogged": "false",
-			"fruit": "0"
-		}
+		"type": "minecraft:weighted",
+		"entries": [
+			{
+				"data": "orchardist:grapefruit_leaves",
+				"weight": 2
+			},
+			{
+				"data": "orchardist:grapefruit_fruit_leaves",
+				"weight": 1
+			}
+		]
 	},
 	"ignore_vines": true,
 	"minimum_size": {

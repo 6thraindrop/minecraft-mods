@@ -1,0 +1,13 @@
+{
+	"variants": {
+		"age=0": {
+			"model": "orchardist:block/cherry_blossom"
+		},
+		"age=1": {
+			"model": "orchardist:block/cherry_unripe"
+		},
+		"age=2": {
+			"model": "orchardist:block/cherry_ripe"
+		}
+	}
+}

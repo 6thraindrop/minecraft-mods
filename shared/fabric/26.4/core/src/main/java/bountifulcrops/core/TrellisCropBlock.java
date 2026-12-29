@@ -4,8 +4,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
-import net.minecraft.world.InteractionResult;
-import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
@@ -20,7 +19,6 @@ import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
-import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jspecify.annotations.Nullable;
@@ -103,15 +101,11 @@ public class TrellisCropBlock extends FieldCropBlock {
 		return !needsTrellis && super.isValidBonemealTarget(level, pos, state, source);
 	}
 
+	/** 두 칸 가운데 어디를 거두어도 함께 덜 자란 덩굴로 돌아간다. */
 	@Override
-	protected InteractionResult useWithoutItem(
-		final BlockState state, final Level level, final BlockPos pos, final Player player, final BlockHitResult hitResult
-	) {
-		InteractionResult result = super.useWithoutItem(state, level, pos, player, hitResult);
-		if (this.isMaxAge(state) && !level.isClientSide()) {
-			this.setBothHalves(level, isUpper(state) ? pos.below() : pos, AGE_AFTER_HARVEST);
-		}
-		return result;
+	protected void harvest(final ServerLevel level, final BlockPos pos, final BlockState state, final Entity harvester) {
+		super.harvest(level, pos, state, harvester);
+		this.setBothHalves(level, isUpper(state) ? pos.below() : pos, AGE_AFTER_HARVEST);
 	}
 
 	@Override

@@ -8,13 +8,17 @@
 		"radius": 2
 	},
 	"foliage_provider": {
-		"id": "orchardist:fig_leaves",
-		"properties": {
-			"distance": "7",
-			"persistent": "false",
-			"waterlogged": "false",
-			"fruit": "0"
-		}
+		"type": "minecraft:weighted",
+		"entries": [
+			{
+				"data": "orchardist:fig_leaves",
+				"weight": 2
+			},
+			{
+				"data": "orchardist:fig_fruit_leaves",
+				"weight": 1
+			}
+		]
 	},
 	"ignore_vines": true,
 	"minimum_size": {

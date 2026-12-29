@@ -3,6 +3,7 @@ package bountifulcrops.test;
 import bountifulcrops.core.BountifulCore;
 import bountifulcrops.core.FieldCropBlock;
 import bountifulcrops.core.FruitLeavesBlock;
+import bountifulcrops.core.HangingFruitBlock;
 import bountifulcrops.core.MushroomCropBlock;
 import bountifulcrops.core.TrellisCropBlock;
 import bountifulcrops.core.VanillaCrops;
@@ -248,9 +249,11 @@ public class CropScreens implements FabricClientGameTest {
 
 	private void treeParts() {
 		this.show("5-tree", blocks(b -> b instanceof FruitLeavesBlock), 7, (level, block, ground) -> {
-			put(level, ground.above(), sibling(block, "_leaves", "_sapling").defaultBlockState());
-			for (int fruit = 1; fruit <= FruitLeavesBlock.RIPE; fruit++) {
-				put(level, ground.south(4).above(4 - fruit), block.defaultBlockState().setValue(FruitLeavesBlock.FRUIT, fruit));
+			put(level, ground.above(), sibling(block, "_fruit_leaves", "_sapling").defaultBlockState());
+			for (int age = 0; age <= HangingFruitBlock.RIPE; age++) {
+				BlockPos leaf = ground.south(4).above(6 - age * 2);
+				put(level, leaf, block.defaultBlockState().setValue(LeavesBlock.PERSISTENT, true));
+				put(level, leaf.below(), ((FruitLeavesBlock)block).fruit().defaultBlockState().setValue(HangingFruitBlock.AGE, age));
 			}
 		});
 	}
@@ -272,8 +275,8 @@ public class CropScreens implements FabricClientGameTest {
 			ServerLevel level = server.overworld();
 			for (BlockPos pos : BlockPos.betweenClosed(-48, GROUND, z - 8, 8, GROUND + 20, z + 12)) {
 				BlockState state = level.getBlockState(pos);
-				if (state.getBlock() instanceof FruitLeavesBlock) {
-					put(level, pos, state.setValue(FruitLeavesBlock.FRUIT, pos.getX() + pos.getY() + pos.getZ() & 3));
+				if (state.getBlock() instanceof FruitLeavesBlock leaves && level.getBlockState(pos.below()).isAir()) {
+					put(level, pos.below(), leaves.fruit().defaultBlockState().setValue(HangingFruitBlock.AGE, Math.floorMod(pos.getX() + pos.getZ(), HangingFruitBlock.RIPE + 1)));
 				}
 			}
 		});

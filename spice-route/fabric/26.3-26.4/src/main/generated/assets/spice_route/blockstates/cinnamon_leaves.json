@@ -1,16 +1,7 @@
 {
 	"variants": {
-		"fruit=0": {
+		"": {
 			"model": "minecraft:block/jungle_leaves"
-		},
-		"fruit=1": {
-			"model": "spice_route:block/cinnamon_leaves_flower"
-		},
-		"fruit=2": {
-			"model": "spice_route:block/cinnamon_leaves_unripe"
-		},
-		"fruit=3": {
-			"model": "spice_route:block/cinnamon_leaves_ripe"
 		}
 	}
 }

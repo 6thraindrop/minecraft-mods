@@ -12,6 +12,7 @@
 			"bountifulcrops.cooking.CookingRulesTest",
 			"bountifulcrops.cooking.CookTest",
 			"bountifulcrops.cooking.SproutTest",
+			"bountifulcrops.farmland.TreadLightlyTest",
 			"bountifulcrops.irrigation.IrrigationRulesTest",
 			"bountifulcrops.irrigation.TankAndPaddyRulesTest",
 			"bountifulcrops.test.MushroomRulesTest",

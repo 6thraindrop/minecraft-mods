@@ -1,0 +1,24 @@
+{
+	"values": [
+		"gain_grains:barley_crop",
+		"gain_grains:wild_barley",
+		"gain_grains:oat_crop",
+		"gain_grains:wild_oat",
+		"gain_grains:corn_crop",
+		"gain_grains:wild_corn",
+		"gain_grains:buckwheat_crop",
+		"gain_grains:wild_buckwheat",
+		"gain_grains:soybean_crop",
+		"gain_grains:wild_soybean",
+		"gain_grains:red_bean_crop",
+		"gain_grains:wild_red_bean",
+		"gain_grains:peanut_crop",
+		"gain_grains:wild_peanut",
+		"gain_grains:sesame_crop",
+		"gain_grains:wild_sesame",
+		"gain_grains:rye_crop",
+		"gain_grains:wild_rye",
+		"gain_grains:mung_bean_crop",
+		"gain_grains:wild_mung_bean"
+	]
+}

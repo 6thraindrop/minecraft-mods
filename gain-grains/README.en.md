@@ -6,7 +6,7 @@
 
 **Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [gain-grains-0.1.4.jar](fabric/26.3-26.4/gain-grains-0.1.4.jar)
+**Download:** [gain-grains-0.1.5.jar](fabric/26.3-26.4/gain-grains-0.1.5.jar)
 
 Rice is planted under water 1 block deep. Everything else grows on farmland.
 

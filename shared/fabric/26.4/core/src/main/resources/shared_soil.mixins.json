@@ -2,7 +2,7 @@
 	"required": true,
 	"package": "bountifulcrops.core.mixin",
 	"compatibilityLevel": "JAVA_25",
-	"mixins": ["MatureCropMixin", "VanillaCropMixin", "VillagerMixin", "WanderingTraderMixin"],
+	"mixins": ["HarvestFarmlandMixin", "MatureCropMixin", "VanillaCropMixin", "VillagerMixin", "WanderingTraderMixin"],
 	"injectors": {
 		"defaultRequire": 1
 	}
