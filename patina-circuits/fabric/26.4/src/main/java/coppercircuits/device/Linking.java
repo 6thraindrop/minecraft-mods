@@ -60,7 +60,7 @@ public final class Linking {
 
 	private static void toggle(final ServerLevel level, final Player player, final BlockPos pos, final BlockState state) {
 		Picked picked = PICKED.get(player.getUUID());
-		if (picked == null || picked.dimension() != level.dimension() || WireNetwork.strandAt(level, picked.node().pos(), picked.node().face()) == null) {
+		if (picked == null || picked.dimension() != level.dimension()) {
 			player.sendOverlayMessage(message("pick_first"));
 			return;
 		}
@@ -72,9 +72,15 @@ public final class Linking {
 			return;
 		}
 
+		// 닿아 있는지 먼저 보아야 멀리 두고 온 전선의 청크를 불러오지 않는다
+		Strand strand = WireNetwork.strandAt(level, node.pos(), node.face());
+		if (strand == null) {
+			player.sendOverlayMessage(message("pick_first"));
+			return;
+		}
+
 		WireDevice device = (WireDevice)state.getBlock();
 		GateLink link = new GateLink(direction.getOpposite(), node.face());
-		Strand strand = WireNetwork.strandAt(level, node.pos(), node.face());
 		if (!device.acceptsWire(state, link.side(), link.face()) || strand.isJoined(direction)) {
 			player.sendOverlayMessage(message("wrong_side"));
 			return;

@@ -6,7 +6,7 @@ Trade with coins instead of emeralds, many trades at a click
 
 **Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [currency-reform-0.2.2.jar](fabric/26.4/currency-reform-0.2.2.jar)
+**Download:** [currency-reform-0.2.3.jar](fabric/26.4/currency-reform-0.2.3.jar)
 
 Villagers take and give coins instead of emeralds. Villager trades added by other mods are converted as well.
 

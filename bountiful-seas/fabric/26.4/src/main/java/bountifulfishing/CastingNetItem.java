@@ -30,9 +30,10 @@ public class CastingNetItem extends Item {
 			ItemStack open = new ItemStack(this);
 			open.set(DataComponents.ITEM_MODEL, BountifulFishing.id("casting_net_open"));
 			Projectile.spawnProjectileFromRotation(ThrownNet::new, serverLevel, open, player, 0, POWER, 1);
-			net.hurtAndBreak(1, player, hand);
 		}
+		// 마지막으로 던져 닳아 없어져도 다른 그물을 바로 던지지 못하게, 닳기 전에 건다
 		player.getCooldowns().addCooldown(net, COOLDOWN);
+		net.hurtAndBreak(1, player, hand);
 		player.awardStat(Stats.ITEM_USED.get(this));
 		return InteractionResult.SUCCESS;
 	}

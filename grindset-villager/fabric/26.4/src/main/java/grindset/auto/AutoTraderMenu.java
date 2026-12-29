@@ -123,7 +123,7 @@ public class AutoTraderMenu extends AbstractContainerMenu implements SellerView 
 	}
 
 	public void select(final ServerPlayer player, final AutoTraderSelectPayload payload) {
-		if (this.trader == null || !this.stillValid(player)) {
+		if (this.trader == null || player.isSpectator() || !this.stillValid(player)) {
 			return;
 		}
 

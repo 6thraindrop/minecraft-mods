@@ -6,7 +6,7 @@
 
 **마인크래프트:** 26.4~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [grindset-villager-0.1.2.jar](fabric/26.4/grindset-villager-0.1.2.jar)
+**내려받기:** [grindset-villager-0.1.3.jar](fabric/26.4/grindset-villager-0.1.3.jar)
 
 주민에게 자리와 일을 정해 주고, 쓸데없는 행동을 줄여 게임을 가볍게 합니다. 이 모드만으로도 쓸 수 있습니다.
 
@@ -39,7 +39,7 @@
 
 ## 함께 쓰면 좋은 모드
 
-- **[Currency Reform](../currency-reform/README.md):** 에메랄드 대신 동전으로 거래하고, 제작에도 에메랄드 블록 대신 금화, 에메랄드 대신 은화를 씁니다. 옛 이름(Coin & Village Trade)의 1.0.0과는 함께 켜지지 않습니다.
+- **[Currency Reform](../currency-reform/README.md):** 에메랄드 대신 동전으로 거래하고, 제작에도 에메랄드 블록 대신 금화, 에메랄드 대신 은화를 씁니다. 다만 자동 거래기의 가운데 에메랄드는 그대로 에메랄드입니다. 옛 이름(Coin & Village Trade)의 1.0.0과는 함께 켜지지 않습니다.
 - **[Thousand Dishes](../thousand-dishes/README.md):** 요리사 등록소가 생깁니다.
 - **작물 모드 6개:** 식량창고의 농부가 밭작물을 거둡니다. 나무, 버섯, 물 작물은 거두지 않습니다.
 

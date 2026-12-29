@@ -6,7 +6,7 @@
 
 **마인크래프트:** 26.4~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [currency-reform-0.2.2.jar](fabric/26.4/currency-reform-0.2.2.jar)
+**내려받기:** [currency-reform-0.2.3.jar](fabric/26.4/currency-reform-0.2.3.jar)
 
 주민이 에메랄드 대신 동전을 주고받습니다. 다른 모드가 더한 주민 거래도 동전으로 바뀝니다.
 

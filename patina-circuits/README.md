@@ -6,7 +6,7 @@
 
 **마인크래프트:** 26.4~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [patina-circuits-0.1.2.jar](fabric/26.4/patina-circuits-0.1.2.jar)
+**내려받기:** [patina-circuits-0.1.3.jar](fabric/26.4/patina-circuits-0.1.3.jar)
 
 구리로 레드스톤 회로를 더 작고 쉽게 만듭니다.
 

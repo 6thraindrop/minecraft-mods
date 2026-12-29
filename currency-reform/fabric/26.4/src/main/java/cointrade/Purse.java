@@ -108,11 +108,7 @@ public final class Purse {
 			return false;
 		}
 
-		List<ItemStack> before = new ArrayList<>();
-		for (int slot = 0; slot < inventory.getContainerSize(); slot++) {
-			before.add(inventory.getItem(slot).copy());
-		}
-
+		List<ItemStack> before = snapshot(inventory);
 		long left = money - takeFromWallets(inventory, money);
 		for (Coin coin : Coin.values()) {
 			for (int slot = 0; slot < inventory.getContainerSize() && left > 0; slot++) {
@@ -127,16 +123,29 @@ public final class Purse {
 		}
 
 		if (!hasRoomFor(inventory, -left)) {
-			for (int slot = 0; slot < before.size(); slot++) {
-				inventory.setItem(slot, before.get(slot));
-				changed(inventory, slot);
-			}
-
+			restore(inventory, before);
 			return false;
 		}
 
 		give(inventory, -left);
 		return true;
+	}
+
+	/** 모든 칸의 복사본. 바꾸다가 자리가 모자라면 {@link #restore}로 되돌린다. */
+	static List<ItemStack> snapshot(final Inventory inventory) {
+		List<ItemStack> before = new ArrayList<>();
+		for (int slot = 0; slot < inventory.getContainerSize(); slot++) {
+			before.add(inventory.getItem(slot).copy());
+		}
+
+		return before;
+	}
+
+	static void restore(final Inventory inventory, final List<ItemStack> before) {
+		for (int slot = 0; slot < before.size(); slot++) {
+			inventory.setItem(slot, before.get(slot));
+			changed(inventory, slot);
+		}
 	}
 
 	/** 지갑에서만 최대 {@code money}만큼 빼고, 실제로 뺀 금액을 돌려준다. */
@@ -165,8 +174,9 @@ public final class Purse {
 		}
 	}
 
-	/** 낱개 동전을 지갑에 모으거나, 지갑이 없으면 가장 적은 개수의 동전으로 바꾼다. */
-	public static void tidy(final Inventory inventory) {
+	/** 낱개 동전을 지갑에 모으거나, 지갑이 없으면 가장 적은 개수의 동전으로 바꾼다. 바꾼 동전을 놓을 자리가 모자라면 그대로 둔다. */
+	public static boolean tidy(final Inventory inventory) {
+		List<ItemStack> before = snapshot(inventory);
 		long sum = 0;
 		for (int slot = 0; slot < inventory.getContainerSize(); slot++) {
 			ItemStack stack = inventory.getItem(slot);
@@ -178,7 +188,13 @@ public final class Purse {
 			}
 		}
 
+		if (!hasRoomFor(inventory, sum)) {
+			restore(inventory, before);
+			return false;
+		}
+
 		give(inventory, sum);
+		return sum > 0;
 	}
 
 	/** 동전 묶음의 값. 동전이 아니면 0이다. */
@@ -209,7 +225,7 @@ public final class Purse {
 		return true;
 	}
 
-	private static void changed(final Inventory inventory, final int slot) {
+	static void changed(final Inventory inventory, final int slot) {
 		inventory.setChanged();
 		if (slot == OFFHAND_SLOT && inventory.player instanceof ServerPlayer player && player.connection != null) {
 			player.connection.send(inventory.createInventoryUpdatePacket(slot));

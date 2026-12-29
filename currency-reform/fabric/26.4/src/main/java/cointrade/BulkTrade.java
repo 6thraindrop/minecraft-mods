@@ -20,7 +20,7 @@ public final class BulkTrade {
 	}
 
 	public static void handle(final ServerPlayer player, final BulkTradePayload payload) {
-		if (!(player.containerMenu instanceof MerchantMenu menu) || menu.containerId != payload.containerId() || !menu.stillValid(player)) {
+		if (!(player.containerMenu instanceof MerchantMenu menu) || menu.containerId != payload.containerId() || player.isSpectator() || !menu.stillValid(player)) {
 			return;
 		}
 

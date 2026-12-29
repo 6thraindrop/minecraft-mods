@@ -690,8 +690,10 @@ public final class WireNetwork {
 
 		int code = entry.strand.from - 1;
 		Direction direction = Direction.from3DDataValue(code % 6);
-		Node target = Way.values()[code / 6].target(entry.node.pos(), entry.node.face(), direction);
-		return !this.level.isLoaded(target.pos()) || !this.level.isLoaded(entry.node.pos().relative(direction));
+		Way way = WAYS[code / 6];
+		Node target = way.target(entry.node.pos(), entry.node.face(), direction);
+		// 같은 칸에서 온 신호는 옆 칸과 상관없다
+		return !this.level.isLoaded(target.pos()) || way == Way.AROUND && !this.level.isLoaded(entry.node.pos().relative(direction));
 	}
 
 	/** 레버나 이은 기기처럼 전선 바깥에서 들어오는 신호. 가루와 다른 전선의 신호는 받침 블록을 거쳐도 받지 않는다. */

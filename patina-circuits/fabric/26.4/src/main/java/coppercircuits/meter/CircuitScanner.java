@@ -121,7 +121,9 @@ final class CircuitScanner {
 
 	private static List<BlockPos> linkedDevices(final ServerLevel level, final Node node) {
 		Strand strand = WireNetwork.strandAt(level, node.pos(), node.face());
-		return Direction.stream().filter(strand::isLinked).map(direction -> node.pos().relative(direction)).toList();
+		return Direction.stream().filter(strand::isLinked).map(direction -> node.pos().relative(direction))
+			.filter(pos -> level.isLoaded(pos) && level.getBlockState(pos).getBlock() instanceof WireDevice)
+			.toList();
 	}
 
 	/** 조건에 맞는 전선만 따라 이어진 한 줄을 모은다. */

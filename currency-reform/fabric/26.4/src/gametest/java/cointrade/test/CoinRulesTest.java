@@ -380,6 +380,41 @@ public class CoinRulesTest {
 		test.succeed();
 	}
 
+	/** 받을 동전의 자리가 없으면 왼손의 에메랄드도 그대로 있어야 한다. */
+	@GameTest
+	public void sellingWithoutRoomKeepsOffhandEmeralds(final GameTestHelper test) {
+		Inventory inventory = player(test).getInventory();
+		inventory.setItem(40, new ItemStack(Items.EMERALD, 5));
+		fill(inventory, Items.DIRT);
+		expect(test, !Exchange.run(inventory, Exchange.Action.SELL_EMERALDS, true), "자리가 없으면 팔 수 없어야 한다");
+		expect(test, inventory.getItem(40).is(Items.EMERALD) && inventory.getItem(40).getCount() == 5, "왼손의 에메랄드가 남아야 한다: " + inventory.getItem(40));
+		test.succeed();
+	}
+
+	/** 동화 64개는 은화 6개와 동화 4개가 되어 두 칸이 든다. */
+	@GameTest
+	public void tidyingWithoutRoomKeepsCoins(final GameTestHelper test) {
+		Inventory inventory = player(test).getInventory();
+		inventory.setItem(0, Coin.COPPER.stack(64));
+		fill(inventory, Items.DIRT);
+		expect(test, !Exchange.run(inventory, Exchange.Action.TIDY_COINS, false), "자리가 없으면 바꾸지 않아야 한다");
+		expect(test, count(inventory, Coin.COPPER.item()) == 64, "동화가 그대로 있어야 한다");
+		inventory.setItem(1, ItemStack.EMPTY);
+		expect(test, Exchange.run(inventory, Exchange.Action.TIDY_COINS, false), "자리가 있으면 바꾸어야 한다");
+		expect(test, count(inventory, Coin.SILVER.item()) == 6 && count(inventory, Coin.COPPER.item()) == 4, "은화 6개와 동화 4개가 되어야 한다");
+		test.succeed();
+	}
+
+	@GameTest
+	public void spectatorsDoNotExchange(final GameTestHelper test) {
+		ServerPlayer player = player(test, GameType.SPECTATOR);
+		player.getInventory().add(new ItemStack(Items.EMERALD, 5));
+		Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, SPOT);
+		profession(test, villager, VillagerProfession.FARMER);
+		expect(test, exchangeWith(player, villager, 0) == 5, "관전 모드에서는 환전하지 않아야 한다");
+		test.succeed();
+	}
+
 	@GameTest
 	public void onlyVillagersWithJobsExchange(final GameTestHelper test) {
 		ServerPlayer player = player(test);
@@ -440,7 +475,12 @@ public class CoinRulesTest {
 	// ---- 도우미 ----
 
 	static ServerPlayer player(final GameTestHelper test) {
-		ServerPlayer player = (ServerPlayer)test.makeMockServerPlayer(GameType.SURVIVAL);
+		return player(test, GameType.SURVIVAL);
+	}
+
+	/** 가짜 플레이어의 게임 모드는 만든 뒤에 바꿀 수 없다. */
+	static ServerPlayer player(final GameTestHelper test, final GameType mode) {
+		ServerPlayer player = (ServerPlayer)test.makeMockServerPlayer(mode);
 		// 보내는 패킷을 받아 두기만 하는 연결
 		CommonListenerCookie cookie = CommonListenerCookie.createInitial(player.getGameProfile(), false);
 		player.connection = new ServerGamePacketListenerImpl(test.getLevel().getServer(), new Connection(PacketFlow.SERVERBOUND), player, cookie);

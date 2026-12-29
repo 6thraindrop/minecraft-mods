@@ -6,7 +6,7 @@ Copper wires for walls and ceilings, and one-block logic gates
 
 **Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [patina-circuits-0.1.2.jar](fabric/26.4/patina-circuits-0.1.2.jar)
+**Download:** [patina-circuits-0.1.3.jar](fabric/26.4/patina-circuits-0.1.3.jar)
 
 Uses copper to make redstone circuits smaller and simpler.
 

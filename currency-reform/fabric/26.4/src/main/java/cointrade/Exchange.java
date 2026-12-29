@@ -1,6 +1,7 @@
 package cointrade;
 
 import cointrade.mixin.MerchantMenuAccessor;
+import java.util.List;
 import net.minecraft.core.Holder;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
@@ -32,6 +33,7 @@ public final class Exchange {
 			&& menu.containerId == payload.containerId()
 			&& payload.action() >= 0
 			&& payload.action() < Action.values().length
+			&& !player.isSpectator()
 			&& menu.stillValid(player)
 			&& ((MerchantMenuAccessor)menu).coinTrade$trader() instanceof Villager villager
 			&& hasJob(villager)
@@ -51,19 +53,16 @@ public final class Exchange {
 		return switch (action) {
 			case SELL_EMERALDS -> sellEmeralds(inventory, many ? Integer.MAX_VALUE : 1);
 			case BUY_EMERALDS -> buyEmeralds(inventory, many ? STACK : 1);
-			case TIDY_COINS -> {
-				boolean any = Purse.looseCoins(inventory) > 0;
-				Purse.tidy(inventory);
-				yield any;
-			}
+			case TIDY_COINS -> Purse.tidy(inventory);
 		};
 	}
 
 	private static boolean sellEmeralds(final Inventory inventory, final int limit) {
+		List<ItemStack> before = Purse.snapshot(inventory);
 		int sold = removeEmeralds(inventory, limit);
 		long price = (long)sold * EMERALD_VALUE;
 		if (sold > 0 && !Purse.hasRoomFor(inventory, price)) {
-			inventory.add(-1, new ItemStack(Items.EMERALD, sold));
+			Purse.restore(inventory, before);
 			return false;
 		}
 
@@ -78,6 +77,7 @@ public final class Exchange {
 			if (isPlainEmerald(stack)) {
 				int used = Math.min(stack.getCount(), limit - removed);
 				inventory.removeItem(slot, used);
+				Purse.changed(inventory, slot);
 				removed += used;
 			}
 		}

@@ -10,6 +10,16 @@ Skip this page if you are installing the mods for the first time.
 2. Delete the old files from your `mods` folder.
 3. Add the new files. Update the six crop mods, Picky Climate and Farming Season together.
 
+## Fixes released on 2026-12-29
+
+These files only fix problems. The rules are the same and your worlds carry over.
+
+- **Currency Reform 0.2.3:** Selling emeralds with no room for the coins no longer deletes the emeralds in your off hand. Tidying coins with no room no longer drops them on the ground.
+- **Grindset Villager 0.1.3:** Spectators can no longer choose a trade in the auto-trader or unregister villagers. The auto-trader screen now shows the new price when a game rule changes it.
+- **Patina Circuits 0.1.3:** A wire you picked far away no longer makes the game pause. Wires at the edge of the loaded area now turn off when they should.
+- **Bountiful Seas 0.1.3:** You can no longer throw another casting net right away after the first one wears out.
+- **Thousand Dishes 0.1.5:** The sprout pot and radish sprouts now appear in the creative inventory when Garden Patch is the only crop mod.
+
 ## Crop mods, Picky Climate and Farming Season 0.1.4
 
 - 1 magma cream, 1 packed ice and 1 glass now make 2 Greenhouse Blocks. 4 sticks make 2 trellises.

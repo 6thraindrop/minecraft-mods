@@ -151,6 +151,16 @@ public class NetTest {
 		test.succeed();
 	}
 
+	@GameTest
+	public void wornOutCastingNetStillNeedsRest(final GameTestHelper test) {
+		ItemStack last = new ItemStack(NetContent.CASTING_NET);
+		last.setDamageValue(last.getMaxDamage() - 1);
+		Player other = player(test, last);
+		last.use(test.getLevel(), other, InteractionHand.MAIN_HAND);
+		test.assertTrue(last.isEmpty() && other.getCooldowns().isOnCooldown(new ItemStack(NetContent.CASTING_NET)), "마지막으로 던진 뒤에도 다른 그물을 바로 던질 수 없어야 한다");
+		test.succeed();
+	}
+
 	/** 그물을 실제로 던져 물에 떨어질 때까지 기다린다. */
 	@GameTest(maxTicks = 100)
 	public void castingNetCatchesWhereItLands(final GameTestHelper test) {

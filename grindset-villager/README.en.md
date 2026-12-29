@@ -6,7 +6,7 @@ Register villagers to trade in one place, put them to work and cut lag
 
 **Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [grindset-villager-0.1.2.jar](fabric/26.4/grindset-villager-0.1.2.jar)
+**Download:** [grindset-villager-0.1.3.jar](fabric/26.4/grindset-villager-0.1.3.jar)
 
 Gives villagers a place and a job, and cuts needless behavior so the game runs lighter. Works on its own.
 
@@ -39,7 +39,7 @@ Gives villagers a place and a job, and cuts needless behavior so the game runs l
 
 ## Works well with
 
-- **[Currency Reform](../currency-reform/README.en.md):** trades use coins, and recipes take Gold Coins for emerald blocks and Silver Coins for emeralds. The game does not start with version 1.0.0 (released under the old name Coin & Village Trade).
+- **[Currency Reform](../currency-reform/README.en.md):** trades use coins, and recipes take Gold Coins for emerald blocks and Silver Coins for emeralds. The emerald in the middle of the auto-trader stays an emerald. The game does not start with version 1.0.0 (released under the old name Coin & Village Trade).
 - **[Thousand Dishes](../thousand-dishes/README.en.md):** adds a registry for cooks.
 - **The six crop mods:** farmers harvest field crops, but not trees, mushrooms or water crops.
 

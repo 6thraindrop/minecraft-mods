@@ -1,5 +1,6 @@
 package grindset.test;
 
+import grindset.auto.AutoTraderBlockEntity;
 import grindset.auto.AutoTraderContent;
 import grindset.auto.AutoTraderMenu;
 import grindset.auto.Status;
@@ -30,6 +31,7 @@ import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.trading.MerchantOffer;
 import net.minecraft.world.phys.AABB;
 
 /** 실제 게임을 켜서 마우스로 등록소와 자동 거래기, 일터 블록을 써 보고 서버와 클라이언트의 돈이 같은지 확인한다. */
@@ -399,11 +401,37 @@ public class VillagerScreenTest implements FabricClientGameTest {
 		check(stopped, "화면에 돈이 모자라다고 나온다");
 		this.press("모두 꺼내기", false);
 		this.expectMoney(2, "남은 돈을 꺼냈다");
+		if (TestKit.COINS) {
+			this.testRuleChange(pos);
+		}
+
 		this.close();
 		this.server.runOnServer(s -> {
 			player(s).level().setBlockAndUpdate(pos, Blocks.AIR.defaultBlockState());
 			player(s).level().setBlockAndUpdate(registry, Blocks.AIR.defaultBlockState());
 		});
+	}
+
+	/** 화면을 연 채 가격 규칙을 바꾸면 고른 거래의 값도 바로 바뀌어 보인다. */
+	private void testRuleChange(final BlockPos pos) {
+		String before = this.shownPrice();
+		this.command("gamerule currency_reform:balanced_trades true");
+		this.context.waitTicks(60);
+		String after = this.server.computeOnServer(s -> price(((AutoTraderBlockEntity)player(s).level().getBlockEntity(pos)).trade()));
+		this.context.takeScreenshot("5h-auto-trader-new-price");
+		check(!before.equals(after), "규칙을 바꾸면 값이 달라진다: " + before + " -> " + after);
+		check(this.shownPrice().equals(after), "화면의 값도 바뀐다: " + this.shownPrice());
+		this.command("gamerule currency_reform:balanced_trades false");
+		this.context.waitTicks(60);
+		check(this.shownPrice().equals(before), "규칙을 되돌리면 화면의 값도 돌아온다: " + this.shownPrice());
+	}
+
+	private String shownPrice() {
+		return this.context.computeOnClient(client -> price(((AutoTraderMenu)client.player.containerMenu).view().trade().orElseThrow()));
+	}
+
+	private static String price(final MerchantOffer offer) {
+		return offer.getCostA() + " = " + offer.getResult();
 	}
 
 	// ---- 도우미 ----

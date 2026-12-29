@@ -131,6 +131,8 @@ public class AutoTraderBlockEntity extends BaseContainerBlockEntity implements W
 		if (!rules.equals(this.tradeRules)) {
 			this.tradeRules = rules;
 			Money.get().applyRules(this.trade, level);
+			// 화면은 거래가 새 객체일 때만 다시 받는다
+			this.trade = this.trade.copy();
 			this.setChanged();
 		}
 

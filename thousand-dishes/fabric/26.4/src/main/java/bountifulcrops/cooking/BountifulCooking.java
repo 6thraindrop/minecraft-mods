@@ -171,9 +171,11 @@ public class BountifulCooking implements ModInitializer {
 					output.accept(ROCK_SALT);
 					output.accept(SALT_BLOCK);
 					GATHERED.forEach(output::accept);
-					if (FabricLoader.getInstance().isModLoaded("gain_grains")) {
+					boolean grains = FabricLoader.getInstance().isModLoaded("gain_grains");
+					if (grains || FabricLoader.getInstance().isModLoaded("garden_patch")) {
 						output.accept(SPROUT_POT);
-						SPROUTS.forEach(output::accept);
+						// 무순만 채소 모드의 씨앗으로 기른다
+						SPROUTS.stream().filter(sprout -> FabricLoader.getInstance().isModLoaded(BuiltInRegistries.ITEM.getKey(sprout).equals(id("daikon_sprouts")) ? "garden_patch" : "gain_grains")).forEach(output::accept);
 					}
 					FOODS.forEach((food, item) -> {
 						if (food.isAvailable()) {

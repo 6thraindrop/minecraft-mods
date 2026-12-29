@@ -59,7 +59,12 @@ final class TestKit {
 	}
 
 	static ServerPlayer player(final GameTestHelper test) {
-		ServerPlayer player = (ServerPlayer)test.makeMockServerPlayer(GameType.SURVIVAL);
+		return player(test, GameType.SURVIVAL);
+	}
+
+	/** 가짜 플레이어의 게임 모드는 만든 뒤에 바꿀 수 없다. */
+	static ServerPlayer player(final GameTestHelper test, final GameType mode) {
+		ServerPlayer player = (ServerPlayer)test.makeMockServerPlayer(mode);
 		// 보내는 패킷을 받아 두기만 하는 연결
 		CommonListenerCookie cookie = CommonListenerCookie.createInitial(player.getGameProfile(), false);
 		player.connection = new ServerGamePacketListenerImpl(test.getLevel().getServer(), new Connection(PacketFlow.SERVERBOUND), player, cookie);

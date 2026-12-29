@@ -6,7 +6,7 @@
 
 **마인크래프트:** 26.4~26.4.1 (Fabric)<br>
 **환경:** 유니버설 (서버와 클라이언트 모두 필요)<br>
-**내려받기:** [bountiful-seas-0.1.2.jar](fabric/26.4/bountiful-seas-0.1.2.jar)
+**내려받기:** [bountiful-seas-0.1.3.jar](fabric/26.4/bountiful-seas-0.1.3.jar)
 
 바다, 강, 호수, 늪, 동굴처럼 지형에 따라 다른 물고기가 잡힙니다. 낚는 방법은 바닐라 그대로입니다.
 

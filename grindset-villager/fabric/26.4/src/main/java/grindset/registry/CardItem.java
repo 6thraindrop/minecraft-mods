@@ -72,7 +72,9 @@ public class CardItem extends Item {
 			GlobalPos link = stack.get(RegistryContent.LINK);
 			Result result = toggle(level, link, villager);
 			int members = link == null ? 0 : RegistryBook.get(level.getServer()).members(link).size();
-			int limit = link != null && level.getBlockState(link.pos()).getBlock() instanceof VillagerHome home ? home.limit() : RegistryBook.LIMIT;
+			// 멀리 있는 등록소 때문에 그곳의 청크를 불러오지 않는다
+			boolean visible = link != null && link.dimension() == level.dimension() && level.isLoaded(link.pos());
+			int limit = visible && level.getBlockState(link.pos()).getBlock() instanceof VillagerHome home ? home.limit() : RegistryBook.LIMIT;
 			player.sendOverlayMessage(result.message(villager, members, limit));
 			level.playSound(
 				null, villager.blockPosition(), result.changed ? SoundEvents.VILLAGER_YES : SoundEvents.VILLAGER_NO, SoundSource.NEUTRAL, 1.0F, 1.0F

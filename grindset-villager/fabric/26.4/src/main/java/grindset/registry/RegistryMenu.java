@@ -70,8 +70,13 @@ public class RegistryMenu extends AbstractContainerMenu implements SellerView {
 		this.onSellersChanged = listener;
 	}
 
+	/** 화면을 연 채 관전 모드가 된 사람은 보기만 한다. */
+	private boolean canUse(final ServerPlayer player) {
+		return !player.isSpectator() && this.stillValid(player);
+	}
+
 	public int trade(final RegistryTradePayload payload) {
-		if (this.server == null || !this.stillValid(this.server.player)) {
+		if (this.server == null || !this.canUse(this.server.player)) {
 			return 0;
 		}
 
@@ -81,7 +86,7 @@ public class RegistryMenu extends AbstractContainerMenu implements SellerView {
 	}
 
 	public void removeMember(final UUID villager) {
-		if (this.server != null && this.stillValid(this.server.player)) {
+		if (this.server != null && this.canUse(this.server.player)) {
 			RegistryBook book = RegistryBook.get(this.server.level.getServer());
 			if (this.server.registry.equals(book.homeOf(villager))) {
 				book.remove(villager);

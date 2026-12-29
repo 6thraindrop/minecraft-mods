@@ -14,6 +14,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -27,6 +28,7 @@ import net.minecraft.tags.BiomeTags;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -73,6 +75,7 @@ public class CookingLookTest implements FabricClientGameTest {
 			this.command("recipe give @a *");
 			context.waitTicks(130);
 			this.section("아이템", this::items);
+			this.section("크리에이티브 목록", this::creativeTab);
 			this.section("도구 블록", this::blocks);
 			this.section("시루", this::sproutPots);
 			this.section("소금과 죽순", this::saltAndShoots);
@@ -162,6 +165,33 @@ public class CookingLookTest implements FabricClientGameTest {
 			String name = new ItemStack(item).getHoverName().getString();
 			check(!name.contains("."), "이름이 없다: " + name);
 		}));
+	}
+
+	/** 시루와 싹은 작물 모드에 따라 목록에 나온다. 여기에는 모든 작물 모드가 있으므로 모두 나와야 한다. */
+	private void creativeTab() {
+		this.command("gamemode creative @a");
+		this.context.waitTicks(5);
+		this.context.getInput().pressKey(options -> options.keyInventory);
+		this.context.waitForScreen(CreativeModeInventoryScreen.class);
+		this.context.runOnClient(client -> {
+			CreativeModeTab tab = BuiltInRegistries.CREATIVE_MODE_TAB.getValue(BountifulCooking.id("cooking"));
+			check(((CreativeModeInventoryScreen)client.gui.screen()).setSelectedTab(tab), "요리 목록을 고르지 못했다");
+			check(tab.contains(new ItemStack(BountifulCooking.SPROUT_POT)), "시루가 목록에 없다");
+			BountifulCooking.SPROUTS.forEach(sprout -> check(tab.contains(new ItemStack(sprout)), sprout + "가 목록에 없다"));
+		});
+		// 시루가 보이는 줄까지 내린다
+		this.context.runOnClient(client -> {
+			int row = 0;
+			while (client.player.containerMenu.slots.stream().noneMatch(slot -> slot.getItem().is(BountifulCooking.SPROUT_POT.asItem()))) {
+				check(row++ < 20, "목록을 내려도 시루가 없다");
+				client.gui.screen().mouseScrolled(client.gui.screen().width / 2.0, client.gui.screen().height / 2.0, 0, -1);
+			}
+		});
+		this.context.waitTicks(3);
+		this.context.takeScreenshot("1-creative-tab");
+		this.context.setScreen(() -> null);
+		this.command("gamemode survival @a");
+		this.context.waitTicks(5);
 	}
 
 	/** 도구 10가지를 한 줄로 놓는다. 불이 필요한 것은 모닥불 위에 올린다. */

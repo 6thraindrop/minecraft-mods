@@ -6,7 +6,7 @@
 
 **Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [bountiful-seas-0.1.2.jar](fabric/26.4/bountiful-seas-0.1.2.jar)
+**Download:** [bountiful-seas-0.1.3.jar](fabric/26.4/bountiful-seas-0.1.3.jar)
 
 What you catch depends on where you fish: seas, rivers, lakes, swamps, caves and more. Fishing itself works as in vanilla.
 

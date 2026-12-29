@@ -58,6 +58,7 @@ public class TradeScreenTest implements FabricClientGameTest {
 			// 화면을 시험하는 값이 가치표에 따라 달라지지 않게 원래 값으로 둔다
 			this.command("gamerule currency_reform:balanced_trades false");
 			this.section("환전", this::testWithoutWallet);
+			this.section("왼손과 꽉 찬 가방", this::testOffhandAndFullInventory);
 			this.section("지갑으로 거래", this::testWithWallet);
 			this.section("단축키", this::testShortcuts);
 			this.section("지갑", this::testWalletScreen);
@@ -267,6 +268,39 @@ public class TradeScreenTest implements FabricClientGameTest {
 		check(this.count(Items.BREAD) == 18, "금화를 깨서 한 번 더 샀다: " + this.count(Items.BREAD));
 		this.close();
 		this.expectMoney(80, "빵 세 번에 은화 9개를 썼다");
+	}
+
+	/** 왼손은 거래 화면에 보이지 않는 칸이라, 바뀌면 따로 알려 주어야 클라이언트도 안다. */
+	private void testOffhandAndFullInventory() {
+		this.command("clear @a");
+		this.command("kill @e[type=item]");
+		this.command("item replace entity @a weapon.offhand with emerald 5");
+		this.openTrades(EntityTypes.VILLAGER);
+		this.press("에메랄드 팔기", false);
+		check(this.count(Items.EMERALD) == 4, "왼손의 에메랄드를 1개 팔았다: " + this.count(Items.EMERALD));
+		this.expectMoney(30, "왼손의 에메랄드 1개를 팔면 30");
+		this.fillInventory(ItemStack.EMPTY);
+		this.press("에메랄드 팔기", true);
+		check(this.count(Items.EMERALD) == 4, "자리가 없으면 왼손의 에메랄드가 그대로다");
+		this.context.takeScreenshot("2b-full-inventory");
+		this.fillInventory(cointrade.Coin.COPPER.stack(64));
+		this.press("동전 정리", false);
+		check(this.count(cointrade.Coin.COPPER.item()) == 64, "자리가 없으면 동화 64개가 그대로다");
+		long dropped = this.server.computeOnServer(s -> (long)player(s).level().getEntitiesOfClass(net.minecraft.world.entity.item.ItemEntity.class, new AABB(player(s).blockPosition()).inflate(8)).size());
+		check(dropped == 0, "바닥에 떨어진 것이 없다: " + dropped);
+		this.close();
+		this.command("clear @a");
+	}
+
+	/** 첫 칸에는 {@code first}를, 나머지 칸에는 흙을 채운다. */
+	private void fillInventory(final ItemStack first) {
+		this.server.runOnServer(s -> {
+			Inventory inventory = player(s).getInventory();
+			for (int slot = 0; slot < inventory.getNonEquipmentItems().size(); slot++) {
+				inventory.setItem(slot, slot == 0 && !first.isEmpty() ? first.copy() : new ItemStack(Items.DIRT, 64));
+			}
+		});
+		this.context.waitTicks(5);
 	}
 
 	private void testWithWallet() {
