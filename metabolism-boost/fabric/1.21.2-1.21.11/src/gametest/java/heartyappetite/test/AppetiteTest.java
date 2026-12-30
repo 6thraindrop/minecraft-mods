@@ -115,6 +115,43 @@ public class AppetiteTest {
 		return player.getHealth() - 10;
 	}
 
+	/** One heal is more health than a small wound took, so only the part that was missing costs food. */
+	@GameTest
+	public void smallWoundsCostOnlyWhatHeals(final GameTestHelper test) {
+		// Ten points of health x 1.5 food, minus the 4 exhaustion that stays.
+		between(test, 14, 15, tenWounds(test, 100, 1, 0, 80), "food for ten slow heals of 1 at 100 max health");
+		between(test, 14, 15, tenWounds(test, 100, 1, 100, 10), "food for ten fast heals of 1 at 100 max health");
+		between(test, 29, 30, tenWounds(test, 100, 2, 100, 10), "food for ten fast heals of 2 at 100 max health");
+		between(test, 44, 45, tenWounds(test, 100, 3, 100, 10), "food for ten fast heals of 3 at 100 max health");
+		between(test, 74, 75, tenWounds(test, 100, 5, 100, 10), "food for ten full heals of 5 at 100 max health");
+		between(test, 6, 7, tenWounds(test, 20, 0.5F, 20, 10), "food for ten heals of a half at 20 max health");
+		test.succeed();
+	}
+
+	/** Food and saturation used while the player loses this much health ten times and gets it back each time. */
+	private static float tenWounds(final GameTestHelper test, final int maxHealth, final float wound, final float saturation, final int ticks) {
+		ServerPlayer player = player(test, maxHealth);
+		FoodData food = set(player, maxHealth, maxHealth, saturation);
+		for (int i = 0; i < 10; i++) {
+			player.setHealth(maxHealth - wound);
+			for (int j = 0; j < ticks; j++) {
+				food.tick(player);
+			}
+
+			equal(test, maxHealth, player.getHealth(), "health after a heal at " + maxHealth + " max health");
+		}
+
+		for (int i = 0; i < 20; i++) {
+			food.tick(player);
+		}
+
+		return maxHealth + saturation - food.getFoodLevel() - food.getSaturationLevel();
+	}
+
+	private static void between(final GameTestHelper test, final float least, final float most, final float actual, final String what) {
+		expect(test, actual >= least && actual <= most, what + ", expected " + least + " to " + most + " and got " + actual);
+	}
+
 	/** Healing makes hungry too, at the same higher speed, but heals as much more. */
 	@GameTest
 	public void healingCostFollowsMaxHealth(final GameTestHelper test) {

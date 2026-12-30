@@ -1,5 +1,7 @@
 package heartyappetite.mixin;
 
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import heartyappetite.Appetite;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.Difficulty;
@@ -26,6 +28,9 @@ public class FoodDataMixin implements Appetite {
 	private float exhaustionLevel;
 	@Unique
 	private int maxFood = VANILLA_MAX_FOOD;
+	/** How much of the last healing the player had room for, from 0 to 1. */
+	@Unique
+	private float healedPart = 1;
 
 	@Override
 	public int heartyAppetite$getMaxFood() {
@@ -86,15 +91,29 @@ public class FoodDataMixin implements Appetite {
 
 	/** Healing costs more food at once, so it also gives more health: the food for each point of health stays as in the game. */
 	@Group(name = "healing", min = 1)
-	@ModifyArg(method = "tick", at = @At(value = "INVOKE", target = "Lnet/minecraft/server/level/ServerPlayer;healNaturally(F)V"), require = 0)
-	private float raiseHealing(final float amount) {
-		return amount * this.scale();
+	@WrapOperation(method = "tick", at = @At(value = "INVOKE", target = "Lnet/minecraft/server/level/ServerPlayer;healNaturally(F)V"), require = 0)
+	private void raiseHealing(final ServerPlayer player, final float amount, final Operation<Void> heal) {
+		this.healMore(player, amount, heal);
 	}
 
 	/** Before 26.4 the game healed with this method. */
 	@Group(name = "healing", min = 1)
-	@ModifyArg(method = "tick", at = @At(value = "INVOKE", target = "Lnet/minecraft/server/level/ServerPlayer;heal(F)V"), require = 0)
-	private float raiseOldHealing(final float amount) {
-		return amount * this.scale();
+	@WrapOperation(method = "tick", at = @At(value = "INVOKE", target = "Lnet/minecraft/server/level/ServerPlayer;heal(F)V"), require = 0)
+	private void raiseOldHealing(final ServerPlayer player, final float amount, final Operation<Void> heal) {
+		this.healMore(player, amount, heal);
+	}
+
+	@Unique
+	private void healMore(final ServerPlayer player, final float amount, final Operation<Void> heal) {
+		float before = player.getHealth();
+		float most = amount * this.scale();
+		heal.call(player, most);
+		this.healedPart = most > 0 ? Math.min(Math.max((player.getHealth() - before) / most, 0), 1) : 1;
+	}
+
+	/** The game does this right after healing. A small wound uses only the food for the health that came back. */
+	@ModifyArg(method = "tick", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/food/FoodData;addExhaustion(F)V"))
+	private float payForHealed(final float amount) {
+		return amount * this.healedPart;
 	}
 }
