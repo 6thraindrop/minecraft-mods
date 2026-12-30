@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		" S ",
+		"C C",
+		"CCC"
+	],
+	"key": {
+		"C": {
+			"tag": "minecraft:stone_crafting_materials"
+		},
+		"S": {
+			"item": "minecraft:stick"
+		}
+	},
+	"result": {
+		"id": "thousand_dishes:mortar"
+	}
+}

@@ -1,0 +1,1226 @@
+{
+	"trades": {
+		"shared_soil:farmer/cold/1": [
+			{
+				"wants": "garden_patch:mustard_greens",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:mustard_greens_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:cauliflower",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:cauliflower_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/2": [
+			{
+				"wants": "garden_patch:napa_cabbage",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:napa_cabbage_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:daikon",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:daikon_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:kohlrabi",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:kohlrabi_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/3": [
+			{
+				"wants": "garden_patch:cabbage",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:cabbage_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:turnip",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:turnip_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:brussels_sprout",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:brussels_sprout_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/4": [
+			{
+				"wants": "garden_patch:spinach",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:spinach_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:ginseng",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:ginseng_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:parsnip",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:parsnip_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/5": [
+			{
+				"wants": "garden_patch:kale",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:kale_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:broccoli",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:broccoli_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:leek",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:leek_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/1": [
+			{
+				"wants": "garden_patch:jalapeno",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:jalapeno_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/5": [
+			{
+				"wants": "garden_patch:artichoke",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:artichoke_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/1": [
+			{
+				"wants": "garden_patch:sweet_potato",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:sweet_potato",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:jicama",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:jicama_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/2": [
+			{
+				"wants": "garden_patch:ginger",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:ginger",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:konjac",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:konjac",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/3": [
+			{
+				"wants": "garden_patch:cassava",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:cassava",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/4": [
+			{
+				"wants": "garden_patch:eggplant",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:eggplant_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/5": [
+			{
+				"wants": "garden_patch:chili_pepper",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:chili_pepper_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/1": [
+			{
+				"wants": "garden_patch:perilla",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:perilla_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:garlic",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:garlic",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:tomato",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:tomato_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:asparagus",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:asparagus_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/2": [
+			{
+				"wants": "garden_patch:bok_choy",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:bok_choy_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:green_onion",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:green_onion_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:cucumber",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:cucumber_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:mugwort",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:mugwort_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/3": [
+			{
+				"wants": "garden_patch:garlic_chives",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:garlic_chives_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:burdock",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:burdock_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:bell_pepper",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:bell_pepper_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:chicory",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:chicory_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/4": [
+			{
+				"wants": "garden_patch:arugula",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:arugula_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:balloon_flower",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:balloon_flower_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:zucchini",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:zucchini_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:red_radish",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:red_radish_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/5": [
+			{
+				"wants": "garden_patch:lettuce",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:lettuce_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:onion",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:onion_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:jerusalem_artichoke",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:jerusalem_artichoke",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:kabocha",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:kabocha_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "garden_patch:cherry_tomato",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:cherry_tomato_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/wet/1": [
+			{
+				"wants": "garden_patch:water_chestnut",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:water_chestnut",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/wet/2": [
+			{
+				"wants": "garden_patch:water_dropwort",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:water_dropwort_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/wet/3": [
+			{
+				"wants": "garden_patch:celery",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:celery_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/wet/4": [
+			{
+				"wants": "garden_patch:lotus_root",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:lotus_root",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/wet/5": [
+			{
+				"wants": "garden_patch:bracken",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:bracken_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:wandering_trader": [
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:napa_cabbage_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:cabbage_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:lettuce_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:spinach_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:perilla_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:kale_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:bok_choy_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:water_dropwort_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:garlic_chives_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:mustard_greens_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:arugula_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:celery_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:daikon_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:turnip_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:sweet_potato",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:onion_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:garlic",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:green_onion_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:ginger",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:burdock_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:lotus_root",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:balloon_flower_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:ginseng_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:jerusalem_artichoke",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:cassava",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:tomato_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:cucumber_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:eggplant_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:chili_pepper_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:bell_pepper_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:zucchini_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:kabocha_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:broccoli_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:cauliflower_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:asparagus_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:artichoke_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:kohlrabi_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:brussels_sprout_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:bracken_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:mugwort_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:chicory_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:parsnip_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:jicama_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:konjac",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:water_chestnut",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:red_radish_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:cherry_tomato_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:jalapeno_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "garden_patch:leek_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			}
+		]
+	}
+}

@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_seas:piranha",
+		"garden_patch:tomato",
+		"garden_patch:onion",
+		"spice_route:cilantro"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:piranha_soup",
+		"count": 1
+	}
+}

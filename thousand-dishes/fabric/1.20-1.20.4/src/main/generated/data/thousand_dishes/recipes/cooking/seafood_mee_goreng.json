@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"bountiful_seas:squid",
+		"#thousand_dishes:shrimp",
+		"thousand_dishes:sambal",
+		"garden_patch:bok_choy"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:seafood_mee_goreng",
+		"count": 1
+	}
+}

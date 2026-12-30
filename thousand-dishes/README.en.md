@@ -4,9 +4,16 @@
 
 1183 dishes from around the world, made with 10 kitchen tools
 
-**Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
-**Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [thousand-dishes-0.1.6.jar](fabric/26.4/thousand-dishes-0.1.6.jar)
+**Minecraft:** 26.4 to 26.4.1, 1.21.6 to 1.21.11, 1.21.2 to 1.21.5, 1.20.5 to 1.21.1, 1.20 to 1.20.4 (Fabric)<br>
+**Environment:** Universal (needed on both the server and the client)
+
+| Minecraft | Download |
+|---|---|
+| 26.4 to 26.4.1 | [thousand-dishes-0.1.6.jar](fabric/26.4/thousand-dishes-0.1.6.jar) |
+| 1.21.6 to 1.21.11 | [thousand-dishes-0.1.6+1.21.6-1.21.11.jar](fabric/1.21.6-1.21.11/thousand-dishes-0.1.6+1.21.6-1.21.11.jar) |
+| 1.21.2 to 1.21.5 | [thousand-dishes-0.1.6+1.21.2-1.21.5.jar](fabric/1.21.2-1.21.5/thousand-dishes-0.1.6+1.21.2-1.21.5.jar) |
+| 1.20.5 to 1.21.1 | [thousand-dishes-0.1.6+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/thousand-dishes-0.1.6+1.20.5-1.21.1.jar) |
+| 1.20 to 1.20.4 | [thousand-dishes-0.1.6+1.20-1.20.4.jar](fabric/1.20-1.20.4/thousand-dishes-0.1.6+1.20-1.20.4.jar) |
 
 Cook with crops, fish and meat, and sell the dishes to a cook villager. A dish only appears when the mods that provide its ingredients are installed.
 
@@ -63,7 +70,7 @@ Bread, cookies, cake, pumpkin pie, mushroom stew, beetroot soup and rabbit stew 
 
 You need:
 
-- Minecraft Java Edition 26.4 to 26.4.1
+- Minecraft Java Edition 26.4 to 26.4.1, 1.21.6 to 1.21.11, 1.21.2 to 1.21.5, 1.20.5 to 1.21.1, 1.20 to 1.20.4. Each has its own file, so pick the one for your version
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 

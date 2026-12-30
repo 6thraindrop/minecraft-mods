@@ -1,0 +1,62 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			],
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "bountiful_seas:seaweed_net"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			],
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:item",
+							"name": "bountiful_seas:sea_lettuce",
+							"conditions": [
+								{
+									"condition": "minecraft:block_state_property",
+									"block": "bountiful_seas:sea_lettuce_net",
+									"properties": {
+										"age": "2"
+									}
+								}
+							],
+							"functions": [
+								{
+									"function": "minecraft:set_count",
+									"count": {
+										"type": "minecraft:uniform",
+										"min": 2,
+										"max": 3
+									}
+								}
+							]
+						},
+						{
+							"type": "minecraft:item",
+							"name": "bountiful_seas:sea_lettuce"
+						}
+					]
+				}
+			]
+		}
+	],
+	"random_sequence": "bountiful_seas:blocks/sea_lettuce_net"
+}

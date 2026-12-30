@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"spice_route:vanilla_bean",
+		"minecraft:sugar",
+		"thousand_dishes:custard"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:creme_brulee",
+		"count": 1
+	}
+}

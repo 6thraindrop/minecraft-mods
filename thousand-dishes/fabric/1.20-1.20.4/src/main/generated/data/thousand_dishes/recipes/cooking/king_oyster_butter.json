@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"fungi_folk:king_oyster_mushroom",
+		"thousand_dishes:butter"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:king_oyster_butter",
+		"count": 1
+	}
+}

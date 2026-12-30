@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"garden_patch:cabbage",
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs",
+		"#thousand_dishes:pork_cuts",
+		"thousand_dishes:tonkatsu_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:okonomiyaki",
+		"count": 1
+	}
+}

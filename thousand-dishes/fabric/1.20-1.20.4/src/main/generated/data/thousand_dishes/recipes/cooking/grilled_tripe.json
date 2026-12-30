@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:tripe",
+		"garden_patch:garlic_chives",
+		"thousand_dishes:salt"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:grilled_tripe",
+		"count": 1
+	}
+}

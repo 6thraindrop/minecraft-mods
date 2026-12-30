@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"gain_grains:peanut",
+		"orchardist:coconut",
+		"thousand_dishes:soy_sauce"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:peanut_sauce",
+		"count": 2
+	}
+}

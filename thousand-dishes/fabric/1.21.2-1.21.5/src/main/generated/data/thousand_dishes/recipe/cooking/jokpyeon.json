@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:pig_trotter",
+		"#minecraft:eggs",
+		"thousand_dishes:salt"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:jokpyeon",
+		"count": 1
+	}
+}

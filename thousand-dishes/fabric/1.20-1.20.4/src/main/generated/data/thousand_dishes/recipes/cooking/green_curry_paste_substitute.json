@@ -1,0 +1,56 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		},
+		{
+			"condition": "fabric:not",
+			"value": {
+				"condition": "fabric:and",
+				"values": [
+					{
+						"condition": "fabric:any_mod_loaded",
+						"values": [
+							"garden_patch"
+						]
+					},
+					{
+						"condition": "fabric:any_mod_loaded",
+						"values": [
+							"orchardist"
+						]
+					},
+					{
+						"condition": "fabric:any_mod_loaded",
+						"values": [
+							"spice_route"
+						]
+					}
+				]
+			}
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"spice_route:lemongrass",
+		"garden_patch:chili_pepper",
+		"spice_route:cilantro",
+		"garden_patch:garlic",
+		"thousand_dishes:salt"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:green_curry_paste",
+		"count": 2
+	}
+}

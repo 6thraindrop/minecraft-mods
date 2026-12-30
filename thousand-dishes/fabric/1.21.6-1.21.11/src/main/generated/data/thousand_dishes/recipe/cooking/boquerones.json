@@ -1,0 +1,42 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_seas:anchovy",
+		"thousand_dishes:vinegar",
+		"thousand_dishes:olive_oil",
+		"garden_patch:garlic",
+		"spice_route:parsley"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:boquerones",
+		"count": 1
+	}
+}

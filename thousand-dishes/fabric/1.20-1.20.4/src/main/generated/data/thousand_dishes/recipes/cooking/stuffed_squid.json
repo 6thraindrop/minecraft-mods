@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_seas:squid",
+		"gain_grains:rice",
+		"thousand_dishes:tofu",
+		"minecraft:carrot",
+		"garden_patch:green_onion"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:stuffed_squid",
+		"count": 1
+	}
+}

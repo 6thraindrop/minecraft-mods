@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:bamboo_shoot",
+		"fungi_folk:shiitake",
+		"thousand_dishes:sesame_oil"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:stir_fried_bamboo_shoots",
+		"count": 1
+	}
+}

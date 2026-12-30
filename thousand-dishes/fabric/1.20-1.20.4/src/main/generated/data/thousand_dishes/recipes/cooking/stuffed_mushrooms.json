@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"fungi_folk:button_mushroom",
+		"thousand_dishes:cheese"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:stuffed_mushrooms",
+		"count": 1
+	}
+}

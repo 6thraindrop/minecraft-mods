@@ -1,0 +1,42 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_seas:halibut",
+		"garden_patch:asparagus",
+		"thousand_dishes:butter",
+		"orchardist:lemon",
+		"spice_route:parsley"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:halibut_steak",
+		"count": 1
+	}
+}

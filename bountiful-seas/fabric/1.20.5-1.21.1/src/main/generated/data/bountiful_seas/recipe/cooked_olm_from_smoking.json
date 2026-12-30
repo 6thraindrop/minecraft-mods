@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:olm"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_olm"
+	},
+	"experience": 0.35,
+	"cookingtime": 100
+}

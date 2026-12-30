@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"#minecraft:eggs",
+		"orchardist:tamarind",
+		"minecraft:sugar",
+		"garden_patch:onion"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:son_in_law_eggs",
+		"count": 1
+	}
+}

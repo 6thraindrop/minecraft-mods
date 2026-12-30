@@ -1,0 +1,17 @@
+{
+	"values": [
+		"minecraft:potato",
+		{
+			"id": "garden_patch:sweet_potato",
+			"required": false
+		},
+		{
+			"id": "garden_patch:cassava",
+			"required": false
+		},
+		{
+			"id": "gain_grains:corn",
+			"required": false
+		}
+	]
+}

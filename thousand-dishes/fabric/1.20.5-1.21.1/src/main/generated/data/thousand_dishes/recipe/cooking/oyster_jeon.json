@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_seas:oyster",
+		"#minecraft:eggs",
+		"thousand_dishes:wheat_flour",
+		"#thousand_dishes:neutral_oils"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:oyster_jeon",
+		"count": 1
+	}
+}

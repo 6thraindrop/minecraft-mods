@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"garden_patch:balloon_flower",
+		"thousand_dishes:gochujang",
+		"thousand_dishes:vinegar"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:balloon_flower_salad",
+		"count": 1
+	}
+}

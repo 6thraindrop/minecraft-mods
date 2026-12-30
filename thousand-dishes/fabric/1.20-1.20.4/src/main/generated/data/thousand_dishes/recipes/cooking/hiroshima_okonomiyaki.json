@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"thousand_dishes:mung_bean_sprouts",
+		"garden_patch:cabbage",
+		"#minecraft:eggs",
+		"thousand_dishes:tonkatsu_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:hiroshima_okonomiyaki",
+		"count": 1
+	}
+}

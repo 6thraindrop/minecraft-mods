@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"orchardist:green_grape",
+		"minecraft:sugar"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:green_grape_ade",
+		"count": 1
+	}
+}

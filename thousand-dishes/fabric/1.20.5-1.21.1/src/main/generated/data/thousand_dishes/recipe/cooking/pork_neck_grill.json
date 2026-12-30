@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:pork_neck",
+		"thousand_dishes:salt",
+		"garden_patch:garlic"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:pork_neck_grill",
+		"count": 1
+	}
+}

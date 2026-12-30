@@ -1,0 +1,20 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"orchardist:green_grape"
+	],
+	"time": 18000,
+	"result": {
+		"id": "thousand_dishes:white_wine",
+		"count": 1
+	}
+}

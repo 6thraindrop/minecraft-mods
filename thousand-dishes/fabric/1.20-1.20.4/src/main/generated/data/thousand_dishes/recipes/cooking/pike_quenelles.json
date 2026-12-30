@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_seas:northern_pike",
+		"#minecraft:eggs",
+		"thousand_dishes:wheat_flour",
+		"thousand_dishes:white_sauce"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:pike_quenelles",
+		"count": 1
+	}
+}

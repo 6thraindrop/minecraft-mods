@@ -1,0 +1,16 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"#thousand_dishes:pork_cuts",
+		"thousand_dishes:cheese",
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs",
+		"minecraft:bread"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:cheese_katsu",
+		"count": 1
+	}
+}

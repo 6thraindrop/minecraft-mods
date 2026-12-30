@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:sea_lettuce"
+	},
+	"result": {
+		"id": "bountiful_seas:dried_sea_lettuce"
+	},
+	"experience": 0.1,
+	"cookingtime": 100
+}

@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:ground_meat",
+		"garden_patch:onion",
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs",
+		"minecraft:bread"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:menchi_katsu",
+		"count": 1
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"spice_route:coffee",
+		"thousand_dishes:chocolate",
+		"orchardist:almond",
+		"thousand_dishes:butter",
+		"#minecraft:eggs"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:opera_cake",
+		"count": 1
+	}
+}

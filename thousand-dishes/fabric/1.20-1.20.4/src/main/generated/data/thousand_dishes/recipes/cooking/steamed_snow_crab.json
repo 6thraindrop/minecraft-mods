@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_seas:snow_crab",
+		"garden_patch:ginger",
+		"thousand_dishes:vinegar"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:steamed_snow_crab",
+		"count": 1
+	}
+}

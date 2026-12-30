@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:wakame"
+	},
+	"result": {
+		"id": "bountiful_seas:dried_wakame"
+	},
+	"experience": 0.1,
+	"cookingtime": 600
+}

@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:starch",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:tapioca_pearls",
+		"count": 1
+	}
+}

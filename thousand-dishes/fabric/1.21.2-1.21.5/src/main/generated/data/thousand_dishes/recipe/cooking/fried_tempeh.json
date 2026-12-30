@@ -1,0 +1,34 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"gain_grains:soybean",
+		"spice_route:cilantro",
+		"garden_patch:garlic"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:fried_tempeh",
+		"count": 1
+	}
+}

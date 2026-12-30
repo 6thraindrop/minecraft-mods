@@ -1,0 +1,56 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		},
+		{
+			"condition": "fabric:not",
+			"value": {
+				"condition": "fabric:and",
+				"values": [
+					{
+						"condition": "fabric:any_mod_loaded",
+						"values": [
+							"garden_patch"
+						]
+					},
+					{
+						"condition": "fabric:any_mod_loaded",
+						"values": [
+							"orchardist"
+						]
+					},
+					{
+						"condition": "fabric:any_mod_loaded",
+						"values": [
+							"spice_route"
+						]
+					}
+				]
+			}
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"spice_route:basil",
+		"minecraft:pumpkin_seeds",
+		"thousand_dishes:cheese",
+		"garden_patch:garlic",
+		"#thousand_dishes:cooking_oils"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:basil_pesto",
+		"count": 2
+	}
+}

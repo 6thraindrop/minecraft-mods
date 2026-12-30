@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:setting_agents",
+		"orchardist:orange",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:orange_gelatin",
+		"count": 1
+	}
+}

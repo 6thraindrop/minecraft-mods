@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": "bountiful_seas:northern_pike",
+	"result": {
+		"id": "bountiful_seas:cooked_northern_pike"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

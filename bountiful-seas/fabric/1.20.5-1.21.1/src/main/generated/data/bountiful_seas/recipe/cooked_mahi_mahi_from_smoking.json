@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:mahi_mahi"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_mahi_mahi"
+	},
+	"experience": 0.35,
+	"cookingtime": 100
+}

@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_seas:swimming_crab",
+		"bountiful_seas:clam",
+		"bountiful_seas:squid",
+		"garden_patch:water_dropwort",
+		"thousand_dishes:chili_powder"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:spicy_seafood_stew",
+		"count": 1
+	}
+}

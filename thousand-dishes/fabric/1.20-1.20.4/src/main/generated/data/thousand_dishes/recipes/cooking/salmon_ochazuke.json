@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:cooked_rice",
+		"minecraft:salmon",
+		"spice_route:tea_leaf",
+		"#thousand_dishes:laver"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:salmon_ochazuke",
+		"count": 1
+	}
+}

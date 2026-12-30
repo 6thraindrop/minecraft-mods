@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "string",
+	"ingredients": [
+		{
+			"item": "cash_crops:flax"
+		}
+	],
+	"result": {
+		"id": "minecraft:string"
+	}
+}

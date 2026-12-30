@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"#thousand_dishes:pork_cuts",
+		"thousand_dishes:starch",
+		"thousand_dishes:vinegar",
+		"orchardist:pineapple"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:sweet_sour_pork",
+		"count": 1
+	}
+}

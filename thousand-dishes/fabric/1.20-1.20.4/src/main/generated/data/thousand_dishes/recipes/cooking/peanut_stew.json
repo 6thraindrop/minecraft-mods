@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"gain_grains:peanut",
+		"#thousand_dishes:beef_cuts",
+		"garden_patch:tomato",
+		"garden_patch:sweet_potato"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:peanut_stew",
+		"count": 1
+	}
+}

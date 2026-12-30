@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:abalone"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_abalone"
+	},
+	"experience": 0.35,
+	"cookingtime": 600
+}

@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"garden_patch:cucumber",
+		"thousand_dishes:vinegar",
+		"spice_route:dill",
+		"thousand_dishes:salt"
+	],
+	"time": 12000,
+	"result": {
+		"id": "thousand_dishes:pickles",
+		"count": 1
+	}
+}

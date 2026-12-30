@@ -4,9 +4,16 @@
 
 Makes crops grow only in biomes with the right climate
 
-**Minecraft:** 26.3 to 26.4.1 (Fabric)<br>
-**Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [picky-climate-0.1.6.jar](fabric/26.3-26.4/picky-climate-0.1.6.jar)
+**Minecraft:** 26.3 to 26.4.1, 1.21.5 to 1.21.11, 1.21.2 to 1.21.4, 1.20.5 to 1.21.1, 1.20 to 1.20.4 (Fabric)<br>
+**Environment:** Universal (needed on both the server and the client)
+
+| Minecraft | Download |
+|---|---|
+| 26.3 to 26.4.1 | [picky-climate-0.1.6.jar](fabric/26.3-26.4/picky-climate-0.1.6.jar) |
+| 1.21.5 to 1.21.11 | [picky-climate-0.1.6+1.21.5-1.21.11.jar](fabric/1.21.5-1.21.11/picky-climate-0.1.6+1.21.5-1.21.11.jar) |
+| 1.21.2 to 1.21.4 | [picky-climate-0.1.6+1.21.2-1.21.4.jar](fabric/1.21.2-1.21.4/picky-climate-0.1.6+1.21.2-1.21.4.jar) |
+| 1.20.5 to 1.21.1 | [picky-climate-0.1.6+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/picky-climate-0.1.6+1.20.5-1.21.1.jar) |
+| 1.20 to 1.20.4 | [picky-climate-0.1.6+1.20-1.20.4.jar](fabric/1.20-1.20.4/picky-climate-0.1.6+1.20-1.20.4.jar) |
 
 Use this together with the crop mods. It adds no crops on its own. The crop mods also work without it; crops then grow anywhere.
 
@@ -33,7 +40,7 @@ Planting, harvesting and how to get seeds are explained in [How to grow crops](.
 
 You need:
 
-- Minecraft Java Edition 26.3 to 26.4.1
+- Minecraft Java Edition 26.3 to 26.4.1, 1.21.5 to 1.21.11, 1.21.2 to 1.21.4, 1.20.5 to 1.21.1, 1.20 to 1.20.4. Each has its own file, so pick the one for your version
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 

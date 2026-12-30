@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"gain_grains:soybean",
+		"minecraft:sugar"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:soy_milk",
+		"count": 1
+	}
+}

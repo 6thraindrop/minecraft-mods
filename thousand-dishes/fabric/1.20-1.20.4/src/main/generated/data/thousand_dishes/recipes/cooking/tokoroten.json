@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_seas:agar_jelly",
+		"thousand_dishes:vinegar",
+		"thousand_dishes:soy_sauce"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:tokoroten",
+		"count": 1
+	}
+}

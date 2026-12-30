@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_seas:carp",
+		"thousand_dishes:mustard",
+		"spice_route:turmeric",
+		"garden_patch:tomato",
+		"garden_patch:chili_pepper"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:macher_jhol",
+		"count": 1
+	}
+}

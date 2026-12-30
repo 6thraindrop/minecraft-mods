@@ -1,0 +1,292 @@
+{
+	"trades": {
+		"shared_soil:farmer/cold/1": [
+			{
+				"wants": "gain_grains:barley",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:barley",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/2": [
+			{
+				"wants": "gain_grains:oat",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:oat",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/3": [
+			{
+				"wants": "gain_grains:buckwheat",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:buckwheat",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/4": [
+			{
+				"wants": "gain_grains:rye",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:rye",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/2": [
+			{
+				"wants": "gain_grains:peanut",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:peanut",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/3": [
+			{
+				"wants": "gain_grains:sesame",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:sesame",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/4": [
+			{
+				"wants": "gain_grains:mung_bean",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:mung_bean",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/1": [
+			{
+				"wants": "gain_grains:corn",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:corn",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/2": [
+			{
+				"wants": "gain_grains:soybean",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:soybean",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/3": [
+			{
+				"wants": "gain_grains:red_bean",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:red_bean",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/wet/2": [
+			{
+				"wants": "gain_grains:rice",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:rice",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:wandering_trader": [
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:rice",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:barley",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:oat",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:corn",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:buckwheat",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:soybean",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:red_bean",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:peanut",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:sesame",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:rye",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "gain_grains:mung_bean",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			}
+		]
+	}
+}

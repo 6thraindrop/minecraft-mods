@@ -1,0 +1,27 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:rice_flour",
+		"garden_patch:mugwort"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:mugwort_rice_cake",
+		"count": 1
+	}
+}

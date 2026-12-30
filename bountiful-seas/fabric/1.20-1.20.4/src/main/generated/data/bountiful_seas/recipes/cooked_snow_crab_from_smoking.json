@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:snow_crab"
+	},
+	"result": "bountiful_seas:cooked_snow_crab",
+	"experience": 0.35,
+	"cookingtime": 100
+}

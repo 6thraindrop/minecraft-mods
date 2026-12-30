@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:pork_ribs",
+		"minecraft:potato",
+		"garden_patch:perilla",
+		"thousand_dishes:doenjang",
+		"thousand_dishes:chili_powder"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:gamjatang",
+		"count": 1
+	}
+}

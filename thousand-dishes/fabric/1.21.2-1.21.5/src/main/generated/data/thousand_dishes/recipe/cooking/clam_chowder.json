@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_seas:clam",
+		"minecraft:potato",
+		"minecraft:milk_bucket",
+		"garden_patch:onion"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:clam_chowder",
+		"count": 1
+	}
+}

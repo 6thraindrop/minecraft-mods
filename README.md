@@ -27,18 +27,18 @@
 
 | 모드 | 하는 일 | 마인크래프트 | 환경 | 내려받기 |
 |---|---|---|---|---|
-| [Picky Climate](picky-climate/README.md) | 기후가 맞는 바이옴에서만 작물이 자라게 하기 | 26.3~26.4.1 | 유니버설 | [0.1.6](picky-climate/fabric/26.3-26.4/picky-climate-0.1.6.jar) |
-| [Orchardist](orchardist/README.md) | 베리, 과일나무, 견과나무 55종 | 26.3~26.4.1 | 유니버설 | [0.1.6](orchardist/fabric/26.3-26.4/orchardist-0.1.6.jar) |
-| [Garden Patch](garden-patch/README.md) | 잎채소, 뿌리채소, 열매채소, 나물 49종 | 26.3~26.4.1 | 유니버설 | [0.1.6](garden-patch/fabric/26.3-26.4/garden-patch-0.1.6.jar) |
-| [Gain Grains](gain-grains/README.md) | 곡물, 콩, 깨 11종 | 26.3~26.4.1 | 유니버설 | [0.1.6](gain-grains/fabric/26.3-26.4/gain-grains-0.1.6.jar) |
-| [Spice Route](spice-route/README.md) | 허브, 향신료, 차와 커피 30종 | 26.3~26.4.1 | 유니버설 | [0.1.6](spice-route/fabric/26.3-26.4/spice-route-0.1.6.jar) |
-| [Fungi Folk](fungi-folk/README.md) | 통나무와 배지에서 기르는 버섯 11종 | 26.3~26.4.1 | 유니버설 | [0.1.6](fungi-folk/fabric/26.3-26.4/fungi-folk-0.1.6.jar) |
-| [Cash Crops](cash-crops/README.md) | 실, 염료, 설탕, 기름을 얻는 작물 8종 | 26.3~26.4.1 | 유니버설 | [0.1.6](cash-crops/fabric/26.3-26.4/cash-crops-0.1.6.jar) |
-| [Farming Season](farming-season/README.md) | 사계절과 열대의 우기·건기 | 26.3~26.4.1 | 유니버설 | [0.1.6](farming-season/fabric/26.3-26.4/farming-season-0.1.6.jar) |
+| [Picky Climate](picky-climate/README.md) | 기후가 맞는 바이옴에서만 작물이 자라게 하기 | 26.3~26.4.1<br>1.21.5~1.21.11<br>1.21.2~1.21.4<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.6](picky-climate/fabric/26.3-26.4/picky-climate-0.1.6.jar)<br>[1.21.5~1.21.11용](picky-climate/fabric/1.21.5-1.21.11/picky-climate-0.1.6+1.21.5-1.21.11.jar)<br>[1.21.2~1.21.4용](picky-climate/fabric/1.21.2-1.21.4/picky-climate-0.1.6+1.21.2-1.21.4.jar)<br>[1.20.5~1.21.1용](picky-climate/fabric/1.20.5-1.21.1/picky-climate-0.1.6+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](picky-climate/fabric/1.20-1.20.4/picky-climate-0.1.6+1.20-1.20.4.jar) |
+| [Orchardist](orchardist/README.md) | 베리, 과일나무, 견과나무 55종 | 26.3~26.4.1<br>1.21.5~1.21.11<br>1.21.2~1.21.4<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.6](orchardist/fabric/26.3-26.4/orchardist-0.1.6.jar)<br>[1.21.5~1.21.11용](orchardist/fabric/1.21.5-1.21.11/orchardist-0.1.6+1.21.5-1.21.11.jar)<br>[1.21.2~1.21.4용](orchardist/fabric/1.21.2-1.21.4/orchardist-0.1.6+1.21.2-1.21.4.jar)<br>[1.20.5~1.21.1용](orchardist/fabric/1.20.5-1.21.1/orchardist-0.1.6+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](orchardist/fabric/1.20-1.20.4/orchardist-0.1.6+1.20-1.20.4.jar) |
+| [Garden Patch](garden-patch/README.md) | 잎채소, 뿌리채소, 열매채소, 나물 49종 | 26.3~26.4.1<br>1.21.5~1.21.11<br>1.21.2~1.21.4<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.6](garden-patch/fabric/26.3-26.4/garden-patch-0.1.6.jar)<br>[1.21.5~1.21.11용](garden-patch/fabric/1.21.5-1.21.11/garden-patch-0.1.6+1.21.5-1.21.11.jar)<br>[1.21.2~1.21.4용](garden-patch/fabric/1.21.2-1.21.4/garden-patch-0.1.6+1.21.2-1.21.4.jar)<br>[1.20.5~1.21.1용](garden-patch/fabric/1.20.5-1.21.1/garden-patch-0.1.6+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](garden-patch/fabric/1.20-1.20.4/garden-patch-0.1.6+1.20-1.20.4.jar) |
+| [Gain Grains](gain-grains/README.md) | 곡물, 콩, 깨 11종 | 26.3~26.4.1<br>1.21.5~1.21.11<br>1.21.2~1.21.4<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.6](gain-grains/fabric/26.3-26.4/gain-grains-0.1.6.jar)<br>[1.21.5~1.21.11용](gain-grains/fabric/1.21.5-1.21.11/gain-grains-0.1.6+1.21.5-1.21.11.jar)<br>[1.21.2~1.21.4용](gain-grains/fabric/1.21.2-1.21.4/gain-grains-0.1.6+1.21.2-1.21.4.jar)<br>[1.20.5~1.21.1용](gain-grains/fabric/1.20.5-1.21.1/gain-grains-0.1.6+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](gain-grains/fabric/1.20-1.20.4/gain-grains-0.1.6+1.20-1.20.4.jar) |
+| [Spice Route](spice-route/README.md) | 허브, 향신료, 차와 커피 30종 | 26.3~26.4.1<br>1.21.5~1.21.11<br>1.21.2~1.21.4<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.6](spice-route/fabric/26.3-26.4/spice-route-0.1.6.jar)<br>[1.21.5~1.21.11용](spice-route/fabric/1.21.5-1.21.11/spice-route-0.1.6+1.21.5-1.21.11.jar)<br>[1.21.2~1.21.4용](spice-route/fabric/1.21.2-1.21.4/spice-route-0.1.6+1.21.2-1.21.4.jar)<br>[1.20.5~1.21.1용](spice-route/fabric/1.20.5-1.21.1/spice-route-0.1.6+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](spice-route/fabric/1.20-1.20.4/spice-route-0.1.6+1.20-1.20.4.jar) |
+| [Fungi Folk](fungi-folk/README.md) | 통나무와 배지에서 기르는 버섯 11종 | 26.3~26.4.1<br>1.21.5~1.21.11<br>1.21.2~1.21.4<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.6](fungi-folk/fabric/26.3-26.4/fungi-folk-0.1.6.jar)<br>[1.21.5~1.21.11용](fungi-folk/fabric/1.21.5-1.21.11/fungi-folk-0.1.6+1.21.5-1.21.11.jar)<br>[1.21.2~1.21.4용](fungi-folk/fabric/1.21.2-1.21.4/fungi-folk-0.1.6+1.21.2-1.21.4.jar)<br>[1.20.5~1.21.1용](fungi-folk/fabric/1.20.5-1.21.1/fungi-folk-0.1.6+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](fungi-folk/fabric/1.20-1.20.4/fungi-folk-0.1.6+1.20-1.20.4.jar) |
+| [Cash Crops](cash-crops/README.md) | 실, 염료, 설탕, 기름을 얻는 작물 8종 | 26.3~26.4.1<br>1.21.5~1.21.11<br>1.21.2~1.21.4<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.6](cash-crops/fabric/26.3-26.4/cash-crops-0.1.6.jar)<br>[1.21.5~1.21.11용](cash-crops/fabric/1.21.5-1.21.11/cash-crops-0.1.6+1.21.5-1.21.11.jar)<br>[1.21.2~1.21.4용](cash-crops/fabric/1.21.2-1.21.4/cash-crops-0.1.6+1.21.2-1.21.4.jar)<br>[1.20.5~1.21.1용](cash-crops/fabric/1.20.5-1.21.1/cash-crops-0.1.6+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](cash-crops/fabric/1.20-1.20.4/cash-crops-0.1.6+1.20-1.20.4.jar) |
+| [Farming Season](farming-season/README.md) | 사계절과 열대의 우기·건기 | 26.3~26.4.1<br>1.21.5~1.21.11<br>1.21.2~1.21.4<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.6](farming-season/fabric/26.3-26.4/farming-season-0.1.6.jar)<br>[1.21.5~1.21.11용](farming-season/fabric/1.21.5-1.21.11/farming-season-0.1.6+1.21.5-1.21.11.jar)<br>[1.21.2~1.21.4용](farming-season/fabric/1.21.2-1.21.4/farming-season-0.1.6+1.21.2-1.21.4.jar)<br>[1.20.5~1.21.1용](farming-season/fabric/1.20.5-1.21.1/farming-season-0.1.6+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](farming-season/fabric/1.20-1.20.4/farming-season-0.1.6+1.20-1.20.4.jar) |
 | [Aquaworks](aquaworks/README.md) | 펌프, 파이프, 스프링클러로 밭에 물 주기 | 26.1~26.4.1<br>1.21.6~1.21.11<br>1.21.2~1.21.5<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.4](aquaworks/fabric/26.1-26.4/aquaworks-0.1.4.jar)<br>[1.21.6~1.21.11용](aquaworks/fabric/1.21.6-1.21.11/aquaworks-0.1.4+1.21.6-1.21.11.jar)<br>[1.21.2~1.21.5용](aquaworks/fabric/1.21.2-1.21.5/aquaworks-0.1.4+1.21.2-1.21.5.jar)<br>[1.20.5~1.21.1용](aquaworks/fabric/1.20.5-1.21.1/aquaworks-0.1.4+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](aquaworks/fabric/1.20-1.20.4/aquaworks-0.1.4+1.20-1.20.4.jar) |
 | [Tread Lightly](tread-lightly/README.md) | 경작지가 밟혀도 망가지지 않게 하기 | 26.1~26.4.1<br>1.21.11<br>1.20~1.21.10 | 유니버설 | [0.1.0](tread-lightly/fabric/26.1-26.4/tread-lightly-0.1.0.jar)<br>[1.21.11용](tread-lightly/fabric/1.21.11/tread-lightly-0.1.0+1.21.11.jar)<br>[1.20~1.21.10용](tread-lightly/fabric/1.20-1.21.10/tread-lightly-0.1.0+1.20-1.21.10.jar) |
-| [Thousand Dishes](thousand-dishes/README.md) | 요리 도구 10가지로 만드는 세계 요리 1183가지 | 26.4~26.4.1 | 유니버설 | [0.1.6](thousand-dishes/fabric/26.4/thousand-dishes-0.1.6.jar) |
-| [Bountiful Seas](bountiful-seas/README.md) | 지형마다 다른 물고기와 해산물 78종, 해초 6종 | 26.4~26.4.1 | 유니버설 | [0.1.3](bountiful-seas/fabric/26.4/bountiful-seas-0.1.3.jar) |
+| [Thousand Dishes](thousand-dishes/README.md) | 요리 도구 10가지로 만드는 세계 요리 1183가지 | 26.4~26.4.1<br>1.21.6~1.21.11<br>1.21.2~1.21.5<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.6](thousand-dishes/fabric/26.4/thousand-dishes-0.1.6.jar)<br>[1.21.6~1.21.11용](thousand-dishes/fabric/1.21.6-1.21.11/thousand-dishes-0.1.6+1.21.6-1.21.11.jar)<br>[1.21.2~1.21.5용](thousand-dishes/fabric/1.21.2-1.21.5/thousand-dishes-0.1.6+1.21.2-1.21.5.jar)<br>[1.20.5~1.21.1용](thousand-dishes/fabric/1.20.5-1.21.1/thousand-dishes-0.1.6+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](thousand-dishes/fabric/1.20-1.20.4/thousand-dishes-0.1.6+1.20-1.20.4.jar) |
+| [Bountiful Seas](bountiful-seas/README.md) | 지형마다 다른 물고기와 해산물 78종, 해초 6종 | 26.4~26.4.1<br>1.21.6~1.21.11<br>1.21.2~1.21.5<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.3](bountiful-seas/fabric/26.4/bountiful-seas-0.1.3.jar)<br>[1.21.6~1.21.11용](bountiful-seas/fabric/1.21.6-1.21.11/bountiful-seas-0.1.3+1.21.6-1.21.11.jar)<br>[1.21.2~1.21.5용](bountiful-seas/fabric/1.21.2-1.21.5/bountiful-seas-0.1.3+1.21.2-1.21.5.jar)<br>[1.20.5~1.21.1용](bountiful-seas/fabric/1.20.5-1.21.1/bountiful-seas-0.1.3+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](bountiful-seas/fabric/1.20-1.20.4/bountiful-seas-0.1.3+1.20-1.20.4.jar) |
 
 ### 주민
 
@@ -138,6 +138,8 @@ bountiful-seas/
       src/                       소스 코드
 ```
 
+작물, 요리, 낚시 모드의 옛 버전용 폴더에는 코드와 데이터만 있습니다. 그림과 모델은 빌드할 때 옆에 있는 26.x용 폴더에서 가져옵니다.
+
 `shared`는 모드가 아니라, 농사와 요리 모드들이 함께 쓰는 목록, 그림 도구, 자동 시험입니다. [작물 기르는 법](shared/GROWING.md)도 여기에 있습니다.
 
 ### 직접 빌드하기
@@ -145,7 +147,8 @@ bountiful-seas/
 Java 25가 필요합니다. Windows에서는 `./gradlew` 대신 `gradlew.bat`을 씁니다.
 
 - Picky Climate, 작물 모드 6개, Farming Season, Aquaworks, Tread Lightly, Thousand Dishes는 맨 위 폴더에서 `./gradlew build`를 실행합니다.
-- 나머지와, 26.1보다 옛 버전용은 `모드/fabric/버전` 폴더에서 `./gradlew build`를 실행합니다.
+- Picky Climate, 작물 모드 6개, Farming Season의 26.1보다 옛 버전용은 `shared/fabric/버전` 폴더에서 `./gradlew build`를 실행합니다. 8개가 함께 빌드됩니다.
+- 나머지는 모두 `모드/fabric/버전` 폴더에서 `./gradlew build`를 실행합니다.
 
 ## 라이선스
 

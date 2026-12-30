@@ -1,0 +1,69 @@
+{
+	"trades": {
+		"shared_soil:farmer/cold/1": [
+			{
+				"wants": "thousand_dishes:barley_malt",
+				"wants_count": 40,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2,
+				"any_mods": [
+					"gain_grains"
+				]
+			}
+		],
+		"shared_soil:farmer/cold/2": [
+			{
+				"wants": "thousand_dishes:daikon_sprouts",
+				"wants_count": 40,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2,
+				"any_mods": [
+					"garden_patch"
+				]
+			}
+		],
+		"shared_soil:farmer/cold/3": [
+			{
+				"wants": "thousand_dishes:buckwheat_sprouts",
+				"wants_count": 40,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2,
+				"any_mods": [
+					"gain_grains"
+				]
+			}
+		],
+		"shared_soil:farmer/hot/3": [
+			{
+				"wants": "thousand_dishes:mung_bean_sprouts",
+				"wants_count": 40,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2,
+				"any_mods": [
+					"gain_grains"
+				]
+			}
+		],
+		"shared_soil:farmer/temperate/2": [
+			{
+				"wants": "thousand_dishes:soybean_sprouts",
+				"wants_count": 40,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2,
+				"any_mods": [
+					"gain_grains"
+				]
+			}
+		]
+	}
+}

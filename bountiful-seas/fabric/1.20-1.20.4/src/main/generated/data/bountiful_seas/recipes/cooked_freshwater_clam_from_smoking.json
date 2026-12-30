@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:freshwater_clam"
+	},
+	"result": "bountiful_seas:cooked_freshwater_clam",
+	"experience": 0.35,
+	"cookingtime": 100
+}

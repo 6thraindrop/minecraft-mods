@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"spice_route:coffee",
+		"spice_route:cardamom",
+		"minecraft:sugar"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:cardamom_coffee",
+		"count": 1
+	}
+}

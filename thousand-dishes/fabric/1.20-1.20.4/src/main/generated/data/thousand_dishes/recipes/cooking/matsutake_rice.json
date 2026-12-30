@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"gain_grains:rice",
+		"fungi_folk:matsutake",
+		"orchardist:ginkgo_nut",
+		"thousand_dishes:soy_sauce"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:matsutake_rice",
+		"count": 1
+	}
+}

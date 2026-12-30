@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"BBB",
+		"BPB",
+		"BBB"
+	],
+	"key": {
+		"B": {
+			"item": "minecraft:bamboo"
+		},
+		"P": {
+			"tag": "minecraft:planks"
+		}
+	},
+	"result": {
+		"id": "thousand_dishes:steamer"
+	}
+}

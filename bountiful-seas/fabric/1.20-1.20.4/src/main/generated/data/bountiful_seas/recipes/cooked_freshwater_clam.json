@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:freshwater_clam"
+	},
+	"result": "bountiful_seas:cooked_freshwater_clam",
+	"experience": 0.35,
+	"cookingtime": 200
+}

@@ -1,0 +1,9 @@
+{
+	"values": [
+		"minecraft:pumpkin",
+		{
+			"id": "garden_patch:kabocha",
+			"required": false
+		}
+	]
+}

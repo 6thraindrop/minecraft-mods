@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:pork_ribs",
+		"thousand_dishes:bbq_sauce",
+		"garden_patch:onion"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:spare_ribs",
+		"count": 1
+	}
+}

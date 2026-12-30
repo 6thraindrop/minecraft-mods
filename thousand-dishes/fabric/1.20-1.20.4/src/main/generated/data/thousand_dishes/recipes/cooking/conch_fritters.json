@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_seas:turban_shell",
+		"thousand_dishes:wheat_flour",
+		"garden_patch:bell_pepper",
+		"garden_patch:onion"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:conch_fritters",
+		"count": 1
+	}
+}

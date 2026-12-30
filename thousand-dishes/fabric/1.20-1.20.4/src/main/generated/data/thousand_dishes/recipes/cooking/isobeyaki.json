@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:rice_flour",
+		"#thousand_dishes:laver",
+		"thousand_dishes:soy_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:isobeyaki",
+		"count": 1
+	}
+}

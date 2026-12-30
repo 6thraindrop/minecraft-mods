@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:meringue",
+		"thousand_dishes:vanilla_ice_cream",
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:baked_alaska",
+		"count": 1
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:mushrooms",
+		"minecraft:milk_bucket",
+		"thousand_dishes:butter"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:cream_of_mushroom",
+		"count": 1
+	}
+}

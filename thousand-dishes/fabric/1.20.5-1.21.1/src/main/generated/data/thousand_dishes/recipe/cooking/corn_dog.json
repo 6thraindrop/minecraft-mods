@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:sausage",
+		"thousand_dishes:dough"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:corn_dog",
+		"count": 1
+	}
+}

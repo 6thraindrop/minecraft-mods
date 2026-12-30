@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:red_seabream"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_red_seabream"
+	},
+	"experience": 0.35,
+	"cookingtime": 100
+}

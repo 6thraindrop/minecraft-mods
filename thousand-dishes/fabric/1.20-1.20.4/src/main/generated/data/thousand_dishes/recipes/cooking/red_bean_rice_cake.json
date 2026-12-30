@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:rice_flour",
+		"gain_grains:red_bean"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:red_bean_rice_cake",
+		"count": 1
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"garden_patch:ginseng",
+		"gain_grains:rice",
+		"minecraft:honey_bottle"
+	],
+	"time": 18000,
+	"result": {
+		"id": "thousand_dishes:ginseng_liquor",
+		"count": 1
+	}
+}

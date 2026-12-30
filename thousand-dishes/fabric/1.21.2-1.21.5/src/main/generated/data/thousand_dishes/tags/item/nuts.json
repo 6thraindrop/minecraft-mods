@@ -1,0 +1,44 @@
+{
+	"values": [
+		{
+			"id": "orchardist:chestnut",
+			"required": false
+		},
+		{
+			"id": "orchardist:walnut",
+			"required": false
+		},
+		{
+			"id": "orchardist:almond",
+			"required": false
+		},
+		{
+			"id": "orchardist:pine_nut",
+			"required": false
+		},
+		{
+			"id": "orchardist:pecan",
+			"required": false
+		},
+		{
+			"id": "orchardist:hazelnut",
+			"required": false
+		},
+		{
+			"id": "orchardist:pistachio",
+			"required": false
+		},
+		{
+			"id": "orchardist:cashew",
+			"required": false
+		},
+		{
+			"id": "orchardist:macadamia",
+			"required": false
+		},
+		{
+			"id": "gain_grains:peanut",
+			"required": false
+		}
+	]
+}

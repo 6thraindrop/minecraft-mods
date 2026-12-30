@@ -1,0 +1,10 @@
+{
+	"required": true,
+	"package": "bountifulcrops.seasons.mixin",
+	"compatibilityLevel": "JAVA_${java}",
+	"mixins": ["BiomeColorMixin", "BiomeMixin", "LevelChunkMixin", "LevelMixin", "ServerLevelMixin"],
+	"client": ["LevelRendererMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

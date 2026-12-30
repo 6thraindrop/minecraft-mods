@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "sugar",
+	"ingredients": [
+		{
+			"item": "cash_crops:stevia"
+		}
+	],
+	"result": {
+		"item": "minecraft:sugar",
+		"count": 1
+	}
+}

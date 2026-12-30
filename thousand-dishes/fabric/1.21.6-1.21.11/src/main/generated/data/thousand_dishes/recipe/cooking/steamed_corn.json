@@ -1,0 +1,20 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"gain_grains:corn"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:steamed_corn",
+		"count": 1
+	}
+}

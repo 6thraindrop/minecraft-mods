@@ -1,0 +1,42 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:crabs",
+		"thousand_dishes:garam_masala",
+		"garden_patch:tomato",
+		"garden_patch:onion",
+		"orchardist:coconut"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:crab_masala",
+		"count": 1
+	}
+}

@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"bountiful_seas:flying_fish_roe",
+		"thousand_dishes:white_sauce",
+		"#thousand_dishes:laver"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:flying_fish_roe_pasta",
+		"count": 1
+	}
+}

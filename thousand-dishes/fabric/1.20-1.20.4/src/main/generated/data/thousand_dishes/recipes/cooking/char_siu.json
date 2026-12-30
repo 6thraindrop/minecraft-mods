@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:pork_neck",
+		"minecraft:honey_bottle",
+		"thousand_dishes:soy_sauce",
+		"thousand_dishes:five_spice"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:char_siu",
+		"count": 1
+	}
+}

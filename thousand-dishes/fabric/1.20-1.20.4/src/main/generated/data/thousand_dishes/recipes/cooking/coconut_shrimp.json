@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"#thousand_dishes:shrimp",
+		"orchardist:coconut",
+		"thousand_dishes:wheat_flour"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:coconut_shrimp",
+		"count": 1
+	}
+}

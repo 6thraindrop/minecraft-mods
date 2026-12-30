@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"minecraft:kelp",
+		"#thousand_dishes:fish",
+		"garden_patch:ginger"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:kelp_steamed_fish",
+		"count": 1
+	}
+}

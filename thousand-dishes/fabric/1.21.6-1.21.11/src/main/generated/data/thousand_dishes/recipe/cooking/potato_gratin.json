@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"minecraft:potato",
+		"thousand_dishes:cheese",
+		"thousand_dishes:white_sauce"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:potato_gratin",
+		"count": 1
+	}
+}

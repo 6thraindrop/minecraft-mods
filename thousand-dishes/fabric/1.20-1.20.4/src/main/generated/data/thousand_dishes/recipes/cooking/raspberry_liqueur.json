@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"orchardist:raspberry",
+		"spice_route:vanilla_bean",
+		"minecraft:sugar"
+	],
+	"time": 18000,
+	"result": {
+		"id": "thousand_dishes:raspberry_liqueur",
+		"count": 1
+	}
+}

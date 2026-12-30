@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:shrimp"
+	},
+	"result": "bountiful_seas:cooked_shrimp",
+	"experience": 0.35,
+	"cookingtime": 600
+}

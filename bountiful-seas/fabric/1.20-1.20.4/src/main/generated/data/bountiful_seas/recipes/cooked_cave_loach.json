@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:cave_loach"
+	},
+	"result": "bountiful_seas:cooked_cave_loach",
+	"experience": 0.35,
+	"cookingtime": 200
+}

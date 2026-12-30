@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		" SS",
+		" #S",
+		"#  "
+	],
+	"key": {
+		"S": "minecraft:string",
+		"#": "minecraft:stick"
+	},
+	"result": {
+		"count": 1,
+		"id": "bountiful_seas:dip_net"
+	}
+}

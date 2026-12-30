@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:beef_sirloin",
+		"minecraft:bread",
+		"#minecraft:eggs",
+		"thousand_dishes:wheat_flour",
+		"spice_route:wasabi"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:gyukatsu",
+		"count": 1
+	}
+}

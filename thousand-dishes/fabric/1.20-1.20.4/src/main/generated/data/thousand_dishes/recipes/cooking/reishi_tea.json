@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"fungi_folk:reishi",
+		"minecraft:honey_bottle"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:reishi_tea",
+		"count": 1
+	}
+}

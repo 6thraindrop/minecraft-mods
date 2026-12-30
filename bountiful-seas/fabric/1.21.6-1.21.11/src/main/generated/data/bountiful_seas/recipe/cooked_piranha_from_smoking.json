@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": "bountiful_seas:piranha",
+	"result": {
+		"id": "bountiful_seas:cooked_piranha"
+	},
+	"experience": 0.35,
+	"cookingtime": 100
+}

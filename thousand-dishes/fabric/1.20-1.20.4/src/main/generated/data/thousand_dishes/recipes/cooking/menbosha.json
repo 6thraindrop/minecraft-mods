@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"minecraft:bread",
+		"#thousand_dishes:shrimp",
+		"thousand_dishes:starch"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:menbosha",
+		"count": 1
+	}
+}

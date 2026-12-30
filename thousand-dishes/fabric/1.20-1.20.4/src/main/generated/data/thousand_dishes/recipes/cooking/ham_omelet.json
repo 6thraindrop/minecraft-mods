@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:ham",
+		"#minecraft:eggs",
+		"thousand_dishes:cheese",
+		"garden_patch:bell_pepper"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:ham_omelet",
+		"count": 1
+	}
+}

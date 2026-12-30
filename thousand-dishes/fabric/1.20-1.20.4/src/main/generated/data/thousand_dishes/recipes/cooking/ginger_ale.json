@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"garden_patch:ginger",
+		"orchardist:lemon",
+		"minecraft:sugar"
+	],
+	"time": 12000,
+	"result": {
+		"id": "thousand_dishes:ginger_ale",
+		"count": 1
+	}
+}

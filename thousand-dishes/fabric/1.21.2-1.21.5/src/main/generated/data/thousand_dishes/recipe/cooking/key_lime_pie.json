@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"orchardist:lime",
+		"#minecraft:eggs",
+		"minecraft:milk_bucket"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:key_lime_pie",
+		"count": 1
+	}
+}

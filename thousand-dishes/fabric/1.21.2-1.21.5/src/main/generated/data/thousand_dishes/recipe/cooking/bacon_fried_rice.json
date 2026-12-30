@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:cooked_rice",
+		"thousand_dishes:bacon",
+		"#minecraft:eggs",
+		"gain_grains:corn"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:bacon_fried_rice",
+		"count": 1
+	}
+}

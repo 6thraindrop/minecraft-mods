@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:chicken_cuts",
+		"garden_patch:ginseng",
+		"orchardist:jujube",
+		"garden_patch:garlic",
+		"gain_grains:rice"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:samgyetang",
+		"count": 1
+	}
+}

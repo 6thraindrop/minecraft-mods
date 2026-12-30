@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:ground_meat",
+		"thousand_dishes:starch",
+		"garden_patch:bok_choy",
+		"fungi_folk:shiitake",
+		"thousand_dishes:oyster_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:nanjawanseu",
+		"count": 1
+	}
+}

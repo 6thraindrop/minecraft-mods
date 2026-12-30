@@ -1,0 +1,42 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_seas:mussel",
+		"thousand_dishes:white_wine",
+		"thousand_dishes:butter",
+		"garden_patch:onion",
+		"spice_route:parsley"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:moules_marinieres",
+		"count": 1
+	}
+}

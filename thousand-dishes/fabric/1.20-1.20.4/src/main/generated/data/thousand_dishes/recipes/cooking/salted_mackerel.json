@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_seas:mackerel",
+		"thousand_dishes:salt"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:salted_mackerel",
+		"count": 1
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"#minecraft:eggs",
+		"minecraft:sugar"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:meringue",
+		"count": 1
+	}
+}

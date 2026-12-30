@@ -1,0 +1,42 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_seas:red_seabream",
+		"fungi_folk:shiitake",
+		"#minecraft:eggs",
+		"garden_patch:green_onion",
+		"thousand_dishes:soy_sauce"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:steamed_seabream",
+		"count": 1
+	}
+}

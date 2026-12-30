@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:lamb_cuts",
+		"orchardist:date",
+		"orchardist:apricot",
+		"spice_route:cinnamon",
+		"thousand_dishes:harissa"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:tagine",
+		"count": 1
+	}
+}

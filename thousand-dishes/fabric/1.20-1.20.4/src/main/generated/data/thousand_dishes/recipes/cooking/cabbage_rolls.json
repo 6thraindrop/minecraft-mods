@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"garden_patch:cabbage",
+		"#thousand_dishes:beef_cuts",
+		"thousand_dishes:tomato_sauce"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:cabbage_rolls",
+		"count": 1
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"cash_crops"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"cash_crops:sugar_beet",
+		"minecraft:sugar"
+	],
+	"time": 24000,
+	"result": {
+		"id": "thousand_dishes:rum",
+		"count": 1
+	}
+}

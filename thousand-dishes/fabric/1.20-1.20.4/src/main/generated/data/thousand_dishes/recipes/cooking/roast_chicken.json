@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"#thousand_dishes:chicken_cuts",
+		"spice_route:thyme",
+		"spice_route:sage",
+		"orchardist:lemon",
+		"thousand_dishes:herb_butter"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:roast_chicken",
+		"count": 1
+	}
+}

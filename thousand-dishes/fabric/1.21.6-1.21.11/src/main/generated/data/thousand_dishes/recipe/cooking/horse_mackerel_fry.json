@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_seas:horse_mackerel",
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs",
+		"minecraft:bread"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:horse_mackerel_fry",
+		"count": 1
+	}
+}

@@ -1,0 +1,766 @@
+{
+	"trades": {
+		"shared_soil:farmer/cold/1": [
+			{
+				"wants": "spice_route:hop",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:hop_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/5": [
+			{
+				"wants": "spice_route:dill",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:dill_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/1": [
+			{
+				"wants": "spice_route:saffron",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:saffron_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/2": [
+			{
+				"wants": "spice_route:cumin",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:cumin",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/3": [
+			{
+				"wants": "spice_route:rosemary",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:rosemary_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "spice_route:aloe",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:aloe_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/4": [
+			{
+				"wants": "spice_route:thyme",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:thyme_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "spice_route:bay_leaf",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "spice_route:bay_leaf_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/5": [
+			{
+				"wants": "spice_route:sage",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:sage_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "spice_route:oregano",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:oregano_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/1": [
+			{
+				"wants": "spice_route:black_pepper",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:black_pepper_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "spice_route:hibiscus",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:hibiscus_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/2": [
+			{
+				"wants": "spice_route:turmeric",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:turmeric",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "spice_route:cardamom",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:cardamom_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/3": [
+			{
+				"wants": "spice_route:vanilla_bean",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:vanilla_bean_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "spice_route:star_anise",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "spice_route:star_anise_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/4": [
+			{
+				"wants": "spice_route:coffee",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:coffee",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "spice_route:clove",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "spice_route:clove_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/5": [
+			{
+				"wants": "spice_route:lemongrass",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:lemongrass_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "spice_route:cinnamon",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "spice_route:cinnamon_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/1": [
+			{
+				"wants": "spice_route:parsley",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:parsley_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/2": [
+			{
+				"wants": "spice_route:lavender",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:lavender_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/3": [
+			{
+				"wants": "spice_route:chamomile",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:chamomile_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/4": [
+			{
+				"wants": "spice_route:basil",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:basil_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "spice_route:lemon_balm",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:lemon_balm_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/5": [
+			{
+				"wants": "spice_route:cilantro",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:cilantro_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "spice_route:sansho",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "spice_route:sansho_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/wet/3": [
+			{
+				"wants": "spice_route:mint",
+				"wants_count": 20,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:mint_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/wet/4": [
+			{
+				"wants": "spice_route:wasabi",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:wasabi",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/wet/5": [
+			{
+				"wants": "spice_route:tea_leaf",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:tea_leaf_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:wandering_trader": [
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:basil_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:mint_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:rosemary_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:thyme_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:cilantro_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:parsley_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:dill_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:sage_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:lavender_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:lemongrass_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:black_pepper_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:turmeric",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:wasabi",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:vanilla_bean_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:saffron_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:cumin",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:tea_leaf_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:coffee",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:hop_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:chamomile_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:aloe_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "spice_route:cinnamon_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:hibiscus_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:lemon_balm_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:cardamom_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "spice_route:bay_leaf_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "spice_route:sansho_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "spice_route:star_anise_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "spice_route:clove_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "spice_route:oregano_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			}
+		]
+	}
+}

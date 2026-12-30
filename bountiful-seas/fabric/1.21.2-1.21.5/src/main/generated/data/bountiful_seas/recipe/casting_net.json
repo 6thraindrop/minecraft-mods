@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"NSN",
+		"SSS",
+		"NSN"
+	],
+	"key": {
+		"S": "minecraft:string",
+		"N": "minecraft:iron_nugget"
+	},
+	"result": {
+		"count": 1,
+		"id": "bountiful_seas:casting_net"
+	}
+}

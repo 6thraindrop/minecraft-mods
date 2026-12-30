@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:wheat_flour"
+	],
+	"time": 0,
+	"by_hand": true,
+	"result": {
+		"id": "thousand_dishes:dough",
+		"count": 1
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#minecraft:eggs",
+		"thousand_dishes:anchovy_broth",
+		"garden_patch:green_onion"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:korean_egg_soup",
+		"count": 1
+	}
+}

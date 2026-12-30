@@ -1,0 +1,17 @@
+{
+	"schemaVersion": 1,
+	"id": "picky_climate",
+	"version": "${version}",
+	"name": "Picky Climate",
+	"description": "Makes crops picky about climate: they grow only in biomes that suit them, unless a greenhouse covers them.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*",
+		"shared_soil": ">=${version}"
+	}
+}

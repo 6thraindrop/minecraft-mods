@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_seas:krill",
+		"minecraft:potato",
+		"minecraft:bread",
+		"#minecraft:eggs"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:krill_croquettes",
+		"count": 1
+	}
+}

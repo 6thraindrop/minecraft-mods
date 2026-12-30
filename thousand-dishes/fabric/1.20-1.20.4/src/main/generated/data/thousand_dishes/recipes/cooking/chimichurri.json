@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"spice_route:parsley",
+		"spice_route:oregano",
+		"garden_patch:garlic",
+		"thousand_dishes:vinegar",
+		"#thousand_dishes:cooking_oils"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:chimichurri",
+		"count": 2
+	}
+}

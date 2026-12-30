@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"#thousand_dishes:pickling_shrimp",
+		"thousand_dishes:salt"
+	],
+	"time": 6000,
+	"result": {
+		"id": "thousand_dishes:salted_shrimp",
+		"count": 2
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:cooked_rice",
+		"thousand_dishes:daikon_sprouts",
+		"thousand_dishes:buckwheat_sprouts",
+		"thousand_dishes:gochujang",
+		"thousand_dishes:sesame_oil"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:sprout_bibimbap",
+		"count": 1
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"minecraft:milk_bucket"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:butter",
+		"count": 1
+	}
+}

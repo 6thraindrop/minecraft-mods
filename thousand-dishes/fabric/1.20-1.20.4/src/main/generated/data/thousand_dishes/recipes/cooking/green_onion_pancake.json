@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"garden_patch:green_onion",
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:green_onion_pancake",
+		"count": 1
+	}
+}

@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_seas:lobster",
+		"thousand_dishes:white_sauce",
+		"thousand_dishes:cheese",
+		"thousand_dishes:mustard",
+		"thousand_dishes:brandy"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:lobster_thermidor",
+		"count": 1
+	}
+}

@@ -1,0 +1,109 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "shared_soil:trellis"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "orchardist:grape_seeds",
+					"conditions": [
+						{
+							"condition": "minecraft:block_state_property",
+							"block": "orchardist:grape_crop",
+							"properties": {
+								"half": "lower"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "orchardist:grape",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 2,
+								"max": 4
+							}
+						}
+					],
+					"conditions": [
+						{
+							"condition": "minecraft:block_state_property",
+							"block": "orchardist:grape_crop",
+							"properties": {
+								"age": "7",
+								"half": "lower"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "orchardist:grape",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 2,
+								"max": 4
+							}
+						}
+					],
+					"conditions": [
+						{
+							"condition": "minecraft:all_of",
+							"terms": [
+								{
+									"condition": "minecraft:block_state_property",
+									"block": "orchardist:grape_crop",
+									"properties": {
+										"age": "7",
+										"half": "upper"
+									}
+								},
+								{
+									"condition": "minecraft:location_check",
+									"predicate": {
+										"block": {
+											"blocks": [
+												"orchardist:grape_crop"
+											],
+											"state": {
+												"half": "lower"
+											}
+										}
+									},
+									"offsetY": -1
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

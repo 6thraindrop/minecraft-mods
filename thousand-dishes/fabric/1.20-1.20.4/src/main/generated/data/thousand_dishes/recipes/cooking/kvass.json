@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"gain_grains:rye",
+		"minecraft:bread",
+		"minecraft:honey_bottle"
+	],
+	"time": 12000,
+	"result": {
+		"id": "thousand_dishes:kvass",
+		"count": 1
+	}
+}

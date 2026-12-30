@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"#thousand_dishes:shrimp",
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:shrimp_tempura",
+		"count": 1
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"#thousand_dishes:malts",
+		"gain_grains:rye",
+		"minecraft:honey_bottle"
+	],
+	"time": 24000,
+	"result": {
+		"id": "thousand_dishes:whisky",
+		"count": 1
+	}
+}

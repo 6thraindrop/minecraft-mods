@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"gain_grains:sesame"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:bagel",
+		"count": 1
+	}
+}

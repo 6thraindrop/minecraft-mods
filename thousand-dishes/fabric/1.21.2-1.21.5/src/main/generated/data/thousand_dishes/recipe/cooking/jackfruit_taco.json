@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"orchardist:jackfruit",
+		"gain_grains:corn",
+		"garden_patch:chili_pepper",
+		"orchardist:lime"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:jackfruit_taco",
+		"count": 1
+	}
+}

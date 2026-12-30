@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:beef_bones"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:bone_broth",
+		"count": 1
+	}
+}

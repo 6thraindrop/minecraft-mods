@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"spice_route:parsley",
+		"spice_route:mint",
+		"garden_patch:tomato",
+		"orchardist:lemon"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:tabbouleh",
+		"count": 1
+	}
+}

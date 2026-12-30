@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:sea_cucumber"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_sea_cucumber"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

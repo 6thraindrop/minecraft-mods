@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"SSS",
+		" P "
+	],
+	"key": {
+		"S": "minecraft:string",
+		"P": "#minecraft:planks"
+	},
+	"result": {
+		"count": 3,
+		"id": "bountiful_seas:seaweed_rope"
+	}
+}

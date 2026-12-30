@@ -1,0 +1,20 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"garden_patch:tomato"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:tomato_juice",
+		"count": 1
+	}
+}

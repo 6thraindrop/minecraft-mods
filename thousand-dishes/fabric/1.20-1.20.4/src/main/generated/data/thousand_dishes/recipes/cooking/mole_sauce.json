@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"minecraft:cocoa_beans",
+		"garden_patch:chili_pepper",
+		"gain_grains:peanut",
+		"spice_route:cinnamon"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:mole_sauce",
+		"count": 2
+	}
+}

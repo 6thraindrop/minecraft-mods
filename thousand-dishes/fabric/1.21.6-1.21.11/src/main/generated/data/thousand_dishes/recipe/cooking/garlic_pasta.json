@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"garden_patch:garlic",
+		"garden_patch:chili_pepper",
+		"#thousand_dishes:cooking_oils"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:garlic_pasta",
+		"count": 1
+	}
+}

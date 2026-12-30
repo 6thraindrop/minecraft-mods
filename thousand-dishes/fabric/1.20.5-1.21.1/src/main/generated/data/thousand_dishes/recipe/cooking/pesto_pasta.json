@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"thousand_dishes:cheese",
+		"thousand_dishes:basil_pesto"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:pesto_pasta",
+		"count": 1
+	}
+}

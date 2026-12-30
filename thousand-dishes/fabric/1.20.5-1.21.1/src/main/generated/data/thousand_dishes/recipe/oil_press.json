@@ -1,0 +1,25 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"PIP",
+		"PCP",
+		"SSS"
+	],
+	"key": {
+		"P": {
+			"tag": "minecraft:planks"
+		},
+		"I": {
+			"item": "minecraft:iron_ingot"
+		},
+		"C": {
+			"item": "minecraft:copper_ingot"
+		},
+		"S": {
+			"tag": "minecraft:stone_crafting_materials"
+		}
+	},
+	"result": {
+		"id": "thousand_dishes:oil_press"
+	}
+}

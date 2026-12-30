@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:wheat_flour",
+		"garden_patch:ginger",
+		"spice_route:cinnamon",
+		"minecraft:honey_bottle"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:gingerbread_man",
+		"count": 1
+	}
+}

@@ -1,0 +1,288 @@
+{
+	"trades": {
+		"shared_soil:farmer/cold/2": [
+			{
+				"wants": "fungi_folk:matsutake",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:matsutake_spawn",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/3": [
+			{
+				"wants": "fungi_folk:enoki",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:enoki_spawn",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/4": [
+			{
+				"wants": "fungi_folk:neungi",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:neungi_spawn",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/1": [
+			{
+				"wants": "fungi_folk:shiitake",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:shiitake_spawn",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "fungi_folk:button_mushroom",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:button_mushroom_spawn",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/2": [
+			{
+				"wants": "fungi_folk:oyster_mushroom",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:oyster_mushroom_spawn",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "fungi_folk:truffle",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:truffle_spawn",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/3": [
+			{
+				"wants": "fungi_folk:king_oyster_mushroom",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:king_oyster_mushroom_spawn",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/4": [
+			{
+				"wants": "fungi_folk:reishi",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:reishi_spawn",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/5": [
+			{
+				"wants": "fungi_folk:lions_mane",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:lions_mane_spawn",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/wet/1": [
+			{
+				"wants": "fungi_folk:wood_ear",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:wood_ear_spawn",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:wandering_trader": [
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:shiitake_spawn",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:matsutake_spawn",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:oyster_mushroom_spawn",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:enoki_spawn",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:king_oyster_mushroom_spawn",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:wood_ear_spawn",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:reishi_spawn",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:lions_mane_spawn",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:button_mushroom_spawn",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:truffle_spawn",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "fungi_folk:neungi_spawn",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			}
+		]
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"garden_patch:tomato"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:tomato_sauce",
+		"count": 2
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:arctic_char"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_arctic_char"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

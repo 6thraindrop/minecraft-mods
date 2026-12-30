@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "thousand_dishes:salt_block"
+		}
+	],
+	"result": {
+		"id": "thousand_dishes:salt",
+		"count": 9
+	}
+}

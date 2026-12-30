@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"gain_grains:buckwheat",
+		"#minecraft:eggs",
+		"thousand_dishes:cheese",
+		"thousand_dishes:buckwheat_sprouts"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:buckwheat_galette",
+		"count": 1
+	}
+}

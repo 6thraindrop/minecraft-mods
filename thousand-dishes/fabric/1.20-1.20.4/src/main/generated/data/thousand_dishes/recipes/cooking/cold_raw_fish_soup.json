@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"#thousand_dishes:fish",
+		"garden_patch:cucumber",
+		"thousand_dishes:gochujang",
+		"thousand_dishes:vinegar",
+		"minecraft:snowball"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:cold_raw_fish_soup",
+		"count": 1
+	}
+}

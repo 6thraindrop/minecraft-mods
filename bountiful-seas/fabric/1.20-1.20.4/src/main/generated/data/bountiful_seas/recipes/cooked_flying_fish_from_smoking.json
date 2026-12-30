@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:flying_fish"
+	},
+	"result": "bountiful_seas:cooked_flying_fish",
+	"experience": 0.35,
+	"cookingtime": 100
+}

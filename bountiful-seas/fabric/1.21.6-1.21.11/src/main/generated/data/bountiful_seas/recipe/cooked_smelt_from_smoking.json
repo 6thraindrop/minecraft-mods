@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": "bountiful_seas:smelt",
+	"result": {
+		"id": "bountiful_seas:cooked_smelt"
+	},
+	"experience": 0.35,
+	"cookingtime": 100
+}

@@ -1,0 +1,12 @@
+{
+	"values": [
+		{
+			"id": "bountiful_seas:dried_paste_shrimp",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:dried_krill",
+			"required": false
+		}
+	]
+}

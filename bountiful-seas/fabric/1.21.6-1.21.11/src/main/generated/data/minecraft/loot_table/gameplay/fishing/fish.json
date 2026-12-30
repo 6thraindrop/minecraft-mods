@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:fishing",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:dynamic",
+					"name": "bountiful_seas:local_fish"
+				}
+			]
+		}
+	],
+	"random_sequence": "minecraft:gameplay/fishing/fish"
+}

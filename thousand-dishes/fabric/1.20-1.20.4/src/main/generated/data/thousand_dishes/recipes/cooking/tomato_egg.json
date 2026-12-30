@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"garden_patch:tomato",
+		"#minecraft:eggs",
+		"#thousand_dishes:neutral_oils"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:tomato_egg",
+		"count": 1
+	}
+}

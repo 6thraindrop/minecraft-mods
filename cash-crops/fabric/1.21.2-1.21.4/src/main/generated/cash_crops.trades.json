@@ -1,0 +1,214 @@
+{
+	"trades": {
+		"shared_soil:farmer/cold/5": [
+			{
+				"wants": "cash_crops:sugar_beet",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:sugar_beet_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/1": [
+			{
+				"wants": "cash_crops:cotton",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:cotton_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/5": [
+			{
+				"wants": "cash_crops:stevia",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:stevia_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/3": [
+			{
+				"wants": "cash_crops:rapeseed",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:rapeseed",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/4": [
+			{
+				"wants": "cash_crops:flax",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:flax_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/5": [
+			{
+				"wants": "cash_crops:indigo",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:indigo_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/wet/2": [
+			{
+				"wants": "cash_crops:ramie",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:ramie_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/wet/3": [
+			{
+				"wants": "cash_crops:jute",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:jute_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:wandering_trader": [
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:rapeseed",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:cotton_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:flax_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:ramie_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:indigo_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:sugar_beet_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:jute_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "cash_crops:stevia_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			}
+		]
+	}
+}

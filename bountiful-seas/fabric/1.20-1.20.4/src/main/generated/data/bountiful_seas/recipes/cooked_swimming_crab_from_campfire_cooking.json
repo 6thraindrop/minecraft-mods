@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:swimming_crab"
+	},
+	"result": "bountiful_seas:cooked_swimming_crab",
+	"experience": 0.35,
+	"cookingtime": 600
+}

@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:rye_bread",
+		"#thousand_dishes:beef_cuts",
+		"thousand_dishes:pickles",
+		"garden_patch:onion"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:smorrebrod",
+		"count": 1
+	}
+}

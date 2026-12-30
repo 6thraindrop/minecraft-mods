@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"orchardist:almond",
+		"thousand_dishes:wheat_flour",
+		"thousand_dishes:butter",
+		"thousand_dishes:meringue"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:financier",
+		"count": 1
+	}
+}

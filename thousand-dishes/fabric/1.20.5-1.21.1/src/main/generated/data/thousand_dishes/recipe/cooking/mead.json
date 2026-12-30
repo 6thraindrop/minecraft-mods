@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"minecraft:honey_bottle",
+		"spice_route:rosemary"
+	],
+	"time": 18000,
+	"result": {
+		"id": "thousand_dishes:mead",
+		"count": 1
+	}
+}

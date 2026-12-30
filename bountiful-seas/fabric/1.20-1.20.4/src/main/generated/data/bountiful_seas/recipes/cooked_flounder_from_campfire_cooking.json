@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:flounder"
+	},
+	"result": "bountiful_seas:cooked_flounder",
+	"experience": 0.35,
+	"cookingtime": 600
+}

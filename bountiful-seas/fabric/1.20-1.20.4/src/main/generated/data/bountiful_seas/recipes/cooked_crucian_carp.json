@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:crucian_carp"
+	},
+	"result": "bountiful_seas:cooked_crucian_carp",
+	"experience": 0.35,
+	"cookingtime": 200
+}

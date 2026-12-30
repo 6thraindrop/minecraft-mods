@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:ground_meat",
+		"thousand_dishes:tripe",
+		"thousand_dishes:salt"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:sausage",
+		"count": 1
+	}
+}

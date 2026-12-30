@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"#thousand_dishes:berries",
+		"thousand_dishes:butter"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:berry_sandwich",
+		"count": 1
+	}
+}

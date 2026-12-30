@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:fish_cake",
+		"#thousand_dishes:sea_lettuce",
+		"thousand_dishes:wheat_flour"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:seaweed_fish_cake",
+		"count": 1
+	}
+}

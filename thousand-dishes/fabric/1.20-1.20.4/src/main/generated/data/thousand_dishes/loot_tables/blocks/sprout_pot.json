@@ -1,0 +1,269 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "thousand_dishes:sprout_pot"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"name": "thousand_dishes:sprout_pot/soybean",
+					"expand": true,
+					"type": "minecraft:tag",
+					"conditions": [
+						{
+							"condition": "minecraft:block_state_property",
+							"block": "thousand_dishes:sprout_pot",
+							"properties": {
+								"seed": "soybean",
+								"growth": {
+									"max": "2"
+								}
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "thousand_dishes:soybean_sprouts",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 4,
+								"max": 6
+							}
+						}
+					],
+					"conditions": [
+						{
+							"condition": "minecraft:block_state_property",
+							"block": "thousand_dishes:sprout_pot",
+							"properties": {
+								"seed": "soybean",
+								"growth": "3"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"name": "thousand_dishes:sprout_pot/mung_bean",
+					"expand": true,
+					"type": "minecraft:tag",
+					"conditions": [
+						{
+							"condition": "minecraft:block_state_property",
+							"block": "thousand_dishes:sprout_pot",
+							"properties": {
+								"seed": "mung_bean",
+								"growth": {
+									"max": "2"
+								}
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "thousand_dishes:mung_bean_sprouts",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 4,
+								"max": 6
+							}
+						}
+					],
+					"conditions": [
+						{
+							"condition": "minecraft:block_state_property",
+							"block": "thousand_dishes:sprout_pot",
+							"properties": {
+								"seed": "mung_bean",
+								"growth": "3"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"name": "thousand_dishes:sprout_pot/barley",
+					"expand": true,
+					"type": "minecraft:tag",
+					"conditions": [
+						{
+							"condition": "minecraft:block_state_property",
+							"block": "thousand_dishes:sprout_pot",
+							"properties": {
+								"seed": "barley",
+								"growth": {
+									"max": "2"
+								}
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "thousand_dishes:barley_malt",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 2,
+								"max": 3
+							}
+						}
+					],
+					"conditions": [
+						{
+							"condition": "minecraft:block_state_property",
+							"block": "thousand_dishes:sprout_pot",
+							"properties": {
+								"seed": "barley",
+								"growth": "3"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"name": "thousand_dishes:sprout_pot/daikon",
+					"expand": true,
+					"type": "minecraft:tag",
+					"conditions": [
+						{
+							"condition": "minecraft:block_state_property",
+							"block": "thousand_dishes:sprout_pot",
+							"properties": {
+								"seed": "daikon",
+								"growth": {
+									"max": "2"
+								}
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "thousand_dishes:daikon_sprouts",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 4,
+								"max": 6
+							}
+						}
+					],
+					"conditions": [
+						{
+							"condition": "minecraft:block_state_property",
+							"block": "thousand_dishes:sprout_pot",
+							"properties": {
+								"seed": "daikon",
+								"growth": "3"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"name": "thousand_dishes:sprout_pot/buckwheat",
+					"expand": true,
+					"type": "minecraft:tag",
+					"conditions": [
+						{
+							"condition": "minecraft:block_state_property",
+							"block": "thousand_dishes:sprout_pot",
+							"properties": {
+								"seed": "buckwheat",
+								"growth": {
+									"max": "2"
+								}
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "thousand_dishes:buckwheat_sprouts",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 4,
+								"max": 6
+							}
+						}
+					],
+					"conditions": [
+						{
+							"condition": "minecraft:block_state_property",
+							"block": "thousand_dishes:sprout_pot",
+							"properties": {
+								"seed": "buckwheat",
+								"growth": "3"
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

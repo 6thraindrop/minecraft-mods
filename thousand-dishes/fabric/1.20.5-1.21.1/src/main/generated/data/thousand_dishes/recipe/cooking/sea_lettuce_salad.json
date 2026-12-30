@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"#thousand_dishes:sea_lettuce",
+		"garden_patch:daikon",
+		"thousand_dishes:vinegar"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:sea_lettuce_salad",
+		"count": 1
+	}
+}

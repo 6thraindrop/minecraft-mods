@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"orchardist:almond",
+		"minecraft:honey_bottle"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:almond_milk",
+		"count": 1
+	}
+}

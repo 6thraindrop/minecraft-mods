@@ -1,0 +1,42 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"#thousand_dishes:shrimp",
+		"thousand_dishes:rice_flour",
+		"garden_patch:lettuce",
+		"spice_route:mint",
+		"garden_patch:cucumber"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:shrimp_summer_roll",
+		"count": 1
+	}
+}

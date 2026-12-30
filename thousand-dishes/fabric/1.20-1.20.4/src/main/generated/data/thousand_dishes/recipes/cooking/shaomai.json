@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:ground_meat",
+		"#thousand_dishes:shrimp",
+		"fungi_folk:shiitake"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:shaomai",
+		"count": 1
+	}
+}

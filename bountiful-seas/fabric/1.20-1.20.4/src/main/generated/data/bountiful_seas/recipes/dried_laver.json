@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:laver"
+	},
+	"result": "bountiful_seas:dried_laver",
+	"experience": 0.1,
+	"cookingtime": 200
+}

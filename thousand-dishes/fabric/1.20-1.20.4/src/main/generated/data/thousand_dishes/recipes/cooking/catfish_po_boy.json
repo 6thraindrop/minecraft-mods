@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_seas:catfish",
+		"minecraft:bread",
+		"gain_grains:corn",
+		"thousand_dishes:mayonnaise",
+		"garden_patch:lettuce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:catfish_po_boy",
+		"count": 1
+	}
+}

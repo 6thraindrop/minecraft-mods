@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:flounder"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_flounder"
+	},
+	"experience": 0.35,
+	"cookingtime": 100
+}

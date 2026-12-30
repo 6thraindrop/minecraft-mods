@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:ground_meat",
+		"#thousand_dishes:mushrooms",
+		"garden_patch:onion",
+		"thousand_dishes:worcestershire_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:salisbury_steak",
+		"count": 1
+	}
+}

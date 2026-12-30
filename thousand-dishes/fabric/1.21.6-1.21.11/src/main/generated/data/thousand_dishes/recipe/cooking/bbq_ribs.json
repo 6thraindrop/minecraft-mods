@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"#thousand_dishes:pork_cuts",
+		"minecraft:honey_bottle",
+		"thousand_dishes:bbq_sauce"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:bbq_ribs",
+		"count": 1
+	}
+}

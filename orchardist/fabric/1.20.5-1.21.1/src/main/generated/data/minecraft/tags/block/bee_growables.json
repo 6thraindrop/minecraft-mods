@@ -1,0 +1,16 @@
+{
+	"values": [
+		"orchardist:strawberry_crop",
+		"orchardist:blueberry_crop",
+		"orchardist:raspberry_crop",
+		"orchardist:cranberry_crop",
+		"orchardist:grape_crop",
+		"orchardist:muskmelon_crop",
+		"orchardist:kiwi_crop",
+		"orchardist:pineapple_crop",
+		"orchardist:passion_fruit_crop",
+		"orchardist:dragon_fruit_crop",
+		"orchardist:blackberry_crop",
+		"orchardist:green_grape_crop"
+	]
+}

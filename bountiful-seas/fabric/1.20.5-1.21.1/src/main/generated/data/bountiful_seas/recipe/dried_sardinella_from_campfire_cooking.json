@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:sardinella"
+	},
+	"result": {
+		"id": "bountiful_seas:dried_sardinella"
+	},
+	"experience": 0.35,
+	"cookingtime": 600
+}

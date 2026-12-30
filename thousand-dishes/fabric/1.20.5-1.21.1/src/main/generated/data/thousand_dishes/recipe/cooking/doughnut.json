@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"minecraft:sugar"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:doughnut",
+		"count": 1
+	}
+}

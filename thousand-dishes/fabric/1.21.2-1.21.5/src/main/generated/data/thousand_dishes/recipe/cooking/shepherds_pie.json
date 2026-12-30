@@ -1,0 +1,15 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"#thousand_dishes:lamb_cuts",
+		"minecraft:potato",
+		"minecraft:carrot",
+		"thousand_dishes:butter"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:shepherds_pie",
+		"count": 1
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "string",
+	"ingredients": [
+		{
+			"item": "cash_crops:cotton"
+		}
+	],
+	"result": {
+		"id": "minecraft:string"
+	}
+}

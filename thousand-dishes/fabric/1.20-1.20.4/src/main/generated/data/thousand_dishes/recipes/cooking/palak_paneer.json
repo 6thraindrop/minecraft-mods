@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"garden_patch:spinach",
+		"thousand_dishes:cheese",
+		"garden_patch:garlic",
+		"thousand_dishes:garam_masala"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:palak_paneer",
+		"count": 1
+	}
+}

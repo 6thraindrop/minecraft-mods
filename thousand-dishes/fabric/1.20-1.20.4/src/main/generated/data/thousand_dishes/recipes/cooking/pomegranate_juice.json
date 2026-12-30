@@ -1,0 +1,20 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"orchardist:pomegranate"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:pomegranate_juice",
+		"count": 1
+	}
+}

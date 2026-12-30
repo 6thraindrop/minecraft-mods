@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_seas:mitten_crab",
+		"garden_patch:ginger",
+		"thousand_dishes:vinegar"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:steamed_mitten_crab",
+		"count": 1
+	}
+}

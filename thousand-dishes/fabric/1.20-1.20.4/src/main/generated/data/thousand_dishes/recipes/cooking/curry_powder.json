@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"spice_route:turmeric",
+		"spice_route:cumin",
+		"spice_route:cilantro"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:curry_powder",
+		"count": 2
+	}
+}

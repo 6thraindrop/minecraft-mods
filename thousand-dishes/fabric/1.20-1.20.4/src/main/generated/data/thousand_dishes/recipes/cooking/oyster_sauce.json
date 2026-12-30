@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_seas:oyster",
+		"thousand_dishes:soy_sauce",
+		"minecraft:sugar",
+		"thousand_dishes:salt",
+		"thousand_dishes:starch"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:oyster_sauce",
+		"count": 2
+	}
+}

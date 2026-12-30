@@ -1,0 +1,43 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:not",
+			"value": {
+				"condition": "fabric:and",
+				"values": [
+					{
+						"condition": "fabric:any_mod_loaded",
+						"values": [
+							"gain_grains"
+						]
+					},
+					{
+						"condition": "fabric:any_mod_loaded",
+						"values": [
+							"garden_patch"
+						]
+					}
+				]
+			}
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"thousand_dishes:chili_powder",
+		"minecraft:wheat",
+		"minecraft:honey_bottle",
+		"thousand_dishes:salt"
+	],
+	"time": 6000,
+	"result": {
+		"id": "thousand_dishes:gochujang",
+		"count": 2
+	}
+}

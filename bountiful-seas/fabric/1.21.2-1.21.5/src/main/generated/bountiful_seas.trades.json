@@ -1,0 +1,660 @@
+{
+	"sets": {
+		"bountiful_seas:fisherman/1": {
+			"trades": "bountiful_seas:fisherman/1",
+			"amount": 2
+		},
+		"bountiful_seas:fisherman/2": {
+			"trades": "bountiful_seas:fisherman/2",
+			"amount": 2
+		},
+		"bountiful_seas:fisherman/3": {
+			"trades": "bountiful_seas:fisherman/3",
+			"amount": 2
+		},
+		"bountiful_seas:fisherman/4": {
+			"trades": "bountiful_seas:fisherman/4",
+			"amount": 2
+		},
+		"bountiful_seas:fisherman/5": {
+			"trades": "bountiful_seas:fisherman/5",
+			"amount": 2
+		}
+	},
+	"trades": {
+		"bountiful_seas:fisherman/1": [
+			{
+				"wants": "bountiful_seas:mackerel",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:flying_fish",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:pollock",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:hairtail",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:carp",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:smelt",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:piranha",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:masu_salmon",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:cave_loach",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:webfoot_octopus",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:clam",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:oyster",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:cockle",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:pond_snail",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:sardine",
+				"wants_count": 30,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:saury",
+				"wants_count": 30,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "bountiful_seas:paste_shrimp",
+				"wants_count": 30,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			}
+		],
+		"bountiful_seas:fisherman/2": [
+			{
+				"wants": "bountiful_seas:horse_mackerel",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:herring",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:capelin",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:sweetfish",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:crucian_carp",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:loach",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:tilapia",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:blind_cavefish",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:squid",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:shrimp",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:freshwater_prawn",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:mussel",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:freshwater_clam",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:anchovy",
+				"wants_count": 30,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:sand_lance",
+				"wants_count": 30,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			},
+			{
+				"wants": "bountiful_seas:krill",
+				"wants_count": 30,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 10
+			}
+		],
+		"bountiful_seas:fisherman/3": [
+			{
+				"wants": "bountiful_seas:red_seabream",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			},
+			{
+				"wants": "bountiful_seas:mahi_mahi",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			},
+			{
+				"wants": "bountiful_seas:monkfish",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			},
+			{
+				"wants": "bountiful_seas:eel",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			},
+			{
+				"wants": "bountiful_seas:largemouth_bass",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			},
+			{
+				"wants": "bountiful_seas:arowana",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			},
+			{
+				"wants": "bountiful_seas:cave_sculpin",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			},
+			{
+				"wants": "bountiful_seas:long_arm_octopus",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			},
+			{
+				"wants": "bountiful_seas:octopus",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			},
+			{
+				"wants": "bountiful_seas:swimming_crab",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			},
+			{
+				"wants": "bountiful_seas:mitten_crab",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			},
+			{
+				"wants": "bountiful_seas:turban_shell",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			},
+			{
+				"wants": "bountiful_seas:sea_cucumber",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			},
+			{
+				"wants": "bountiful_seas:gizzard_shad",
+				"wants_count": 16,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 20
+			}
+		],
+		"bountiful_seas:fisherman/4": [
+			{
+				"wants": "bountiful_seas:rockfish",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:arctic_char",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:tuna",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:trout",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:catfish",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:cave_catfish",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:cuttlefish",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:crab",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:crayfish",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:mantis_shrimp",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:scallop",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:sea_urchin",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:sea_squirt",
+				"wants_count": 8,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:sardinella",
+				"wants_count": 16,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			}
+		],
+		"bountiful_seas:fisherman/5": [
+			{
+				"wants": "bountiful_seas:flounder",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:longtooth_grouper",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:halibut",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:toothfish",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:blue_marlin",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:oarfish",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:mandarin_fish",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:sturgeon",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:northern_pike",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:snakehead",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:arapaima",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:lenok",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:olm",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:lobster",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:snow_crab",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:spiny_lobster",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			},
+			{
+				"wants": "bountiful_seas:abalone",
+				"wants_count": 2,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 30
+			}
+		]
+	}
+}

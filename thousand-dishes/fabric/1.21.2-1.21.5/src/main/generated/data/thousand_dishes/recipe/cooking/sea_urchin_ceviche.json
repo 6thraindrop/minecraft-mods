@@ -1,0 +1,41 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_seas:sea_urchin",
+		"orchardist:lemon",
+		"garden_patch:onion",
+		"spice_route:cilantro"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:sea_urchin_ceviche",
+		"count": 1
+	}
+}

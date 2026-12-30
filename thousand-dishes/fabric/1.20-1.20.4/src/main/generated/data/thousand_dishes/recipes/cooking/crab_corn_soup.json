@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:crabs",
+		"gain_grains:corn",
+		"#minecraft:eggs",
+		"thousand_dishes:starch"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:crab_corn_soup",
+		"count": 1
+	}
+}

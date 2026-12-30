@@ -1,0 +1,20 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"gain_grains:rice"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:cooked_rice",
+		"count": 1
+	}
+}

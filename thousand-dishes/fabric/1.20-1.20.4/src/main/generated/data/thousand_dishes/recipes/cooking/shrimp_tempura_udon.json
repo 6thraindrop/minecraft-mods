@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"thousand_dishes:shrimp_tempura",
+		"thousand_dishes:tsuyu",
+		"garden_patch:green_onion"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:shrimp_tempura_udon",
+		"count": 1
+	}
+}

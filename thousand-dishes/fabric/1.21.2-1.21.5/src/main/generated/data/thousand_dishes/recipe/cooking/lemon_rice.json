@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:cooked_rice",
+		"orchardist:lemon",
+		"gain_grains:peanut",
+		"spice_route:turmeric"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:lemon_rice",
+		"count": 1
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "sugar",
+	"ingredients": [
+		{
+			"item": "cash_crops:sugar_beet"
+		}
+	],
+	"result": {
+		"id": "minecraft:sugar"
+	}
+}

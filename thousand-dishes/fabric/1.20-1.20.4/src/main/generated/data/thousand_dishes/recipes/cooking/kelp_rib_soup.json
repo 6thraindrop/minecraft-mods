@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"minecraft:kelp",
+		"#thousand_dishes:pork_cuts",
+		"garden_patch:ginger"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:kelp_rib_soup",
+		"count": 1
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"pattern": [
+		"  I",
+		" IS",
+		"# S"
+	],
+	"key": {
+		"#": {
+			"item": "minecraft:stick"
+		},
+		"I": {
+			"item": "minecraft:diamond"
+		},
+		"S": {
+			"item": "minecraft:string"
+		}
+	},
+	"result": {
+		"item": "bountiful_seas:diamond_fishing_rod",
+		"count": 1
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"values": [
+		"minecraft:wheat",
+		{
+			"id": "gain_grains:barley",
+			"required": false
+		},
+		{
+			"id": "gain_grains:rye",
+			"required": false
+		},
+		{
+			"id": "gain_grains:oat",
+			"required": false
+		}
+	]
+}

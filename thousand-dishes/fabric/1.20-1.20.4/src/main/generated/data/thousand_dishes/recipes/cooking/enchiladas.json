@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"gain_grains:corn",
+		"#thousand_dishes:chicken_cuts",
+		"thousand_dishes:cheese",
+		"thousand_dishes:salsa"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:enchiladas",
+		"count": 1
+	}
+}

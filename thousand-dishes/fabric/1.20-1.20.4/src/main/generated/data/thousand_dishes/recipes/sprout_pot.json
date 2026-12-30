@@ -1,0 +1,25 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains",
+				"garden_patch"
+			]
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"B B",
+		"BBB"
+	],
+	"key": {
+		"B": {
+			"item": "minecraft:brick"
+		}
+	},
+	"result": {
+		"item": "thousand_dishes:sprout_pot",
+		"count": 1
+	}
+}

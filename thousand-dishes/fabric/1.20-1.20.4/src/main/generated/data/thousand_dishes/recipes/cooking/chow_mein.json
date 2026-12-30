@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"garden_patch:cabbage",
+		"garden_patch:bok_choy",
+		"#thousand_dishes:stir_fry_sauces"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:chow_mein",
+		"count": 1
+	}
+}

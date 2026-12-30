@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:fish_cake",
+		"thousand_dishes:soy_sauce",
+		"garden_patch:onion",
+		"#thousand_dishes:neutral_oils"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:stir_fried_fish_cake",
+		"count": 1
+	}
+}

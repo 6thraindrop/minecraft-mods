@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:berry_jam"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:berliner",
+		"count": 1
+	}
+}

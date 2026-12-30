@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:kelp",
+		"garden_patch:garlic",
+		"thousand_dishes:chili_oil",
+		"thousand_dishes:vinegar"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:spicy_kelp_salad",
+		"count": 1
+	}
+}

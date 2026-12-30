@@ -1,0 +1,170 @@
+{
+	"sets": {
+		"shared_soil:farmer/desert/1": {
+			"trades": "shared_soil:farmer/dry/1",
+			"amount": 4
+		},
+		"shared_soil:farmer/desert/2": {
+			"trades": "shared_soil:farmer/dry/2",
+			"amount": 4
+		},
+		"shared_soil:farmer/desert/3": {
+			"trades": "shared_soil:farmer/dry/3",
+			"amount": 4
+		},
+		"shared_soil:farmer/desert/4": {
+			"trades": "shared_soil:farmer/dry/4",
+			"amount": 4
+		},
+		"shared_soil:farmer/desert/5": {
+			"trades": "shared_soil:farmer/dry/5",
+			"amount": 4
+		},
+		"shared_soil:farmer/jungle/1": {
+			"trades": "shared_soil:farmer/hot/1",
+			"amount": 4
+		},
+		"shared_soil:farmer/jungle/2": {
+			"trades": "shared_soil:farmer/hot/2",
+			"amount": 4
+		},
+		"shared_soil:farmer/jungle/3": {
+			"trades": "shared_soil:farmer/hot/3",
+			"amount": 4
+		},
+		"shared_soil:farmer/jungle/4": {
+			"trades": "shared_soil:farmer/hot/4",
+			"amount": 4
+		},
+		"shared_soil:farmer/jungle/5": {
+			"trades": "shared_soil:farmer/hot/5",
+			"amount": 4
+		},
+		"shared_soil:farmer/plains/1": {
+			"trades": "shared_soil:farmer/temperate/1",
+			"amount": 4
+		},
+		"shared_soil:farmer/plains/2": {
+			"trades": "shared_soil:farmer/temperate/2",
+			"amount": 4
+		},
+		"shared_soil:farmer/plains/3": {
+			"trades": "shared_soil:farmer/temperate/3",
+			"amount": 4
+		},
+		"shared_soil:farmer/plains/4": {
+			"trades": "shared_soil:farmer/temperate/4",
+			"amount": 4
+		},
+		"shared_soil:farmer/plains/5": {
+			"trades": "shared_soil:farmer/temperate/5",
+			"amount": 4
+		},
+		"shared_soil:farmer/savanna/1": {
+			"trades": "shared_soil:farmer/savanna/1",
+			"amount": 4
+		},
+		"shared_soil:farmer/savanna/2": {
+			"trades": "shared_soil:farmer/savanna/2",
+			"amount": 4
+		},
+		"shared_soil:farmer/savanna/3": {
+			"trades": "shared_soil:farmer/savanna/3",
+			"amount": 4
+		},
+		"shared_soil:farmer/savanna/4": {
+			"trades": "shared_soil:farmer/savanna/4",
+			"amount": 4
+		},
+		"shared_soil:farmer/savanna/5": {
+			"trades": "shared_soil:farmer/savanna/5",
+			"amount": 4
+		},
+		"shared_soil:farmer/snow/1": {
+			"trades": "shared_soil:farmer/cold/1",
+			"amount": 4
+		},
+		"shared_soil:farmer/snow/2": {
+			"trades": "shared_soil:farmer/cold/2",
+			"amount": 4
+		},
+		"shared_soil:farmer/snow/3": {
+			"trades": "shared_soil:farmer/cold/3",
+			"amount": 4
+		},
+		"shared_soil:farmer/snow/4": {
+			"trades": "shared_soil:farmer/cold/4",
+			"amount": 4
+		},
+		"shared_soil:farmer/snow/5": {
+			"trades": "shared_soil:farmer/cold/5",
+			"amount": 4
+		},
+		"shared_soil:farmer/swamp/1": {
+			"trades": "shared_soil:farmer/wet/1",
+			"amount": 4
+		},
+		"shared_soil:farmer/swamp/2": {
+			"trades": "shared_soil:farmer/wet/2",
+			"amount": 4
+		},
+		"shared_soil:farmer/swamp/3": {
+			"trades": "shared_soil:farmer/wet/3",
+			"amount": 4
+		},
+		"shared_soil:farmer/swamp/4": {
+			"trades": "shared_soil:farmer/wet/4",
+			"amount": 4
+		},
+		"shared_soil:farmer/swamp/5": {
+			"trades": "shared_soil:farmer/wet/5",
+			"amount": 4
+		},
+		"shared_soil:farmer/taiga/1": {
+			"trades": "shared_soil:farmer/cold/1",
+			"amount": 4
+		},
+		"shared_soil:farmer/taiga/2": {
+			"trades": "shared_soil:farmer/cold/2",
+			"amount": 4
+		},
+		"shared_soil:farmer/taiga/3": {
+			"trades": "shared_soil:farmer/cold/3",
+			"amount": 4
+		},
+		"shared_soil:farmer/taiga/4": {
+			"trades": "shared_soil:farmer/cold/4",
+			"amount": 4
+		},
+		"shared_soil:farmer/taiga/5": {
+			"trades": "shared_soil:farmer/cold/5",
+			"amount": 4
+		},
+		"shared_soil:wandering_trader": {
+			"trades": "shared_soil:wandering_trader",
+			"amount": 3
+		}
+	},
+	"trades": {
+		"shared_soil:farmer/savanna/1": [
+			"#shared_soil:farmer/hot/1",
+			"#shared_soil:farmer/dry/1"
+		],
+		"shared_soil:farmer/savanna/2": [
+			"#shared_soil:farmer/hot/2",
+			"#shared_soil:farmer/dry/2"
+		],
+		"shared_soil:farmer/savanna/3": [
+			"#shared_soil:farmer/hot/3",
+			"#shared_soil:farmer/dry/3"
+		],
+		"shared_soil:farmer/savanna/4": [
+			"#shared_soil:farmer/hot/4",
+			"#shared_soil:farmer/dry/4"
+		],
+		"shared_soil:farmer/savanna/5": [
+			"#shared_soil:farmer/hot/5",
+			"#shared_soil:farmer/dry/5"
+		]
+	}
+}

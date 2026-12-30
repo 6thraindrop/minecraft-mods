@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"cash_crops"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"cash_crops:jute",
+		"#thousand_dishes:chicken_cuts",
+		"garden_patch:garlic",
+		"spice_route:cilantro"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:molokhia",
+		"count": 1
+	}
+}

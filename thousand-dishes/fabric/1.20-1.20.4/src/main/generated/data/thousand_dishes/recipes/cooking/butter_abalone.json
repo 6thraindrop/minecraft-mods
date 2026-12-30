@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_seas:abalone",
+		"thousand_dishes:butter",
+		"garden_patch:garlic"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:butter_abalone",
+		"count": 1
+	}
+}

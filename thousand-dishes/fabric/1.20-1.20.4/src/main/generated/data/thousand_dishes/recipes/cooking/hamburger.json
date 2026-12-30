@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"#thousand_dishes:beef_cuts",
+		"garden_patch:lettuce",
+		"thousand_dishes:cheese",
+		"thousand_dishes:ketchup"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:hamburger",
+		"count": 1
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"gain_grains:rice",
+		"#thousand_dishes:chicken_cuts",
+		"garden_patch:bell_pepper",
+		"garden_patch:celery",
+		"garden_patch:onion"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:jambalaya",
+		"count": 1
+	}
+}

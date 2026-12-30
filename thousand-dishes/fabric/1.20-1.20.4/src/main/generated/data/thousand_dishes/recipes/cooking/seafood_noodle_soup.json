@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"#thousand_dishes:seafood",
+		"thousand_dishes:chili_oil",
+		"garden_patch:onion",
+		"garden_patch:napa_cabbage"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:seafood_noodle_soup",
+		"count": 1
+	}
+}

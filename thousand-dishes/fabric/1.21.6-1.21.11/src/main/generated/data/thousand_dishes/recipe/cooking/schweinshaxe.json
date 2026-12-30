@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:pig_trotter",
+		"thousand_dishes:beer",
+		"thousand_dishes:sauerkraut",
+		"thousand_dishes:salt"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:schweinshaxe",
+		"count": 1
+	}
+}

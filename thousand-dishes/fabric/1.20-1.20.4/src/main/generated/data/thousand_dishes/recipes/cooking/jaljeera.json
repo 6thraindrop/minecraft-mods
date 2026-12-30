@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"orchardist:tamarind",
+		"spice_route:mint",
+		"spice_route:cumin"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:jaljeera",
+		"count": 1
+	}
+}

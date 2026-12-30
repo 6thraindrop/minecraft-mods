@@ -1,0 +1,27 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"garden_patch:jerusalem_artichoke",
+		"spice_route:rosemary"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:roasted_sunchoke",
+		"count": 1
+	}
+}

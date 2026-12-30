@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"#thousand_dishes:fish",
+		"thousand_dishes:starch"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:fish_cake",
+		"count": 1
+	}
+}

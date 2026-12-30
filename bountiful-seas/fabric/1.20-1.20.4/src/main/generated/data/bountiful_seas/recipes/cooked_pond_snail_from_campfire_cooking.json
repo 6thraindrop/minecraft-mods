@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:pond_snail"
+	},
+	"result": "bountiful_seas:cooked_pond_snail",
+	"experience": 0.35,
+	"cookingtime": 600
+}

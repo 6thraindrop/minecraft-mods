@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "shared_soil",
+	"version": "${version}",
+	"name": "Shared Soil",
+	"description": "Growing code shared by the crop mods. It comes inside each of them.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": { "main": ["bountifulcrops.core.BountifulCore"], "client": ["bountifulcrops.core.BountifulCoreClient"] },
+	"mixins": ["shared_soil.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*"
+	},
+	"custom": { "modmenu": { "badges": ["library"] } }
+}

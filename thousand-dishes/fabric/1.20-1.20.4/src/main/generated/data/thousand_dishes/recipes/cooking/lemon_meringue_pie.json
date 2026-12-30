@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"orchardist:lemon",
+		"thousand_dishes:custard",
+		"thousand_dishes:meringue"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:lemon_meringue_pie",
+		"count": 1
+	}
+}

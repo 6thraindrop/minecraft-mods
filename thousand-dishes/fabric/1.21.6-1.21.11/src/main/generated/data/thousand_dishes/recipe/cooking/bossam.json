@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:pork_belly",
+		"thousand_dishes:napa_kimchi",
+		"thousand_dishes:salted_shrimp"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:bossam",
+		"count": 1
+	}
+}

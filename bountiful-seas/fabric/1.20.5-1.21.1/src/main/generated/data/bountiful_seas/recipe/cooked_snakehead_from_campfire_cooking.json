@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:snakehead"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_snakehead"
+	},
+	"experience": 0.35,
+	"cookingtime": 600
+}

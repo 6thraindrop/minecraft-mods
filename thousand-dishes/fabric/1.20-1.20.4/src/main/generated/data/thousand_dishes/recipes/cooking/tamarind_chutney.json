@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"orchardist:tamarind",
+		"minecraft:sugar",
+		"spice_route:cumin"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:tamarind_chutney",
+		"count": 2
+	}
+}

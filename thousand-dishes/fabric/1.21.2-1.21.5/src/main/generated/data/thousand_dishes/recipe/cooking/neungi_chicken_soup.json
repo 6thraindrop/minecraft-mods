@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:chicken_cuts",
+		"fungi_folk:neungi",
+		"garden_patch:garlic",
+		"gain_grains:rice"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:neungi_chicken_soup",
+		"count": 1
+	}
+}

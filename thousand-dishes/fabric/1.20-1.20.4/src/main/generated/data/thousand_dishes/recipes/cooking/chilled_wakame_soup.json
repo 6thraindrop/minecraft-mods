@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"#thousand_dishes:wakame",
+		"garden_patch:cucumber",
+		"thousand_dishes:vinegar",
+		"minecraft:snowball"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:chilled_wakame_soup",
+		"count": 1
+	}
+}

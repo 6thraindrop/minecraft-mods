@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains",
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"garden_patch:kale",
+		"minecraft:apple",
+		"#thousand_dishes:nuts"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:kale_apple_salad",
+		"count": 1
+	}
+}

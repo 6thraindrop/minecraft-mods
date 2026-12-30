@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_seas:dried_laver",
+		"thousand_dishes:glass_noodles",
+		"thousand_dishes:wheat_flour"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:gimmari",
+		"count": 1
+	}
+}

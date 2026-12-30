@@ -1,0 +1,41 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_seas:lobster",
+		"thousand_dishes:herb_butter",
+		"orchardist:lemon",
+		"garden_patch:garlic"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:butter_lobster",
+		"count": 1
+	}
+}

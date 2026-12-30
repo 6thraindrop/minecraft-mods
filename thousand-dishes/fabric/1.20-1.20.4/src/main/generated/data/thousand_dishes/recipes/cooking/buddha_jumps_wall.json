@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"bountiful_seas:abalone",
+		"bountiful_seas:sea_cucumber",
+		"bountiful_seas:scallop",
+		"fungi_folk:shiitake",
+		"thousand_dishes:shaoxing_wine"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:buddha_jumps_wall",
+		"count": 1
+	}
+}

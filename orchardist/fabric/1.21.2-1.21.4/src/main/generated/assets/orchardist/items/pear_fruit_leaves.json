@@ -1,0 +1,12 @@
+{
+	"model": {
+		"type": "minecraft:model",
+		"model": "orchardist:block/pear_fruit_leaves",
+		"tints": [
+			{
+				"type": "minecraft:constant",
+				"value": -12012264
+			}
+		]
+	}
+}

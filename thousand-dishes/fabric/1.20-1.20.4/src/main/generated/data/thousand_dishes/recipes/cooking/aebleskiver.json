@@ -1,0 +1,15 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:wheat_flour",
+		"minecraft:milk_bucket",
+		"#minecraft:eggs",
+		"thousand_dishes:berry_jam"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:aebleskiver",
+		"count": 1
+	}
+}

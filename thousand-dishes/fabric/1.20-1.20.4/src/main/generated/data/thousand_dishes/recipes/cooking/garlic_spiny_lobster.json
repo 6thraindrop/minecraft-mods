@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_seas:spiny_lobster",
+		"thousand_dishes:butter",
+		"garden_patch:garlic",
+		"orchardist:lime"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:garlic_spiny_lobster",
+		"count": 1
+	}
+}

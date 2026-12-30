@@ -1,0 +1,14 @@
+{
+	"fallback": "minecraft:empty",
+	"elements": [
+		{
+			"weight": 6,
+			"element": {
+				"element_type": "minecraft:single_pool_element",
+				"location": "thousand_dishes:village/plains/restaurant",
+				"processors": "minecraft:zombie_plains",
+				"projection": "rigid"
+			}
+		}
+	]
+}

@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:crabs",
+		"garden_patch:chili_pepper",
+		"thousand_dishes:tomato_sauce",
+		"#minecraft:eggs",
+		"garden_patch:garlic"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:chili_crab",
+		"count": 1
+	}
+}

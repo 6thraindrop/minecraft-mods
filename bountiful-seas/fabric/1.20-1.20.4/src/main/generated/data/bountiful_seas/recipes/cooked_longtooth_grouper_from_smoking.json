@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:longtooth_grouper"
+	},
+	"result": "bountiful_seas:cooked_longtooth_grouper",
+	"experience": 0.35,
+	"cookingtime": 100
+}

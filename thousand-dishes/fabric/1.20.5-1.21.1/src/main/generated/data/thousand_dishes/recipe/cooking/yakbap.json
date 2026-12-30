@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"gain_grains:rice",
+		"orchardist:jujube",
+		"orchardist:chestnut",
+		"orchardist:pine_nut",
+		"minecraft:sugar"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:yakbap",
+		"count": 1
+	}
+}

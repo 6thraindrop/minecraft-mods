@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:glass_noodles",
+		"thousand_dishes:fish_cake",
+		"garden_patch:spinach",
+		"thousand_dishes:gochujang",
+		"thousand_dishes:sesame_oil"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:spicy_glass_noodles",
+		"count": 1
+	}
+}

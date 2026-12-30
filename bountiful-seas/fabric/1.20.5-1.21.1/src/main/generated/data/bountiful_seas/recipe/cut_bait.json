@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"tag": "bountiful_seas:small_fish"
+		}
+	],
+	"result": {
+		"count": 4,
+		"id": "bountiful_seas:cut_bait"
+	}
+}

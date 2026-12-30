@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:chicken_leg",
+		"thousand_dishes:salt",
+		"spice_route:black_pepper"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:salted_chicken_leg",
+		"count": 1
+	}
+}

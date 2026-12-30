@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:rice_flour",
+		"minecraft:milk_bucket",
+		"thousand_dishes:cheese",
+		"minecraft:sugar"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:puto",
+		"count": 1
+	}
+}

@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:sweetfish"
+	},
+	"result": "bountiful_seas:cooked_sweetfish",
+	"experience": 0.35,
+	"cookingtime": 600
+}

@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_seas:dried_anchovy",
+		"thousand_dishes:soy_sauce",
+		"minecraft:sugar",
+		"gain_grains:sesame"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:stir_fried_anchovies",
+		"count": 1
+	}
+}

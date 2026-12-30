@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"#thousand_dishes:flour_grains"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:wheat_flour",
+		"count": 1
+	}
+}

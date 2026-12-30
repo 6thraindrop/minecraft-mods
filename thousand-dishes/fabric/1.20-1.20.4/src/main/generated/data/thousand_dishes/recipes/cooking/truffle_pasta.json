@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"fungi_folk"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"fungi_folk:truffle",
+		"thousand_dishes:butter",
+		"thousand_dishes:cheese"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:truffle_pasta",
+		"count": 1
+	}
+}

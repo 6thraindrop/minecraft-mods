@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "bountiful_seas:cut_bait"
+		},
+		{
+			"item": "bountiful_seas:cut_bait"
+		},
+		{
+			"item": "bountiful_seas:cut_bait"
+		},
+		{
+			"item": "bountiful_seas:cut_bait"
+		},
+		{
+			"item": "minecraft:glow_ink_sac"
+		}
+	],
+	"result": {
+		"count": 4,
+		"id": "bountiful_seas:glow_bait"
+	}
+}

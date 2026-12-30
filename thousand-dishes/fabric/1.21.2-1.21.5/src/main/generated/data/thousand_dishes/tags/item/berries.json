@@ -1,0 +1,25 @@
+{
+	"values": [
+		"minecraft:sweet_berries",
+		{
+			"id": "orchardist:strawberry",
+			"required": false
+		},
+		{
+			"id": "orchardist:blueberry",
+			"required": false
+		},
+		{
+			"id": "orchardist:raspberry",
+			"required": false
+		},
+		{
+			"id": "orchardist:cranberry",
+			"required": false
+		},
+		{
+			"id": "orchardist:blackberry",
+			"required": false
+		}
+	]
+}

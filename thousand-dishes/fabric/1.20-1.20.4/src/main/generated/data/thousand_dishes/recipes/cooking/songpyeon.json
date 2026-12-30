@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:rice_flour",
+		"gain_grains:sesame",
+		"minecraft:sugar"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:songpyeon",
+		"count": 1
+	}
+}

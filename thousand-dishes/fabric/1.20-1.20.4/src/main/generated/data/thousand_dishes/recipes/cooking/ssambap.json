@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:cooked_rice",
+		"garden_patch:perilla",
+		"garden_patch:lettuce",
+		"thousand_dishes:doenjang"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:ssambap",
+		"count": 1
+	}
+}

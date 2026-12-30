@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:beef_sirloin",
+		"orchardist:pear",
+		"#minecraft:eggs",
+		"thousand_dishes:sesame_oil"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:yukhoe",
+		"count": 1
+	}
+}

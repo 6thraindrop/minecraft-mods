@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:trout"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_trout"
+	},
+	"experience": 0.35,
+	"cookingtime": 100
+}

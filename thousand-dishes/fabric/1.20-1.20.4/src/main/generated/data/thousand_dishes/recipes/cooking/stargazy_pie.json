@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"#thousand_dishes:small_fish",
+		"thousand_dishes:dough",
+		"#minecraft:eggs",
+		"minecraft:potato",
+		"minecraft:milk_bucket"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:stargazy_pie",
+		"count": 1
+	}
+}

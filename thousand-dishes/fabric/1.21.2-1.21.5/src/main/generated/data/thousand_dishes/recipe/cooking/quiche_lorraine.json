@@ -1,0 +1,15 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:bacon",
+		"#minecraft:eggs",
+		"minecraft:milk_bucket"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:quiche_lorraine",
+		"count": 1
+	}
+}

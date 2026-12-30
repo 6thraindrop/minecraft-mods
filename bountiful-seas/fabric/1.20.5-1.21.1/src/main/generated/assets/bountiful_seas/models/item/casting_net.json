@@ -1,0 +1,14 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "bountiful_seas:item/casting_net"
+	},
+	"overrides": [
+		{
+			"predicate": {
+				"minecraft:custom_model_data": 1
+			},
+			"model": "bountiful_seas:item/casting_net_open"
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"cash_crops"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"spice_route:lemon_balm",
+		"cash_crops:stevia"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:lemon_balm_tea",
+		"count": 1
+	}
+}

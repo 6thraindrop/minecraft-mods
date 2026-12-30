@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_seas:octopus",
+		"orchardist:coconut",
+		"thousand_dishes:curry_powder",
+		"orchardist:lime"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:octopus_curry",
+		"count": 1
+	}
+}

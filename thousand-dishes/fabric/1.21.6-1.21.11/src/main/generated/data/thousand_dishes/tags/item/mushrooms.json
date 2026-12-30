@@ -1,0 +1,42 @@
+{
+	"values": [
+		"minecraft:brown_mushroom",
+		"minecraft:red_mushroom",
+		{
+			"id": "fungi_folk:shiitake",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:matsutake",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:oyster_mushroom",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:enoki",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:king_oyster_mushroom",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:wood_ear",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:button_mushroom",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:lions_mane",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:neungi",
+			"required": false
+		}
+	]
+}

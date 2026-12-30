@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:loach"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_loach"
+	},
+	"experience": 0.35,
+	"cookingtime": 100
+}

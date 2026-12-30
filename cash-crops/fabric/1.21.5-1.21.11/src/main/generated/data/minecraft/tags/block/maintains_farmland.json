@@ -1,0 +1,12 @@
+{
+	"values": [
+		"cash_crops:rapeseed_crop",
+		"cash_crops:cotton_crop",
+		"cash_crops:flax_crop",
+		"cash_crops:ramie_crop",
+		"cash_crops:indigo_crop",
+		"cash_crops:sugar_beet_crop",
+		"cash_crops:jute_crop",
+		"cash_crops:stevia_crop"
+	]
+}

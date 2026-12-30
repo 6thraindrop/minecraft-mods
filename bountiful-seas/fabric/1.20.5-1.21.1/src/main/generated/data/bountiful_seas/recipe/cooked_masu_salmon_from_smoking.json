@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:masu_salmon"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_masu_salmon"
+	},
+	"experience": 0.35,
+	"cookingtime": 100
+}

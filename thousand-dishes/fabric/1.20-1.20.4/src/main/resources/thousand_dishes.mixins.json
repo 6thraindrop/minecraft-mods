@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "bountifulcrops.cooking.mixin",
+	"compatibilityLevel": "JAVA_${java}",
+	"mixins": ["BambooStalkBlockMixin", "EntityAccessor", "LivingEntityMixin", "StructureTemplatePoolAccessor", "VillagerMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

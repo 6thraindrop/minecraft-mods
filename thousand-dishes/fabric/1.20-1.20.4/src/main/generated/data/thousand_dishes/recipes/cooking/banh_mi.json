@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"#thousand_dishes:pork_cuts",
+		"garden_patch:daikon",
+		"garden_patch:cucumber",
+		"spice_route:cilantro"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:banh_mi",
+		"count": 1
+	}
+}

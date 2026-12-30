@@ -1,0 +1,8 @@
+{
+	"required": true,
+	"package": "bountifulfishing.mixin",
+	"compatibilityLevel": "JAVA_${java}",
+	"mixins": ["FishingHookMixin", "LootContextMixin", "VillagerMixin"],
+	"client": ["FishingHookRendererMixin"],
+	"injectors": { "defaultRequire": 1 }
+}

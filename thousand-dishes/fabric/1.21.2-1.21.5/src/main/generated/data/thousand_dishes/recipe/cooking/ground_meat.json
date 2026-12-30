@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"#thousand_dishes:mincing_meats"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:ground_meat",
+		"count": 1
+	}
+}

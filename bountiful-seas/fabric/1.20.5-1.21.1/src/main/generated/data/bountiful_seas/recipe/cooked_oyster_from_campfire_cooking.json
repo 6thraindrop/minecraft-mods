@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:oyster"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_oyster"
+	},
+	"experience": 0.35,
+	"cookingtime": 600
+}

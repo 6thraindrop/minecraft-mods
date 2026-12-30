@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_seas:squid",
+		"thousand_dishes:wheat_flour",
+		"orchardist:lemon"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:calamari",
+		"count": 1
+	}
+}

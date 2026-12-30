@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"minecraft:potato"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:french_fries",
+		"count": 1
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:napa_kimchi",
+		"thousand_dishes:glass_noodles",
+		"#thousand_dishes:pork_cuts",
+		"thousand_dishes:tofu"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:kimchi_dumplings",
+		"count": 1
+	}
+}

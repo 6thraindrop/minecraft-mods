@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"gain_grains:peanut",
+		"garden_patch:garlic_chives",
+		"orchardist:tamarind",
+		"thousand_dishes:fish_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:pad_thai",
+		"count": 1
+	}
+}

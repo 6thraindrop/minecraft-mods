@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:tofu",
+		"thousand_dishes:daikon_sprouts",
+		"thousand_dishes:soy_sauce"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:chilled_tofu",
+		"count": 1
+	}
+}

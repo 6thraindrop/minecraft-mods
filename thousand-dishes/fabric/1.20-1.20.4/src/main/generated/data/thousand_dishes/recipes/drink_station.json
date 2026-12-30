@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"GCG",
+		"PPP"
+	],
+	"key": {
+		"G": {
+			"item": "minecraft:glass_bottle"
+		},
+		"C": {
+			"item": "minecraft:copper_ingot"
+		},
+		"P": {
+			"tag": "minecraft:planks"
+		}
+	},
+	"result": {
+		"item": "thousand_dishes:drink_station",
+		"count": 1
+	}
+}

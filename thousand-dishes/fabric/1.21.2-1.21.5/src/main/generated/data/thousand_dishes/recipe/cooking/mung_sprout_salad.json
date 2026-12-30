@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:mung_bean_sprouts",
+		"thousand_dishes:sesame_oil",
+		"thousand_dishes:salt"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:mung_sprout_salad",
+		"count": 1
+	}
+}

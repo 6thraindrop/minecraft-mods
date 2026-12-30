@@ -1,0 +1,15 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"minecraft:potato",
+		"#thousand_dishes:beef_cuts",
+		"thousand_dishes:wheat_flour",
+		"minecraft:bread"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:korokke",
+		"count": 1
+	}
+}

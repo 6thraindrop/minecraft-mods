@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:octopus"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_octopus"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

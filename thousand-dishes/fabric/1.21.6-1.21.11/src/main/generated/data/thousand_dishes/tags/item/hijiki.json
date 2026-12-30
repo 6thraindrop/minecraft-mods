@@ -1,0 +1,12 @@
+{
+	"values": [
+		{
+			"id": "bountiful_seas:hijiki",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:dried_hijiki",
+			"required": false
+		}
+	]
+}

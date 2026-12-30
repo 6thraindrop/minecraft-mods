@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_seas:crayfish",
+		"thousand_dishes:cooked_rice",
+		"thousand_dishes:butter",
+		"garden_patch:celery",
+		"garden_patch:bell_pepper"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:crayfish_etouffee",
+		"count": 1
+	}
+}

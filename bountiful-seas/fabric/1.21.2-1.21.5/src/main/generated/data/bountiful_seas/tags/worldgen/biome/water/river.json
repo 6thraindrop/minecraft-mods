@@ -1,0 +1,10 @@
+{
+	"values": [
+		"minecraft:river",
+		"minecraft:frozen_river",
+		{
+			"id": "#c:is_river",
+			"required": false
+		}
+	]
+}

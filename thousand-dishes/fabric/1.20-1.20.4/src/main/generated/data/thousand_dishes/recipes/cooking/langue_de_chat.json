@@ -1,0 +1,15 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:wheat_flour",
+		"thousand_dishes:butter",
+		"minecraft:sugar",
+		"thousand_dishes:meringue"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:langue_de_chat",
+		"count": 1
+	}
+}

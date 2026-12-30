@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"minecraft:bread",
+		"thousand_dishes:ham",
+		"#thousand_dishes:pork_cuts",
+		"thousand_dishes:cheese",
+		"thousand_dishes:pickles"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:cuban_sandwich",
+		"count": 1
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:pork_belly",
+		"thousand_dishes:soy_sauce",
+		"minecraft:sugar",
+		"garden_patch:ginger",
+		"garden_patch:bok_choy"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:dongpo_pork",
+		"count": 1
+	}
+}

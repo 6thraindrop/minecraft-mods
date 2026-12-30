@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"minecraft:dried_kelp"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:kelp_tea",
+		"count": 1
+	}
+}

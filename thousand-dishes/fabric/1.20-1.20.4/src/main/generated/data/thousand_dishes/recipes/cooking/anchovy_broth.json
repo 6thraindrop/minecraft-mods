@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:dried_fish",
+		"minecraft:dried_kelp"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:anchovy_broth",
+		"count": 2
+	}
+}

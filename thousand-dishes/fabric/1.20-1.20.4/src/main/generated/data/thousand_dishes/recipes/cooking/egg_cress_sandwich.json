@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"#minecraft:eggs",
+		"thousand_dishes:butter",
+		"thousand_dishes:daikon_sprouts"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:egg_cress_sandwich",
+		"count": 1
+	}
+}

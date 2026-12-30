@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"bountiful_seas:laver",
+		"thousand_dishes:white_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:laver_cream_pasta",
+		"count": 1
+	}
+}

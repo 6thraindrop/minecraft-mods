@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"gain_grains:corn",
+		"thousand_dishes:cheese",
+		"garden_patch:jalapeno"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:quesadilla",
+		"count": 1
+	}
+}

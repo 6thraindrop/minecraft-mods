@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"minecraft:potato",
+		"spice_route:cumin",
+		"spice_route:dill"
+	],
+	"time": 24000,
+	"result": {
+		"id": "thousand_dishes:akvavit",
+		"count": 1
+	}
+}

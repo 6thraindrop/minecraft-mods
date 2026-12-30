@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_seas:sardinella",
+		"minecraft:potato",
+		"thousand_dishes:soy_sauce",
+		"garden_patch:chili_pepper"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:braised_sardinella",
+		"count": 1
+	}
+}

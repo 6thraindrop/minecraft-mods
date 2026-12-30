@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_seas:flying_fish_roe",
+		"#thousand_dishes:crabs",
+		"garden_patch:cucumber",
+		"thousand_dishes:mayonnaise"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:flying_fish_roe_salad",
+		"count": 1
+	}
+}

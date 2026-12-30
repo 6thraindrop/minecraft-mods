@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"garden_patch:cassava",
+		"thousand_dishes:cheese",
+		"#minecraft:eggs"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:cheese_bread",
+		"count": 1
+	}
+}

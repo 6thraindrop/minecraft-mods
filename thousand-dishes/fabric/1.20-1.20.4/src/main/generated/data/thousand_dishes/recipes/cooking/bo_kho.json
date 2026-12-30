@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:beef_cuts",
+		"minecraft:carrot",
+		"spice_route:lemongrass",
+		"spice_route:star_anise"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:bo_kho",
+		"count": 1
+	}
+}

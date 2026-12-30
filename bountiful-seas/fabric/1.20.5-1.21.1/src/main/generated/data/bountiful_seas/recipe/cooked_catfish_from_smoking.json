@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:catfish"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_catfish"
+	},
+	"experience": 0.35,
+	"cookingtime": 100
+}

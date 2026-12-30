@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"thousand_dishes:butter",
+		"spice_route:parsley",
+		"garden_patch:garlic"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:herb_butter",
+		"count": 2
+	}
+}

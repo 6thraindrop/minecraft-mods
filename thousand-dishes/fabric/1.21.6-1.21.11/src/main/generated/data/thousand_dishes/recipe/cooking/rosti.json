@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"minecraft:potato",
+		"thousand_dishes:butter"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:rosti",
+		"count": 1
+	}
+}

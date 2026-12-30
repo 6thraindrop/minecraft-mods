@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"#thousand_dishes:nuts",
+		"thousand_dishes:sweet_red_bean"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:mooncake",
+		"count": 1
+	}
+}

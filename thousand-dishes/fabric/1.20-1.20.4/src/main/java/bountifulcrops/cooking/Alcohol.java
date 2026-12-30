@@ -1,0 +1,75 @@
+package bountifulcrops.cooking;
+
+import com.mojang.serialization.Codec;
+import java.util.List;
+import net.minecraft.Util;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.util.StringRepresentable;
+import net.minecraft.world.effect.MobEffect;
+import net.minecraft.world.effect.MobEffectCategory;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.LivingEntity;
+
+/** 술의 도수. 마시면 취하고, 취했을 때 또 마시면 도수에 따라 탈이 날 수 있다. */
+public enum Alcohol implements StringRepresentable {
+	WEAK("weak", 10, new Trouble(MobEffects.HUNGER, 10)),
+	MEDIUM("medium", 25, new Trouble(MobEffects.HUNGER, 15), new Trouble(MobEffects.CONFUSION, 8)),
+	STRONG("strong", 50, new Trouble(MobEffects.CONFUSION, 10), new Trouble(MobEffects.POISON, 4));
+
+	/** 취기가 이어지는 틱. 마실 때마다 처음부터 다시 센다. */
+	static final int TIPSY_TIME = 1200;
+	public static final Codec<Alcohol> CODEC = StringRepresentable.fromEnum(Alcohol::values);
+
+	public static final MobEffect TIPSY = Registry.register(
+		BuiltInRegistries.MOB_EFFECT, BountifulCooking.id("tipsy"), new MobEffect(MobEffectCategory.NEUTRAL, 0xF0B030) {
+		}
+	);
+
+	/** 술을 마신 것. 이 버전에는 다른 모드가 값을 붙여 두는 방법이 없어서 게임의 클래스에 직접 더한다. */
+	public interface Drinker {
+		int bountiful$chance();
+
+		void bountiful$setChance(int chance);
+	}
+
+	/** 지금 또 마셨을 때 탈이 날 확률(%). 마신 적이 없으면 -1이고, 취기가 없으면 뜻이 없다. */
+	static int chance(final LivingEntity user) {
+		return ((Drinker)user).bountiful$chance();
+	}
+
+	private record Trouble(MobEffect effect, int seconds) {
+	}
+
+	private final String id;
+	/** 취했을 때 한 잔마다 오르는 확률(%). */
+	final int chance;
+	private final List<Trouble> troubles;
+
+	Alcohol(final String id, final int chance, final Trouble... troubles) {
+		this.id = id;
+		this.chance = chance;
+		this.troubles = List.of(troubles);
+	}
+
+	@Override
+	public String getSerializedName() {
+		return this.id;
+	}
+
+	/** 취하게 한다. 이미 취해 있었으면 탈이 날 확률을 올리고 그 확률로 부작용 하나를 준다. */
+	void drink(final LivingEntity user) {
+		int total = 0;
+		// 취기가 끝났거나 우유를 마셨으면 확률도 처음부터 다시 센다
+		if (user.hasEffect(TIPSY)) {
+			total = Math.min(100, Math.max(0, chance(user)) + this.chance);
+			if (Game.level(user).getRandom().nextInt(100) < total) {
+				Trouble trouble = Util.getRandom(this.troubles, Game.level(user).getRandom());
+				user.addEffect(new MobEffectInstance(trouble.effect, trouble.seconds * 20));
+			}
+		}
+		((Drinker)user).bountiful$setChance(total);
+		user.addEffect(new MobEffectInstance(TIPSY, TIPSY_TIME));
+	}
+}

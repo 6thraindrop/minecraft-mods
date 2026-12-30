@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"#thousand_dishes:shrimp",
+		"thousand_dishes:mayonnaise",
+		"spice_route:dill"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:toast_skagen",
+		"count": 1
+	}
+}

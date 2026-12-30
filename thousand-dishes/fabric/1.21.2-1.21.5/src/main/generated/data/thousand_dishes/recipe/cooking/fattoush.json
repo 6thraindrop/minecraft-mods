@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"garden_patch:cucumber",
+		"garden_patch:tomato",
+		"spice_route:mint",
+		"orchardist:lemon"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:fattoush",
+		"count": 1
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"thousand_dishes:vodka",
+		"spice_route:coffee",
+		"minecraft:milk_bucket"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:white_russian",
+		"count": 1
+	}
+}

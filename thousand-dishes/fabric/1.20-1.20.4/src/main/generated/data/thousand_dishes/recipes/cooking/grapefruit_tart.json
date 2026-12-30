@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"orchardist:grapefruit",
+		"thousand_dishes:whipped_cream"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:grapefruit_tart",
+		"count": 1
+	}
+}

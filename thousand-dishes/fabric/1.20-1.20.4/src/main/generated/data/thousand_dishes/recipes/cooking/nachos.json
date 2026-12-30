@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"gain_grains:corn",
+		"thousand_dishes:cheese",
+		"thousand_dishes:salsa"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:nachos",
+		"count": 1
+	}
+}

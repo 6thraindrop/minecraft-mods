@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:monkfish"
+	},
+	"result": "bountiful_seas:cooked_monkfish",
+	"experience": 0.35,
+	"cookingtime": 600
+}

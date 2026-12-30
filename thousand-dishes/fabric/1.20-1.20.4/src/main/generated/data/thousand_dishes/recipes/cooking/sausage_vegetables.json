@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:sausage",
+		"garden_patch:onion",
+		"garden_patch:bell_pepper",
+		"thousand_dishes:ketchup"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:sausage_vegetables",
+		"count": 1
+	}
+}

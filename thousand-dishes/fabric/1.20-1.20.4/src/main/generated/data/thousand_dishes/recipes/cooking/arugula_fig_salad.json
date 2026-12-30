@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"garden_patch:arugula",
+		"orchardist:fig",
+		"thousand_dishes:cheese"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:arugula_fig_salad",
+		"count": 1
+	}
+}

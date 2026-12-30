@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"orchardist:lychee",
+		"orchardist:coconut",
+		"thousand_dishes:white_pearls"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:lychee_white_bubble",
+		"count": 1
+	}
+}

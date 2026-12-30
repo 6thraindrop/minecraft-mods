@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"thousand_dishes:ham",
+		"thousand_dishes:butter"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:jambon_beurre",
+		"count": 1
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"#thousand_dishes:pork_cuts",
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs",
+		"minecraft:bread",
+		"thousand_dishes:tonkatsu_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:tonkatsu",
+		"count": 1
+	}
+}

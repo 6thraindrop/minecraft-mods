@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"bountiful_seas:sardine",
+		"orchardist:pine_nut",
+		"minecraft:bread",
+		"garden_patch:onion"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:sardine_pasta",
+		"count": 1
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:laver"
+	},
+	"result": {
+		"id": "bountiful_seas:dried_laver"
+	},
+	"experience": 0.1,
+	"cookingtime": 100
+}

@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"garden_patch:lettuce",
+		"thousand_dishes:cheese",
+		"minecraft:bread",
+		"thousand_dishes:mayonnaise"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:caesar_salad",
+		"count": 1
+	}
+}

@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"bountiful_seas:agar_weed",
+		"minecraft:milk_bucket",
+		"spice_route:cinnamon",
+		"minecraft:honey_bottle"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:sea_moss_drink",
+		"count": 1
+	}
+}

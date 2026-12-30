@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:ground_meat",
+		"#minecraft:eggs",
+		"garden_patch:green_onion"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:martabak",
+		"count": 1
+	}
+}

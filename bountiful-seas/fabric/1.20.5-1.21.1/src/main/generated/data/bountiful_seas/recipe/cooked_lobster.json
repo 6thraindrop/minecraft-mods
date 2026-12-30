@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:lobster"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_lobster"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

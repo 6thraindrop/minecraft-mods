@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:shrimp",
+		"thousand_dishes:dough",
+		"garden_patch:green_onion",
+		"garden_patch:bok_choy"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:shrimp_wonton_soup",
+		"count": 1
+	}
+}

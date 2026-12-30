@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:pork_belly",
+		"thousand_dishes:salt"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:bacon",
+		"count": 1
+	}
+}

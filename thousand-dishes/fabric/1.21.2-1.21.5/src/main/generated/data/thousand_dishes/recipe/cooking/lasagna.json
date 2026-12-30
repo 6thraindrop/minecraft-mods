@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"thousand_dishes:tomato_sauce",
+		"thousand_dishes:cheese",
+		"garden_patch:eggplant",
+		"thousand_dishes:white_sauce"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:lasagna",
+		"count": 1
+	}
+}

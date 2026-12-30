@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#thousand_dishes:beef_cuts",
+		"spice_route:rosemary",
+		"spice_route:black_pepper",
+		"thousand_dishes:herb_butter"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:herb_steak",
+		"count": 1
+	}
+}

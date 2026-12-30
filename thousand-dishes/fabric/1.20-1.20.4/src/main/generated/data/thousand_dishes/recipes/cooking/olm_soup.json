@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_seas:olm",
+		"#thousand_dishes:mushrooms",
+		"minecraft:milk_bucket",
+		"garden_patch:leek"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:olm_soup",
+		"count": 1
+	}
+}

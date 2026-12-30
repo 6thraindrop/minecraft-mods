@@ -1,0 +1,42 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:cooked_rice",
+		"orchardist:tamarind",
+		"gain_grains:peanut",
+		"spice_route:turmeric",
+		"garden_patch:chili_pepper"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:tamarind_rice",
+		"count": 1
+	}
+}

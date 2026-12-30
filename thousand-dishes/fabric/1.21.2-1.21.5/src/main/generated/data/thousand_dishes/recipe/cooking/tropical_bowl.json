@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"orchardist:dragon_fruit",
+		"orchardist:mangosteen",
+		"orchardist:rambutan",
+		"orchardist:lychee"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:tropical_bowl",
+		"count": 1
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"cash_crops"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oil_press",
+	"ingredients": [
+		"cash_crops:rapeseed"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:canola_oil",
+		"count": 2
+	}
+}

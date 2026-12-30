@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"#thousand_dishes:fish",
+		"spice_route:cilantro",
+		"spice_route:cumin",
+		"orchardist:lemon",
+		"garden_patch:garlic"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:chermoula_fish",
+		"count": 1
+	}
+}

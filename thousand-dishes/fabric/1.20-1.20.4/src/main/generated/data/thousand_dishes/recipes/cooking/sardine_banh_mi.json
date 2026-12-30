@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"bountiful_seas:sardine",
+		"thousand_dishes:tomato_sauce",
+		"garden_patch:cucumber",
+		"spice_route:cilantro"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:sardine_banh_mi",
+		"count": 1
+	}
+}

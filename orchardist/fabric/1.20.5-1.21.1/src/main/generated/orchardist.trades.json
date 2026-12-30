@@ -1,0 +1,1368 @@
+{
+	"trades": {
+		"shared_soil:farmer/cold/1": [
+			{
+				"wants": "orchardist:blueberry",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:blueberry_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:hazelnut",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:hazelnut_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/2": [
+			{
+				"wants": "orchardist:raspberry",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:raspberry_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/3": [
+			{
+				"wants": "orchardist:chestnut",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:chestnut_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/4": [
+			{
+				"wants": "orchardist:walnut",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:walnut_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/cold/5": [
+			{
+				"wants": "orchardist:pine_nut",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:pine_nut_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/1": [
+			{
+				"wants": "orchardist:muskmelon",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:muskmelon_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:pomegranate",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:pomegranate_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/2": [
+			{
+				"wants": "orchardist:dragon_fruit",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:dragon_fruit_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:olive",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:olive_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/3": [
+			{
+				"wants": "orchardist:almond",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:almond_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:date",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:date_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/4": [
+			{
+				"wants": "orchardist:lemon",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:lemon_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:pistachio",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:pistachio_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/dry/5": [
+			{
+				"wants": "orchardist:fig",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:fig_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/1": [
+			{
+				"wants": "orchardist:pineapple",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:pineapple_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:mango",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:mango_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:guava",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:guava_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:cashew",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:cashew_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/2": [
+			{
+				"wants": "orchardist:passion_fruit",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:passion_fruit_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:coconut",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:coconut_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:mangosteen",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:mangosteen_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:macadamia",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:macadamia_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/3": [
+			{
+				"wants": "orchardist:orange",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:orange_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:papaya",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:papaya_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:rambutan",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:rambutan_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:lime",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:lime_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/4": [
+			{
+				"wants": "orchardist:avocado",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:avocado_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:lychee",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:lychee_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:jackfruit",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:jackfruit_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:grapefruit",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:grapefruit_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/hot/5": [
+			{
+				"wants": "orchardist:banana",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:banana_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:durian",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:durian_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:starfruit",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:starfruit_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:tamarind",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:tamarind_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/1": [
+			{
+				"wants": "orchardist:strawberry",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:strawberry_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:peach",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:peach_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:jujube",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:jujube_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:pecan",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:pecan_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/2": [
+			{
+				"wants": "orchardist:grape",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:grape_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:plum",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:plum_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:tangerine",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:tangerine_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:blackberry",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:blackberry_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/3": [
+			{
+				"wants": "orchardist:kiwi",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:kiwi_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:cherry",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:cherry_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:loquat",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:loquat_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:green_grape",
+				"wants_count": 15,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:green_grape_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/4": [
+			{
+				"wants": "minecraft:apple",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:apple_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:apricot",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:apricot_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:ginkgo_nut",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:ginkgo_nut_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:green_plum",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:green_plum_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/temperate/5": [
+			{
+				"wants": "orchardist:pear",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:pear_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:persimmon",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:persimmon_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			},
+			{
+				"wants": "orchardist:quince",
+				"wants_count": 26,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:quince_sapling",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:farmer/wet/1": [
+			{
+				"wants": "orchardist:cranberry",
+				"wants_count": 22,
+				"gives": "minecraft:emerald",
+				"gives_count": 1,
+				"max_uses": 16,
+				"xp": 2
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:cranberry_seeds",
+				"gives_count": 1,
+				"max_uses": 12,
+				"xp": 1
+			}
+		],
+		"shared_soil:wandering_trader": [
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:strawberry_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:blueberry_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:raspberry_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:cranberry_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:grape_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:muskmelon_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:kiwi_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:pineapple_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:passion_fruit_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:dragon_fruit_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:apple_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:pear_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:peach_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:plum_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:cherry_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:apricot_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:persimmon_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:jujube_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:chestnut_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:walnut_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:almond_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:tangerine_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:orange_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:lemon_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:fig_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:pomegranate_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:olive_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:avocado_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:banana_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:mango_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:coconut_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:papaya_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:lychee_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:durian_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:loquat_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:pine_nut_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:ginkgo_nut_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:quince_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:guava_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:mangosteen_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:rambutan_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:jackfruit_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:starfruit_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:date_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:pecan_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:hazelnut_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:pistachio_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:cashew_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:macadamia_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:blackberry_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 1,
+				"gives": "orchardist:green_grape_seeds",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:green_plum_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:lime_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:grapefruit_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			},
+			{
+				"wants": "minecraft:emerald",
+				"wants_count": 5,
+				"gives": "orchardist:tamarind_sapling",
+				"gives_count": 2,
+				"max_uses": 8,
+				"xp": 1
+			}
+		]
+	}
+}

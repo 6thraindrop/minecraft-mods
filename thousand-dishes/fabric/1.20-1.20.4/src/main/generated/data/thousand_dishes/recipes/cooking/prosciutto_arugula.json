@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:prosciutto",
+		"garden_patch:arugula",
+		"thousand_dishes:cheese",
+		"thousand_dishes:olive_oil"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:prosciutto_arugula",
+		"count": 1
+	}
+}

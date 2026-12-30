@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:rockfish"
+	},
+	"result": {
+		"id": "bountiful_seas:cooked_rockfish"
+	},
+	"experience": 0.35,
+	"cookingtime": 600
+}

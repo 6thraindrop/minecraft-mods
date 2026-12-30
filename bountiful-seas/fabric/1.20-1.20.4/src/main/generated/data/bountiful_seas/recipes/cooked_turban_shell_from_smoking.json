@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": {
+		"item": "bountiful_seas:turban_shell"
+	},
+	"result": "bountiful_seas:cooked_turban_shell",
+	"experience": 0.35,
+	"cookingtime": 100
+}

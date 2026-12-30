@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:sausage",
+		"thousand_dishes:dough",
+		"minecraft:potato"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:potato_corn_dog",
+		"count": 1
+	}
+}

@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:cooked_rice",
+		"bountiful_seas:flying_fish_roe",
+		"thousand_dishes:vinegar",
+		"#thousand_dishes:laver"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:flying_fish_roe_gunkan",
+		"count": 1
+	}
+}

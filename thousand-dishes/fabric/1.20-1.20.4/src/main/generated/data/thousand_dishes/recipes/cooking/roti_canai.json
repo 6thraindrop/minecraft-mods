@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:wheat_flour",
+		"thousand_dishes:butter",
+		"thousand_dishes:curry_powder"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:roti_canai",
+		"count": 1
+	}
+}

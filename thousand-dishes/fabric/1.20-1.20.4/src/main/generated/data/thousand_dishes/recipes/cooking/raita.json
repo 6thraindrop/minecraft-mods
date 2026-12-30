@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mod_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"garden_patch:cucumber",
+		"thousand_dishes:yogurt",
+		"spice_route:cumin"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:raita",
+		"count": 1
+	}
+}

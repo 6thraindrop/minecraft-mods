@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": "bountiful_seas:masu_salmon",
+	"result": {
+		"id": "bountiful_seas:cooked_masu_salmon"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}
