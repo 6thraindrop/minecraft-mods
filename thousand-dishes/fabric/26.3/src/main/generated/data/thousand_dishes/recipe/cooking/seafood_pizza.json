@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:tomato_sauce",
+		"thousand_dishes:cheese",
+		"bountiful_seas:squid",
+		"bountiful_seas:mussel"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:seafood_pizza",
+		"count": 1
+	}
+}

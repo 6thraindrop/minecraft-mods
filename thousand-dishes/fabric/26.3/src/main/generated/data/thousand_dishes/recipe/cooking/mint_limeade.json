@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"orchardist:lime",
+		"spice_route:mint",
+		"minecraft:sugar"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:mint_limeade",
+		"count": 1
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"bountiful_seas:dried_agar_weed",
+		"thousand_dishes:sweet_red_bean",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:yanggaeng",
+		"count": 1
+	}
+}

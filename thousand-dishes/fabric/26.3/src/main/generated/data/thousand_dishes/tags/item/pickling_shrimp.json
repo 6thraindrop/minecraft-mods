@@ -1,0 +1,20 @@
+{
+	"values": [
+		{
+			"id": "bountiful_seas:shrimp",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:freshwater_prawn",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:paste_shrimp",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:krill",
+			"required": false
+		}
+	]
+}

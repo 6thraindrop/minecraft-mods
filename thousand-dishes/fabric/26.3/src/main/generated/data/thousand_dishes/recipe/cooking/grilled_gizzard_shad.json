@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"bountiful_seas:gizzard_shad",
+		"thousand_dishes:salt",
+		"garden_patch:perilla"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:grilled_gizzard_shad",
+		"count": 1
+	}
+}

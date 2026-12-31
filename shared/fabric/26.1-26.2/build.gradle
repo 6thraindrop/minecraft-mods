@@ -1,0 +1,45 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}" apply false
+}
+
+// 기후, 작물 6개, 계절 모드를 함께 빌드한다: gradlew build
+def names = [core: 'shared-soil', climate: 'picky-climate', fruits: 'orchardist', vegetables: 'garden-patch', grains: 'gain-grains', herbs: 'spice-route', mushrooms: 'fungi-folk', others: 'cash-crops', seasons: 'farming-season']
+
+subprojects {
+	apply plugin: 'net.fabricmc.fabric-loom'
+
+	base.archivesName = names[project.name]
+	def newest = project.name == 'core' ? '../26.4/core' : '26.3-26.4'
+
+	dependencies {
+		minecraft "com.mojang:minecraft:${project.minecraft_version}"
+		implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+		implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	}
+
+	processResources {
+		// 데이터는 이 버전에 맞게 바꾼 것이 generated에 있고, 그림과 모델은 26.3~26.4용 폴더의 것을 그대로 넣는다
+		from('src/main/generated')
+		from("../${newest}/src/main/generated") {
+			exclude 'data/**'
+		}
+		def values = [version: project.version]
+		inputs.properties values
+		filesMatching('fabric.mod.json') {
+			expand values
+		}
+	}
+
+	if (project.name != 'core') {
+		dependencies {
+			// 재배 코드는 모드 파일마다 안에 넣는다
+			implementation project(':core')
+			include project(':core')
+		}
+	}
+
+	tasks.withType(JavaCompile).configureEach {
+		it.options.release = 25
+		it.options.encoding = 'UTF-8'
+	}
+}

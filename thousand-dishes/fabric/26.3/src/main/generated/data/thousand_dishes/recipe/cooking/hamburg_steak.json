@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:ground_meat",
+		"garden_patch:onion",
+		"thousand_dishes:tonkatsu_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:hamburg_steak",
+		"count": 1
+	}
+}

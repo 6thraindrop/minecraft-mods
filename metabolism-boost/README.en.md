@@ -9,10 +9,10 @@ More maximum health means a bigger appetite
 
 | Minecraft | Download |
 |---|---|
-| 26.1 to 26.4.1 | [metabolism-boost-0.1.4.jar](fabric/26.1-26.4/metabolism-boost-0.1.4.jar) |
-| 1.21.2 to 1.21.11 | [metabolism-boost-0.1.4+1.21.2-1.21.11.jar](fabric/1.21.2-1.21.11/metabolism-boost-0.1.4+1.21.2-1.21.11.jar) |
-| 1.20.5 to 1.21.1 | [metabolism-boost-0.1.4+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/metabolism-boost-0.1.4+1.20.5-1.21.1.jar) |
-| 1.20 to 1.20.4 | [metabolism-boost-0.1.4+1.20-1.20.4.jar](fabric/1.20-1.20.4/metabolism-boost-0.1.4+1.20-1.20.4.jar) |
+| 26.1 to 26.4.1 | [metabolism-boost-0.1.5.jar](fabric/26.1-26.4/metabolism-boost-0.1.5.jar) |
+| 1.21.2 to 1.21.11 | [metabolism-boost-0.1.5+1.21.2-1.21.11.jar](fabric/1.21.2-1.21.11/metabolism-boost-0.1.5+1.21.2-1.21.11.jar) |
+| 1.20.5 to 1.21.1 | [metabolism-boost-0.1.5+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/metabolism-boost-0.1.5+1.20.5-1.21.1.jar) |
+| 1.20 to 1.20.4 | [metabolism-boost-0.1.5+1.20-1.20.4.jar](fabric/1.20-1.20.4/metabolism-boost-0.1.5+1.20-1.20.4.jar) |
 
 The more maximum health you have, the more food you can hold and the faster you get hungry. This mod does not raise your health; it matches hunger to health raised by other mods or commands.
 

@@ -1,0 +1,113 @@
+{
+	"type": "minecraft:sequence",
+	"features": [
+		{
+			"feature": {
+				"type": "minecraft:ore",
+				"size": 40,
+				"discard_chance_on_air_exposure": 0.0,
+				"targets": [
+					{
+						"state": "thousand_dishes:rock_salt",
+						"target": {
+							"predicate_type": "minecraft:tag_match",
+							"tag": "minecraft:base_stone_overworld"
+						}
+					},
+					{
+						"state": "thousand_dishes:rock_salt",
+						"target": {
+							"predicate_type": "minecraft:block_match",
+							"block": "minecraft:sand"
+						}
+					},
+					{
+						"state": "thousand_dishes:rock_salt",
+						"target": {
+							"predicate_type": "minecraft:block_match",
+							"block": "minecraft:gravel"
+						}
+					},
+					{
+						"state": "thousand_dishes:rock_salt",
+						"target": {
+							"predicate_type": "minecraft:block_match",
+							"block": "minecraft:clay"
+						}
+					},
+					{
+						"state": "thousand_dishes:rock_salt",
+						"target": {
+							"predicate_type": "minecraft:block_match",
+							"block": "minecraft:dirt"
+						}
+					}
+				]
+			},
+			"placement": [
+				{
+					"type": "minecraft:count",
+					"count": 6
+				},
+				{
+					"type": "minecraft:offset",
+					"x": {
+						"type": "minecraft:uniform",
+						"min_inclusive": -10,
+						"max_inclusive": 10
+					},
+					"y": {
+						"type": "minecraft:uniform",
+						"min_inclusive": -3,
+						"max_inclusive": 0
+					},
+					"z": {
+						"type": "minecraft:uniform",
+						"min_inclusive": -10,
+						"max_inclusive": 10
+					}
+				}
+			]
+		},
+		{
+			"feature": {
+				"type": "minecraft:ore",
+				"size": 40,
+				"discard_chance_on_air_exposure": 0.0,
+				"targets": [
+					{
+						"state": "thousand_dishes:salt_block",
+						"target": {
+							"predicate_type": "minecraft:block_match",
+							"block": "thousand_dishes:rock_salt"
+						}
+					}
+				]
+			},
+			"placement": [
+				{
+					"type": "minecraft:count",
+					"count": 7
+				},
+				{
+					"type": "minecraft:offset",
+					"x": {
+						"type": "minecraft:uniform",
+						"min_inclusive": -6,
+						"max_inclusive": 6
+					},
+					"y": {
+						"type": "minecraft:uniform",
+						"min_inclusive": -5,
+						"max_inclusive": -2
+					},
+					"z": {
+						"type": "minecraft:uniform",
+						"min_inclusive": -6,
+						"max_inclusive": 6
+					}
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"garden_patch:onion",
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:onion_rings",
+		"count": 1
+	}
+}

@@ -1,0 +1,27 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"garden_patch:mugwort",
+		"thousand_dishes:doenjang"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:mugwort_soup",
+		"count": 1
+	}
+}

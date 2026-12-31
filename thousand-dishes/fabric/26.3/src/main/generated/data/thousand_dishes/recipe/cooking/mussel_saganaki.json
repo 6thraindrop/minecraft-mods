@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"bountiful_seas:mussel",
+		"garden_patch:tomato",
+		"thousand_dishes:cheese",
+		"garden_patch:chili_pepper",
+		"orchardist:olive"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:mussel_saganaki",
+		"count": 1
+	}
+}

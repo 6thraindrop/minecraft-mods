@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"thousand_dishes:rock_salt_chunk"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:salt",
+		"count": 2
+	}
+}

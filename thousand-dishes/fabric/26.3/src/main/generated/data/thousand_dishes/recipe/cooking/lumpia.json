@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:mung_bean_sprouts",
+		"minecraft:carrot",
+		"#thousand_dishes:pork_cuts"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:lumpia",
+		"count": 1
+	}
+}

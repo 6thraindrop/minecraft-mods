@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#thousand_dishes:beef_cuts",
+		"garden_patch:broccoli",
+		"garden_patch:garlic",
+		"thousand_dishes:oyster_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:beef_broccoli",
+		"count": 1
+	}
+}

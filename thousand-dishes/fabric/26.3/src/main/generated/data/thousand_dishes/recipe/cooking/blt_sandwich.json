@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"#thousand_dishes:bacons",
+		"garden_patch:lettuce",
+		"garden_patch:tomato"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:blt_sandwich",
+		"count": 1
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:butter",
+		"thousand_dishes:salt"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:salt_bread",
+		"count": 1
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"cash_crops"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"cash_crops:flax",
+		"thousand_dishes:dough"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:flaxseed_bread",
+		"count": 1
+	}
+}

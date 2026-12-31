@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"thousand_dishes:almond_liqueur",
+		"orchardist:lemon",
+		"minecraft:sugar"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:amaretto_sour",
+		"count": 1
+	}
+}

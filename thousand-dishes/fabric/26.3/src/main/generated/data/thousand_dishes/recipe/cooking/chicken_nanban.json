@@ -1,0 +1,16 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:chicken_leg",
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs",
+		"thousand_dishes:vinegar",
+		"thousand_dishes:mayonnaise"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:chicken_nanban",
+		"count": 1
+	}
+}

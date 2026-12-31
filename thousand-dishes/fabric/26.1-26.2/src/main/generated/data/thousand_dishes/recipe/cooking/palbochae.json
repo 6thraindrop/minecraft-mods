@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#thousand_dishes:seafood",
+		"garden_patch:bok_choy",
+		"#thousand_dishes:mushrooms",
+		"thousand_dishes:starch",
+		"thousand_dishes:oyster_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:palbochae",
+		"count": 1
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"#thousand_dishes:pork_cuts",
+		"thousand_dishes:yogurt",
+		"garden_patch:cucumber",
+		"garden_patch:tomato"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:gyros",
+		"count": 1
+	}
+}

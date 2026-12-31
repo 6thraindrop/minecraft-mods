@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:simple_block",
+	"to_place": {
+		"id": "bountiful_seas:hijiki",
+		"properties": {
+			"age": "2"
+		}
+	}
+}

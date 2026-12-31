@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"#thousand_dishes:chicken_cuts",
+		"thousand_dishes:starch",
+		"garden_patch:chili_pepper",
+		"thousand_dishes:vinegar",
+		"garden_patch:garlic"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:kkanpunggi",
+		"count": 1
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"#thousand_dishes:fish",
+		"minecraft:potato",
+		"thousand_dishes:wheat_flour"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:fish_and_chips",
+		"count": 1
+	}
+}

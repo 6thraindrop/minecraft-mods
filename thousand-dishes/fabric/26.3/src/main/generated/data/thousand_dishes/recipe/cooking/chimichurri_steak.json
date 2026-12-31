@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#thousand_dishes:beef_cuts",
+		"minecraft:potato",
+		"thousand_dishes:chimichurri"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:chimichurri_steak",
+		"count": 1
+	}
+}

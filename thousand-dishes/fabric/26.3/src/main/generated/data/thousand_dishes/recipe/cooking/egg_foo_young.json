@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#minecraft:eggs",
+		"thousand_dishes:mung_bean_sprouts",
+		"#thousand_dishes:pork_cuts",
+		"thousand_dishes:soy_sauce"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:egg_foo_young",
+		"count": 1
+	}
+}

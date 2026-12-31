@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": "bountiful_seas:mandarin_fish",
+	"result": {
+		"id": "bountiful_seas:cooked_mandarin_fish"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

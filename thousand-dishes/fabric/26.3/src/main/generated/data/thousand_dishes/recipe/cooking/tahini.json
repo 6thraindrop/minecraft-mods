@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"gain_grains:sesame",
+		"#thousand_dishes:neutral_oils"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:tahini",
+		"count": 2
+	}
+}

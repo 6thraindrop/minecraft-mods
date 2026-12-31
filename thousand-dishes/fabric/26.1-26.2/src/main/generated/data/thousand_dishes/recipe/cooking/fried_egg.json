@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#minecraft:eggs"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:fried_egg",
+		"count": 1
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"values": [
+		{
+			"id": "bountiful_seas:wakame",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:dried_wakame",
+			"required": false
+		}
+	]
+}

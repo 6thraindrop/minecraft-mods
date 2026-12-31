@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"#thousand_dishes:berries",
+		"minecraft:apple",
+		"minecraft:honey_bottle"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:fruit_salad",
+		"count": 1
+	}
+}

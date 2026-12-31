@@ -1,0 +1,12 @@
+{
+	"wants": {
+		"id": "fungi_folk:wood_ear",
+		"count": 15
+	},
+	"gives": {
+		"id": "minecraft:emerald"
+	},
+	"max_uses": 16,
+	"reputation_discount": 0.05,
+	"xp": 2
+}

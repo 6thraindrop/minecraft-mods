@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:rice_flour",
+		"garden_patch:mugwort",
+		"thousand_dishes:sweet_red_bean"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:mugwort_mochi",
+		"count": 1
+	}
+}

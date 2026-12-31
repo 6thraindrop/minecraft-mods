@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "farming_season",
+	"version": "${version}",
+	"name": "Farming Season",
+	"description": "Four seasons that change when crops grow, how the land looks and where snow falls.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": { "main": ["bountifulcrops.seasons.BountifulSeasons"], "client": ["bountifulcrops.seasons.BountifulSeasonsClient"] },
+	"mixins": ["farming_season.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": ">=26.1 <26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"shared_soil": ">=${version}"
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:gelatin_parts"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:gelatin",
+		"count": 1
+	}
+}

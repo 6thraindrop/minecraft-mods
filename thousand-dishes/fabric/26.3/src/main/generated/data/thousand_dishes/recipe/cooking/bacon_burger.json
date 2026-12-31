@@ -1,0 +1,16 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"thousand_dishes:ground_meat",
+		"thousand_dishes:bacon",
+		"thousand_dishes:cheese",
+		"thousand_dishes:bbq_sauce"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:bacon_burger",
+		"count": 1
+	}
+}

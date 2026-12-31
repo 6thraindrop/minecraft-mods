@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:tripe",
+		"thousand_dishes:blood",
+		"thousand_dishes:glass_noodles"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:glass_noodle_sundae",
+		"count": 1
+	}
+}

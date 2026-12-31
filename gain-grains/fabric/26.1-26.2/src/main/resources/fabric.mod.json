@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"id": "gain_grains",
+	"version": "${version}",
+	"name": "Gain Grains",
+	"description": "Grains, beans and sesame.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": { "main": ["bountifulcrops.grains.BountifulGrains"] },
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": ">=26.1 <26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"shared_soil": ">=${version}"
+	}
+}

@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"thousand_dishes:chili_powder",
+		"gain_grains:soybean",
+		"gain_grains:rice",
+		"thousand_dishes:salt"
+	],
+	"time": 6000,
+	"result": {
+		"id": "thousand_dishes:gochujang",
+		"count": 2
+	}
+}

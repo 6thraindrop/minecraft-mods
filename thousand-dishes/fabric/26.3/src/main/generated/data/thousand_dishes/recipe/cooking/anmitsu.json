@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_seas:agar_jelly",
+		"thousand_dishes:sweet_red_bean",
+		"#thousand_dishes:berries",
+		"minecraft:honey_bottle"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:anmitsu",
+		"count": 1
+	}
+}

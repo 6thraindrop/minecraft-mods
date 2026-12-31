@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"thousand_dishes:fish_katsu",
+		"thousand_dishes:cheese"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:fish_burger",
+		"count": 1
+	}
+}

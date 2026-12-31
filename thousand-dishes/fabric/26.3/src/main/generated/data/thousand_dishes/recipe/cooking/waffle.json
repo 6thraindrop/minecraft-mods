@@ -1,0 +1,15 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs",
+		"thousand_dishes:butter",
+		"minecraft:sugar"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:waffle",
+		"count": 1
+	}
+}

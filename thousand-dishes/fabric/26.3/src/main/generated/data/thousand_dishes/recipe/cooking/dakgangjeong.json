@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"#thousand_dishes:chicken_cuts",
+		"thousand_dishes:starch",
+		"thousand_dishes:gochujang",
+		"minecraft:honey_bottle",
+		"gain_grains:peanut"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:dakgangjeong",
+		"count": 1
+	}
+}

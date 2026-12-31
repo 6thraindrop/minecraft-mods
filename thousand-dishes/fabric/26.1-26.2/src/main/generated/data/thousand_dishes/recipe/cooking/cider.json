@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"minecraft:apple",
+		"minecraft:honey_bottle"
+	],
+	"time": 12000,
+	"result": {
+		"id": "thousand_dishes:cider",
+		"count": 1
+	}
+}

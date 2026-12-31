@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oil_press",
+	"ingredients": [
+		"#thousand_dishes:oil_crops"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:cooking_oil",
+		"count": 2
+	}
+}

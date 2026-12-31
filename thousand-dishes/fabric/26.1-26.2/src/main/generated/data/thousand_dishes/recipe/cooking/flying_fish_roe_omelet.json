@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"#minecraft:eggs",
+		"bountiful_seas:flying_fish_roe",
+		"garden_patch:green_onion"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:flying_fish_roe_omelet",
+		"count": 1
+	}
+}

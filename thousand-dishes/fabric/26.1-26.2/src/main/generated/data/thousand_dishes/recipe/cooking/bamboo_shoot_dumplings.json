@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:bamboo_shoot",
+		"#thousand_dishes:shrimp"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:bamboo_shoot_dumplings",
+		"count": 1
+	}
+}

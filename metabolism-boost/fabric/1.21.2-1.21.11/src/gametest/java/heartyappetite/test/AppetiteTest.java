@@ -177,6 +177,26 @@ public class AppetiteTest {
 		test.succeed();
 	}
 
+	/** Changing armor must not make a player less hungry. */
+	@GameTest
+	public void changingMaxHealthKeepsSmallExhaustion(final GameTestHelper test) {
+		ServerPlayer player = player(test, 20);
+		FoodData food = set(player, 20, 20, 10);
+		player.causeFoodExhaustion(3.9F);
+		for (int time = 0; time < 5; time++) {
+			player.getAttribute(Attributes.MAX_HEALTH).setBaseValue(40);
+			player.doTick();
+			player.getAttribute(Attributes.MAX_HEALTH).setBaseValue(20);
+			player.doTick();
+		}
+
+		equal(test, 10, food.getSaturationLevel(), "saturation before the last bit of exhaustion");
+		player.causeFoodExhaustion(0.2F);
+		player.doTick();
+		equal(test, 9, food.getSaturationLevel(), "saturation after it");
+		test.succeed();
+	}
+
 	/** What is left of a lot of exhaustion must not empty the small food bar. */
 	@GameTest
 	public void losingMaxHealthLowersExhaustion(final GameTestHelper test) {

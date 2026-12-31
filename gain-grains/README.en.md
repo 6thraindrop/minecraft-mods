@@ -4,12 +4,13 @@
 
 11 grains, beans and sesame
 
-**Minecraft:** 26.3 to 26.4.1, 1.21.5 to 1.21.11, 1.21.2 to 1.21.4, 1.20.5 to 1.21.1, 1.20 to 1.20.4 (Fabric)<br>
+**Minecraft:** 26.3 to 26.4.1, 26.1 to 26.2, 1.21.5 to 1.21.11, 1.21.2 to 1.21.4, 1.20.5 to 1.21.1, 1.20 to 1.20.4 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)
 
 | Minecraft | Download |
 |---|---|
 | 26.3 to 26.4.1 | [gain-grains-0.1.6.jar](fabric/26.3-26.4/gain-grains-0.1.6.jar) |
+| 26.1 to 26.2 | [gain-grains-0.1.6+26.1-26.2.jar](fabric/26.1-26.2/gain-grains-0.1.6+26.1-26.2.jar) |
 | 1.21.5 to 1.21.11 | [gain-grains-0.1.6+1.21.5-1.21.11.jar](fabric/1.21.5-1.21.11/gain-grains-0.1.6+1.21.5-1.21.11.jar) |
 | 1.21.2 to 1.21.4 | [gain-grains-0.1.6+1.21.2-1.21.4.jar](fabric/1.21.2-1.21.4/gain-grains-0.1.6+1.21.2-1.21.4.jar) |
 | 1.20.5 to 1.21.1 | [gain-grains-0.1.6+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/gain-grains-0.1.6+1.20.5-1.21.1.jar) |
@@ -46,7 +47,7 @@ Planting, harvesting and how to get seeds are explained in [How to grow crops](.
 
 You need:
 
-- Minecraft Java Edition 26.3 to 26.4.1, 1.21.5 to 1.21.11, 1.21.2 to 1.21.4, 1.20.5 to 1.21.1, 1.20 to 1.20.4. Each has its own file, so pick the one for your version
+- Minecraft Java Edition 26.3 to 26.4.1, 26.1 to 26.2, 1.21.5 to 1.21.11, 1.21.2 to 1.21.4, 1.20.5 to 1.21.1, 1.20 to 1.20.4. Each has its own file, so pick the one for your version
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 

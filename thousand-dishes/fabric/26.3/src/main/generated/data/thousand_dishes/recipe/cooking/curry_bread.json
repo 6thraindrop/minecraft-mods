@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"minecraft:bread",
+		"thousand_dishes:curry_powder",
+		"minecraft:potato"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:curry_bread",
+		"count": 1
+	}
+}

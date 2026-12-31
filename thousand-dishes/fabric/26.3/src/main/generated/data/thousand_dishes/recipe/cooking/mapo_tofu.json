@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:tofu",
+		"#thousand_dishes:pork_cuts",
+		"thousand_dishes:doubanjiang",
+		"spice_route:sansho"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:mapo_tofu",
+		"count": 1
+	}
+}

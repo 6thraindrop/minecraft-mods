@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"garden_patch:eggplant",
+		"garden_patch:zucchini",
+		"garden_patch:tomato",
+		"garden_patch:bell_pepper",
+		"spice_route:thyme"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:ratatouille",
+		"count": 1
+	}
+}

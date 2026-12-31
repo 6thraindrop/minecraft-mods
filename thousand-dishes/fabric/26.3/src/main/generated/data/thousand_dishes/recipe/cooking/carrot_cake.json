@@ -1,0 +1,15 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"minecraft:carrot",
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs",
+		"minecraft:sugar"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:carrot_cake",
+		"count": 1
+	}
+}

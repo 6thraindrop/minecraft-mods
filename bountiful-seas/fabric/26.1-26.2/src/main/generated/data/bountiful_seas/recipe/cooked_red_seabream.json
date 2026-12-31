@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": "bountiful_seas:red_seabream",
+	"result": {
+		"id": "bountiful_seas:cooked_red_seabream"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

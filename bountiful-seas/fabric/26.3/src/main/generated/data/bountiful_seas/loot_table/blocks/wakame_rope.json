@@ -1,0 +1,54 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"condition": {
+				"type": "minecraft:survives_explosion"
+			},
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "bountiful_seas:seaweed_rope"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"condition": {
+				"type": "minecraft:survives_explosion"
+			},
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:item",
+							"name": "bountiful_seas:wakame",
+							"condition": {
+								"type": "minecraft:match_block",
+								"blocks": "bountiful_seas:wakame_rope",
+								"state": {
+									"age": "2"
+								}
+							},
+							"modifier": {
+								"type": "minecraft:set_count",
+								"count": {
+									"type": "minecraft:uniform",
+									"min": 4,
+									"max": 6
+								}
+							}
+						},
+						{
+							"type": "minecraft:item",
+							"name": "bountiful_seas:wakame"
+						}
+					]
+				}
+			]
+		}
+	],
+	"random_sequence": "bountiful_seas:blocks/wakame_rope"
+}

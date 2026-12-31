@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"gain_grains:rice",
+		"#thousand_dishes:chicken_cuts",
+		"garden_patch:ginger",
+		"garden_patch:cucumber"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:hainan_chicken_rice",
+		"count": 1
+	}
+}

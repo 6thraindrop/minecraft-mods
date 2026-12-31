@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:chocolate",
+		"minecraft:milk_bucket",
+		"thousand_dishes:starch"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:chocolate_pudding",
+		"count": 1
+	}
+}

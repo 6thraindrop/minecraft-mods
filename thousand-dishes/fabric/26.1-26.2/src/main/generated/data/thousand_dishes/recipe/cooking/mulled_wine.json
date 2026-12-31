@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"thousand_dishes:red_wine",
+		"orchardist:orange",
+		"spice_route:cinnamon",
+		"spice_route:clove"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:mulled_wine",
+		"count": 1
+	}
+}

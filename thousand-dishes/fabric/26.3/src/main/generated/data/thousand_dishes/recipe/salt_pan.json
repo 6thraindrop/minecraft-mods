@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"P P",
+		"CCC"
+	],
+	"key": {
+		"P": "#minecraft:planks",
+		"C": "minecraft:clay"
+	},
+	"result": {
+		"id": "thousand_dishes:salt_pan"
+	}
+}

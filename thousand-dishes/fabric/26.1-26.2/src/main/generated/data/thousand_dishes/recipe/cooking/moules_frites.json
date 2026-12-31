@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"bountiful_seas:mussel",
+		"minecraft:potato",
+		"garden_patch:celery",
+		"thousand_dishes:mayonnaise"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:moules_frites",
+		"count": 1
+	}
+}

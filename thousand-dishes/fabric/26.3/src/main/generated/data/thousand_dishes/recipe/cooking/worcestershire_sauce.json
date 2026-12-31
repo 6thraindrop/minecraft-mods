@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"thousand_dishes:anchovy_fillets",
+		"orchardist:tamarind",
+		"thousand_dishes:vinegar",
+		"minecraft:sugar",
+		"garden_patch:onion"
+	],
+	"time": 6000,
+	"result": {
+		"id": "thousand_dishes:worcestershire_sauce",
+		"count": 2
+	}
+}

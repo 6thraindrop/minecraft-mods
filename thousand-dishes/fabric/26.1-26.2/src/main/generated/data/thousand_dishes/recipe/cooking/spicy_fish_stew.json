@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"#thousand_dishes:fish",
+		"garden_patch:daikon",
+		"garden_patch:water_dropwort",
+		"thousand_dishes:chili_powder",
+		"garden_patch:green_onion"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:spicy_fish_stew",
+		"count": 1
+	}
+}

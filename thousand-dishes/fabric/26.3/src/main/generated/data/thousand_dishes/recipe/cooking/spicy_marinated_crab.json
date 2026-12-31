@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_seas:swimming_crab",
+		"thousand_dishes:chili_powder",
+		"thousand_dishes:soy_sauce",
+		"garden_patch:garlic",
+		"gain_grains:sesame"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:spicy_marinated_crab",
+		"count": 1
+	}
+}

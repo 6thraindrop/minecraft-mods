@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"garden_patch:tomato",
+		"garden_patch:cucumber",
+		"garden_patch:bell_pepper",
+		"garden_patch:garlic",
+		"thousand_dishes:vinegar"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:gazpacho",
+		"count": 1
+	}
+}

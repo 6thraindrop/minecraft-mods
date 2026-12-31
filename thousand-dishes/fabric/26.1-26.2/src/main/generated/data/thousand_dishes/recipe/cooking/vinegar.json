@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"minecraft:apple"
+	],
+	"time": 6000,
+	"result": {
+		"id": "thousand_dishes:vinegar",
+		"count": 2
+	}
+}

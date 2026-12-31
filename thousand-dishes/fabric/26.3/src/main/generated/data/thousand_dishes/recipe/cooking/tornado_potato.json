@@ -1,0 +1,21 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"minecraft:potato",
+		"thousand_dishes:chili_powder"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:tornado_potato",
+		"count": 1
+	}
+}

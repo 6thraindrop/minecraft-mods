@@ -1,0 +1,7 @@
+{
+	"values": [
+		"#shared_soil:climate/temperate",
+		"#shared_soil:climate/cold",
+		"minecraft:swamp"
+	]
+}

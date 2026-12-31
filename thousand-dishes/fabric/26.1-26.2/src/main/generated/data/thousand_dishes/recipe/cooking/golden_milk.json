@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"spice_route:turmeric",
+		"minecraft:milk_bucket",
+		"minecraft:honey_bottle"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:golden_milk",
+		"count": 1
+	}
+}

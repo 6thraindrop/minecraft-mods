@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"garden_patch:daikon",
+		"thousand_dishes:chili_powder",
+		"garden_patch:garlic",
+		"thousand_dishes:salt"
+	],
+	"time": 12000,
+	"result": {
+		"id": "thousand_dishes:kkakdugi",
+		"count": 1
+	}
+}

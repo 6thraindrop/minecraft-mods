@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"thousand_dishes:tomato_sauce",
+		"thousand_dishes:cheese",
+		"#thousand_dishes:hams",
+		"garden_patch:spinach"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:calzone",
+		"count": 1
+	}
+}

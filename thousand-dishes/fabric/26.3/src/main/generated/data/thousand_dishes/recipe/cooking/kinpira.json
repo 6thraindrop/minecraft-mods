@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"garden_patch:burdock",
+		"minecraft:carrot",
+		"thousand_dishes:soy_sauce",
+		"gain_grains:sesame"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:kinpira",
+		"count": 1
+	}
+}

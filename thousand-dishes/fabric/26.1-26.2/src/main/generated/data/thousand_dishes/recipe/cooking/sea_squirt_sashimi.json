@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_seas:sea_squirt",
+		"thousand_dishes:vinegar",
+		"thousand_dishes:gochujang",
+		"garden_patch:cucumber"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:sea_squirt_sashimi",
+		"count": 1
+	}
+}

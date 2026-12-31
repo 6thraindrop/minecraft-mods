@@ -1,0 +1,24 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:bone_broth",
+		"thousand_dishes:noodles",
+		"thousand_dishes:pork_belly",
+		"#minecraft:eggs",
+		"garden_patch:green_onion"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:tonkotsu_ramen",
+		"count": 1
+	}
+}

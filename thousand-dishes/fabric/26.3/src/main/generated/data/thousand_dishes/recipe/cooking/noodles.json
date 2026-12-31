@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:dough"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:noodles",
+		"count": 1
+	}
+}

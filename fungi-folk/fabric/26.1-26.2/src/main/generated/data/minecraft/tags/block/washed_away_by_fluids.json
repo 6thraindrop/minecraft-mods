@@ -1,0 +1,26 @@
+{
+	"values": [
+		"fungi_folk:shiitake_crop",
+		"fungi_folk:wild_shiitake",
+		"fungi_folk:matsutake_crop",
+		"fungi_folk:wild_matsutake",
+		"fungi_folk:oyster_mushroom_crop",
+		"fungi_folk:wild_oyster_mushroom",
+		"fungi_folk:enoki_crop",
+		"fungi_folk:wild_enoki",
+		"fungi_folk:king_oyster_mushroom_crop",
+		"fungi_folk:wild_king_oyster_mushroom",
+		"fungi_folk:wood_ear_crop",
+		"fungi_folk:wild_wood_ear",
+		"fungi_folk:reishi_crop",
+		"fungi_folk:wild_reishi",
+		"fungi_folk:lions_mane_crop",
+		"fungi_folk:wild_lions_mane",
+		"fungi_folk:button_mushroom_crop",
+		"fungi_folk:wild_button_mushroom",
+		"fungi_folk:truffle_crop",
+		"fungi_folk:wild_truffle",
+		"fungi_folk:neungi_crop",
+		"fungi_folk:wild_neungi"
+	]
+}

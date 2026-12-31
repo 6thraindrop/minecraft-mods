@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:dough",
+		"#minecraft:eggs",
+		"garden_patch:leek",
+		"thousand_dishes:cheese"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:leek_quiche",
+		"count": 1
+	}
+}

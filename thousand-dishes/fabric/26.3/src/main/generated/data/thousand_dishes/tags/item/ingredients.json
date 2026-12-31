@@ -1,0 +1,1203 @@
+{
+	"values": [
+		"#thousand_dishes:flour_grains",
+		{
+			"id": "gain_grains:rice",
+			"required": false
+		},
+		"#thousand_dishes:starch_crops",
+		"#thousand_dishes:oil_crops",
+		"minecraft:milk_bucket",
+		"thousand_dishes:wheat_flour",
+		"thousand_dishes:dough",
+		{
+			"id": "gain_grains:soybean",
+			"required": false
+		},
+		"thousand_dishes:salt",
+		"#thousand_dishes:fish",
+		"thousand_dishes:starch",
+		"#minecraft:eggs",
+		"minecraft:sugar",
+		"thousand_dishes:rock_salt_chunk",
+		{
+			"id": "gain_grains:sesame",
+			"required": false
+		},
+		{
+			"id": "orchardist:olive",
+			"required": false
+		},
+		"thousand_dishes:pork_fat",
+		"#thousand_dishes:mincing_meats",
+		"thousand_dishes:beef_bones",
+		"#thousand_dishes:gelatin_parts",
+		"thousand_dishes:pork_leg",
+		"thousand_dishes:pork_belly",
+		"thousand_dishes:ground_meat",
+		"thousand_dishes:tripe",
+		"thousand_dishes:lard",
+		"#thousand_dishes:setting_agents",
+		{
+			"id": "cash_crops:rapeseed",
+			"required": false
+		},
+		"thousand_dishes:noodles",
+		{
+			"id": "#thousand_dishes:dried_fish",
+			"required": false
+		},
+		"minecraft:dried_kelp",
+		{
+			"id": "bountiful_seas:anchovy",
+			"required": false
+		},
+		"thousand_dishes:olive_oil",
+		"#thousand_dishes:cooking_oils",
+		{
+			"id": "garden_patch:chili_pepper",
+			"required": false
+		},
+		{
+			"id": "spice_route:turmeric",
+			"required": false
+		},
+		{
+			"id": "spice_route:cumin",
+			"required": false
+		},
+		{
+			"id": "spice_route:cilantro",
+			"required": false
+		},
+		{
+			"id": "garden_patch:tomato",
+			"required": false
+		},
+		"minecraft:apple",
+		"minecraft:wheat",
+		"thousand_dishes:chili_powder",
+		"minecraft:honey_bottle",
+		"thousand_dishes:soy_sauce",
+		{
+			"id": "garden_patch:garlic",
+			"required": false
+		},
+		{
+			"id": "garden_patch:green_onion",
+			"required": false
+		},
+		"thousand_dishes:sesame_oil",
+		"thousand_dishes:gochujang",
+		{
+			"id": "garden_patch:ginger",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:shiitake",
+			"required": false
+		},
+		"thousand_dishes:ketchup",
+		"thousand_dishes:vinegar",
+		"#thousand_dishes:neutral_oils",
+		{
+			"id": "spice_route:sansho",
+			"required": false
+		},
+		{
+			"id": "spice_route:star_anise",
+			"required": false
+		},
+		{
+			"id": "spice_route:clove",
+			"required": false
+		},
+		{
+			"id": "spice_route:cinnamon",
+			"required": false
+		},
+		{
+			"id": "spice_route:lemongrass",
+			"required": false
+		},
+		{
+			"id": "orchardist:lime",
+			"required": false
+		},
+		{
+			"id": "gain_grains:peanut",
+			"required": false
+		},
+		{
+			"id": "orchardist:coconut",
+			"required": false
+		},
+		{
+			"id": "spice_route:cardamom",
+			"required": false
+		},
+		{
+			"id": "garden_patch:onion",
+			"required": false
+		},
+		{
+			"id": "spice_route:parsley",
+			"required": false
+		},
+		{
+			"id": "spice_route:oregano",
+			"required": false
+		},
+		"minecraft:cocoa_beans",
+		"minecraft:pumpkin_seeds",
+		"thousand_dishes:tomato_sauce",
+		"minecraft:beetroot",
+		{
+			"id": "garden_patch:mustard_greens",
+			"required": false
+		},
+		{
+			"id": "spice_route:basil",
+			"required": false
+		},
+		{
+			"id": "orchardist:pine_nut",
+			"required": false
+		},
+		"thousand_dishes:cheese",
+		"thousand_dishes:butter",
+		{
+			"id": "gain_grains:red_bean",
+			"required": false
+		},
+		{
+			"id": "#thousand_dishes:pickling_shrimp",
+			"required": false
+		},
+		{
+			"id": "#thousand_dishes:shrimp",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:clam",
+			"required": false
+		},
+		"thousand_dishes:chili_oil",
+		{
+			"id": "bountiful_seas:oyster",
+			"required": false
+		},
+		"#thousand_dishes:mushrooms",
+		{
+			"id": "#thousand_dishes:dried_shrimp",
+			"required": false
+		},
+		{
+			"id": "orchardist:tamarind",
+			"required": false
+		},
+		"thousand_dishes:anchovy_fillets",
+		"thousand_dishes:fish_sauce",
+		{
+			"id": "gain_grains:barley",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:matsutake",
+			"required": false
+		},
+		{
+			"id": "orchardist:ginkgo_nut",
+			"required": false
+		},
+		"thousand_dishes:cooked_rice",
+		{
+			"id": "garden_patch:bracken",
+			"required": false
+		},
+		{
+			"id": "garden_patch:balloon_flower",
+			"required": false
+		},
+		{
+			"id": "garden_patch:spinach",
+			"required": false
+		},
+		"#thousand_dishes:laver",
+		"minecraft:carrot",
+		{
+			"id": "garden_patch:perilla",
+			"required": false
+		},
+		{
+			"id": "garden_patch:lettuce",
+			"required": false
+		},
+		"thousand_dishes:doenjang",
+		"thousand_dishes:napa_kimchi",
+		{
+			"id": "orchardist:pineapple",
+			"required": false
+		},
+		{
+			"id": "orchardist:cashew",
+			"required": false
+		},
+		"thousand_dishes:curry_powder",
+		"minecraft:potato",
+		{
+			"id": "spice_route:saffron",
+			"required": false
+		},
+		{
+			"id": "garden_patch:bell_pepper",
+			"required": false
+		},
+		{
+			"id": "spice_route:wasabi",
+			"required": false
+		},
+		"minecraft:salmon",
+		{
+			"id": "orchardist:avocado",
+			"required": false
+		},
+		{
+			"id": "orchardist:jujube",
+			"required": false
+		},
+		{
+			"id": "orchardist:chestnut",
+			"required": false
+		},
+		{
+			"id": "orchardist:mango",
+			"required": false
+		},
+		"#thousand_dishes:pumpkins",
+		"thousand_dishes:rice_flour",
+		{
+			"id": "gain_grains:oat",
+			"required": false
+		},
+		"#thousand_dishes:berries",
+		"#thousand_dishes:beef_cuts",
+		"thousand_dishes:teriyaki_sauce",
+		"thousand_dishes:sambal",
+		"#thousand_dishes:lamb_cuts",
+		"thousand_dishes:garam_masala",
+		"#thousand_dishes:chicken_cuts",
+		{
+			"id": "garden_patch:cucumber",
+			"required": false
+		},
+		{
+			"id": "orchardist:lemon",
+			"required": false
+		},
+		{
+			"id": "spice_route:thyme",
+			"required": false
+		},
+		{
+			"id": "garden_patch:celery",
+			"required": false
+		},
+		{
+			"id": "orchardist:macadamia",
+			"required": false
+		},
+		"thousand_dishes:vegetable_tempura",
+		"thousand_dishes:tsuyu",
+		{
+			"id": "garden_patch:eggplant",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:eel",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:tuna",
+			"required": false
+		},
+		"thousand_dishes:mayonnaise",
+		{
+			"id": "bountiful_seas:flying_fish_roe",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:mackerel",
+			"required": false
+		},
+		{
+			"id": "#thousand_dishes:crabs",
+			"required": false
+		},
+		"thousand_dishes:xo_sauce",
+		{
+			"id": "bountiful_seas:octopus",
+			"required": false
+		},
+		{
+			"id": "#thousand_dishes:seafood",
+			"required": false
+		},
+		"thousand_dishes:white_wine",
+		{
+			"id": "bountiful_seas:abalone",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:cockle",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:long_arm_octopus",
+			"required": false
+		},
+		"thousand_dishes:spicy_sauce",
+		{
+			"id": "bountiful_seas:pond_snail",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sea_urchin",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:scallop",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:squid",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:cuttlefish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:mussel",
+			"required": false
+		},
+		{
+			"id": "spice_route:black_pepper",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:freshwater_clam",
+			"required": false
+		},
+		{
+			"id": "spice_route:mint",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:dried_laver",
+			"required": false
+		},
+		"thousand_dishes:kkakdugi",
+		{
+			"id": "spice_route:tea_leaf",
+			"required": false
+		},
+		"#thousand_dishes:pork_cuts",
+		"thousand_dishes:bamboo_shoot",
+		"thousand_dishes:beef_sirloin",
+		"thousand_dishes:bacon",
+		{
+			"id": "gain_grains:corn",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:soybean_sprouts",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:daikon_sprouts",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:buckwheat_sprouts",
+			"required": false
+		},
+		"thousand_dishes:oyster_sauce",
+		"minecraft:bread",
+		{
+			"id": "bountiful_seas:sardine",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:dried_anchovy",
+			"required": false
+		},
+		"thousand_dishes:shrimp_paste",
+		"thousand_dishes:tofu",
+		{
+			"id": "garden_patch:zucchini",
+			"required": false
+		},
+		{
+			"id": "garden_patch:daikon",
+			"required": false
+		},
+		{
+			"id": "garden_patch:ginseng",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:neungi",
+			"required": false
+		},
+		{
+			"id": "garden_patch:mugwort",
+			"required": false
+		},
+		{
+			"id": "garden_patch:water_dropwort",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:oyster_mushroom",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:enoki",
+			"required": false
+		},
+		{
+			"id": "garden_patch:napa_cabbage",
+			"required": false
+		},
+		"thousand_dishes:doubanjiang",
+		{
+			"id": "fungi_folk:wood_ear",
+			"required": false
+		},
+		{
+			"id": "garden_patch:bok_choy",
+			"required": false
+		},
+		{
+			"id": "garden_patch:jalapeno",
+			"required": false
+		},
+		{
+			"id": "garden_patch:leek",
+			"required": false
+		},
+		{
+			"id": "garden_patch:broccoli",
+			"required": false
+		},
+		{
+			"id": "garden_patch:cabbage",
+			"required": false
+		},
+		{
+			"id": "spice_route:dill",
+			"required": false
+		},
+		{
+			"id": "garden_patch:turnip",
+			"required": false
+		},
+		{
+			"id": "spice_route:rosemary",
+			"required": false
+		},
+		{
+			"id": "spice_route:bay_leaf",
+			"required": false
+		},
+		{
+			"id": "cash_crops:jute",
+			"required": false
+		},
+		"thousand_dishes:green_curry_paste",
+		{
+			"id": "orchardist:date",
+			"required": false
+		},
+		{
+			"id": "orchardist:apricot",
+			"required": false
+		},
+		"thousand_dishes:harissa",
+		{
+			"id": "garden_patch:sweet_potato",
+			"required": false
+		},
+		{
+			"id": "orchardist:pomegranate",
+			"required": false
+		},
+		{
+			"id": "orchardist:walnut",
+			"required": false
+		},
+		{
+			"id": "orchardist:orange",
+			"required": false
+		},
+		{
+			"id": "garden_patch:red_radish",
+			"required": false
+		},
+		"thousand_dishes:sauerkraut",
+		{
+			"id": "bountiful_seas:loach",
+			"required": false
+		},
+		{
+			"id": "garden_patch:garlic_chives",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:pollock",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:swimming_crab",
+			"required": false
+		},
+		"thousand_dishes:fish_cake",
+		{
+			"id": "bountiful_seas:snakehead",
+			"required": false
+		},
+		"minecraft:pufferfish",
+		{
+			"id": "bountiful_seas:oarfish",
+			"required": false
+		},
+		"thousand_dishes:sake",
+		{
+			"id": "bountiful_seas:rockfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:lobster",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:carp",
+			"required": false
+		},
+		{
+			"id": "#thousand_dishes:cave_fish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:olm",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:piranha",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sea_cucumber",
+			"required": false
+		},
+		"thousand_dishes:shaoxing_wine",
+		{
+			"id": "bountiful_seas:webfoot_octopus",
+			"required": false
+		},
+		{
+			"id": "orchardist:almond",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:turban_shell",
+			"required": false
+		},
+		{
+			"id": "garden_patch:cassava",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:crayfish",
+			"required": false
+		},
+		{
+			"id": "#thousand_dishes:wakame",
+			"required": false
+		},
+		"minecraft:snowball",
+		{
+			"id": "#thousand_dishes:maesaengi",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:laver",
+			"required": false
+		},
+		"minecraft:kelp",
+		"thousand_dishes:beef_ribs",
+		"thousand_dishes:bone_broth",
+		"thousand_dishes:beef_brisket",
+		"thousand_dishes:oxtail",
+		"thousand_dishes:pork_ribs",
+		"thousand_dishes:ham",
+		"thousand_dishes:sausage",
+		"thousand_dishes:sundae",
+		"thousand_dishes:blood",
+		{
+			"id": "garden_patch:kale",
+			"required": false
+		},
+		"thousand_dishes:salted_shrimp",
+		"thousand_dishes:glass_noodles",
+		"thousand_dishes:bulgogi_sauce",
+		"thousand_dishes:anchovy_broth",
+		{
+			"id": "orchardist:papaya",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:krill",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:mung_bean_sprouts",
+			"required": false
+		},
+		"#thousand_dishes:bacons",
+		"thousand_dishes:basil_pesto",
+		{
+			"id": "fungi_folk:truffle",
+			"required": false
+		},
+		"thousand_dishes:white_sauce",
+		{
+			"id": "gain_grains:buckwheat",
+			"required": false
+		},
+		{
+			"id": "orchardist:pear",
+			"required": false
+		},
+		"#thousand_dishes:stir_fry_sauces",
+		"thousand_dishes:tonkatsu_sauce",
+		"thousand_dishes:five_spice",
+		"thousand_dishes:black_bean_sauce",
+		"thousand_dishes:shrimp_tempura",
+		"thousand_dishes:salted_pollock_roe",
+		{
+			"id": "bountiful_seas:spiny_lobster",
+			"required": false
+		},
+		{
+			"id": "#thousand_dishes:hijiki",
+			"required": false
+		},
+		"thousand_dishes:fried_noodles",
+		{
+			"id": "bountiful_seas:saury",
+			"required": false
+		},
+		"thousand_dishes:herb_butter",
+		{
+			"id": "spice_route:sage",
+			"required": false
+		},
+		{
+			"id": "garden_patch:asparagus",
+			"required": false
+		},
+		{
+			"id": "orchardist:muskmelon",
+			"required": false
+		},
+		"#thousand_dishes:hams",
+		"minecraft:rabbit",
+		"thousand_dishes:peanut_sauce",
+		"thousand_dishes:mole_sauce",
+		"thousand_dishes:chimichurri",
+		"thousand_dishes:salsa",
+		"thousand_dishes:bbq_sauce",
+		"thousand_dishes:cranberry_sauce",
+		{
+			"id": "bountiful_seas:hairtail",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:monkfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:red_seabream",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:crucian_carp",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:flounder",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:masu_salmon",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:smelt",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:horse_mackerel",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:capelin",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:toothfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:longtooth_grouper",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:mandarin_fish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:arowana",
+			"required": false
+		},
+		{
+			"id": "orchardist:banana",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:freshwater_prawn",
+			"required": false
+		},
+		"minecraft:tropical_fish",
+		"thousand_dishes:mustard",
+		{
+			"id": "bountiful_seas:trout",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:arctic_char",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:northern_pike",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:lenok",
+			"required": false
+		},
+		{
+			"id": "#thousand_dishes:small_fish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:tilapia",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:blue_marlin",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:arapaima",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:mahi_mahi",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:halibut",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:largemouth_bass",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:snow_crab",
+			"required": false
+		},
+		"thousand_dishes:brandy",
+		{
+			"id": "bountiful_seas:sea_squirt",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:mantis_shrimp",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:mitten_crab",
+			"required": false
+		},
+		"thousand_dishes:red_wine",
+		{
+			"id": "fungi_folk:button_mushroom",
+			"required": false
+		},
+		"thousand_dishes:beer",
+		{
+			"id": "#thousand_dishes:sea_lettuce",
+			"required": false
+		},
+		"thousand_dishes:pork_neck",
+		"thousand_dishes:pig_trotter",
+		"thousand_dishes:chicken_breast",
+		"thousand_dishes:chicken_wing",
+		"thousand_dishes:chicken_leg",
+		"thousand_dishes:chicken_feet",
+		"thousand_dishes:lamb_ribs",
+		"thousand_dishes:lamb_leg",
+		{
+			"id": "bountiful_seas:sweetfish",
+			"required": false
+		},
+		{
+			"id": "garden_patch:lotus_root",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:dried_sand_lance",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sand_lance",
+			"required": false
+		},
+		{
+			"id": "orchardist:green_plum",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:gizzard_shad",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sardinella",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:paste_shrimp",
+			"required": false
+		},
+		"thousand_dishes:worcestershire_sauce",
+		{
+			"id": "fungi_folk:king_oyster_mushroom",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:lions_mane",
+			"required": false
+		},
+		{
+			"id": "garden_patch:burdock",
+			"required": false
+		},
+		{
+			"id": "garden_patch:brussels_sprout",
+			"required": false
+		},
+		{
+			"id": "garden_patch:jerusalem_artichoke",
+			"required": false
+		},
+		{
+			"id": "garden_patch:artichoke",
+			"required": false
+		},
+		{
+			"id": "garden_patch:cauliflower",
+			"required": false
+		},
+		"thousand_dishes:tahini",
+		{
+			"id": "garden_patch:parsnip",
+			"required": false
+		},
+		{
+			"id": "garden_patch:kohlrabi",
+			"required": false
+		},
+		{
+			"id": "garden_patch:konjac",
+			"required": false
+		},
+		{
+			"id": "gain_grains:mung_bean",
+			"required": false
+		},
+		{
+			"id": "garden_patch:cherry_tomato",
+			"required": false
+		},
+		{
+			"id": "garden_patch:arugula",
+			"required": false
+		},
+		{
+			"id": "orchardist:fig",
+			"required": false
+		},
+		{
+			"id": "#thousand_dishes:nuts",
+			"required": false
+		},
+		{
+			"id": "garden_patch:chicory",
+			"required": false
+		},
+		{
+			"id": "orchardist:grapefruit",
+			"required": false
+		},
+		{
+			"id": "garden_patch:jicama",
+			"required": false
+		},
+		{
+			"id": "orchardist:dragon_fruit",
+			"required": false
+		},
+		{
+			"id": "orchardist:mangosteen",
+			"required": false
+		},
+		{
+			"id": "orchardist:rambutan",
+			"required": false
+		},
+		{
+			"id": "orchardist:lychee",
+			"required": false
+		},
+		{
+			"id": "orchardist:jackfruit",
+			"required": false
+		},
+		"thousand_dishes:yogurt",
+		"#thousand_dishes:sausages",
+		{
+			"id": "bountiful_seas:herring",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sturgeon",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:catfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:agar_jelly",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:agar_weed",
+			"required": false
+		},
+		"thousand_dishes:pickles",
+		"thousand_dishes:prosciutto",
+		"thousand_dishes:salami",
+		"thousand_dishes:fried_chicken",
+		"thousand_dishes:fish_katsu",
+		"thousand_dishes:bulgogi",
+		"thousand_dishes:tamarind_chutney",
+		"thousand_dishes:rye_bread",
+		"thousand_dishes:sweet_red_bean",
+		{
+			"id": "garden_patch:water_chestnut",
+			"required": false
+		},
+		{
+			"id": "orchardist:strawberry",
+			"required": false
+		},
+		"thousand_dishes:dumplings",
+		"thousand_dishes:tteokbokki",
+		"thousand_dishes:gimmari",
+		"thousand_dishes:fish_cake_skewers",
+		"thousand_dishes:char_siu",
+		{
+			"id": "gain_grains:rye",
+			"required": false
+		},
+		{
+			"id": "cash_crops:flax",
+			"required": false
+		},
+		{
+			"id": "orchardist:cherry",
+			"required": false
+		},
+		{
+			"id": "orchardist:pecan",
+			"required": false
+		},
+		{
+			"id": "orchardist:plum",
+			"required": false
+		},
+		{
+			"id": "orchardist:peach",
+			"required": false
+		},
+		{
+			"id": "orchardist:blueberry",
+			"required": false
+		},
+		{
+			"id": "orchardist:durian",
+			"required": false
+		},
+		"thousand_dishes:chocolate",
+		{
+			"id": "spice_route:lavender",
+			"required": false
+		},
+		{
+			"id": "orchardist:pistachio",
+			"required": false
+		},
+		{
+			"id": "spice_route:vanilla_bean",
+			"required": false
+		},
+		"thousand_dishes:custard",
+		{
+			"id": "orchardist:raspberry",
+			"required": false
+		},
+		"thousand_dishes:whipped_cream",
+		{
+			"id": "orchardist:green_grape",
+			"required": false
+		},
+		{
+			"id": "orchardist:kiwi",
+			"required": false
+		},
+		"thousand_dishes:berry_jam",
+		{
+			"id": "orchardist:hazelnut",
+			"required": false
+		},
+		{
+			"id": "orchardist:blackberry",
+			"required": false
+		},
+		{
+			"id": "orchardist:cranberry",
+			"required": false
+		},
+		"thousand_dishes:meringue",
+		{
+			"id": "spice_route:coffee",
+			"required": false
+		},
+		"thousand_dishes:dulce_de_leche",
+		"thousand_dishes:vanilla_ice_cream",
+		{
+			"id": "orchardist:grape",
+			"required": false
+		},
+		"thousand_dishes:rum",
+		{
+			"id": "orchardist:guava",
+			"required": false
+		},
+		{
+			"id": "orchardist:loquat",
+			"required": false
+		},
+		{
+			"id": "cash_crops:sugar_beet",
+			"required": false
+		},
+		{
+			"id": "orchardist:persimmon",
+			"required": false
+		},
+		{
+			"id": "orchardist:quince",
+			"required": false
+		},
+		"thousand_dishes:meringue_cookie",
+		{
+			"id": "bountiful_seas:dried_agar_weed",
+			"required": false
+		},
+		"minecraft:melon_slice",
+		"thousand_dishes:tapioca_pearls",
+		{
+			"id": "spice_route:chamomile",
+			"required": false
+		},
+		{
+			"id": "spice_route:hibiscus",
+			"required": false
+		},
+		{
+			"id": "spice_route:lemon_balm",
+			"required": false
+		},
+		{
+			"id": "cash_crops:stevia",
+			"required": false
+		},
+		{
+			"id": "fungi_folk:reishi",
+			"required": false
+		},
+		{
+			"id": "#thousand_dishes:malts",
+			"required": false
+		},
+		{
+			"id": "orchardist:tangerine",
+			"required": false
+		},
+		{
+			"id": "spice_route:aloe",
+			"required": false
+		},
+		{
+			"id": "orchardist:passion_fruit",
+			"required": false
+		},
+		{
+			"id": "orchardist:starfruit",
+			"required": false
+		},
+		"thousand_dishes:white_pearls",
+		{
+			"id": "spice_route:hop",
+			"required": false
+		},
+		"thousand_dishes:whisky",
+		"thousand_dishes:gin",
+		"thousand_dishes:sparkling_wine",
+		"thousand_dishes:tequila",
+		"thousand_dishes:vodka",
+		"thousand_dishes:makgeolli",
+		"thousand_dishes:bourbon",
+		"thousand_dishes:almond_liqueur",
+		"thousand_dishes:coffee_liqueur",
+		"thousand_dishes:orange_liqueur",
+		"minecraft:pumpkin",
+		"minecraft:bowl"
+	]
+}

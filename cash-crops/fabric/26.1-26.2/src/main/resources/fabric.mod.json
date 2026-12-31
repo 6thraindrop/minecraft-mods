@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"id": "cash_crops",
+	"version": "${version}",
+	"name": "Cash Crops",
+	"description": "Crops for string, dye, sugar and oil.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": { "main": ["bountifulcrops.others.BountifulOthers"] },
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": ">=26.1 <26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"shared_soil": ">=${version}"
+	}
+}

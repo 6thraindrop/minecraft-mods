@@ -1,0 +1,15 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"minecraft:bread",
+		"thousand_dishes:ground_meat",
+		"#thousand_dishes:mushrooms",
+		"thousand_dishes:white_sauce"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:mushroom_burger",
+		"count": 1
+	}
+}

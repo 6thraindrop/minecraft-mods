@@ -1,0 +1,12 @@
+{
+	"wants": {
+		"id": "gain_grains:rice",
+		"count": 15
+	},
+	"gives": {
+		"id": "minecraft:emerald"
+	},
+	"max_uses": 16,
+	"reputation_discount": 0.05,
+	"xp": 2
+}

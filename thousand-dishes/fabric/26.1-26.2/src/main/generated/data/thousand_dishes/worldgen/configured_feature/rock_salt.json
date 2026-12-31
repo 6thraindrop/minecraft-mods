@@ -1,0 +1,121 @@
+{
+	"type": "thousand_dishes:sequence",
+	"config": {
+		"features": [
+			{
+				"feature": {
+					"type": "minecraft:ore",
+					"config": {
+						"size": 40,
+						"discard_chance_on_air_exposure": 0.0,
+						"targets": [
+							{
+								"state": {
+									"Name": "thousand_dishes:rock_salt"
+								},
+								"target": {
+									"predicate_type": "minecraft:tag_match",
+									"tag": "minecraft:base_stone_overworld"
+								}
+							},
+							{
+								"state": {
+									"Name": "thousand_dishes:rock_salt"
+								},
+								"target": {
+									"predicate_type": "minecraft:block_match",
+									"block": "minecraft:sand"
+								}
+							},
+							{
+								"state": {
+									"Name": "thousand_dishes:rock_salt"
+								},
+								"target": {
+									"predicate_type": "minecraft:block_match",
+									"block": "minecraft:gravel"
+								}
+							},
+							{
+								"state": {
+									"Name": "thousand_dishes:rock_salt"
+								},
+								"target": {
+									"predicate_type": "minecraft:block_match",
+									"block": "minecraft:clay"
+								}
+							},
+							{
+								"state": {
+									"Name": "thousand_dishes:rock_salt"
+								},
+								"target": {
+									"predicate_type": "minecraft:block_match",
+									"block": "minecraft:dirt"
+								}
+							}
+						]
+					}
+				},
+				"placement": [
+					{
+						"type": "minecraft:count",
+						"count": 6
+					},
+					{
+						"type": "minecraft:random_offset",
+						"xz_spread": {
+							"type": "minecraft:uniform",
+							"min_inclusive": -10,
+							"max_inclusive": 10
+						},
+						"y_spread": {
+							"type": "minecraft:uniform",
+							"min_inclusive": -3,
+							"max_inclusive": 0
+						}
+					}
+				]
+			},
+			{
+				"feature": {
+					"type": "minecraft:ore",
+					"config": {
+						"size": 40,
+						"discard_chance_on_air_exposure": 0.0,
+						"targets": [
+							{
+								"state": {
+									"Name": "thousand_dishes:salt_block"
+								},
+								"target": {
+									"predicate_type": "minecraft:block_match",
+									"block": "thousand_dishes:rock_salt"
+								}
+							}
+						]
+					}
+				},
+				"placement": [
+					{
+						"type": "minecraft:count",
+						"count": 7
+					},
+					{
+						"type": "minecraft:random_offset",
+						"xz_spread": {
+							"type": "minecraft:uniform",
+							"min_inclusive": -6,
+							"max_inclusive": 6
+						},
+						"y_spread": {
+							"type": "minecraft:uniform",
+							"min_inclusive": -5,
+							"max_inclusive": -2
+						}
+					}
+				]
+			}
+		]
+	}
+}

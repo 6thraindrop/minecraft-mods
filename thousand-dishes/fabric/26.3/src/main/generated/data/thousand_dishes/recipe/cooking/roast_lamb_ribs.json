@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"thousand_dishes:lamb_ribs",
+		"spice_route:rosemary",
+		"garden_patch:garlic",
+		"thousand_dishes:salt"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:roast_lamb_ribs",
+		"count": 1
+	}
+}

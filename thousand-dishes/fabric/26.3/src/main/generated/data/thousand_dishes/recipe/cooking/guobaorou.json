@@ -1,0 +1,16 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"#thousand_dishes:pork_cuts",
+		"thousand_dishes:starch",
+		"thousand_dishes:vinegar",
+		"minecraft:sugar",
+		"minecraft:carrot"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:guobaorou",
+		"count": 1
+	}
+}

@@ -4,12 +4,14 @@
 
 78 fish and seafood that depend on where you fish, plus 6 seaweeds
 
-**Minecraft:** 26.4 to 26.4.1, 1.21.6 to 1.21.11, 1.21.2 to 1.21.5, 1.20.5 to 1.21.1, 1.20 to 1.20.4 (Fabric)<br>
+**Minecraft:** 26.4 to 26.4.1, 26.3, 26.1 to 26.2, 1.21.6 to 1.21.11, 1.21.2 to 1.21.5, 1.20.5 to 1.21.1, 1.20 to 1.20.4 (Fabric)<br>
 **Environment:** Universal (needed on both the server and the client)
 
 | Minecraft | Download |
 |---|---|
 | 26.4 to 26.4.1 | [bountiful-seas-0.1.3.jar](fabric/26.4/bountiful-seas-0.1.3.jar) |
+| 26.3 | [bountiful-seas-0.1.3+26.3.jar](fabric/26.3/bountiful-seas-0.1.3+26.3.jar) |
+| 26.1 to 26.2 | [bountiful-seas-0.1.3+26.1-26.2.jar](fabric/26.1-26.2/bountiful-seas-0.1.3+26.1-26.2.jar) |
 | 1.21.6 to 1.21.11 | [bountiful-seas-0.1.3+1.21.6-1.21.11.jar](fabric/1.21.6-1.21.11/bountiful-seas-0.1.3+1.21.6-1.21.11.jar) |
 | 1.21.2 to 1.21.5 | [bountiful-seas-0.1.3+1.21.2-1.21.5.jar](fabric/1.21.2-1.21.5/bountiful-seas-0.1.3+1.21.2-1.21.5.jar) |
 | 1.20.5 to 1.21.1 | [bountiful-seas-0.1.3+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/bountiful-seas-0.1.3+1.20.5-1.21.1.jar) |
@@ -62,7 +64,7 @@ Hold bait in the hand opposite the rod. Fish that like it are 4 times as likely.
 
 You need:
 
-- Minecraft Java Edition 26.4 to 26.4.1, 1.21.6 to 1.21.11, 1.21.2 to 1.21.5, 1.20.5 to 1.21.1, 1.20 to 1.20.4. Each has its own file, so pick the one for your version
+- Minecraft Java Edition 26.4 to 26.4.1, 26.3, 26.1 to 26.2, 1.21.6 to 1.21.11, 1.21.2 to 1.21.5, 1.20.5 to 1.21.1, 1.20 to 1.20.4. Each has its own file, so pick the one for your version
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 

@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "frying_pan",
+	"ingredients": [
+		"thousand_dishes:sausage",
+		"thousand_dishes:ketchup",
+		"thousand_dishes:curry_powder"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:currywurst",
+		"count": 1
+	}
+}

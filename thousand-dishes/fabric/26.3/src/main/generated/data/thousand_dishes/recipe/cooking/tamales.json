@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"gain_grains:corn",
+		"#thousand_dishes:pork_cuts",
+		"garden_patch:chili_pepper"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:tamales",
+		"count": 1
+	}
+}

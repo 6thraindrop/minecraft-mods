@@ -1,0 +1,30 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:glass_noodles",
+		"garden_patch:cucumber",
+		"#thousand_dishes:hams",
+		"thousand_dishes:vinegar",
+		"gain_grains:sesame"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:harusame_salad",
+		"count": 1
+	}
+}

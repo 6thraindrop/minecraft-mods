@@ -1,0 +1,12 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"minecraft:apple"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:apple_juice",
+		"count": 1
+	}
+}

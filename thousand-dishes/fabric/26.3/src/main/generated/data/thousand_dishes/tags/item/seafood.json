@@ -1,0 +1,120 @@
+{
+	"values": [
+		{
+			"id": "bountiful_seas:crab",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:lobster",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:shrimp",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:clam",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:octopus",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:crayfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:freshwater_prawn",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:squid",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:cuttlefish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:long_arm_octopus",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:webfoot_octopus",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:swimming_crab",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:snow_crab",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:spiny_lobster",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:mantis_shrimp",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:mitten_crab",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:oyster",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:mussel",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:scallop",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:abalone",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:turban_shell",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:cockle",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:freshwater_clam",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:pond_snail",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sea_urchin",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sea_cucumber",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sea_squirt",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:krill",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:paste_shrimp",
+			"required": false
+		}
+	]
+}

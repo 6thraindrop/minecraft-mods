@@ -1,0 +1,14 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "mortar",
+	"ingredients": [
+		"#minecraft:eggs",
+		"#thousand_dishes:neutral_oils",
+		"thousand_dishes:vinegar"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:mayonnaise",
+		"count": 2
+	}
+}

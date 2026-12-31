@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "fryer",
+	"ingredients": [
+		"#thousand_dishes:sea_lettuce",
+		"gain_grains:peanut",
+		"thousand_dishes:wheat_flour"
+	],
+	"time": 160,
+	"result": {
+		"id": "thousand_dishes:sea_lettuce_peanuts",
+		"count": 1
+	}
+}

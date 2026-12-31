@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": "bountiful_seas:webfoot_octopus",
+	"result": {
+		"id": "bountiful_seas:cooked_webfoot_octopus"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

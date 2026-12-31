@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "drink_station",
+	"ingredients": [
+		"minecraft:milk_bucket",
+		"thousand_dishes:chocolate"
+	],
+	"time": 100,
+	"result": {
+		"id": "thousand_dishes:hot_chocolate",
+		"count": 1
+	}
+}

@@ -1,0 +1,23 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"orchardist:cherry",
+		"thousand_dishes:wheat_flour",
+		"#minecraft:eggs",
+		"minecraft:milk_bucket"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:cherry_clafoutis",
+		"count": 1
+	}
+}

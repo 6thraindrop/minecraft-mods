@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_seas:tuna",
+		"#minecraft:eggs",
+		"garden_patch:cherry_tomato",
+		"orchardist:olive",
+		"garden_patch:lettuce"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:tuna_nicoise",
+		"count": 1
+	}
+}

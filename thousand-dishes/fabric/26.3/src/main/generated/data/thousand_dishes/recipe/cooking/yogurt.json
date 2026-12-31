@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"minecraft:milk_bucket",
+		"#thousand_dishes:berries"
+	],
+	"time": 6000,
+	"result": {
+		"id": "thousand_dishes:yogurt",
+		"count": 1
+	}
+}

@@ -1,6 +1,7 @@
 package bountifulcrops.test;
 
 import bountifulcrops.core.BountifulCore;
+import bountifulcrops.core.Growing;
 import bountifulcrops.core.MushroomCropBlock;
 import bountifulcrops.core.Season;
 import bountifulcrops.core.TrellisCropBlock;
@@ -282,7 +283,7 @@ public class SeasonTest extends RuleTest {
 		test.succeed();
 	}
 
-	@GameTest(maxTicks = 60)
+	@GameTest(maxTicks = 200)
 	public void mushroomsOnlyPauseInWinter(final GameTestHelper test) {
 		test.setBlock(SOIL, Blocks.OAK_LOG);
 		test.setBlock(CROP, mushroom(1));
@@ -291,8 +292,7 @@ public class SeasonTest extends RuleTest {
 				test.setBlock(CROP.relative(side), Blocks.STONE);
 			}
 		}
-		// 빛이 다시 계산될 때까지 기다린다
-		test.runAfterDelay(20, () -> {
+		whenDark(test, 100, () -> {
 			biome(test, Biomes.PLAINS);
 			in(test, Season.WINTER, () -> tick(test, CROP));
 			expect(test, test.getBlockState(CROP) == mushroom(1), "버섯은 겨울에 시들지 않고 멈춰 있어야 한다");
@@ -301,6 +301,22 @@ public class SeasonTest extends RuleTest {
 			in(test, Season.WINTER, () -> tick(test, CROP));
 			expect(test, test.getBlockState(CROP) == mushroom(MushroomCropBlock.MAX_AGE), "다 자란 버섯도 겨울에 남아야 한다");
 			test.succeed();
+		});
+	}
+
+	/** 버섯이 자랄 만큼 어두워진 다음에 한다. 막 만든 땅에서는 벽을 놓아도 빛이 그대로 남을 때가 있어서, 벽을 다시 놓아 새로 계산하게 한다. */
+	private static void whenDark(final GameTestHelper test, final int left, final Runnable next) {
+		test.runAfterDelay(1, () -> {
+			if (Growing.isDarkEnough(test.getLevel(), test.absolutePos(CROP))) {
+				next.run();
+			} else {
+				expect(test, left > 0, "버섯 자리가 어두워지지 않는다");
+				if (left % 20 == 0) {
+					test.setBlock(CROP.above(), Blocks.GLASS);
+					test.setBlock(CROP.above(), Blocks.STONE);
+				}
+				whenDark(test, left - 1, next);
+			}
 		});
 	}
 

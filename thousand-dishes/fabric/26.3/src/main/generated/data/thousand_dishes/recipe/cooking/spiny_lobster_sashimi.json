@@ -1,0 +1,34 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"bountiful_seas:spiny_lobster",
+		"spice_route:wasabi",
+		"thousand_dishes:soy_sauce"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:spiny_lobster_sashimi",
+		"count": 1
+	}
+}

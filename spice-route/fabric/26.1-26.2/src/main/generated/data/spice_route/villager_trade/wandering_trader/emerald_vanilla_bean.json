@@ -1,0 +1,11 @@
+{
+	"wants": {
+		"id": "minecraft:emerald"
+	},
+	"gives": {
+		"id": "spice_route:vanilla_bean_seeds",
+		"count": 2
+	},
+	"max_uses": 8,
+	"reputation_discount": 0.05
+}

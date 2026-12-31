@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": "bountiful_seas:monkfish",
+	"result": {
+		"id": "bountiful_seas:cooked_monkfish"
+	},
+	"experience": 0.35,
+	"cookingtime": 100
+}

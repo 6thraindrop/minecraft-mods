@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"minecraft:potato",
+		"thousand_dishes:anchovy_fillets",
+		"minecraft:milk_bucket",
+		"garden_patch:onion"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:janssons_temptation",
+		"count": 1
+	}
+}

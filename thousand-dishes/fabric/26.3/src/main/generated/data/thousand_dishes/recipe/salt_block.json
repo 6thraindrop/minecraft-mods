@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"SSS",
+		"SSS",
+		"SSS"
+	],
+	"key": {
+		"S": "thousand_dishes:salt"
+	},
+	"result": {
+		"id": "thousand_dishes:salt_block"
+	}
+}

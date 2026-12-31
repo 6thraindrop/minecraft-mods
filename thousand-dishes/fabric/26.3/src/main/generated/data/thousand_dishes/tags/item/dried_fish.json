@@ -1,0 +1,16 @@
+{
+	"values": [
+		{
+			"id": "bountiful_seas:dried_anchovy",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:dried_sand_lance",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:dried_sardinella",
+			"required": false
+		}
+	]
+}

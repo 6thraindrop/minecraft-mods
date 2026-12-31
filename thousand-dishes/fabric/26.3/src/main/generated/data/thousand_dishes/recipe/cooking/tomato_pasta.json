@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:noodles",
+		"thousand_dishes:tomato_sauce",
+		"spice_route:basil"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:tomato_pasta",
+		"count": 1
+	}
+}

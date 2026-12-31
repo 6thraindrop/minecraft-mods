@@ -1,0 +1,16 @@
+pluginManagement {
+	repositories {
+		maven {
+			name = 'Fabric'
+			url = 'https://maven.fabricmc.net/'
+		}
+		mavenCentral()
+		gradlePluginPortal()
+	}
+}
+
+rootProject.name = 'crops-26.1-26.2'
+
+include 'core', 'climate', 'fruits', 'vegetables', 'grains', 'herbs', 'mushrooms', 'others', 'seasons'
+// 모드의 소스는 모드 폴더에 있다
+[climate: 'picky-climate/fabric/26.1-26.2', fruits: 'orchardist/fabric/26.1-26.2', vegetables: 'garden-patch/fabric/26.1-26.2', grains: 'gain-grains/fabric/26.1-26.2', herbs: 'spice-route/fabric/26.1-26.2', mushrooms: 'fungi-folk/fabric/26.1-26.2', others: 'cash-crops/fabric/26.1-26.2', seasons: 'farming-season/fabric/26.1-26.2'].each { folder, path -> project(":$folder").projectDir = file("../../../$path") }

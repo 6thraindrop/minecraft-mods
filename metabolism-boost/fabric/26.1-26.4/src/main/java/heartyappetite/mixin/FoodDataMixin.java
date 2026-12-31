@@ -40,8 +40,9 @@ public class FoodDataMixin implements Appetite {
 	@Override
 	public void heartyAppetite$setMaxFood(final int maxFood) {
 		// Tiredness grows with the maximum, so what is left must shrink with it. Otherwise it empties the smaller food bar.
+		// Up to 4 is not used yet and stays, or changing armor again and again would take hunger away.
 		if (maxFood < this.maxFood) {
-			this.exhaustionLevel *= (float)maxFood / this.maxFood;
+			this.exhaustionLevel = Math.max(this.exhaustionLevel * maxFood / this.maxFood, Math.min(this.exhaustionLevel, 4));
 		}
 
 		this.maxFood = maxFood;

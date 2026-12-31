@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cooking_pot",
+	"ingredients": [
+		"thousand_dishes:chicken_wing",
+		"thousand_dishes:soy_sauce",
+		"minecraft:honey_bottle",
+		"garden_patch:ginger"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:braised_wings",
+		"count": 1
+	}
+}

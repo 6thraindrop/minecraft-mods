@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smelting",
+	"category": "food",
+	"ingredient": "bountiful_seas:mussel",
+	"result": {
+		"id": "bountiful_seas:cooked_mussel"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

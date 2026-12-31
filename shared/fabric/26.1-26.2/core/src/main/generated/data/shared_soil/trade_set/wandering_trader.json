@@ -1,0 +1,5 @@
+{
+	"trades": "#shared_soil:wandering_trader",
+	"amount": 3,
+	"random_sequence": "shared_soil:trade_set/wandering_trader"
+}

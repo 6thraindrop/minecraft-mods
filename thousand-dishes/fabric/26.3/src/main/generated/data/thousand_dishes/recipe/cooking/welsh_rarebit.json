@@ -1,0 +1,29 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"gain_grains"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"spice_route"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "oven",
+	"ingredients": [
+		"minecraft:bread",
+		"thousand_dishes:cheese",
+		"thousand_dishes:beer",
+		"thousand_dishes:worcestershire_sauce"
+	],
+	"time": 200,
+	"result": {
+		"id": "thousand_dishes:welsh_rarebit",
+		"count": 1
+	}
+}

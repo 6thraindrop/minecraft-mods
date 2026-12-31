@@ -1,0 +1,13 @@
+{
+	"type": "thousand_dishes:cooking",
+	"tool": "fermenter",
+	"ingredients": [
+		"#thousand_dishes:fish",
+		"thousand_dishes:salt"
+	],
+	"time": 6000,
+	"result": {
+		"id": "thousand_dishes:fish_sauce",
+		"count": 2
+	}
+}

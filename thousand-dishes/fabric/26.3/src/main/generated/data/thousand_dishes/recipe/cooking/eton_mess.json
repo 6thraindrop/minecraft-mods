@@ -1,0 +1,22 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"orchardist"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "cutting_board",
+	"ingredients": [
+		"thousand_dishes:meringue_cookie",
+		"orchardist:strawberry",
+		"thousand_dishes:whipped_cream"
+	],
+	"time": 0,
+	"result": {
+		"id": "thousand_dishes:eton_mess",
+		"count": 1
+	}
+}

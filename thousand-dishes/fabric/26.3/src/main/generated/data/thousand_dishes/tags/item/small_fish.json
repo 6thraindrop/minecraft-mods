@@ -1,0 +1,80 @@
+{
+	"values": [
+		{
+			"id": "bountiful_seas:horse_mackerel",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:flying_fish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:herring",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:capelin",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sweetfish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:crucian_carp",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:smelt",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:loach",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:piranha",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:blind_cavefish",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:cave_loach",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:cave_sculpin",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:olm",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:anchovy",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sardine",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sand_lance",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:gizzard_shad",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:saury",
+			"required": false
+		},
+		{
+			"id": "bountiful_seas:sardinella",
+			"required": false
+		}
+	]
+}

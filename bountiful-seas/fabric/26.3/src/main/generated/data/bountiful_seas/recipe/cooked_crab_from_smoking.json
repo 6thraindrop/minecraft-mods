@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"ingredient": "bountiful_seas:crab",
+	"result": {
+		"id": "bountiful_seas:cooked_crab"
+	},
+	"experience": 0.35,
+	"cookingtime": 200
+}

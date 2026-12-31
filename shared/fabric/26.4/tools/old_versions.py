@@ -1,10 +1,10 @@
-"""26.x용으로 만든 데이터 파일을 옛 마인크래프트의 형식으로 바꾼다.
+"""26.4용으로 만든 데이터 파일을 옛 마인크래프트의 형식으로 바꾼다.
 
 사용법: python tools/old_versions.py <모드 폴더> <버전> [쓸 폴더]
 예: python tools/old_versions.py irrigation 1.20.1
-<모드 폴더>/src/main/generated를 읽어 <모드 폴더>/<버전>/src/main/generated에 새로 쓴다. 쓸 폴더를 적으면 그곳에 쓴다. 결과는 직접 고치지 않는다.
+<모드 폴더>/src/main/generated(없으면 resources)를 읽어 <모드 폴더>/<버전>/src/main/generated에 새로 쓴다. 쓸 폴더를 적으면 그곳에 쓴다. 결과는 직접 고치지 않는다.
 
-버전은 폴더 이름이다. 그 폴더로 만든 파일은 이웃 버전에서도 쓴다(1.21.11은 1.21.5부터, 1.21.4는 1.21.2부터, 1.21.1은 1.20.5~1.21.1, 1.20.1은 1.20~1.20.4).
+버전은 폴더 이름이다. 그 폴더로 만든 파일은 이웃 버전에서도 쓴다(1.21.11은 1.21.5부터, 1.21.4는 1.21.2부터, 1.21.1은 1.20.5~1.21.1, 1.20.1은 1.20~1.20.4, 26.2는 26.1~26.2).
 
 급수, 작물, 계절, 낚시, 요리 모드가 쓰는 형식만 안다. 모르는 것이 나오면 멈춘다.
 """
@@ -17,18 +17,29 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 VERSIONS = ("1.21.11", "1.21.4", "1.21.1", "1.20.1")
+# 26.3은 26.4와 형식이 같고 없는 바이옴만 다르다. 26.2는 전리품과 지형의 형식이 1.21.11에 가깝고, 거래는 26.4처럼 데이터 파일이다
+MODERN = ("26.3", "26.2")
 # 1.21에서 폴더 이름이 바뀌었다
 OLD_FOLDERS = {"recipe": "recipes", "advancement": "advancements", "loot_table": "loot_tables", "tags/block": "tags/blocks", "tags/item": "tags/items", "structure": "structures"}
 # 그 버전에 없는 바이옴. 태그에 이름이 있으면 태그 전체를 못 읽는다
-NEW_BIOMES = {"minecraft:dappled_forest": VERSIONS, "minecraft:ice_caves": VERSIONS, "minecraft:sulfur_caves": VERSIONS, "minecraft:pale_garden": ("1.21.1", "1.20.1")}
+NEW_BIOMES = {"minecraft:dappled_forest": ("26.2", *VERSIONS), "minecraft:ice_caves": (*MODERN, *VERSIONS), "minecraft:sulfur_caves": VERSIONS, "minecraft:pale_garden": ("1.21.1", "1.20.1")}
 # 그 폴더의 파일을 쓰는 버전 가운데 몇에만 있는 바이옴
-SOME_BIOMES = {"minecraft:pale_garden": ("1.21.4",)}
-# 옛 버전에 없는 아이템. 태그에서 뺀다
+SOME_BIOMES = {"minecraft:pale_garden": ("1.21.4",), "minecraft:sulfur_caves": ("26.2",)}
+# 26.2까지 없는 아이템. 태그에서 뺀다
 NEW_ITEMS = ("minecraft:shelf_mushroom",)
 # 1.21.4까지 없는 태그. 조리법이 쓰면 만들어 넣는다. 1.21.5의 색이 다른 달걀은 게임의 태그에 있다
 MISSING_TAGS = {"minecraft:eggs": ["minecraft:egg"]}
+# 1.20.6까지의 Fabric API에는 없거나 이름이 다른 태그. 태그 파일이 부르면 바닐라의 것을 적는다. 있는 버전에서는 합쳐진다
+COMMON_TAGS = {
+    "c:foods/bread": ["minecraft:bread"],
+    "c:foods/vegetable": [f"minecraft:{one}" for one in ("carrot", "golden_carrot", "potato", "baked_potato", "beetroot")],
+    "c:villager_job_sites": [f"minecraft:{one}" for one in (
+        "barrel", "blast_furnace", "brewing_stand", "cartography_table", "cauldron", "composter", "fletching_table",
+        "grindstone", "lectern", "loom", "smithing_table", "smoker", "stonecutter"
+    )],
+}
 # 폴더의 파일을 쓰는 가장 낮은 버전의 데이터 번호. 건물 파일에 적으면 더 높은 버전은 게임이 스스로 고쳐 읽는다
-DATA_VERSIONS = {"1.21.11": 4435, "1.21.4": 4080, "1.21.1": 3837, "1.20.1": 3463}
+DATA_VERSIONS = {"26.2": 4786, "1.21.11": 4435, "1.21.4": 4080, "1.21.1": 3837, "1.20.1": 3463}
 # 26.x의 이름 → 옛 버전에 있는 것
 OLD_TAGS = {"#minecraft:substrate_overworld": ["#minecraft:dirt"]}
 # 옛 버전에는 거래가 데이터 파일이 아니라서, 모드마다 파일 하나로 모으고 코드가 읽는다
@@ -166,9 +177,12 @@ def condition(data, before_components, before_enchantments=False):
 VANILLA_FISH = {"minecraft:cod": 60, "minecraft:salmon": 25, "minecraft:tropical_fish": 2, "minecraft:pufferfish": 13}
 
 
-def loot_part(data, before_components, before_enchantments=False):
+def loot_part(data, before_components, before_enchantments=False, modern=False):
     """전리품 표의 묶음이나 항목 하나. 조건과 바꾸는 규칙은 목록으로 적는다."""
     if data.get("type") == "bountiful_seas:local_fish":
+        if modern:
+            # 26.1과 26.2에는 전리품 항목을 새로 만들 수 있어서 그대로 쓴다
+            return data
         if {one["name"]: one["weight"] for one in data["elsewhere"]} != VANILLA_FISH:
             raise ValueError(f"LocalCatch.ELSEWHERE와 다르다: {data['elsewhere']}")
         return {"type": "minecraft:dynamic", "name": data["type"]}
@@ -191,7 +205,7 @@ def loot_part(data, before_components, before_enchantments=False):
                     raise ValueError(f"모르는 전리품 규칙: {kind} {one}")
                 out["functions"].append({"function": kind, **one})
         elif key in ("entries", "children"):
-            out[key] = [loot_part(one, before_components, before_enchantments) for one in value]
+            out[key] = [loot_part(one, before_components, before_enchantments, modern) for one in value]
         elif key in ("type", "name", "rolls"):
             out[key] = value
         else:
@@ -199,11 +213,12 @@ def loot_part(data, before_components, before_enchantments=False):
     return out
 
 
-def loot_table(data, before_components, before_enchantments):
+def loot_table(data, before_components, before_enchantments, modern=False):
     if data["type"] not in ("minecraft:entity", "minecraft:block", "minecraft:block_interact", "minecraft:fishing") or set(data) - {"random_sequence"} != {"type", "pools"}:
         raise ValueError(f"모르는 전리품 표: {data['type']} {set(data)}")
     # block_interact는 1.21.9부터 있다. 우리 코드가 block의 조건으로 뽑는다
-    return {**data, "type": data["type"].replace("block_interact", "block"), "pools": [loot_part(pool, before_components, before_enchantments) for pool in data["pools"]]}
+    kind = data["type"].replace("block_interact", "block") if not modern else data["type"]
+    return {**data, "type": kind, "pools": [loot_part(pool, before_components, before_enchantments, modern) for pool in data["pools"]]}
 
 
 def block_state(data):
@@ -251,10 +266,14 @@ def feature(data, version):
         raise ValueError(f"모르는 나무: {data}")
     if data["minimum_size"] != {"type": "minecraft:two_layers_feature_size"}:
         raise ValueError(f"모르는 나무 크기: {data['minimum_size']}")
+    ground = {"dirt_provider": state_provider("minecraft:dirt"), "force_dirt": False}
+    if version == "26.2":
+        # 바닐라의 참나무와 같다
+        kept = {"type": "minecraft:not", "predicate": {"type": "minecraft:matching_block_tag", "tag": "minecraft:cannot_replace_below_tree_trunk"}}
+        ground = {"below_trunk_provider": {"type": "minecraft:rule_based_state_provider", "rules": [{"if_true": kept, "then": state_provider("minecraft:dirt")}]}}
     return {"type": kind, "config": {
         **data,
-        "dirt_provider": state_provider("minecraft:dirt"),
-        "force_dirt": False,
+        **ground,
         "minimum_size": {**data["minimum_size"], "limit": 1, "lower_size": 0, "upper_size": 1},
         "foliage_placer": {key: value if key == "type" else int_provider(value, version) for key, value in data["foliage_placer"].items()},
         "foliage_provider": state_provider(data["foliage_provider"]),
@@ -313,6 +332,20 @@ def underwater(data, version):
     return {"feature": data["feature"], "placement": out}
 
 
+def modern_placed_feature(data):
+    """26.1과 26.2. 규칙의 차례는 26.4와 같고, 흩뿌리는 규칙의 이름과 블록을 적는 방법만 다르다."""
+    out = []
+    for rule in data["placement"]:
+        if rule["type"] == "minecraft:offset":
+            if rule["x"] != rule["z"]:
+                raise ValueError(f"모르는 흩뿌림: {rule}")
+            rule = {"type": "minecraft:random_offset", "xz_spread": rule["x"], "y_spread": rule["y"]}
+        elif rule["type"] == "minecraft:block_predicate_filter":
+            rule = {"type": rule["type"], "predicate": block_predicate(rule["predicate"])}
+        out.append(rule)
+    return {"feature": data["feature"], "placement": out}
+
+
 def placed_feature(data, version):
     """자리를 정한 지형. 한 무더기를 흩뿌리는 규칙은 옛 버전의 random_patch로 바꾼다."""
     if data["placement"][-1]["type"] == "minecraft:biome" and any(one["type"] == "minecraft:surface_water_depth_filter" and one["max_water_depth"] > 1 for one in data["placement"]):
@@ -348,13 +381,13 @@ def placed_feature(data, version):
 def tag(data, version):
     values = []
     for value in data["values"]:
-        if value in NEW_ITEMS:
+        if value in NEW_ITEMS and version != "26.3":
             continue
         if version in NEW_BIOMES.get(value if isinstance(value, str) else value["id"], ()):
             continue
         if version in SOME_BIOMES.get(value if isinstance(value, str) else value["id"], ()):
             value = {"id": value, "required": False}
-        values += OLD_TAGS.get(value, [value]) if isinstance(value, str) else [value]
+        values += OLD_TAGS.get(value, [value]) if isinstance(value, str) and version not in MODERN else [value]
     data["values"] = values
 
 
@@ -501,8 +534,9 @@ def write(path, data):
 def convert(source, target, version, only_changed=False):
     """only_changed면 26.x와 똑같은 그림과 모델은 옮기지 않는다."""
     before_components = version == "1.20.1"
+    modern = version in MODERN
     tags = set()
-    found = trades(source)
+    found = None if modern else trades(source)
     if found:
         write(target / f"{mod_id(source)}.trades.json", found)
     for path in sorted(source.rglob("*")):
@@ -515,6 +549,12 @@ def convert(source, target, version, only_changed=False):
                 shutil.copyfile(path, target / path.name)
             continue
         side, namespace, kind, rest = parts if len(parts) == 4 else (*parts, "")
+        if version == "26.3" and side == "data" and not rest.startswith("worldgen/biome/"):
+            # 형식은 26.4와 같다
+            out = target / path.relative_to(source)
+            out.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(path, out)
+            continue
         if kind == "structure":
             structure(path, target / side / namespace / (OLD_FOLDERS[kind] if before_components else kind) / rest, version)
             continue
@@ -525,9 +565,14 @@ def convert(source, target, version, only_changed=False):
                 group, rest = rest.split("/", 1)
                 kind = f"{kind}/{group}"
             if kind in TRADES:
+                if modern:
+                    write(target / side / namespace / kind / rest, data)
                 continue
             if kind.startswith("tags/"):
                 tag(data, version)
+                if kind == "tags/item" and version in ("1.21.1", "1.20.1"):
+                    called = {one[1:] for one in data["values"] if isinstance(one, str)} & set(COMMON_TAGS)
+                    tags |= {name for name in called if not (source / "data" / "/tags/item/".join(name.split(":"))).with_suffix(".json").exists()}
                 if before_components and (namespace, kind, rest) == ("minecraft", "tags/item", "cat_food.json"):
                     # 이 버전에는 없는 태그라서 바닐라의 것도 적는다. 코드가 읽는다
                     data["values"] = ["minecraft:cod", "minecraft:salmon"] + data["values"]
@@ -545,20 +590,31 @@ def convert(source, target, version, only_changed=False):
                 if version == "1.21.1":
                     # 이 폴더의 파일을 쓰는 1.20.5와 1.20.6은 마법 부여를 다르게 적고, 폴더 이름도 달라서 따로 적는다
                     write(target / side / namespace / OLD_FOLDERS[kind] / rest, loot_table(data, before_components, True))
-                data = loot_table(data, before_components, before_components)
+                data = loot_table(data, before_components, before_components, modern)
             elif kind == "worldgen/feature":
                 kind, data = "worldgen/configured_feature", feature(data, version)
             elif kind == "worldgen/placed_feature":
-                data = placed_feature(data, version)
+                data = modern_placed_feature(data) if modern else placed_feature(data, version)
+            elif kind == namespace:
+                # 이름공간과 같은 이름의 폴더는 모드가 스스로 읽는 것이다. 형식은 버전과 상관없고 물건의 이름만 다르다
+                if before_components and "values" in data:
+                    data["values"] = {{"minecraft:turtle_scute": "minecraft:scute"}.get(name, name): value for name, value in data["values"].items()}
             elif kind != "worldgen/template_pool":
                 raise ValueError(f"모르는 데이터: {path}")
             if before_components:
                 kind = OLD_FOLDERS.get(kind, kind)
                 if "fabric:load_conditions" in data:
                     data["fabric:load_conditions"] = [load_condition(one) for one in data["fabric:load_conditions"]]
-        elif kind == "lang" and version != "1.21.11":
+        elif modern:
+            # 그림과 모델과 이름은 26.x가 모두 같다
+            pass
+        elif kind == "lang":
             for name, value in list(data.items()):
-                if name.startswith(f"entity.{namespace}.villager."):
+                if name.startswith(f"gamerule.{namespace}."):
+                    # 1.21.10까지는 게임 규칙의 이름을 이름공간 뒤에 :을 넣어 찾는다
+                    data[name.replace(f"{namespace}.", f"{namespace}:", 1)] = value
+                    changed = True
+                elif version != "1.21.11" and name.startswith(f"entity.{namespace}.villager."):
                     # 1.21.4까지는 모드의 직업 이름도 게임의 번역에서 찾는다
                     data[f"entity.minecraft.villager.{name.rsplit('.', 1)[1]}"] = value
                     changed = True
@@ -592,10 +648,14 @@ def convert(source, target, version, only_changed=False):
             shutil.copyfile(path, out)
         else:
             write(out, data)
-    if version != "1.21.11":
-        for name in sorted(tags & set(MISSING_TAGS)):
+    if version != "1.21.11" and not modern:
+        missing = {**MISSING_TAGS, **COMMON_TAGS}
+        for name in sorted(tags & set(missing)):
             namespace, rest = name.split(":")
-            write(target / "data" / namespace / ("tags/items" if before_components else "tags/item") / f"{rest}.json", {"values": MISSING_TAGS[name]})
+            # 모드에 이미 있는 태그는 위에서 옮겼다. 덮어쓰면 그 모드의 것이 사라진다
+            if (source / "data" / namespace / "tags/item" / f"{rest}.json").exists():
+                continue
+            write(target / "data" / namespace / ("tags/items" if before_components else "tags/item") / f"{rest}.json", {"values": missing[name]})
 
 
 def mod_id(source):
@@ -605,13 +665,15 @@ def mod_id(source):
 
 def main():
     folder, version, *where = sys.argv[1:]
-    if version not in VERSIONS:
-        raise SystemExit(f"아는 버전: {', '.join(VERSIONS)}")
+    if version not in (*MODERN, *VERSIONS):
+        raise SystemExit(f"아는 버전: {', '.join((*MODERN, *VERSIONS))}")
     target = Path(where[0]).resolve() if where else ROOT / folder / version / "src/main/generated"
     if target.exists():
         shutil.rmtree(target)
     target.mkdir(parents=True)
-    convert(ROOT / folder / "src/main/generated", target, version, only_changed=bool(where))
+    # 데이터를 코드로 만들지 않는 모드는 resources에 바로 들어 있다
+    source = next(path for name in ("generated", "resources") if (path := ROOT / folder / "src/main" / name).exists())
+    convert(source, target, version, only_changed=bool(where))
 
 
 if __name__ == "__main__":

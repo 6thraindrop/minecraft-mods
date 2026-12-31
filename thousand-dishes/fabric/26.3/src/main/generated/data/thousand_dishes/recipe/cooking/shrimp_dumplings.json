@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"bountiful_seas"
+			]
+		},
+		{
+			"condition": "fabric:any_mods_loaded",
+			"values": [
+				"garden_patch"
+			]
+		}
+	],
+	"type": "thousand_dishes:cooking",
+	"tool": "steamer",
+	"ingredients": [
+		"#thousand_dishes:shrimp",
+		"thousand_dishes:starch",
+		"garden_patch:ginger"
+	],
+	"time": 300,
+	"result": {
+		"id": "thousand_dishes:shrimp_dumplings",
+		"count": 1
+	}
+}
