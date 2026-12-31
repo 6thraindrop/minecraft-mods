@@ -18,7 +18,6 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.clock.WorldClocks;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.entity.schedule.Activity;
@@ -36,7 +35,7 @@ import net.minecraft.world.phys.Vec3;
  */
 public class SimpleLifeTest {
 	private static final int DAY = 24000;
-	private static final int WORK_TIME = 3000;
+	static final int WORK_TIME = 3000;
 	private static final int NIGHT = 18000;
 
 	/** 시험 하나가 쓰는 평지. 가운데에 등록소가 있다. 시험용 월드는 실행 사이에 남으므로 매번 바뀌는 시험 자리를 기준으로 새 땅을 고른다. */
@@ -87,14 +86,14 @@ public class SimpleLifeTest {
 		}
 
 		private net.minecraft.world.entity.Entity boat(final int dx) {
-			var boat = EntityTypes.OAK_BOAT.create(this.level, EntitySpawnReason.COMMAND);
+			var boat = TestKit.OAK_BOAT.create(this.level, EntitySpawnReason.COMMAND);
 			boat.snapTo(Vec3.atBottomCenterOf(this.ground(dx, 0)));
 			this.level.addFreshEntity(boat);
 			return boat;
 		}
 
 		private Villager worker(final int dx, final int dz) {
-			Villager villager = this.spawn(EntityTypes.VILLAGER, dx, dz);
+			Villager villager = this.spawn(TestKit.VILLAGER, dx, dz);
 			TestKit.profession(this.test, villager, this.job.profession);
 			// 거래한 적이 없고 작업대도 없는 주민은 바닐라에서 직업을 잃는다
 			villager.setVillagerXp(1);
@@ -130,7 +129,7 @@ public class SimpleLifeTest {
 		return ((SimpleLiving)villager).grindset$life();
 	}
 
-	private static void setTime(final ServerLevel level, final int time) {
+	static void setTime(final ServerLevel level, final int time) {
 		long day = level.getOverworldClockTime() / DAY;
 		level.getServer().clockManager().setTotalTicks(level.registryAccess().getOrThrow(WorldClocks.OVERWORLD), day * DAY + time);
 	}
@@ -225,7 +224,7 @@ public class SimpleLifeTest {
 			}
 		}
 
-		husk[0] = land.spawn(EntityTypes.HUSK, 8, 0);
+		husk[0] = land.spawn(TestKit.HUSK, 8, 0);
 		husk[0].setNoAi(true);
 		test.runAtTickTime(100, () -> {
 			expect(test, life(villager).isResting(), "벽 너머의 몹에는 놀라지 않아야 한다");

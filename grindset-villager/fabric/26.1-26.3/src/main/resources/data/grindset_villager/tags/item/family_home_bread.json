@@ -1,0 +1,93 @@
+{
+	"values": [
+		"#c:foods/bread",
+		{
+			"id": "thousand_dishes:red_bean_bun",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:rye_bread",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:flaxseed_bread",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:corn_bread",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:garlic_bread",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:focaccia",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:croissant",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:cinnamon_roll",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:banana_bread",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:naan",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:cheese_bread",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:bagel",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:brioche",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:pretzel",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:walnut_bread",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:melon_bread",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:red_bean_bread",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:cream_bread",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:soboro_bread",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:seaweed_soda_bread",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:salt_bread",
+			"required": false
+		},
+		{
+			"id": "thousand_dishes:sausage_bread",
+			"required": false
+		}
+	]
+}

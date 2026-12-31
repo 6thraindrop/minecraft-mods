@@ -486,8 +486,9 @@ public final class WireNetwork {
 	/** 불러오지 않은 곳의 전선이나 기기와 이어져 있는지. */
 	public static boolean reachesUnloaded(final Level level, final Node node) {
 		Strand strand = strandAt(level, node.pos(), node.face());
-		return sides(node.face()).stream().anyMatch(direction -> strand.isJoined(direction) && joint(level, node.pos(), node.face(), strand.coat, direction) == null
-			|| strand.isLinked(direction) && !level.isLoaded(node.pos().relative(direction)));
+		return sides(node.face()).stream().anyMatch(direction -> strand.isJoined(direction) && joint(level, node.pos(), node.face(), strand.coat, direction) == null)
+			// 전선이 붙어 있는 쪽의 기기와도 이어진다
+			|| Direction.stream().anyMatch(direction -> strand.isLinked(direction) && !level.isLoaded(node.pos().relative(direction)));
 	}
 
 	// ---- 신호 계산 ----

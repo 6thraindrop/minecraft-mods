@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "cointrade.client.mixin",
+	"compatibilityLevel": "JAVA_${java}",
+	"client": [
+		"KeyMappingMixin",
+		"MerchantScreenMixin",
+		"TradeOfferButtonAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

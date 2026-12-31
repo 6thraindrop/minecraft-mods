@@ -1,0 +1,27 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:all_mods_loaded",
+			"values": [
+				"currency_reform"
+			]
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"group": "villager_registry",
+	"key": {
+		"W": "minecraft:grindstone",
+		"C": "currency_reform:gold_coin",
+		"P": "#minecraft:planks",
+		"B": "minecraft:book"
+	},
+	"pattern": [
+		" C ",
+		"WBW",
+		"PPP"
+	],
+	"result": {
+		"id": "grindset_villager:weaponsmith_registry"
+	}
+}

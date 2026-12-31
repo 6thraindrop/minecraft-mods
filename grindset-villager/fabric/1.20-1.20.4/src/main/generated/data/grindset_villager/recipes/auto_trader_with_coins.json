@@ -1,0 +1,35 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:all_mods_loaded",
+			"values": [
+				"currency_reform"
+			]
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "redstone",
+	"key": {
+		"C": {
+			"item": "currency_reform:gold_coin"
+		},
+		"E": {
+			"item": "minecraft:emerald"
+		},
+		"H": {
+			"item": "minecraft:hopper"
+		},
+		"X": {
+			"item": "minecraft:chest"
+		}
+	},
+	"pattern": [
+		"C C",
+		"HEH",
+		"CXC"
+	],
+	"result": {
+		"item": "grindset_villager:auto_trader",
+		"count": 1
+	}
+}

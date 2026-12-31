@@ -1,7 +1,6 @@
 package cointrade.test;
 
 import cointrade.balance.TradeRules;
-import com.mojang.blaze3d.platform.InputConstants;
 import cointrade.Coin;
 import cointrade.Purse;
 import cointrade.client.WalletScreen;
@@ -16,7 +15,6 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.npc.villager.AbstractVillager;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.item.Item;
@@ -37,13 +35,15 @@ public class TradeScreenTest implements FabricClientGameTest {
 	@Override
 	public void runTest(final ClientGameTestContext context) {
 		this.context = context;
+		// 게임이 켜지는 도중에 모두 다시 읽으면 게임이 멈출 수 있다
+		context.waitFor(client -> TestGame.overlay(client) == null);
 		context.runOnClient(client -> {
 			client.getLanguageManager().setSelected("ko_kr");
 			client.options.languageCode = "ko_kr";
 			client.reloadResourcePacks();
 		});
 		context.waitTicks(5);
-		context.waitFor(client -> client.gui.overlay() == null);
+		context.waitFor(client -> TestGame.overlay(client) == null);
 		try (TestSingleplayerContext world = context.worldBuilder().create()) {
 			this.server = world.getServer();
 			this.command("gamemode survival @a");
@@ -90,8 +90,8 @@ public class TradeScreenTest implements FabricClientGameTest {
 			this.context.getInput().releaseShift();
 			this.context.getInput().releaseControl();
 			this.context.runOnClient(client -> {
-				if (client.gui.screen() != null) {
-					client.gui.screen().onClose();
+				if (TestGame.screen(client) != null) {
+					TestGame.screen(client).onClose();
 				}
 			});
 			this.context.waitTicks(5);
@@ -105,7 +105,7 @@ public class TradeScreenTest implements FabricClientGameTest {
 			client.reloadResourcePacks();
 		});
 		this.context.waitTicks(5);
-		this.context.waitFor(client -> client.gui.overlay() == null);
+		this.context.waitFor(client -> TestGame.overlay(client) == null);
 	}
 
 	/** 영어는 글자가 길어서 버튼을 넘칠 수 있다. */
@@ -113,7 +113,7 @@ public class TradeScreenTest implements FabricClientGameTest {
 		this.language("en_us");
 		this.command("clear @a");
 		this.command("give @a currency_reform:wallet[currency_reform:balance=98765L]");
-		this.openTrades(EntityTypes.VILLAGER);
+		this.openTrades(CoinRulesTest.VILLAGER);
 		this.context.takeScreenshot("8b-en-trade");
 		this.close();
 		this.language("ko_kr");
@@ -136,9 +136,9 @@ public class TradeScreenTest implements FabricClientGameTest {
 			+ "{buy:{id:\"minecraft:emerald\",count:16},sell:{id:\"minecraft:diamond_leggings\",count:1},maxUses:3,uses:0,xp:0,demand:10,priceMultiplier:0.05f},"
 			+ "{buy:{id:\"minecraft:emerald\",count:3},sell:{id:\"minecraft:experience_bottle\",count:1},maxUses:12,uses:0,xp:0,priceMultiplier:0.2f},"
 			+ "{buy:{id:\"minecraft:stick\",count:32},sell:{id:\"currency_reform:copper_coin\",count:3},maxUses:16,uses:0,xp:0,priceMultiplier:0.05f,\"currency_reform:no_discount\":1b}]}}");
-		this.openTrades(EntityTypes.VILLAGER);
+		this.openTrades(CoinRulesTest.VILLAGER);
 		this.clickTrade(0);
-		boolean gold = this.context.computeOnClient(client -> ((MerchantScreen)client.gui.screen()).getMenu().getSlot(0).getItem().is(Coin.GOLD.item()));
+		boolean gold = this.context.computeOnClient(client -> ((MerchantScreen)TestGame.screen(client)).getMenu().getSlot(0).getItem().is(Coin.GOLD.item()));
 		check(gold, "지갑에서 금화가 거래 칸에 올라왔다");
 		this.context.takeScreenshot("8m-gold-price");
 		this.shiftClickResult();
@@ -154,7 +154,7 @@ public class TradeScreenTest implements FabricClientGameTest {
 			this.command("kill @e[type=villager]");
 			this.command("summon villager 0 -60 2 {NoAI:1b,VillagerData:{type:\"minecraft:plains\",profession:\"minecraft:" + parts[0] + "\",level:" + parts[1] + "}}");
 			this.context.waitTicks(30);
-			this.openTrades(EntityTypes.VILLAGER);
+			this.openTrades(CoinRulesTest.VILLAGER);
 			this.context.takeScreenshot("8p-new-" + parts[0]);
 			this.close();
 		}
@@ -194,7 +194,7 @@ public class TradeScreenTest implements FabricClientGameTest {
 			+ "{buy:{id:\"minecraft:emerald\",count:1},sell:{id:\"minecraft:iron_ingot\",count:4},maxUses:1,xp:0,priceMultiplier:0.05f},"
 			+ "{buy:{id:\"minecraft:emerald\",count:1},sell:{id:\"minecraft:cake\",count:1},maxUses:1,xp:0,priceMultiplier:0.05f}]}}");
 		this.context.waitTicks(30);
-		this.openTrades(EntityTypes.VILLAGER);
+		this.openTrades(CoinRulesTest.VILLAGER);
 		this.context.takeScreenshot("8t-item-values");
 		this.clickTrade(0);
 		this.context.takeScreenshot("8u-copper-price");
@@ -220,9 +220,9 @@ public class TradeScreenTest implements FabricClientGameTest {
 
 	/** 화면에 보이는 막대 값(동화), 레드스톤 개수, 흉갑과 경험치 병 값(은화)을 견준다. */
 	private void showExisting(final String wanted, final String shot) {
-		this.openTrades(EntityTypes.VILLAGER);
+		this.openTrades(CoinRulesTest.VILLAGER);
 		String shown = this.context.computeOnClient(client -> {
-			var offers = ((MerchantScreen)client.gui.screen()).getMenu().getOffers();
+			var offers = ((MerchantScreen)TestGame.screen(client)).getMenu().getOffers();
 			return Purse.value(offers.get(0).getResult()) + " " + offers.get(1).getResult().getCount() + " "
 				+ Purse.value(offers.get(2).getCostA()) / 10 + " " + Purse.value(offers.get(3).getCostA()) / 10;
 		});
@@ -237,7 +237,7 @@ public class TradeScreenTest implements FabricClientGameTest {
 		this.command("give @a currency_reform:silver_coin 3");
 		this.command("give @a currency_reform:copper_coin 3");
 		this.command("give @a currency_reform:wallet");
-		this.context.runOnClient(client -> client.gui.setScreen(new net.minecraft.client.gui.screens.inventory.InventoryScreen(client.player)));
+		this.context.runOnClient(client -> TestGame.setScreen(client, new net.minecraft.client.gui.screens.inventory.InventoryScreen(client.player)));
 		this.context.waitTicks(5);
 		this.context.takeScreenshot("8g-items");
 		this.close();
@@ -246,7 +246,7 @@ public class TradeScreenTest implements FabricClientGameTest {
 	private void testWithoutWallet() {
 		this.command("give @a emerald 5");
 		this.command("give @a wheat 40");
-		this.openTrades(EntityTypes.VILLAGER);
+		this.openTrades(CoinRulesTest.VILLAGER);
 		this.context.takeScreenshot("1-trade-screen");
 		this.press("에메랄드 팔기", false);
 		this.expectMoney(30, "에메랄드 1개를 팔면 30");
@@ -275,7 +275,7 @@ public class TradeScreenTest implements FabricClientGameTest {
 		this.command("clear @a");
 		this.command("kill @e[type=item]");
 		this.command("item replace entity @a weapon.offhand with emerald 5");
-		this.openTrades(EntityTypes.VILLAGER);
+		this.openTrades(CoinRulesTest.VILLAGER);
 		this.press("에메랄드 팔기", false);
 		check(this.count(Items.EMERALD) == 4, "왼손의 에메랄드를 1개 팔았다: " + this.count(Items.EMERALD));
 		this.expectMoney(30, "왼손의 에메랄드 1개를 팔면 30");
@@ -310,7 +310,7 @@ public class TradeScreenTest implements FabricClientGameTest {
 		this.command("give @a currency_reform:copper_coin 7");
 		this.context.waitTicks(5);
 		check(this.onServer(Purse::walletBalance) == 1207, "받은 동전이 지갑에 들어갔다");
-		this.openTrades(EntityTypes.VILLAGER);
+		this.openTrades(CoinRulesTest.VILLAGER);
 		this.clickTrade(2);
 		this.context.takeScreenshot("3-paying-from-wallet");
 		this.shiftClickResult();
@@ -326,15 +326,15 @@ public class TradeScreenTest implements FabricClientGameTest {
 
 	/** 화면 크기가 바뀌어도 버튼이 거래 화면을 따라간다. Vulkan에서는 창 크기를 바꾸면 모드와 상관없이 멈출 수 있어 GUI 크기를 바꾼다. */
 	private void testResize() {
-		this.openTrades(EntityTypes.VILLAGER);
-		int before = this.context.computeOnClient(client -> client.gui.screen().width);
+		this.openTrades(CoinRulesTest.VILLAGER);
+		int before = this.context.computeOnClient(client -> TestGame.screen(client).width);
 		this.context.runOnClient(client -> {
 			client.options.guiScale().set(1);
 			client.resizeGui();
 		});
 		this.context.waitTicks(5);
 		int[] now = this.context.computeOnClient(client -> {
-			var screen = client.gui.screen();
+			var screen = TestGame.screen(client);
 			Button button = this.button(screen, "에메랄드 팔기");
 			return new int[]{screen.width, (screen.height - TRADE_HEIGHT) / 2 - button.getBottom(), (screen.width - TRADE_WIDTH) / 2 - button.getX()};
 		});
@@ -349,17 +349,17 @@ public class TradeScreenTest implements FabricClientGameTest {
 		this.command("give @a currency_reform:wallet[currency_reform:balance=900L]");
 		this.command("execute as @e[type=villager] run data merge entity @s {Offers:{Recipes:["
 			+ "{buy:{id:\"minecraft:emerald\",count:3},sell:{id:\"minecraft:bread\",count:1},maxUses:16,xp:0,priceMultiplier:0.05f}]}}");
-		this.openTrades(EntityTypes.VILLAGER);
+		this.openTrades(CoinRulesTest.VILLAGER);
 		this.context.getInput().holdControl();
 		this.clickTrade(0);
 		this.context.getInput().releaseControl();
 		check(this.count(Items.BREAD) == 1, "Ctrl+클릭은 한 번만 거래한다: " + this.count(Items.BREAD));
 		this.clickTrade(0);
-		this.context.getInput().pressKey(InputConstants.KEY_SPACE);
+		this.context.getInput().pressKey(TestGame.input("key.keyboard.space"));
 		this.context.waitTicks(5);
 		check(this.count(Items.BREAD) == 16, "Space는 고른 거래를 품절될 때까지 한다: " + this.count(Items.BREAD));
 		this.expectMoney(900 - 480, "빵 16개 값을 냈다");
-		boolean soldOut = this.context.computeOnClient(client -> ((MerchantScreen)client.gui.screen()).getMenu().getOffers().getFirst().isOutOfStock());
+		boolean soldOut = this.context.computeOnClient(client -> ((MerchantScreen)TestGame.screen(client)).getMenu().getOffers().getFirst().isOutOfStock());
 		check(soldOut, "화면에도 품절로 보인다");
 		this.context.takeScreenshot("5b-shortcuts");
 		this.close();
@@ -397,10 +397,10 @@ public class TradeScreenTest implements FabricClientGameTest {
 		this.command("kill @e[type=villager]");
 		this.command("summon wandering_trader 0 -60 2 {NoAI:1b}");
 		this.context.waitTicks(30);
-		this.openTrades(EntityTypes.WANDERING_TRADER);
-		boolean shown = this.context.computeOnClient(client -> this.button(client.gui.screen(), "에메랄드 팔기").isVisible());
+		this.openTrades(CoinRulesTest.WANDERING_TRADER);
+		boolean shown = this.context.computeOnClient(client -> TestGame.isVisible(this.button(TestGame.screen(client), "에메랄드 팔기")));
 		check(!shown, "떠돌이 상인 화면에는 환전 버튼이 없다");
-		boolean emerald = this.context.computeOnClient(client -> ((MerchantScreen)client.gui.screen()).getMenu().getOffers().stream()
+		boolean emerald = this.context.computeOnClient(client -> ((MerchantScreen)TestGame.screen(client)).getMenu().getOffers().stream()
 			.anyMatch(offer -> offer.getCostA().is(Items.EMERALD) || offer.getCostB().is(Items.EMERALD) || offer.getResult().is(Items.EMERALD)));
 		check(!emerald, "떠돌이 상인도 동전을 쓴다");
 		this.context.takeScreenshot("9-wandering-trader");
@@ -429,7 +429,7 @@ public class TradeScreenTest implements FabricClientGameTest {
 
 	private void press(final String label, final boolean shift) {
 		int[] at = this.context.computeOnClient(client -> {
-			Button button = this.button(client.gui.screen(), label);
+			Button button = this.button(TestGame.screen(client), label);
 			return new int[]{button.getX() + 10, button.getY() + 10};
 		});
 		this.clickAt(at[0], at[1], shift);
@@ -446,7 +446,7 @@ public class TradeScreenTest implements FabricClientGameTest {
 	}
 
 	private void click(final int width, final int height, final int x, final int y, final boolean shift) {
-		int[] corner = this.context.computeOnClient(client -> new int[]{(client.gui.screen().width - width) / 2, (client.gui.screen().height - height) / 2});
+		int[] corner = this.context.computeOnClient(client -> new int[]{(TestGame.screen(client).width - width) / 2, (TestGame.screen(client).height - height) / 2});
 		this.clickAt(corner[0] + x, corner[1] + y, shift);
 	}
 
@@ -457,14 +457,14 @@ public class TradeScreenTest implements FabricClientGameTest {
 		if (shift) {
 			// 시험 도구의 pressMouse는 Shift를 누르고 있어도 클릭에 알리지 않으므로 직접 넣는다
 			this.context.getInput().holdShift();
-			var click = new net.minecraft.client.input.MouseButtonEvent(x, y, new net.minecraft.client.input.MouseButtonInfo(InputConstants.MOUSE_BUTTON_LEFT, 1));
-			this.context.runOnClient(client -> client.gui.screen().mouseClicked(click, false));
+			var click = new net.minecraft.client.input.MouseButtonEvent(x, y, new net.minecraft.client.input.MouseButtonInfo(TestGame.input("key.mouse.left"), 1));
+			this.context.runOnClient(client -> TestGame.screen(client).mouseClicked(click, false));
 			this.context.waitTick();
-			this.context.runOnClient(client -> client.gui.screen().mouseReleased(click));
+			this.context.runOnClient(client -> TestGame.screen(client).mouseReleased(click));
 			this.context.waitTick();
 			this.context.getInput().releaseShift();
 		} else {
-			this.context.getInput().pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+			this.context.getInput().pressMouse(TestGame.input("key.mouse.left"));
 			this.context.waitTicks(2);
 		}
 
@@ -472,7 +472,7 @@ public class TradeScreenTest implements FabricClientGameTest {
 	}
 
 	private void close() {
-		this.context.getInput().pressKey(InputConstants.KEY_ESCAPE);
+		this.context.getInput().pressKey(TestGame.input("key.keyboard.escape"));
 		this.context.waitTicks(5);
 	}
 

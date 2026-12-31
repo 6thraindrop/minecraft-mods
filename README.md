@@ -44,16 +44,16 @@
 
 | 모드 | 하는 일 | 마인크래프트 | 환경 | 내려받기 |
 |---|---|---|---|---|
-| [Currency Reform](currency-reform/README.md) | 에메랄드 대신 동전으로 거래하고, 한 번에 여러 번 거래하기 | 26.4~26.4.1 | 유니버설 | [0.2.3](currency-reform/fabric/26.4/currency-reform-0.2.3.jar) |
-| [Grindset Villager](grindset-villager/README.md) | 주민을 등록해 한곳에서 거래하고, 일을 맡기고, 렉을 줄이기 | 26.4~26.4.1 | 유니버설 | [0.1.4](grindset-villager/fabric/26.4/grindset-villager-0.1.4.jar) |
+| [Currency Reform](currency-reform/README.md) | 에메랄드 대신 동전으로 거래하고, 한 번에 여러 번 거래하기 | 26.4~26.4.1<br>26.1~26.3<br>1.21.5~1.21.11<br>1.21.2~1.21.4<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.2.4](currency-reform/fabric/26.4/currency-reform-0.2.4.jar)<br>[26.1~26.3용](currency-reform/fabric/26.1-26.3/currency-reform-0.2.4+26.1-26.3.jar)<br>[1.21.5~1.21.11용](currency-reform/fabric/1.21.5-1.21.11/currency-reform-0.2.4+1.21.5-1.21.11.jar)<br>[1.21.2~1.21.4용](currency-reform/fabric/1.21.2-1.21.4/currency-reform-0.2.4+1.21.2-1.21.4.jar)<br>[1.20.5~1.21.1용](currency-reform/fabric/1.20.5-1.21.1/currency-reform-0.2.4+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](currency-reform/fabric/1.20-1.20.4/currency-reform-0.2.4+1.20-1.20.4.jar) |
+| [Grindset Villager](grindset-villager/README.md) | 주민을 등록해 한곳에서 거래하고, 일을 맡기고, 렉을 줄이기 | 26.4~26.4.1<br>26.1~26.3<br>1.21.5~1.21.11<br>1.21.2~1.21.4<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.5](grindset-villager/fabric/26.4/grindset-villager-0.1.5.jar)<br>[26.1~26.3용](grindset-villager/fabric/26.1-26.3/grindset-villager-0.1.5+26.1-26.3.jar)<br>[1.21.5~1.21.11용](grindset-villager/fabric/1.21.5-1.21.11/grindset-villager-0.1.5+1.21.5-1.21.11.jar)<br>[1.21.2~1.21.4용](grindset-villager/fabric/1.21.2-1.21.4/grindset-villager-0.1.5+1.21.2-1.21.4.jar)<br>[1.20.5~1.21.1용](grindset-villager/fabric/1.20.5-1.21.1/grindset-villager-0.1.5+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](grindset-villager/fabric/1.20-1.20.4/grindset-villager-0.1.5+1.20-1.20.4.jar) |
 
 ### 회로와 편의
 
 | 모드 | 하는 일 | 마인크래프트 | 환경 | 내려받기 |
 |---|---|---|---|---|
-| [Patina Circuits](patina-circuits/README.md) | 벽과 천장에 붙는 구리 전선과 한 칸짜리 논리 소자 | 26.4~26.4.1 | 유니버설 | [0.1.4](patina-circuits/fabric/26.4/patina-circuits-0.1.4.jar) |
-| [Lightpath](lightpath/README.md) | 신호기 화면에서 다른 신호기로 순간이동 | 26.4~26.4.1 | 유니버설 | [0.1.2](lightpath/fabric/26.4/lightpath-0.1.2.jar) |
-| [Metabolism Boost](metabolism-boost/README.md) | 최대 체력이 늘면 배고픔 최대치도 늘리기 | 26.1~26.4.1<br>1.21.2~1.21.11<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.3](metabolism-boost/fabric/26.1-26.4/metabolism-boost-0.1.3.jar)<br>[1.21.2~1.21.11용](metabolism-boost/fabric/1.21.2-1.21.11/metabolism-boost-0.1.3+1.21.2-1.21.11.jar)<br>[1.20.5~1.21.1용](metabolism-boost/fabric/1.20.5-1.21.1/metabolism-boost-0.1.3+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](metabolism-boost/fabric/1.20-1.20.4/metabolism-boost-0.1.3+1.20-1.20.4.jar) |
+| [Patina Circuits](patina-circuits/README.md) | 벽과 천장에 붙는 구리 전선과 한 칸짜리 논리 소자 | 26.4~26.4.1 | 유니버설 | [0.1.5](patina-circuits/fabric/26.4/patina-circuits-0.1.5.jar) |
+| [Lightpath](lightpath/README.md) | 신호기 화면에서 다른 신호기로 순간이동 | 26.4~26.4.1<br>26.1~26.3<br>1.21.5~1.21.11<br>1.21.2~1.21.4<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.3](lightpath/fabric/26.4/lightpath-0.1.3.jar)<br>[26.1~26.3용](lightpath/fabric/26.1-26.3/lightpath-0.1.3+26.1-26.3.jar)<br>[1.21.5~1.21.11용](lightpath/fabric/1.21.5-1.21.11/lightpath-0.1.3+1.21.5-1.21.11.jar)<br>[1.21.2~1.21.4용](lightpath/fabric/1.21.2-1.21.4/lightpath-0.1.3+1.21.2-1.21.4.jar)<br>[1.20.5~1.21.1용](lightpath/fabric/1.20.5-1.21.1/lightpath-0.1.3+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](lightpath/fabric/1.20-1.20.4/lightpath-0.1.3+1.20-1.20.4.jar) |
+| [Metabolism Boost](metabolism-boost/README.md) | 최대 체력이 늘면 배고픔 최대치도 늘리기 | 26.1~26.4.1<br>1.21.2~1.21.11<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.4](metabolism-boost/fabric/26.1-26.4/metabolism-boost-0.1.4.jar)<br>[1.21.2~1.21.11용](metabolism-boost/fabric/1.21.2-1.21.11/metabolism-boost-0.1.4+1.21.2-1.21.11.jar)<br>[1.20.5~1.21.1용](metabolism-boost/fabric/1.20.5-1.21.1/metabolism-boost-0.1.4+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](metabolism-boost/fabric/1.20-1.20.4/metabolism-boost-0.1.4+1.20-1.20.4.jar) |
 | [Too Many Hearts](too-many-hearts/README.md) | 체력과 배고픔을 숫자가 적힌 바로 보기 | 26.1~26.4.1<br>1.21.8~1.21.11<br>1.21.2~1.21.7<br>1.20.5~1.21.1<br>1.20~1.20.4 | 클라이언트 | [0.1.2](too-many-hearts/fabric/26.1-26.4/too-many-hearts-0.1.2.jar)<br>[1.21.8~1.21.11용](too-many-hearts/fabric/1.21.8-1.21.11/too-many-hearts-0.1.2+1.21.8-1.21.11.jar)<br>[1.21.2~1.21.7용](too-many-hearts/fabric/1.21.2-1.21.7/too-many-hearts-0.1.2+1.21.2-1.21.7.jar)<br>[1.20.5~1.21.1용](too-many-hearts/fabric/1.20.5-1.21.1/too-many-hearts-0.1.2+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](too-many-hearts/fabric/1.20-1.20.4/too-many-hearts-0.1.2+1.20-1.20.4.jar) |
 
 ## 설치하는 법
@@ -138,7 +138,7 @@ bountiful-seas/
       src/                       소스 코드
 ```
 
-작물, 요리, 낚시 모드의 옛 버전용 폴더에는 코드와 데이터만 있습니다. 그림과 모델은 빌드할 때 옆에 있는 26.x용 폴더에서 가져옵니다.
+Aquaworks, Tread Lightly, Metabolism Boost, Too Many Hearts가 아닌 모드의 26.1보다 옛 버전용 폴더에는 코드와 데이터만 있습니다. 그림과 모델은 빌드할 때 옆에 있는 26.x용 폴더에서 가져옵니다.
 
 `shared`는 모드가 아니라, 농사와 요리 모드들이 함께 쓰는 목록, 그림 도구, 자동 시험입니다. [작물 기르는 법](shared/GROWING.md)도 여기에 있습니다.
 

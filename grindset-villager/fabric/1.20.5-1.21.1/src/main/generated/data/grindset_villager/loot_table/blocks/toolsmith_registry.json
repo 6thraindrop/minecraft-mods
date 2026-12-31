@@ -1,0 +1,20 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			],
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "grindset_villager:toolsmith_registry"
+				}
+			],
+			"rolls": 1
+		}
+	],
+	"random_sequence": "grindset_villager:blocks/toolsmith_registry"
+}

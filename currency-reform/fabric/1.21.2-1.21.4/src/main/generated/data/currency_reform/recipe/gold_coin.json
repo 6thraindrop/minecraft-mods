@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		"minecraft:gold_block",
+		"minecraft:gold_block",
+		"minecraft:gold_block"
+	],
+	"result": {
+		"id": "currency_reform:gold_coin"
+	}
+}

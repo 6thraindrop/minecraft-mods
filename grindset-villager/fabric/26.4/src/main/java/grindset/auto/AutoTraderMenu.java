@@ -1,5 +1,6 @@
 package grindset.auto;
 
+import grindset.Game;
 import grindset.money.Money;
 import grindset.registry.RegistryMenu;
 import grindset.registry.RegistryTrade;
@@ -59,7 +60,7 @@ public class AutoTraderMenu extends AbstractContainerMenu implements SellerView 
 		this.container = container;
 		this.player = inventory.player;
 		for (int i = 0; i < AutoTraderBlockEntity.INPUTS; i++) {
-			this.addSlot(new Slot(container, i, INPUT_LEFT + i * 18, SLOT_TOP, Slot.Section.INPUT) {
+			this.addSlot(new Game.WorkSlot(container, i, INPUT_LEFT + i * 18, SLOT_TOP, false) {
 				@Override
 				public boolean mayPlace(final ItemStack stack) {
 					return AutoTraderBlockEntity.needs(AutoTraderMenu.this.trade(), stack);
@@ -68,7 +69,7 @@ public class AutoTraderMenu extends AbstractContainerMenu implements SellerView 
 		}
 
 		for (int i = 0; i < AutoTraderBlockEntity.OUTPUTS; i++) {
-			this.addSlot(new Slot(container, AutoTraderBlockEntity.INPUTS + i, OUTPUT_LEFT + i * 18, SLOT_TOP, Slot.Section.RESULT) {
+			this.addSlot(new Game.WorkSlot(container, AutoTraderBlockEntity.INPUTS + i, OUTPUT_LEFT + i * 18, SLOT_TOP, true) {
 				@Override
 				public boolean mayPlace(final ItemStack stack) {
 					return false;
@@ -84,7 +85,7 @@ public class AutoTraderMenu extends AbstractContainerMenu implements SellerView 
 			});
 		}
 
-		this.addSlot(new Slot(container, AutoTraderBlockEntity.MONEY_IN, MONEY_SLOT_LEFT, SLOT_TOP, Slot.Section.INPUT) {
+		this.addSlot(new Game.WorkSlot(container, AutoTraderBlockEntity.MONEY_IN, MONEY_SLOT_LEFT, SLOT_TOP, false) {
 			@Override
 			public boolean mayPlace(final ItemStack stack) {
 				return Money.get().isMoney(stack);

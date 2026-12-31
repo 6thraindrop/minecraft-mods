@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "currency_reform",
+	"version": "${version}",
+	"name": "Currency Reform",
+	"description": "Villagers trade with coins instead of emeralds. Adds a wallet, an emerald exchange, rebalanced prices and bulk trading.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["cointrade.CoinVillageTrade"],
+		"client": ["cointrade.client.CoinVillageTradeClient"],
+		"grindset_villager:money": ["cointrade.together.CoinMoney"]
+	},
+	"mixins": [
+		"currency_reform.mixins.json",
+		{ "config": "currency_reform.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*"
+	}
+}

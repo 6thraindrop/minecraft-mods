@@ -32,7 +32,6 @@ import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.Mth;
 import net.minecraft.util.Unit;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.inventory.MerchantMenu;
 import net.minecraft.world.item.Item;
@@ -160,7 +159,7 @@ public class BalanceTest {
 
 	/** 게임에 있는 모든 거래. 지도는 구조물을 찾느라 오래 걸려서 뺀다. */
 	private static Map<String, MerchantOffer> offers(final GameTestHelper test, final boolean balanced) {
-		Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, new BlockPos(3, 2, 3));
+		Villager villager = test.spawnWithNoFreeWill(CoinRulesTest.VILLAGER, new BlockPos(3, 2, 3));
 		Map<String, MerchantOffer> offers = new TreeMap<>();
 		with(test, TradeRules.BALANCED_TRADES, balanced, () -> {
 			for (var type : BuiltInRegistries.VILLAGER_TYPE.listElements().toList()) {
@@ -483,7 +482,7 @@ public class BalanceTest {
 	}
 
 	static Villager armorer(final GameTestHelper test, final MerchantOffer... offers) {
-		Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, new BlockPos(3, 2, 3));
+		Villager villager = test.spawnWithNoFreeWill(CoinRulesTest.VILLAGER, new BlockPos(3, 2, 3));
 		CoinRulesTest.profession(test, villager, net.minecraft.world.entity.npc.villager.VillagerProfession.ARMORER);
 		villager.getOffers().clear();
 		villager.getOffers().addAll(Arrays.asList(offers));

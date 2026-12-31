@@ -40,3 +40,6 @@ replay_*.log
 *.jfr
 
 .jdk/
+
+# 빌드할 때 26.x용 데이터에서 바꿔 만든다
+/1.*/generated/

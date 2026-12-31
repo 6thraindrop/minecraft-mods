@@ -18,7 +18,6 @@ import net.minecraft.nbt.TagParser;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.ProblemReporter;
 import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.npc.villager.AbstractVillager;
 import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.entity.npc.villager.VillagerProfession;
@@ -46,7 +45,7 @@ public class ExistingVillagerTest {
 
 	@GameTest
 	public void savedVillagersUseNewPrices(final GameTestHelper test) {
-		Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, new BlockPos(3, 2, 3));
+		Villager villager = test.spawnWithNoFreeWill(CoinRulesTest.VILLAGER, new BlockPos(3, 2, 3));
 		CoinRulesTest.profession(test, villager, VillagerProfession.FLETCHER);
 		load(test, villager, VANILLA_OFFERS);
 		expectOffers(test, villager, BALANCED, "불러온 주민");
@@ -76,7 +75,7 @@ public class ExistingVillagerTest {
 
 	@GameTest
 	public void turningTheRuleOffRestoresPrices(final GameTestHelper test) {
-		Villager villager = load(test, test.spawnWithNoFreeWill(EntityTypes.VILLAGER, new BlockPos(3, 2, 3)), VANILLA_OFFERS);
+		Villager villager = load(test, test.spawnWithNoFreeWill(CoinRulesTest.VILLAGER, new BlockPos(3, 2, 3)), VANILLA_OFFERS);
 		expectOffers(test, villager, BALANCED, "켜진 규칙");
 		CompoundTag saved = save(test, villager);
 		BalanceTest.with(test, TradeRules.BALANCED_TRADES, false, () -> {
@@ -99,7 +98,7 @@ public class ExistingVillagerTest {
 	/** 값을 다시 정한 새 판을 넣으면, 예전 판이 고쳐서 저장한 거래도 새 값이 된다. */
 	@GameTest
 	public void offersFromAnOlderVersionAreUpdated(final GameTestHelper test) {
-		Villager villager = load(test, test.spawnWithNoFreeWill(EntityTypes.VILLAGER, new BlockPos(3, 2, 3)), """
+		Villager villager = load(test, test.spawnWithNoFreeWill(CoinRulesTest.VILLAGER, new BlockPos(3, 2, 3)), """
 			{Offers:{Recipes:[
 			{buy:{id:"minecraft:wheat",count:20},sell:{id:"currency_reform:copper_coin",count:5},maxUses:16,"currency_reform:vanilla":{buy:{id:"minecraft:wheat",count:20},sell:{id:"currency_reform:silver_coin",count:1}}},
 			{buy:{id:"currency_reform:silver_coin",count:1},sell:{id:"minecraft:quartz_block",count:4},maxUses:12,"currency_reform:vanilla":{buy:{id:"currency_reform:silver_coin",count:1},sell:{id:"minecraft:quartz_block",count:1}}},
@@ -113,13 +112,13 @@ public class ExistingVillagerTest {
 
 	@GameTest
 	public void curedAndWanderingTradersToo(final GameTestHelper test) {
-		var trader = load(test, test.spawnWithNoFreeWill(EntityTypes.WANDERING_TRADER, new BlockPos(3, 2, 3)),
+		var trader = load(test, test.spawnWithNoFreeWill(CoinRulesTest.WANDERING_TRADER, new BlockPos(3, 2, 3)),
 			"{Offers:{Recipes:[{buy:{id:\"minecraft:emerald\",count:1},sell:{id:\"minecraft:poppy\",count:1},maxUses:12},{buy:{id:\"minecraft:emerald\",count:1},sell:{id:\"minecraft:oak_log\",count:8},maxUses:4}]}}");
 		expectOffers(test, trader, List.of("10 -> 6 poppy", "20 -> 8 oak_log"), "이미 와 있는 떠돌이 상인");
 		trader.discard();
 
 		// 좀비 주민을 치료하면 저장해 둔 거래를 통째로 넘겨받는다
-		Villager cured = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, new BlockPos(3, 2, 3));
+		Villager cured = test.spawnWithNoFreeWill(CoinRulesTest.VILLAGER, new BlockPos(3, 2, 3));
 		cured.getOffers();
 		MerchantOffers offers = new MerchantOffers();
 		offers.add(new MerchantOffer(new net.minecraft.world.item.trading.ItemCost(Items.STICK, 32), new ItemStack(Items.EMERALD), 16, 2, 0.05F));

@@ -1,5 +1,6 @@
 package grindset.station;
 
+import grindset.Game;
 import grindset.registry.CardItem;
 import grindset.registry.RegistryBook;
 import grindset.registry.VillagerHome;
@@ -17,7 +18,6 @@ import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.BaseEntityBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 import net.minecraft.world.level.block.Mirror;
@@ -33,7 +33,7 @@ import net.minecraft.world.phys.BlockHitResult;
 import org.jspecify.annotations.Nullable;
 
 /** 경계소, 식량창고, 보금자리 블록. 우클릭하면 주민 수와 상태가 나온다. 경계소 말고는 상자처럼 열린다. */
-public class StationBlock extends BaseEntityBlock implements VillagerHome {
+public class StationBlock extends Game.EntityBlock implements VillagerHome {
 	private static final EnumProperty<Direction> FACING = HorizontalDirectionalBlock.FACING;
 	public final Station station;
 

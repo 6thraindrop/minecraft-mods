@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=east": {
+			"model": "grindset_villager:block/shepherd_registry",
+			"y": 90
+		},
+		"facing=north": {
+			"model": "grindset_villager:block/shepherd_registry"
+		},
+		"facing=south": {
+			"model": "grindset_villager:block/shepherd_registry",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "grindset_villager:block/shepherd_registry",
+			"y": 270
+		}
+	}
+}

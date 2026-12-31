@@ -37,7 +37,9 @@
 	],
 	"rewards": {
 		"recipes": [
-			"grindset_villager:granary"
+			"grindset_villager:granary",
+			"grindset_villager:granary_2",
+			"grindset_villager:granary_3"
 		]
 	}
 }

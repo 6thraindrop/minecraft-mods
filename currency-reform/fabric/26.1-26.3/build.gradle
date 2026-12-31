@@ -1,0 +1,40 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+base.archivesName = project.archive_name
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		create(project.mod_id) {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+processResources {
+	def values = [version: project.version, minecraft: project.minecraft_range]
+	inputs.properties values
+	filesMatching('fabric.mod.json') {
+		expand values
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+	it.options.encoding = 'UTF-8'
+}
+
+// Grindset Villager와 함께 쓸 때의 코드를 컴파일하는 데만 쓴다. 파일이 없으면 그 폴더에서 먼저 gradlew build를 한다
+dependencies {
+	compileOnly fileTree("../../../grindset-villager/fabric/${projectDir.name}") { include '*.jar' }
+}

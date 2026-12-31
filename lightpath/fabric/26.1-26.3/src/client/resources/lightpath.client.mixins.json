@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "lightpath.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"BeaconScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

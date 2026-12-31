@@ -1,0 +1,23 @@
+{
+	"values": [
+		"grindset_villager:armorer_registry",
+		"grindset_villager:butcher_registry",
+		"grindset_villager:cartographer_registry",
+		"grindset_villager:cleric_registry",
+		"grindset_villager:farmer_registry",
+		"grindset_villager:fisherman_registry",
+		"grindset_villager:fletcher_registry",
+		"grindset_villager:leatherworker_registry",
+		"grindset_villager:librarian_registry",
+		"grindset_villager:mason_registry",
+		"grindset_villager:shepherd_registry",
+		"grindset_villager:toolsmith_registry",
+		"grindset_villager:weaponsmith_registry",
+		"grindset_villager:cook_registry",
+		"grindset_villager:auto_trader",
+		"grindset_villager:guard_post",
+		"grindset_villager:granary",
+		"grindset_villager:family_home",
+		"grindset_villager:shelter"
+	]
+}

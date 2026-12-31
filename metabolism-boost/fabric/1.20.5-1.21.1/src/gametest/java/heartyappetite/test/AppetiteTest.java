@@ -179,6 +179,22 @@ public class AppetiteTest {
 		test.succeed();
 	}
 
+	/** What is left of a lot of exhaustion must not empty the small food bar. */
+	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
+	public void losingMaxHealthLowersExhaustion(final GameTestHelper test) {
+		ServerPlayer player = player(test, 200);
+		FoodData food = set(player, 200, 200, 200);
+		player.causeFoodExhaustion(16);
+		player.getAttribute(Attributes.MAX_HEALTH).setBaseValue(20);
+		for (int tick = 0; tick < 40; tick++) {
+			player.doTick();
+		}
+
+		equal(test, 20, food.getFoodLevel(), "food after losing 180 max health while exhausted");
+		expect(test, food.getSaturationLevel() >= 16, "most saturation stays too, left " + food.getSaturationLevel());
+		test.succeed();
+	}
+
 	@GameTest(template = FabricGameTest.EMPTY_STRUCTURE)
 	public void losingMaxHealthTakesFood(final GameTestHelper test) {
 		ServerPlayer player = player(test, 40);

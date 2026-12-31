@@ -33,7 +33,6 @@ import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.trading.MerchantOffer;
@@ -163,7 +162,7 @@ public class CookRegistryTest {
 	}
 
 	private static Villager cook(final GameTestHelper test, final int level) {
-		Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, SPOT);
+		Villager villager = test.spawnWithNoFreeWill(TestKit.VILLAGER, SPOT);
 		profession(test, villager, Job.COOK.profession);
 		villager.setVillagerData(villager.getVillagerData().withLevel(level));
 		return villager;

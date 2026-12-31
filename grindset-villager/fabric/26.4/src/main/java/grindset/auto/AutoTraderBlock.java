@@ -1,5 +1,6 @@
 package grindset.auto;
 
+import grindset.Game;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -8,7 +9,6 @@ import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.BaseEntityBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 import net.minecraft.world.level.block.Mirror;
@@ -25,7 +25,7 @@ import net.minecraft.world.phys.BlockHitResult;
 import org.jspecify.annotations.Nullable;
 
 /** 등록소에 붙여 놓으면 고른 거래를 되풀이하는 블록. 위의 등이 거래 중이면 초록, 멈추면 빨강이다. */
-public class AutoTraderBlock extends BaseEntityBlock {
+public class AutoTraderBlock extends Game.EntityBlock {
 	public static final EnumProperty<Direction> FACING = HorizontalDirectionalBlock.FACING;
 	public static final BooleanProperty TRADING = BooleanProperty.create("trading");
 

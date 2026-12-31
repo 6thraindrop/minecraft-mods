@@ -1,0 +1,38 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:all_mods_loaded",
+			"values": [
+				"currency_reform"
+			]
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"B": {
+			"tag": "minecraft:beds"
+		},
+		"J": {
+			"tag": "grindset_villager:villager_job_sites"
+		},
+		"O": {
+			"tag": "minecraft:boats"
+		},
+		"X": {
+			"item": "minecraft:chest"
+		},
+		"C": {
+			"item": "currency_reform:gold_coin"
+		}
+	},
+	"pattern": [
+		"OXC",
+		"JJJ",
+		"BBB"
+	],
+	"result": {
+		"id": "grindset_villager:guard_post"
+	},
+	"group": "guard_post"
+}

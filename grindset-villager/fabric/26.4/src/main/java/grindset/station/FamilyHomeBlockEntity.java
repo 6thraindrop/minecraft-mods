@@ -1,5 +1,6 @@
 package grindset.station;
 
+import grindset.Game;
 import grindset.GrindsetVillager;
 import grindset.registry.SimpleLife;
 import java.util.List;
@@ -15,7 +16,6 @@ import net.minecraft.world.Container;
 import net.minecraft.world.entity.ai.memory.MemoryModuleType;
 import net.minecraft.world.entity.ai.village.poi.PoiManager;
 import net.minecraft.world.entity.ai.village.poi.PoiType;
-import net.minecraft.world.entity.ai.village.poi.PoiTypeIds;
 import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -33,7 +33,7 @@ public class FamilyHomeBlockEntity extends StationBlockEntity {
 	private static final int BABY_AGE = -24000;
 	private static final byte HEARTS = 12;
 	private static final int CHECK_INTERVAL = 100;
-	private static final Predicate<Holder<PoiType>> BED = type -> type.is(PoiTypeIds.HOME);
+	private static final Predicate<Holder<PoiType>> BED = Game::isBed;
 
 	public FamilyHomeBlockEntity(final BlockPos pos, final BlockState state) {
 		super(Station.FAMILY_HOME, pos, state);

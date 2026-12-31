@@ -9,10 +9,10 @@
 
 | 마인크래프트 | 내려받기 |
 |---|---|
-| 26.1~26.4.1 | [metabolism-boost-0.1.3.jar](fabric/26.1-26.4/metabolism-boost-0.1.3.jar) |
-| 1.21.2~1.21.11 | [metabolism-boost-0.1.3+1.21.2-1.21.11.jar](fabric/1.21.2-1.21.11/metabolism-boost-0.1.3+1.21.2-1.21.11.jar) |
-| 1.20.5~1.21.1 | [metabolism-boost-0.1.3+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/metabolism-boost-0.1.3+1.20.5-1.21.1.jar) |
-| 1.20~1.20.4 | [metabolism-boost-0.1.3+1.20-1.20.4.jar](fabric/1.20-1.20.4/metabolism-boost-0.1.3+1.20-1.20.4.jar) |
+| 26.1~26.4.1 | [metabolism-boost-0.1.4.jar](fabric/26.1-26.4/metabolism-boost-0.1.4.jar) |
+| 1.21.2~1.21.11 | [metabolism-boost-0.1.4+1.21.2-1.21.11.jar](fabric/1.21.2-1.21.11/metabolism-boost-0.1.4+1.21.2-1.21.11.jar) |
+| 1.20.5~1.21.1 | [metabolism-boost-0.1.4+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/metabolism-boost-0.1.4+1.20.5-1.21.1.jar) |
+| 1.20~1.20.4 | [metabolism-boost-0.1.4+1.20-1.20.4.jar](fabric/1.20-1.20.4/metabolism-boost-0.1.4+1.20-1.20.4.jar) |
 
 최대 체력이 높을수록 배고픔 최대치와 소모 속도가 함께 올라갑니다. 이 모드가 체력을 늘려 주지는 않습니다. 다른 모드나 명령어로 늘어난 최대 체력에 배고픔을 맞춥니다.
 

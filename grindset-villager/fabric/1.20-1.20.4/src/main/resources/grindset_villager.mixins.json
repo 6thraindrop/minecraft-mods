@@ -1,0 +1,21 @@
+{
+	"required": true,
+	"package": "grindset.mixin",
+	"compatibilityLevel": "JAVA_${java}",
+	"mixins": [
+		"AcquirePoiMixin",
+		"BrainMixin",
+		"EntityAccessor",
+		"FarmBlockMixin",
+		"MerchantMenuAccessor",
+		"PoiCompetitorScanMixin",
+		"SecondaryPoiSensorMixin",
+		"SectionStorageInvoker",
+		"VillagerAccessor",
+		"VillagerHostilesSensorAccessor",
+		"VillagerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

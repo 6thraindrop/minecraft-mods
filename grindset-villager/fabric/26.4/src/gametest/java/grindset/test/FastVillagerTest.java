@@ -19,7 +19,6 @@ import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.behavior.Behavior;
 import net.minecraft.world.entity.ai.behavior.BehaviorControl;
@@ -96,7 +95,7 @@ public class FastVillagerTest {
 		for (int round = 0; round < 60; round++) {
 			List<Villager> villagers = new ArrayList<>();
 			for (int i = 0; i < 6; i++) {
-				villagers.add(test.spawnWithNoFreeWill(EntityTypes.VILLAGER, new BlockPos(3, 2, 3)));
+				villagers.add(test.spawnWithNoFreeWill(TestKit.VILLAGER, new BlockPos(3, 2, 3)));
 			}
 
 			int[] xp = random.ints(6, 0, 4).toArray();
@@ -142,7 +141,7 @@ public class FastVillagerTest {
 	@GameTest
 	public void onlyFarmersLookForFarmland(final GameTestHelper test) {
 		ServerLevel level = test.getLevel();
-		Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, new BlockPos(3, 2, 3));
+		Villager villager = test.spawnWithNoFreeWill(TestKit.VILLAGER, new BlockPos(3, 2, 3));
 		test.setBlock(new BlockPos(4, 1, 4), Blocks.FARMLAND);
 		for (Job job : Job.values()) {
 			if (!job.isAvailable()) {
@@ -155,7 +154,12 @@ public class FastVillagerTest {
 				// 앞 직업의 기억이 남아 있어도 지워야 한다
 				villager.getBrain().setMemory(MemoryModuleType.SECONDARY_JOB_SITE, List.of(GlobalPos.of(level.dimension(), BlockPos.ZERO)));
 				found.add(with(enabled, () -> {
-					new SecondaryPoiSensor().tick(level, villager);
+					// 감지기는 40틱에 한 번만 찾고, 처음 찾는 때는 버전마다 다르다
+					SecondaryPoiSensor sensor = new SecondaryPoiSensor();
+					for (int tick = 0; tick <= 40; tick++) {
+						sensor.tick(level, villager);
+					}
+
 					return villager.getBrain().getMemory(MemoryModuleType.SECONDARY_JOB_SITE);
 				}));
 			}
@@ -174,7 +178,7 @@ public class FastVillagerTest {
 		List<List<String>> logs = new ArrayList<>();
 		for (boolean enabled : new boolean[] {false, true}) {
 			logs.add(with(enabled, () -> {
-				Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, new BlockPos(3, 2, 3));
+				Villager villager = test.spawnWithNoFreeWill(TestKit.VILLAGER, new BlockPos(3, 2, 3));
 				var brain = villager.getBrain();
 				List<String> log = new ArrayList<>();
 				brain.removeAllBehaviors();
@@ -220,16 +224,20 @@ public class FastVillagerTest {
 	}
 
 	/** 등록하지 않은 주민이 실제 틱에서 직업, 작업대, 침대를 스스로 얻는지 확인한다. */
-	@GameTest(maxTicks = 700, environment = "grindset_villager_test:restock")
+	@GameTest(maxTicks = 700, environment = "grindset_villager_test:settle")
 	public void unregisteredVillagerSettlesDown(final GameTestHelper test) {
 		ServerLevel level = test.getLevel();
-		Villager villager = test.spawn(EntityTypes.VILLAGER, new BlockPos(2, 0, 2));
+		// 밤에는 자러 가느라 작업대로 가지 않는다. 시각을 바꾸는 다른 시험과 섞이지 않게 환경을 따로 둔다
+		SimpleLifeTest.setTime(level, SimpleLifeTest.WORK_TIME);
+		Villager villager = test.spawn(TestKit.VILLAGER, new BlockPos(2, 0, 2));
+		// 옛 버전의 시험장에서는 바닥 속에 나올 수 있다
+		villager.setPos(net.minecraft.world.phys.Vec3.atBottomCenterOf(test.absolutePos(new BlockPos(2, 0, 2))));
 		// 평지의 바닥 높이. 공중에 뜬 작업대에는 바닐라 주민도 가지 못한다
 		BlockPos site = new BlockPos(5, 0, 5);
 		test.setBlock(site, Blocks.LECTERN);
 		test.succeedWhen(() -> {
 			var found = villager.getBrain().getMemory(MemoryModuleType.JOB_SITE);
-			expect(test, found.isPresent() && found.get().pos().equals(test.absolutePos(site)) && Job.LIBRARIAN.isJobOf(villager), "독서대를 찾아 사서가 되어야 한다");
+			expect(test, found.isPresent() && found.get().pos().equals(test.absolutePos(site)) && Job.LIBRARIAN.isJobOf(villager), "독서대를 찾아 사서가 되어야 한다: " + villager.blockPosition() + ", " + test.absolutePos(site) + ", " + villager.getBrain().getMemory(MemoryModuleType.POTENTIAL_JOB_SITE) + ", " + villager.getBrain().getActiveNonCoreActivity());
 			villager.releasePoi(MemoryModuleType.JOB_SITE);
 			villager.discard();
 			test.setBlock(site, Blocks.AIR);

@@ -1,5 +1,6 @@
 """그림, 모델, 언어, 조합법 파일을 만든다. 블록 모양은 designs.py에 있다. 실행: python tools/resources.py"""
 import json
+from itertools import permutations
 from pathlib import Path
 
 from PIL import Image, ImageDraw
@@ -60,11 +61,11 @@ JOBS = {
 # 주민을 등록해 일을 맡기는 블록: 이름(한국어, 영어), 조합법을 알려 줄 재료, 조합법
 STATIONS = {
     "guard_post": ("경계소", "Guard Post", "#minecraft:beds", {
-        "B": "#minecraft:beds", "J": f"#{ID}:villager_job_sites", "O": "#minecraft:boats", "X": "minecraft:chest", "C": "GOLD"}, ["BBB", "JJJ", "OXC"]),
+        "B": "#minecraft:beds", "J": f"#{ID}:villager_job_sites", "O": "#minecraft:boats", "X": "minecraft:chest", "C": "GOLD"}, ["OXC", "JJJ", "BBB"]),
     "granary": ("식량창고", "Granary", "minecraft:composter", {
         "O": "minecraft:composter", "D": "minecraft:dirt", "W": "minecraft:water_bucket", "X": "minecraft:chest", "C": "GOLD"}, [" C ", "XOW", "DDD"]),
     "family_home": ("보금자리", "Family Home", "#minecraft:beds", {
-        "R": "minecraft:bread", "B": "#minecraft:beds", "C": "GOLD"}, ["RRR", "BBB", "RCR"]),
+        "R": "minecraft:bread", "B": "#minecraft:beds", "C": "GOLD"}, ["RRR", "RCR", "BBB"]),
     "shelter": ("쉼터", "Shelter", "#minecraft:beds", {
         "B": "#minecraft:beds", "S": "SILVER"}, ["BBB", "BSB", "BBB"]),
 }
@@ -125,7 +126,7 @@ def registry_blocks():
             "category": "misc",
             "group": "villager_registry",
             "key": {"W": work_block, "C": "GOLD", "P": "#minecraft:planks", "B": "minecraft:book"},
-            "pattern": ["WCW", "PBP", " P "],
+            "pattern": [" C ", "WBW", "PPP"],
             "result": {"id": f"{ID}:{name}"},
         }, mod)
     write(RES / "data/minecraft/tags/block/mineable/axe.json", {"values": [f"{ID}:{job}_registry" for job in JOBS] + [f"{ID}:auto_trader"] + [f"{ID}:{name}" for name in STATIONS]})
@@ -143,16 +144,21 @@ def auto_trader():
         "type": "minecraft:crafting_shaped",
         "category": "redstone",
         "key": {"C": "GOLD", "E": "minecraft:emerald", "H": "minecraft:hopper", "X": "minecraft:chest"},
-        "pattern": ["CEC", "HXH", "C C"],
+        "pattern": ["C C", "HEH", "CXC"],
         "result": {"id": f"{ID}:auto_trader"},
     })
+
+
+# 놓는 순서가 상관없는 줄. 나머지 줄은 자리가 정해져 있다
+ANY_ORDER = {"guard_post": 0, "granary": 1}
 
 
 def stations():
     for name, (_, _, unlock, key, pattern) in STATIONS.items():
         facing_block(name)
         recipe(name, unlock, {
-            "type": "minecraft:crafting_shaped", "category": "misc", "key": key, "pattern": pattern, "result": {"id": f"{ID}:{name}"}})
+            "type": "minecraft:crafting_shaped", "category": "misc", "key": key, "pattern": pattern, "result": {"id": f"{ID}:{name}"}},
+            any_order=ANY_ORDER.get(name))
 
 
 # 비싼 재료와 싼 재료. 동전 모드가 없으면 값이 비슷한 에메랄드를 쓴다
@@ -167,16 +173,30 @@ def priced(data, coins):
     return PRICES[data][coins] if data in PRICES else data
 
 
-def recipe(name, unlock, data, mod=None):
+def orders(data, row):
+    """row번째 줄의 순서만 바꾼 조합법들. 좌우를 뒤집은 것은 게임이 알아서 맞춰 보므로 뺀다."""
+    found = []
+    for order in map("".join, permutations(data["pattern"][row])):
+        if order not in found and order[::-1] not in found:
+            found.append(order)
+    return [data | {"pattern": [*data["pattern"][:row], order, *data["pattern"][row + 1:]]} for order in found]
+
+
+def recipe(name, unlock, data, mod=None, any_order=None):
     """에메랄드 조합법과 동전 조합법을 만들고, 동전 모드가 있는지에 따라 하나만 읽게 한다.
-    mod를 적으면 그 모드도 있어야 읽는다. 없는 아이템이 든 조합법은 오류가 된다."""
+    mod를 적으면 그 모드도 있어야 읽는다. 없는 아이템이 든 조합법은 오류가 된다.
+    any_order에 줄 번호를 적으면 그 줄은 어떤 순서로 놓아도 된다. 조합법 책에는 한 칸으로 묶여 나온다."""
+    variants = [data] if any_order is None else [variant | {"group": name} for variant in orders(data, any_order)]
     loaded = {"condition": "fabric:all_mods_loaded", "values": [COIN_MOD]}
     for coins, file in enumerate((name, f"{name}_with_coins")):
         conditions = [loaded if coins else {"condition": "fabric:not", "value": loaded}]
         if mod:
             conditions.append({"condition": "fabric:all_mods_loaded", "values": [mod]})
         condition = {"fabric:load_conditions": conditions}
-        write(DATA / "recipe" / f"{file}.json", condition | priced(data, coins))
+        files = [file if i == 0 else f"{file}_{i + 1}" for i in range(len(variants))]
+        for i, variant in enumerate(variants):
+            quiet = {"show_notification": False} if i else {}
+            write(DATA / "recipe" / f"{files[i]}.json", condition | priced(variant, coins) | quiet)
         write(DATA / "advancement/recipes/misc" / f"{file}.json", condition | {
             "parent": "minecraft:recipes/root",
             "criteria": {
@@ -184,7 +204,7 @@ def recipe(name, unlock, data, mod=None):
                 "has_the_recipe": {"trigger": "minecraft:recipe_unlocked", "conditions": {"recipes": f"{ID}:{file}"}},
             },
             "requirements": [["has_the_recipe", "has_ingredient"]],
-            "rewards": {"recipes": [f"{ID}:{file}"]},
+            "rewards": {"recipes": [f"{ID}:{each}" for each in files]},
         })
 
 

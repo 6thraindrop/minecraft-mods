@@ -1,7 +1,7 @@
 package cointrade.mixin;
 
+import com.llamalad7.mixinextras.sugar.Local;
 import cointrade.Purse;
-import net.minecraft.util.Prediction;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.item.ItemStack;
 import org.spongepowered.asm.mixin.Mixin;
@@ -20,10 +20,9 @@ abstract class InventoryMixin {
 		}
 	}
 
-	@Inject(
-		method = "placeItemBackInInventory(Lnet/minecraft/world/item/ItemStack;ZLnet/minecraft/util/Prediction;)V", at = @At("HEAD"), cancellable = true
-	)
-	private void coinTrade$returnIntoWallet(final ItemStack stack, final boolean sendPacket, final Prediction prediction, final CallbackInfo info) {
+	/** 26.2까지는 인자가 하나 적다. */
+	@Inject(method = "placeItemBackInInventory*", at = @At("HEAD"), cancellable = true)
+	private void coinTrade$returnIntoWallet(final CallbackInfo info, @Local(argsOnly = true) final ItemStack stack) {
 		if (Purse.deposit((Inventory)(Object)this, stack)) {
 			info.cancel();
 		}

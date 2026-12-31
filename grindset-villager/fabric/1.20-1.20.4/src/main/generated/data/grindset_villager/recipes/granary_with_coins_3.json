@@ -1,0 +1,40 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:all_mods_loaded",
+			"values": [
+				"currency_reform"
+			]
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"O": {
+			"item": "minecraft:composter"
+		},
+		"D": {
+			"item": "minecraft:dirt"
+		},
+		"W": {
+			"item": "minecraft:water_bucket"
+		},
+		"X": {
+			"item": "minecraft:chest"
+		},
+		"C": {
+			"item": "currency_reform:gold_coin"
+		}
+	},
+	"pattern": [
+		" C ",
+		"OXW",
+		"DDD"
+	],
+	"result": {
+		"item": "grindset_villager:granary",
+		"count": 1
+	},
+	"group": "granary",
+	"show_notification": false
+}

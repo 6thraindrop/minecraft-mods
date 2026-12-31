@@ -1,5 +1,6 @@
 package grindset.registry;
 
+import grindset.Game;
 import grindset.GrindsetVillager;
 import java.util.EnumMap;
 import java.util.Map;
@@ -21,9 +22,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.material.PushReaction;
 
 /** 주민 등록소에 필요한 블록, 아이템, 화면을 등록한다. */
 public final class RegistryContent {
@@ -75,8 +74,7 @@ public final class RegistryContent {
 	private static Map<Job, RegistryBlock> registerBlocks() {
 		Map<Job, RegistryBlock> blocks = new EnumMap<>(Job.class);
 		for (Job job : Job.values()) {
-			// 피스톤으로 옮기면 등록이 모두 풀리므로 밀리지 않게 한다
-			BlockBehaviour.Properties properties = BlockBehaviour.Properties.ofFullCopy(Blocks.LOOM).noOcclusion().pushReaction(PushReaction.IMMOVEABLE);
+			BlockBehaviour.Properties properties = Game.blockProperties();
 			ResourceKey<Block> key = ResourceKey.create(Registries.BLOCK, GrindsetVillager.id(job.blockName()));
 			RegistryBlock block = Registry.register(BuiltInRegistries.BLOCK, key, new RegistryBlock(job, properties.setId(key)));
 			ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, key.identifier());

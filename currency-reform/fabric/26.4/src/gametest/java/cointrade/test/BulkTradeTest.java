@@ -212,7 +212,9 @@ public class BulkTradeTest {
 		String both = java.util.Arrays.toString(results[0]) + " / " + java.util.Arrays.toString(results[1]);
 		System.out.println("[coin-test] 손으로 / 한 번에 (횟수, 주민 경험치, 레벨, 수요, 통계, 돈, 새 거래): " + both);
 		expect(test, java.util.Arrays.equals(results[0], results[1]), "손으로 거래한 것과 달라졌다: " + both);
-		expect(test, results[1][0] == 8 && results[1][2] == 2 && results[1][6] == 1, "거래 도중 레벨이 올라도 이어져야 한다: " + both);
+		// 26.2까지는 거래 화면을 닫은 뒤에야 레벨이 오른다
+		boolean later = results[1][2] == 1 && results[1][6] == 0;
+		expect(test, results[1][0] == 8 && (later || results[1][2] == 2 && results[1][6] == 1), "거래 도중 레벨이 올라도 이어져야 한다: " + both);
 		test.succeed();
 	}
 

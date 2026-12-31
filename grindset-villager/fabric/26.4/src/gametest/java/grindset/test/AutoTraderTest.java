@@ -62,7 +62,7 @@ public class AutoTraderTest {
 	@GameTest
 	public void crafting(final GameTestHelper test) {
 		Item gold = gold();
-		ItemStack made = craft(test, gold, Items.EMERALD, gold, Items.HOPPER, Items.CHEST, Items.HOPPER, gold, Items.AIR, gold);
+		ItemStack made = craft(test, gold, Items.AIR, gold, Items.HOPPER, Items.EMERALD, Items.HOPPER, gold, Items.CHEST, gold);
 		expect(test, made.is(AutoTraderContent.BLOCK.asItem()) && made.getCount() == 1, "자동 거래기를 만들어야 한다: " + made);
 		List<ItemStack> drops = Block.getDrops(AutoTraderContent.BLOCK.defaultBlockState(), test.getLevel(), test.absolutePos(TRADER), null, null, ItemStack.EMPTY);
 		expect(test, drops.size() == 1 && drops.getFirst().is(made.getItem()), "부수면 하나가 나와야 한다: " + drops);
@@ -243,9 +243,9 @@ public class AutoTraderTest {
 		test.runAtTickTime(120, () -> {
 			expect(test, offer.getUses() == 10 && villager.getVillagerXp() == 20 && villager.getVillagerData().level() == 2, "주민 경험치와 레벨은 올라야 한다");
 			expect(test, orbs(test) == 0, "거래하는 동안 구슬이 나오지 않아야 한다");
-			// 바닐라는 한 번에 3~6이고 레벨이 오르면 5를 더 준다
+			// 바닐라는 한 번에 3~6이고 레벨이 오르면 5를 더 준다. 26.2까지는 거래가 끝나야 레벨이 올라서, 그때까지 거래마다 5를 더 준다
 			int stored = trader.xp();
-			expect(test, stored >= 35 / 2 && stored <= 65 / 2, "절반이 모여야 한다: " + stored);
+			expect(test, stored >= 35 / 2 && stored <= 90 / 2, "절반이 모여야 한다: " + stored);
 
 			ServerPlayer player = player(test);
 			AutoTraderMenu menu = open(player, trader);
@@ -288,6 +288,25 @@ public class AutoTraderTest {
 		trader.clearContent();
 		test.getLevel().destroyBlock(test.absolutePos(TRADER), false);
 		expect(test, drops(test).isEmpty(), "비운 뒤에는 아무것도 나오지 않아야 한다: " + drops(test));
+		clean(test);
+	}
+
+	/** 크리에이티브에서 게임은 가방에 들어가지 않은 것을 없앤다. */
+	@GameTest
+	public void fullCreativeBagKeepsMoney(final GameTestHelper test) {
+		AutoTraderBlockEntity trader = setUp(test);
+		trader.setItem(AutoTraderBlockEntity.MONEY_IN, cash(50));
+		ServerPlayer player = player(test);
+		player.getAbilities().instabuild = true;
+		for (int slot = 0; slot < 36; slot++) {
+			player.getInventory().setItem(slot, new ItemStack(Items.STONE, 64));
+		}
+
+		trader.withdraw(player, Money.get().payout(), 50);
+		expect(test, trader.balance() == worth(50), "자리가 없으면 잔액이 그대로여야 한다: " + trader.balance());
+		player.getInventory().setItem(5, ItemStack.EMPTY);
+		trader.withdraw(player, Money.get().payout(), 50);
+		expect(test, trader.balance() == 0 && count(player.getInventory(), silver()) == 50, "자리가 있으면 받아야 한다: " + trader.balance());
 		clean(test);
 	}
 

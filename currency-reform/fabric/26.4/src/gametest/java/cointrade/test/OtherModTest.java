@@ -13,6 +13,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 import net.fabricmc.fabric.api.gametest.v1.GameTest;
+import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -21,7 +22,6 @@ import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.tags.TagKey;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -32,6 +32,9 @@ import net.minecraft.world.item.trading.MerchantOffers;
 
 /** 다른 모드가 더한 거래와 아이템도 가치로 값을 계산하는지 확인한다. 시험용 모드의 {@code other_mod.json}이 다른 모드의 가치표 노릇을 한다. */
 public class OtherModTest {
+	/** 26.1보다 뒤에 생긴 물건. */
+	private static final List<String> NEW_ITEMS = List.of("minecraft:icicle", "minecraft:ice_crystal", "minecraft:shelf_mushroom", "minecraft:sulfur_spike");
+
 	@GameTest
 	public void pricesComeFromItemValues(final GameTestHelper test) {
 		// 아는 물건: 바닐라에 없는 개수와 값이어도 가치대로 계산한다
@@ -166,6 +169,12 @@ public class OtherModTest {
 			}
 		}
 
+		// 뒤 버전에서 생긴 물건은 앞 버전에 없는 것이 맞다
+		String version = FabricLoader.getInstance().getModContainer("minecraft").orElseThrow().getMetadata().getVersion().getFriendlyString();
+		if (!version.startsWith("26.4")) {
+			missing.removeAll(NEW_ITEMS);
+		}
+
 		expect(test, missing.isEmpty(), "없는 아이템: " + missing);
 		test.succeed();
 	}
@@ -173,7 +182,7 @@ public class OtherModTest {
 	/** {@code /reload}로 가치표를 다시 읽으면 이미 있는 주민의 거래도 다시 계산한다. 다른 시험의 거래까지 바뀌지 않게 따로 돌린다. */
 	@GameTest(maxTicks = 1200, environment = "currency_reform_test:reload")
 	public void reloadUpdatesExistingVillagers(final GameTestHelper test) {
-		Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, new BlockPos(3, 2, 3));
+		Villager villager = test.spawnWithNoFreeWill(CoinRulesTest.VILLAGER, new BlockPos(3, 2, 3));
 		MerchantOffers offers = new MerchantOffers();
 		offers.add(sell(Items.WHEAT, 20, 1));
 		villager.setOffers(offers);

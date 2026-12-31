@@ -4,9 +4,17 @@
 
 Teleport between beacons from the beacon screen
 
-**Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
-**Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [lightpath-0.1.2.jar](fabric/26.4/lightpath-0.1.2.jar)
+**Minecraft:** 26.4 to 26.4.1, 26.1 to 26.3, 1.21.5 to 1.21.11, 1.21.2 to 1.21.4, 1.20.5 to 1.21.1, 1.20 to 1.20.4 (Fabric)<br>
+**Environment:** Universal (needed on both the server and the client)
+
+| Minecraft | Download |
+|---|---|
+| 26.4 to 26.4.1 | [lightpath-0.1.3.jar](fabric/26.4/lightpath-0.1.3.jar) |
+| 26.1 to 26.3 | [lightpath-0.1.3+26.1-26.3.jar](fabric/26.1-26.3/lightpath-0.1.3+26.1-26.3.jar) |
+| 1.21.5 to 1.21.11 | [lightpath-0.1.3+1.21.5-1.21.11.jar](fabric/1.21.5-1.21.11/lightpath-0.1.3+1.21.5-1.21.11.jar) |
+| 1.21.2 to 1.21.4 | [lightpath-0.1.3+1.21.2-1.21.4.jar](fabric/1.21.2-1.21.4/lightpath-0.1.3+1.21.2-1.21.4.jar) |
+| 1.20.5 to 1.21.1 | [lightpath-0.1.3+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/lightpath-0.1.3+1.20.5-1.21.1.jar) |
+| 1.20 to 1.20.4 | [lightpath-0.1.3+1.20-1.20.4.jar](fabric/1.20-1.20.4/lightpath-0.1.3+1.20-1.20.4.jar) |
 
 Adds a Teleport tab to the beacon screen.
 
@@ -33,11 +41,13 @@ The owner of a singleplayer world or a server operator changes them on the Telep
 
 Defaults for new worlds are in `config/lightpath.json`.
 
+Moving a world from 1.21.11 or older to 26.1 or newer empties the beacon list. Open a beacon to list it again, but its name and who placed it are lost. The settings above are kept.
+
 ## Installation
 
 You need:
 
-- Minecraft Java Edition 26.4 to 26.4.1
+- Minecraft Java Edition 26.4 to 26.4.1, 26.1 to 26.3, 1.21.5 to 1.21.11, 1.21.2 to 1.21.4, 1.20.5 to 1.21.1, 1.20 to 1.20.4. Each has its own file, so pick the one for your version
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 

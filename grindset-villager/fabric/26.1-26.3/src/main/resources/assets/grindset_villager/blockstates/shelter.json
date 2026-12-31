@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=east": {
+			"model": "grindset_villager:block/shelter",
+			"y": 90
+		},
+		"facing=north": {
+			"model": "grindset_villager:block/shelter"
+		},
+		"facing=south": {
+			"model": "grindset_villager:block/shelter",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "grindset_villager:block/shelter",
+			"y": 270
+		}
+	}
+}

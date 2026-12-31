@@ -34,7 +34,9 @@
 	],
 	"rewards": {
 		"recipes": [
-			"grindset_villager:guard_post_with_coins"
+			"grindset_villager:guard_post_with_coins",
+			"grindset_villager:guard_post_with_coins_2",
+			"grindset_villager:guard_post_with_coins_3"
 		]
 	}
 }

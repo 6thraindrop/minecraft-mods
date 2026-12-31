@@ -4,9 +4,17 @@
 
 Register villagers to trade in one place, put them to work and cut lag
 
-**Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
-**Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [grindset-villager-0.1.4.jar](fabric/26.4/grindset-villager-0.1.4.jar)
+**Minecraft:** 26.4 to 26.4.1, 26.1 to 26.3, 1.21.5 to 1.21.11, 1.21.2 to 1.21.4, 1.20.5 to 1.21.1, 1.20 to 1.20.4 (Fabric)<br>
+**Environment:** Universal (needed on both the server and the client)
+
+| Minecraft | Download |
+|---|---|
+| 26.4 to 26.4.1 | [grindset-villager-0.1.5.jar](fabric/26.4/grindset-villager-0.1.5.jar) |
+| 26.1 to 26.3 | [grindset-villager-0.1.5+26.1-26.3.jar](fabric/26.1-26.3/grindset-villager-0.1.5+26.1-26.3.jar) |
+| 1.21.5 to 1.21.11 | [grindset-villager-0.1.5+1.21.5-1.21.11.jar](fabric/1.21.5-1.21.11/grindset-villager-0.1.5+1.21.5-1.21.11.jar) |
+| 1.21.2 to 1.21.4 | [grindset-villager-0.1.5+1.21.2-1.21.4.jar](fabric/1.21.2-1.21.4/grindset-villager-0.1.5+1.21.2-1.21.4.jar) |
+| 1.20.5 to 1.21.1 | [grindset-villager-0.1.5+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/grindset-villager-0.1.5+1.20.5-1.21.1.jar) |
+| 1.20 to 1.20.4 | [grindset-villager-0.1.5+1.20-1.20.4.jar](fabric/1.20-1.20.4/grindset-villager-0.1.5+1.20-1.20.4.jar) |
 
 Gives villagers a place and a job, and cuts needless behavior so the game runs lighter. Works on its own.
 
@@ -45,11 +53,13 @@ Gives villagers a place and a job, and cuts needless behavior so the game runs l
 
 Removing the mod removes its blocks and cards from the world.
 
+After moving a world from 1.21.11 or older to 26.1 or newer, register your villagers again. After moving one from 1.20.4 or older to 1.20.5 or newer, link your cards to a registry again too.
+
 ## Installation
 
 You need:
 
-- Minecraft Java Edition 26.4 to 26.4.1
+- Minecraft Java Edition 26.4 to 26.4.1, 26.1 to 26.3, 1.21.5 to 1.21.11, 1.21.2 to 1.21.4, 1.20.5 to 1.21.1, 1.20 to 1.20.4. Each has its own file, so pick the one for your version
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 

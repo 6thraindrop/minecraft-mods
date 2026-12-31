@@ -1,0 +1,31 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:all_mods_loaded",
+			"values": [
+				"currency_reform"
+			]
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"R": {
+			"item": "minecraft:bread"
+		},
+		"B": {
+			"tag": "minecraft:beds"
+		},
+		"C": {
+			"item": "currency_reform:gold_coin"
+		}
+	},
+	"pattern": [
+		"RRR",
+		"RCR",
+		"BBB"
+	],
+	"result": {
+		"id": "grindset_villager:family_home"
+	}
+}

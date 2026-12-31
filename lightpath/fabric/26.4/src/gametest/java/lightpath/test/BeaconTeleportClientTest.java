@@ -9,7 +9,6 @@ import lightpath.TeleportSettings.Visibility;
 import lightpath.client.BeaconTabs;
 import lightpath.network.BeaconListPayload;
 import lightpath.network.RequestListPayload;
-import com.mojang.blaze3d.platform.InputConstants;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.lang.reflect.Field;
@@ -59,13 +58,15 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 	@Override
 	public void runTest(final ClientGameTestContext context) {
 		this.context = context;
+		// Reading everything again while the game is still starting can crash it.
+		context.waitFor(client -> TestGame.overlay(client) == null);
 		context.runOnClient(client -> {
 			client.getLanguageManager().setSelected("ko_kr");
 			client.options.languageCode = "ko_kr";
 			client.reloadResourcePacks();
 		});
 		context.waitTicks(5);
-		context.waitFor(client -> client.gui.overlay() == null);
+		context.waitFor(client -> TestGame.overlay(client) == null);
 
 		TestWorldSave save;
 		try (TestSingleplayerContext world = context.worldBuilder().create()) {
@@ -127,7 +128,7 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 			player.gameMode.useItemOn(player, player.level(), stack, InteractionHand.MAIN_HAND, new BlockHitResult(Vec3.atCenterOf(base).add(0, 0.5, 0), Direction.UP, base, false));
 		});
 		check(this.entry(Level.OVERWORLD, MINE).owner().isPresent(), "placing a beacon records its owner");
-		this.server.waitFor(s -> List.of(at(Level.OVERWORLD, HOME), at(Level.OVERWORLD, MINE), at(Level.OVERWORLD, FAR), at(Level.NETHER, NETHER))
+		this.waitForServer(s -> List.of(at(Level.OVERWORLD, HOME), at(Level.OVERWORLD, MINE), at(Level.OVERWORLD, FAR), at(Level.NETHER, NETHER))
 			.stream().allMatch(pos -> BeaconRegistry.get(s).get(pos) != null && BeaconRegistry.get(s).get(pos).active()), 600);
 	}
 
@@ -151,7 +152,7 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 		this.context.takeScreenshot("3-teleport-list");
 		this.clickRow(0);
 		this.assertArrived(Level.OVERWORLD, MINE);
-		this.context.waitFor(client -> client.gui.screen() == null);
+		this.context.waitFor(client -> TestGame.screen(client) == null);
 		this.context.takeScreenshot("4-arrived");
 	}
 
@@ -160,9 +161,9 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 		this.clickTab(BeaconTabs.Tab.TELEPORT);
 		this.click(60, 14);
 		this.replaceText("우리 집 E1");
-		check(this.context.computeOnClient(client -> client.gui.screen() instanceof BeaconScreen), "typing the inventory key does not close the screen");
+		check(this.context.computeOnClient(client -> TestGame.screen(client) instanceof BeaconScreen), "typing the inventory key does not close the screen");
 		this.context.takeScreenshot("4b-typing-name");
-		this.context.getInput().pressKey(InputConstants.KEY_RETURN);
+		this.context.getInput().pressKey(TestGame.input("key.keyboard.enter"));
 		this.context.waitTicks(5);
 		check(this.name(HOME).equals("우리 집 E1"), "Enter saves the name, got " + this.name(HOME));
 		this.click(60, 14);
@@ -177,9 +178,9 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 		this.context.takeScreenshot("4c-no-name");
 		this.click(60, 14);
 		this.replaceText("등대");
-		this.context.getInput().pressKey(InputConstants.KEY_ESCAPE);
+		this.context.getInput().pressKey(TestGame.input("key.keyboard.escape"));
 		this.context.waitTicks(5);
-		check(this.context.computeOnClient(client -> client.gui.screen() == null), "Escape closes the screen");
+		check(this.context.computeOnClient(client -> TestGame.screen(client) == null), "Escape closes the screen");
 		check(this.name(FAR).equals("등대"), "and keeps the name, got " + this.name(FAR));
 		this.openByHand(HOME);
 		this.clickTab(BeaconTabs.Tab.TELEPORT);
@@ -191,7 +192,7 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 		this.clickTab(BeaconTabs.Tab.TELEPORT);
 		this.click(60, 14);
 		this.replaceText("");
-		this.context.getInput().pressKey(InputConstants.KEY_RETURN);
+		this.context.getInput().pressKey(TestGame.input("key.keyboard.enter"));
 		this.context.waitTicks(5);
 		check(this.name(FAR).isEmpty(), "an empty box removes the name, got " + this.name(FAR));
 		this.close();
@@ -283,8 +284,8 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 		check(this.levels() == 5, "and pay nothing, left " + this.levels());
 		this.context.waitTicks(20);
 		this.context.runOnClient(client -> client.player.respawn());
-		this.server.waitFor(s -> player(s).isAlive(), 200);
-		this.context.waitFor(client -> client.player != null && client.player.isAlive() && client.gui.screen() == null, 200);
+		this.waitForServer(s -> player(s).isAlive(), 200);
+		this.context.waitFor(client -> client.player != null && client.player.isAlive() && TestGame.screen(client) == null, 200);
 		this.command("gamerule minecraft:keep_inventory false");
 		TeleportSettings.set(TeleportSettings.DEFAULT);
 	}
@@ -293,13 +294,16 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 		this.openByHand(HOME);
 		this.context.waitTicks(20);
 		Set<BeaconListPayload> answers = Collections.newSetFromMap(new IdentityHashMap<>());
+		int before = this.server.computeOnServer(s -> s.getTickCount());
 		for (int i = 0; i < 40; i++) {
 			this.context.runOnClient(client -> ClientPlayNetworking.send(new RequestListPayload(client.player.containerMenu.containerId)));
 			this.context.waitTick();
 			answers.add(this.data());
 		}
 
-		check(answers.size() >= 4 && answers.size() <= 10, "40 requests in 2 seconds get only a few answers, got " + answers.size());
+		// The limit counts server ticks, and a busy client is slower than the server.
+		int ticks = this.server.computeOnServer(s -> s.getTickCount()) - before;
+		check(answers.size() >= 4 && answers.size() <= ticks / 5 + 2, "40 requests in " + ticks + " ticks get only a few answers, got " + answers.size());
 		this.server.runOnServer(s -> player(s).hurtServer(s.overworld(), s.overworld().damageSources().generic(), 1.0F));
 		this.context.waitTicks(10);
 		check(this.data().cooldown() > Cooldown.TICKS - 20, "the last change still arrives, got " + this.data().cooldown());
@@ -338,7 +342,7 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 		check(left > Cooldown.TICKS - 40 && left <= Cooldown.TICKS, "a teleport starts the wait of 10 seconds, left " + left);
 		this.server.runOnServer(s -> player(s).openMenu((BeaconBlockEntity)s.overworld().getBlockEntity(MINE)));
 		this.context.waitForScreen(BeaconScreen.class);
-		this.context.waitFor(client -> this.dataOn(client.gui.screen()) != null);
+		this.context.waitFor(client -> this.dataOn(TestGame.screen(client)) != null);
 		this.clickRow(0);
 		check(this.refusal().equals("cooldown"), "no teleport while waiting, got " + this.refusal());
 		this.context.takeScreenshot("4e-cooldown");
@@ -348,7 +352,7 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 		this.context.waitTicks(3);
 		check(this.cooldown() > Cooldown.TICKS - 20, "damage starts the wait over, left " + this.cooldown());
 		check(this.data().cooldown() > Cooldown.TICKS - 20, "and the open screen is told");
-		this.server.waitFor(s -> Cooldown.remaining(player(s)) == 0, Cooldown.TICKS + 20);
+		this.waitForServer(s -> Cooldown.remaining(player(s)) == 0, Cooldown.TICKS + 20);
 		this.context.waitTicks(5);
 		this.clickRow(0);
 		this.assertArrived(Level.OVERWORLD, HOME);
@@ -370,7 +374,7 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 		this.context.waitForScreen(BeaconScreen.class);
 		this.context.waitTicks(5);
 		check(this.entry(Level.OVERWORLD, unowned) == null, "a spectator does not become the owner of a beacon");
-		check(this.context.computeOnClient(client -> client.gui.screen().children().stream().noneMatch(child -> child instanceof lightpath.client.TabButton)), "spectators get no tabs");
+		check(this.context.computeOnClient(client -> TestGame.screen(client).children().stream().noneMatch(child -> child instanceof lightpath.client.TabButton)), "spectators get no tabs");
 		this.close();
 		this.command("setblock %d %d %d air".formatted(unowned.getX(), unowned.getY(), unowned.getZ()));
 		this.command("gamemode survival @a");
@@ -379,7 +383,7 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 	/** Takes away the only thing that keeps the far beacon loaded. */
 	private void unloadFar() {
 		this.command("forceload remove 0 3000");
-		this.server.waitFor(s -> !s.overworld().getChunkSource().hasChunk(0, 3000 >> 4), 600);
+		this.waitForServer(s -> !s.overworld().getChunkSource().hasChunk(0, 3000 >> 4), 600);
 		// It is let go of, but leaves the memory only after it was saved.
 		this.server.runOnServer(s -> s.saveEverything(true, true, true));
 		this.context.waitTicks(60);
@@ -390,7 +394,7 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 	}
 
 	private BeaconTabs.Tab tab() {
-		return this.context.computeOnClient(client -> this.tabOn(client.gui.screen()));
+		return this.context.computeOnClient(client -> this.tabOn(TestGame.screen(client)));
 	}
 
 	private void testSettingsTab() {
@@ -498,7 +502,7 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 		this.context.takeScreenshot("9-cross-dimension");
 		this.clickRow(1);
 		this.assertArrived(Level.NETHER, NETHER);
-		this.context.waitFor(client -> client.level != null && client.level.dimension() == Level.NETHER && client.gui.screen() == null, 400);
+		this.context.waitFor(client -> client.level != null && client.level.dimension() == Level.NETHER && TestGame.screen(client) == null, 400);
 		this.context.waitTicks(20);
 		this.context.takeScreenshot("10-arrived-nether");
 	}
@@ -556,13 +560,13 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 		this.command("setblock 1 -51 1 iron_block");
 		this.movePlayer(Level.OVERWORLD, FAR);
 		this.command("setblock 301 -51 1 air");
-		this.server.waitFor(s -> !BeaconRegistry.get(s).get(at(Level.OVERWORLD, MINE)).active(), 400);
+		this.waitForServer(s -> !BeaconRegistry.get(s).get(at(Level.OVERWORLD, MINE)).active(), 400);
 		this.command("setblock 301 -51 1 iron_block");
-		this.server.waitFor(s -> BeaconRegistry.get(s).get(at(Level.OVERWORLD, MINE)).active(), 400);
+		this.waitForServer(s -> BeaconRegistry.get(s).get(at(Level.OVERWORLD, MINE)).active(), 400);
 		this.command("setblock 0 -50 3000 air");
 		check(this.entry(Level.OVERWORLD, FAR) == null, "a beacon removed by a command is forgotten");
 		this.command("setblock 0 -50 3000 beacon");
-		this.server.waitFor(s -> BeaconRegistry.get(s).get(at(Level.OVERWORLD, FAR)) != null, 400);
+		this.waitForServer(s -> BeaconRegistry.get(s).get(at(Level.OVERWORLD, FAR)) != null, 400);
 		this.server.runOnServer(s -> player(s).gameMode.destroyBlock(FAR));
 		check(this.entry(Level.OVERWORLD, FAR) == null, "a mined beacon is forgotten");
 	}
@@ -617,14 +621,15 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 	private void openByHand(final BlockPos beacon) {
 		this.server.runOnServer(s -> Cooldown.clear());
 		this.movePlayer(Level.OVERWORLD, beacon);
-		this.context.waitFor(client -> client.level != null && client.level.dimension() == Level.OVERWORLD && client.gui.screen() == null
+		this.context.waitFor(client -> client.level != null && client.level.dimension() == Level.OVERWORLD && TestGame.screen(client) == null
 			&& client.level.getBlockState(beacon).is(Blocks.BEACON), 400);
 		this.context.waitTicks(5);
-		this.context.getInput().lookAt(beacon);
-		this.context.waitTick();
+		// The test API can do this itself only from 26.2 on.
+		this.server.runOnServer(s -> player(s).lookAt(net.minecraft.commands.arguments.EntityAnchorArgument.Anchor.EYES, Vec3.atCenterOf(beacon)));
+		this.context.waitTicks(3);
 		this.context.getInput().pressKey(options -> options.keyUse);
 		this.context.waitForScreen(BeaconScreen.class);
-		this.context.waitFor(client -> this.dataOn(client.gui.screen()) != null);
+		this.context.waitFor(client -> this.dataOn(TestGame.screen(client)) != null);
 		this.context.waitTicks(2);
 	}
 
@@ -634,9 +639,10 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 	}
 
 	private void replaceText(final String text) {
-		// The click before put the cursor behind the last character.
+		// Where the click before put the cursor depends on how wide the version draws the letters.
+		this.context.getInput().pressKey(TestGame.input("key.keyboard.end"));
 		for (int i = 0; i < 12; i++) {
-			this.context.getInput().pressKey(InputConstants.KEY_BACKSPACE);
+			this.context.getInput().pressKey(TestGame.input("key.keyboard.backspace"));
 		}
 
 		// Real typing sends the key as well as the character.
@@ -658,7 +664,7 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 	}
 
 	private void close() {
-		this.context.runOnClient(client -> client.gui.screen().onClose());
+		this.context.runOnClient(client -> TestGame.screen(client).onClose());
 		this.context.waitTicks(3);
 	}
 
@@ -688,8 +694,8 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 	private void moveCursor(final int x, final int y) {
 		double[] at = this.context.computeOnClient(client -> {
 			double scale = client.getWindow().getGuiScale();
-			int left = (client.gui.screen().width - 230) / 2;
-			int top = (client.gui.screen().height - 219) / 2;
+			int left = (TestGame.screen(client).width - 230) / 2;
+			int top = (TestGame.screen(client).height - 219) / 2;
 			return new double[]{(left + x) * scale, (top + y) * scale};
 		});
 		this.context.getInput().setCursorPos(at[0], at[1]);
@@ -698,12 +704,12 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 
 	private void click(final int x, final int y) {
 		this.moveCursor(x, y);
-		this.context.getInput().pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+		this.context.getInput().pressMouse(TestGame.input("key.mouse.left"));
 		this.context.waitTicks(5);
 	}
 
 	private BeaconListPayload data() {
-		return this.context.computeOnClient(client -> this.dataOn(client.gui.screen()));
+		return this.context.computeOnClient(client -> this.dataOn(TestGame.screen(client)));
 	}
 
 	private BeaconListPayload dataOn(final Object screen) {
@@ -741,8 +747,19 @@ public class BeaconTeleportClientTest implements FabricClientGameTest {
 			.orElse("none");
 	}
 
+	/** The test API has this itself only from 26.2 on. */
+	private void waitForServer(final java.util.function.Predicate<net.minecraft.server.MinecraftServer> ready, final int ticks) {
+		for (int tick = 0; !this.server.computeOnServer(ready::test); tick++) {
+			if (tick >= ticks) {
+				throw new AssertionError("the server took too long");
+			}
+
+			this.context.waitTick();
+		}
+	}
+
 	private void assertArrived(final ResourceKey<Level> dimension, final BlockPos beacon) {
-		this.server.waitFor(s -> player(s).level().dimension() == dimension && player(s).position().distanceTo(Vec3.atBottomCenterOf(beacon)) < 2.5, 200);
+		this.waitForServer(s -> player(s).level().dimension() == dimension && player(s).position().distanceTo(Vec3.atBottomCenterOf(beacon)) < 2.5, 200);
 		this.context.waitTicks(5);
 		String where = this.server.computeOnServer(s -> player(s).level().dimension().identifier() + " " + player(s).position());
 		check(this.server.computeOnServer(s -> player(s).level().dimension() == dimension && player(s).position().distanceTo(Vec3.atBottomCenterOf(beacon)) < 2.5

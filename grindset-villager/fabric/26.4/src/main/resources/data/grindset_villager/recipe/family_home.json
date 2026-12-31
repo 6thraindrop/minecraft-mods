@@ -19,8 +19,8 @@
 	},
 	"pattern": [
 		"RRR",
-		"BBB",
-		"RCR"
+		"RCR",
+		"BBB"
 	],
 	"result": {
 		"id": "grindset_villager:family_home"

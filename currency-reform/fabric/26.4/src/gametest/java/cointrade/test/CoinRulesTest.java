@@ -1,6 +1,7 @@
 package cointrade.test;
 
 import com.google.gson.JsonParser;
+import com.mojang.authlib.GameProfile;
 import com.mojang.serialization.JsonOps;
 import cointrade.Coin;
 import cointrade.CoinVillageTrade;
@@ -14,7 +15,12 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Optional;
 import java.util.Set;
+import java.util.UUID;
 import net.fabricmc.fabric.api.gametest.v1.GameTest;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.entity.npc.wanderingtrader.WanderingTrader;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -25,11 +31,11 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.network.protocol.PacketFlow;
 import net.minecraft.resources.RegistryOps;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.server.level.ClientInformation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.network.CommonListenerCookie;
 import net.minecraft.server.network.ServerGamePacketListenerImpl;
 import net.minecraft.util.Unit;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.npc.villager.AbstractVillager;
 import net.minecraft.world.entity.npc.villager.Villager;
@@ -58,13 +64,16 @@ import net.minecraft.world.phys.Vec3;
 
 /** 동전, 지갑, 가격 바꾸기, 환전 규칙을 실제 서버에서 확인한다. */
 public class CoinRulesTest {
+	/** 26.2에서 이것이 있는 클래스가 바뀌어서 이름으로 찾는다. */
+	static final EntityType<Villager> VILLAGER = entity("villager");
+	static final EntityType<WanderingTrader> WANDERING_TRADER = entity("wandering_trader");
 	private static final BlockPos SPOT = new BlockPos(2, 2, 2);
 
 	// ---- 가격 바꾸기 ----
 
 	@GameTest
 	public void everyVanillaTradeUsesCoins(final GameTestHelper test) {
-		Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, SPOT);
+		Villager villager = test.spawnWithNoFreeWill(VILLAGER, SPOT);
 		LootContext context = new LootContext.Builder(
 			new LootParams.Builder(test.getLevel())
 				.withParameter(LootContextParams.ORIGIN, villager.position())
@@ -409,7 +418,7 @@ public class CoinRulesTest {
 	public void spectatorsDoNotExchange(final GameTestHelper test) {
 		ServerPlayer player = player(test, GameType.SPECTATOR);
 		player.getInventory().add(new ItemStack(Items.EMERALD, 5));
-		Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, SPOT);
+		Villager villager = test.spawnWithNoFreeWill(VILLAGER, SPOT);
 		profession(test, villager, VillagerProfession.FARMER);
 		expect(test, exchangeWith(player, villager, 0) == 5, "관전 모드에서는 환전하지 않아야 한다");
 		test.succeed();
@@ -419,7 +428,7 @@ public class CoinRulesTest {
 	public void onlyVillagersWithJobsExchange(final GameTestHelper test) {
 		ServerPlayer player = player(test);
 		player.getInventory().add(new ItemStack(Items.EMERALD, 5));
-		Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, SPOT);
+		Villager villager = test.spawnWithNoFreeWill(VILLAGER, SPOT);
 		expect(test, exchangeWith(player, villager, 0) == 5, "직업이 없는 주민은 환전하지 않아야 한다");
 		profession(test, villager, VillagerProfession.NITWIT);
 		expect(test, exchangeWith(player, villager, 0) == 5, "멍청이 주민은 환전하지 않아야 한다");
@@ -428,7 +437,7 @@ public class CoinRulesTest {
 		expect(test, exchangeWith(player, villager, 0) == 4, "농부는 환전해야 한다");
 		expect(test, villager.getVillagerXp() == xp, "환전으로 주민 경험치가 오르지 않아야 한다");
 		expect(test, exchangeWith(player, villager, 1) == 4, "다른 화면의 번호로 온 요청은 무시해야 한다");
-		expect(test, exchangeWith(player, test.spawnWithNoFreeWill(EntityTypes.WANDERING_TRADER, SPOT), 0) == 4, "떠돌이 상인은 환전하지 않아야 한다");
+		expect(test, exchangeWith(player, test.spawnWithNoFreeWill(WANDERING_TRADER, SPOT), 0) == 4, "떠돌이 상인은 환전하지 않아야 한다");
 
 		villager.setTradingPlayer(player);
 		player.containerMenu = new MerchantMenu(7, player.getInventory(), villager);
@@ -474,16 +483,22 @@ public class CoinRulesTest {
 
 	// ---- 도우미 ----
 
+	@SuppressWarnings("unchecked")
+	private static <T extends Entity> EntityType<T> entity(final String name) {
+		return (EntityType<T>)BuiltInRegistries.ENTITY_TYPE.getValue(Identifier.withDefaultNamespace(name));
+	}
+
 	static ServerPlayer player(final GameTestHelper test) {
 		return player(test, GameType.SURVIVAL);
 	}
 
-	/** 가짜 플레이어의 게임 모드는 만든 뒤에 바꿀 수 없다. */
 	static ServerPlayer player(final GameTestHelper test, final GameType mode) {
-		ServerPlayer player = (ServerPlayer)test.makeMockServerPlayer(mode);
+		var server = test.getLevel().getServer();
+		ServerPlayer player = new ServerPlayer(server, test.getLevel(), new GameProfile(UUID.randomUUID(), "test-player"), ClientInformation.createDefault());
 		// 보내는 패킷을 받아 두기만 하는 연결
 		CommonListenerCookie cookie = CommonListenerCookie.createInitial(player.getGameProfile(), false);
-		player.connection = new ServerGamePacketListenerImpl(test.getLevel().getServer(), new Connection(PacketFlow.SERVERBOUND), player, cookie);
+		player.connection = new ServerGamePacketListenerImpl(server, new Connection(PacketFlow.SERVERBOUND), player, cookie);
+		player.setGameMode(mode);
 		player.setPos(test.absoluteVec(Vec3.atCenterOf(SPOT)));
 		return player;
 	}
@@ -493,7 +508,7 @@ public class CoinRulesTest {
 	}
 
 	static MerchantMenu trade(final GameTestHelper test, final ServerPlayer player, final MerchantOffer... trades) {
-		Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, SPOT);
+		Villager villager = test.spawnWithNoFreeWill(VILLAGER, SPOT);
 		profession(test, villager, VillagerProfession.FARMER);
 		MerchantOffers offers = villager.getOffers();
 		offers.clear();

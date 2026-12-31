@@ -13,7 +13,6 @@ import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.clock.WorldClocks;
 import net.minecraft.world.entity.EntitySpawnReason;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.ai.memory.MemoryModuleType;
 import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.level.block.BedBlock;
@@ -135,7 +134,7 @@ public class VillagerBench {
 
 	private static void spawn(final GameTestHelper test, final ServerLevel level, final BlockPos base, final boolean hall, final List<Villager> villagers) {
 		for (int i = 0; i < COUNT; i++) {
-			Villager villager = EntityTypes.VILLAGER.create(level, EntitySpawnReason.COMMAND);
+			Villager villager = TestKit.VILLAGER.create(level, EntitySpawnReason.COMMAND);
 			villager.snapTo(Vec3.atBottomCenterOf(home(base, i, hall)));
 			TestKit.profession(test, villager, JOBS[i % JOBS.length].profession);
 			// 두뇌는 만들 때의 직업을 따르므로 직업을 정한 뒤 새로 만든다

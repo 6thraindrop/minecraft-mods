@@ -1,0 +1,36 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:not",
+			"value": {
+				"condition": "fabric:all_mods_loaded",
+				"values": [
+					"currency_reform"
+				]
+			}
+		},
+		{
+			"condition": "fabric:all_mods_loaded",
+			"values": [
+				"thousand_dishes"
+			]
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"group": "villager_registry",
+	"key": {
+		"W": "thousand_dishes:oven",
+		"C": "minecraft:emerald_block",
+		"P": "#minecraft:planks",
+		"B": "minecraft:book"
+	},
+	"pattern": [
+		" C ",
+		"WBW",
+		"PPP"
+	],
+	"result": {
+		"id": "grindset_villager:cook_registry"
+	}
+}

@@ -1,0 +1,43 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:not",
+			"value": {
+				"condition": "fabric:all_mods_loaded",
+				"values": [
+					"currency_reform"
+				]
+			}
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"B": {
+			"tag": "minecraft:beds"
+		},
+		"J": {
+			"tag": "grindset_villager:villager_job_sites"
+		},
+		"O": {
+			"tag": "minecraft:boats"
+		},
+		"X": {
+			"item": "minecraft:chest"
+		},
+		"C": {
+			"item": "minecraft:emerald_block"
+		}
+	},
+	"pattern": [
+		"XOC",
+		"JJJ",
+		"BBB"
+	],
+	"result": {
+		"item": "grindset_villager:guard_post",
+		"count": 1
+	},
+	"group": "guard_post",
+	"show_notification": false
+}

@@ -25,7 +25,7 @@ import net.minecraft.server.permissions.Permissions;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.StringUtil;
-import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.vehicle.DismountHelper;
 import net.minecraft.world.inventory.BeaconMenu;
 import net.minecraft.world.level.ChunkPos;
@@ -188,7 +188,7 @@ public final class TeleportService {
 			return;
 		}
 
-		Vec3 arrival = findArrival(level, pos);
+		Vec3 arrival = findArrival(player.getType(), level, pos);
 		if (arrival == null) {
 			refuse(player, open, "no_space");
 			return;
@@ -225,14 +225,14 @@ public final class TeleportService {
 	}
 
 	/** The nearest safe standing place around the beacon, preferring the floor next to it. */
-	private static @Nullable Vec3 findArrival(final ServerLevel level, final BlockPos beacon) {
+	private static @Nullable Vec3 findArrival(final EntityType<?> type, final ServerLevel level, final BlockPos beacon) {
 		for (int radius = 1; radius <= ARRIVAL_RADIUS; radius++) {
 			for (int dy : ARRIVAL_HEIGHTS) {
 				for (int dx = -radius; dx <= radius; dx++) {
 					for (int dz = -radius; dz <= radius; dz++) {
 						// Only the ring at this radius; the inside was checked before.
 						if (Math.max(Math.abs(dx), Math.abs(dz)) == radius) {
-							Vec3 spot = DismountHelper.findSafeDismountLocation(EntityTypes.PLAYER, level, beacon.offset(dx, dy, dz), true);
+							Vec3 spot = DismountHelper.findSafeDismountLocation(type, level, beacon.offset(dx, dy, dz), true);
 							if (spot != null) {
 								return spot;
 							}
@@ -243,7 +243,7 @@ public final class TeleportService {
 		}
 
 		// Last resort: on top of the beacon itself.
-		return DismountHelper.findSafeDismountLocation(EntityTypes.PLAYER, level, beacon.above(), true);
+		return DismountHelper.findSafeDismountLocation(type, level, beacon.above(), true);
 	}
 
 	/** @return whether the beacon was still open */

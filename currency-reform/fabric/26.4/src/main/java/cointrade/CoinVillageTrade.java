@@ -24,17 +24,10 @@ import net.minecraft.world.inventory.MenuType;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.storage.loot.BuiltInLootTables;
-import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
-import net.minecraft.world.level.storage.loot.entries.LootItem;
-import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
-import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
-import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 
 public class CoinVillageTrade implements ModInitializer {
 	public static final String ID = "currency_reform";
-	/** 상자에 동전이 들어 있을 확률. */
-	private static final float CHEST_CHANCE = 0.4F;
 	private static final Set<ResourceKey<LootTable>> COIN_CHESTS = Set.of(
 		BuiltInLootTables.SIMPLE_DUNGEON,
 		BuiltInLootTables.ABANDONED_MINESHAFT,
@@ -76,17 +69,9 @@ public class CoinVillageTrade implements ModInitializer {
 		LootTableEvents.MODIFY.register((key, table, source, registries) -> {
 			// 바닐라의 거래 재조정 실험처럼 상자 내용을 바꾸는 데이터팩을 켜도 동전은 나와야 한다
 			if (COIN_CHESTS.contains(key)) {
-				table.withPool(chestCoins());
+				Game.addCoins(table, registries);
 			}
 		});
-	}
-
-	/** 동화가 대부분이고 은화가 드물게 나온다. */
-	private static LootPool.Builder chestCoins() {
-		return LootPool.lootPool()
-			.when(LootItemRandomChanceCondition.randomChance(CHEST_CHANCE))
-			.add(LootItem.lootTableItem(Coin.COPPER.item()).setWeight(5).apply(SetItemCountFunction.setCount(ContextIntProviders.between(3, 12))))
-			.add(LootItem.lootTableItem(Coin.SILVER.item()).setWeight(1).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 3))));
 	}
 
 	private static Map<Coin, Item> registerCoins() {

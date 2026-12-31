@@ -37,8 +37,8 @@ public record TeleportSettings(Visibility visibility, CostType cost, int xpLevel
 	).apply(i, TeleportSettings::new));
 
 	public static final StreamCodec<ByteBuf, TeleportSettings> STREAM_CODEC = StreamCodec.composite(
-		ByteBufCodecs.enumCodec(Visibility.class, Visibility::ordinal), TeleportSettings::visibility,
-		ByteBufCodecs.enumCodec(CostType.class, CostType::ordinal), TeleportSettings::cost,
+		ByteBufCodecs.VAR_INT.map(index -> Visibility.values()[index], Visibility::ordinal), TeleportSettings::visibility,
+		ByteBufCodecs.VAR_INT.map(index -> CostType.values()[index], CostType::ordinal), TeleportSettings::cost,
 		ByteBufCodecs.VAR_INT, TeleportSettings::xpLevels,
 		ByteBufCodecs.VAR_INT, TeleportSettings::xpBlocksPerExtraLevel,
 		ByteBufCodecs.BOOL, TeleportSettings::crossDimension,

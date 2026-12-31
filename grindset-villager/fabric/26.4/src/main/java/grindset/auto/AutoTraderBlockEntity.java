@@ -87,8 +87,10 @@ public class AutoTraderBlockEntity extends BaseContainerBlockEntity implements W
 
 	private void countMoney() {
 		ItemStack stack = this.items.get(MONEY_IN);
-		if (!stack.isEmpty()) {
-			this.money += Money.get().value(stack);
+		long value = Money.get().value(stack);
+		// 명령으로 넣은 다른 물건은 없애지 않고 그대로 둔다
+		if (value > 0) {
+			this.money += value;
 			this.items.set(MONEY_IN, ItemStack.EMPTY);
 			this.setChanged();
 		}
@@ -349,7 +351,10 @@ public class AutoTraderBlockEntity extends BaseContainerBlockEntity implements W
 			ItemStack stack = unit.stack((int)Math.min(left, unit.item().getDefaultMaxStackSize()));
 			int wanted = stack.getCount();
 			if (!Money.get().deposit(inventory, stack)) {
+				// 크리에이티브에서는 게임이 들어가지 않은 것을 없애므로, 실제로 늘어난 만큼만 준 것으로 센다
+				int had = inventory.countItem(unit.item());
 				inventory.add(-1, stack);
+				stack.setCount(wanted - (inventory.countItem(unit.item()) - had));
 			}
 
 			int given = wanted - stack.getCount();

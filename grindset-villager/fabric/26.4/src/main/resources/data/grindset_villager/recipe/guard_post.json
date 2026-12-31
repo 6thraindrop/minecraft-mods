@@ -20,11 +20,12 @@
 		"C": "minecraft:emerald_block"
 	},
 	"pattern": [
-		"BBB",
+		"OXC",
 		"JJJ",
-		"OXC"
+		"BBB"
 	],
 	"result": {
 		"id": "grindset_villager:guard_post"
-	}
+	},
+	"group": "guard_post"
 }

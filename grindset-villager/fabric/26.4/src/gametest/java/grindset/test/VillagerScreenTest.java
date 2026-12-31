@@ -16,7 +16,6 @@ import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
-import com.mojang.blaze3d.platform.InputConstants;
 import java.util.function.Predicate;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
@@ -26,9 +25,9 @@ import net.minecraft.client.gui.components.Button;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.trading.MerchantOffer;
@@ -49,11 +48,13 @@ public class VillagerScreenTest implements FabricClientGameTest {
 			client.reloadResourcePacks();
 		});
 		context.waitTicks(5);
-		context.waitFor(client -> client.gui.overlay() == null);
+		context.waitFor(client -> TestGame.overlay(client) == null);
 		try (TestSingleplayerContext world = context.worldBuilder().create()) {
 			this.server = world.getServer();
 			this.command("gamemode survival @a");
 			this.command("gamerule minecraft:spawn_mobs false");
+			// 이미 나와 있던 슬라임이 플레이어를 죽이지 않게 한다
+			this.command("difficulty peaceful");
 			this.command("time set day");
 			this.command("tp @a 0 -60 0");
 			// 모드를 넣기 전에 저장된 주민처럼 에메랄드 거래를 가진 농부
@@ -91,8 +92,8 @@ public class VillagerScreenTest implements FabricClientGameTest {
 			this.context.getInput().releaseShift();
 			this.context.getInput().releaseControl();
 			this.context.runOnClient(client -> {
-				if (client.gui.screen() != null) {
-					client.gui.screen().onClose();
+				if (TestGame.screen(client) != null) {
+					TestGame.screen(client).onClose();
 				}
 			});
 			this.context.waitTicks(5);
@@ -106,7 +107,7 @@ public class VillagerScreenTest implements FabricClientGameTest {
 			client.reloadResourcePacks();
 		});
 		this.context.waitTicks(5);
-		this.context.waitFor(client -> client.gui.overlay() == null);
+		this.context.waitFor(client -> TestGame.overlay(client) == null);
 	}
 
 	/** 영어는 글자가 길어서 버튼을 넘칠 수 있다. */
@@ -190,7 +191,7 @@ public class VillagerScreenTest implements FabricClientGameTest {
 	}
 
 	private void hover(final int width, final int height, final int x, final int y) {
-		int[] corner = this.context.computeOnClient(client -> new int[]{(client.gui.screen().width - width) / 2, (client.gui.screen().height - height) / 2});
+		int[] corner = this.context.computeOnClient(client -> new int[]{(TestGame.screen(client).width - width) / 2, (TestGame.screen(client).height - height) / 2});
 		double scale = this.context.computeOnClient(client -> (double)client.getWindow().getGuiScale());
 		this.context.getInput().setCursorPos((corner[0] + x) * scale, (corner[1] + y) * scale);
 		this.context.waitTicks(5);
@@ -218,7 +219,7 @@ public class VillagerScreenTest implements FabricClientGameTest {
 		this.command("tp @a 1.5 -59 -2.5 180 25");
 		this.context.waitTicks(10);
 		this.context.takeScreenshot("8f-blocks-near");
-		this.context.runOnClient(client -> client.gui.setScreen(new net.minecraft.client.gui.screens.inventory.InventoryScreen(client.player)));
+		this.context.runOnClient(client -> TestGame.setScreen(client, new net.minecraft.client.gui.screens.inventory.InventoryScreen(client.player)));
 		this.context.waitTicks(5);
 		this.context.takeScreenshot("8g-items");
 		this.close();
@@ -251,7 +252,7 @@ public class VillagerScreenTest implements FabricClientGameTest {
 			this.command("fill -4 -60 -5 4 -60 -5 air");
 		}
 
-		this.context.runOnClient(client -> client.gui.setScreen(new net.minecraft.client.gui.screens.inventory.InventoryScreen(client.player)));
+		this.context.runOnClient(client -> TestGame.setScreen(client, new net.minecraft.client.gui.screens.inventory.InventoryScreen(client.player)));
 		this.context.waitTicks(5);
 		this.context.takeScreenshot("8w-design-items");
 		this.close();
@@ -270,14 +271,14 @@ public class VillagerScreenTest implements FabricClientGameTest {
 
 		this.command("setblock 35 -60 17 red_bed[part=foot,facing=south]");
 		this.command("setblock 35 -60 18 red_bed[part=head,facing=south]");
-		this.command("tp @a 29 -59 6 0 12");
+		this.command("tp @a 29 -59 7 0 12");
 		this.context.waitTicks(10);
 		this.server.runOnServer(s -> {
 			var level = player(s).level();
 			int[] members = {3, 0, 2, 2};
 			for (int i = 0; i < places.length; i++) {
 				for (int n = 0; n < members[i]; n++) {
-					Villager villager = EntityTypes.VILLAGER.create(level, net.minecraft.world.entity.EntitySpawnReason.COMMAND);
+					Villager villager = TestKit.VILLAGER.create(level, net.minecraft.world.entity.EntitySpawnReason.COMMAND);
 					villager.snapTo(Vec3.atBottomCenterOf(places[i].offset(n * 2 - 2, 0, 2)));
 					level.addFreshEntity(villager);
 					var result = CardItem.toggle(level, GlobalPos.of(level.dimension(), places[i]), villager);
@@ -339,7 +340,11 @@ public class VillagerScreenTest implements FabricClientGameTest {
 	private void openBlock(final BlockPos pos) {
 		this.server.runOnServer(s -> {
 			ServerPlayer player = player(s);
+			// 1.20.4까지는 손에 든 등록증이 먼저 쓰인다
+			ItemStack held = player.getMainHandItem();
+			player.setItemInHand(InteractionHand.MAIN_HAND, ItemStack.EMPTY);
 			player.level().getBlockState(pos).useWithoutItem(player.level(), player, new BlockHitResult(Vec3.atCenterOf(pos), Direction.UP, pos, false));
+			player.setItemInHand(InteractionHand.MAIN_HAND, held);
 		});
 	}
 
@@ -438,7 +443,7 @@ public class VillagerScreenTest implements FabricClientGameTest {
 
 	private void press(final String label, final boolean shift) {
 		int[] at = this.context.computeOnClient(client -> {
-			Button button = this.button(client.gui.screen(), label);
+			Button button = this.button(TestGame.screen(client), label);
 			return new int[]{button.getX() + 10, button.getY() + 10};
 		});
 		this.clickAt(at[0], at[1], shift);
@@ -455,7 +460,7 @@ public class VillagerScreenTest implements FabricClientGameTest {
 	}
 
 	private void click(final int width, final int height, final int x, final int y, final boolean shift) {
-		int[] corner = this.context.computeOnClient(client -> new int[]{(client.gui.screen().width - width) / 2, (client.gui.screen().height - height) / 2});
+		int[] corner = this.context.computeOnClient(client -> new int[]{(TestGame.screen(client).width - width) / 2, (TestGame.screen(client).height - height) / 2});
 		this.clickAt(corner[0] + x, corner[1] + y, shift);
 	}
 
@@ -466,14 +471,14 @@ public class VillagerScreenTest implements FabricClientGameTest {
 		if (shift) {
 			// 시험 도구의 pressMouse는 Shift를 누르고 있어도 클릭에 알리지 않으므로 직접 넣는다
 			this.context.getInput().holdShift();
-			var click = new net.minecraft.client.input.MouseButtonEvent(x, y, new net.minecraft.client.input.MouseButtonInfo(InputConstants.MOUSE_BUTTON_LEFT, 1));
-			this.context.runOnClient(client -> client.gui.screen().mouseClicked(click, false));
+			var click = new net.minecraft.client.input.MouseButtonEvent(x, y, new net.minecraft.client.input.MouseButtonInfo(TestGame.input("key.mouse.left"), 1));
+			this.context.runOnClient(client -> TestGame.screen(client).mouseClicked(click, false));
 			this.context.waitTick();
-			this.context.runOnClient(client -> client.gui.screen().mouseReleased(click));
+			this.context.runOnClient(client -> TestGame.screen(client).mouseReleased(click));
 			this.context.waitTick();
 			this.context.getInput().releaseShift();
 		} else {
-			this.context.getInput().pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+			this.context.getInput().pressMouse(TestGame.input("key.mouse.left"));
 			this.context.waitTicks(2);
 		}
 
@@ -481,7 +486,7 @@ public class VillagerScreenTest implements FabricClientGameTest {
 	}
 
 	private void close() {
-		this.context.getInput().pressKey(InputConstants.KEY_ESCAPE);
+		this.context.getInput().pressKey(TestGame.input("key.keyboard.escape"));
 		this.context.waitTicks(5);
 	}
 

@@ -1,0 +1,28 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:not",
+			"value": {
+				"condition": "fabric:all_mods_loaded",
+				"values": [
+					"currency_reform"
+				]
+			}
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"R": "minecraft:bread",
+		"B": "#minecraft:beds",
+		"C": "minecraft:emerald_block"
+	},
+	"pattern": [
+		"RRR",
+		"RCR",
+		"BBB"
+	],
+	"result": {
+		"id": "grindset_villager:family_home"
+	}
+}

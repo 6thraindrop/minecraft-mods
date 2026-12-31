@@ -4,13 +4,21 @@
 
 Trade with coins instead of emeralds, many trades at a click
 
-**Minecraft:** 26.4 to 26.4.1 (Fabric)<br>
-**Environment:** Universal (needed on both the server and the client)<br>
-**Download:** [currency-reform-0.2.3.jar](fabric/26.4/currency-reform-0.2.3.jar)
+**Minecraft:** 26.4 to 26.4.1, 26.1 to 26.3, 1.21.5 to 1.21.11, 1.21.2 to 1.21.4, 1.20.5 to 1.21.1, 1.20 to 1.20.4 (Fabric)<br>
+**Environment:** Universal (needed on both the server and the client)
+
+| Minecraft | Download |
+|---|---|
+| 26.4 to 26.4.1 | [currency-reform-0.2.4.jar](fabric/26.4/currency-reform-0.2.4.jar) |
+| 26.1 to 26.3 | [currency-reform-0.2.4+26.1-26.3.jar](fabric/26.1-26.3/currency-reform-0.2.4+26.1-26.3.jar) |
+| 1.21.5 to 1.21.11 | [currency-reform-0.2.4+1.21.5-1.21.11.jar](fabric/1.21.5-1.21.11/currency-reform-0.2.4+1.21.5-1.21.11.jar) |
+| 1.21.2 to 1.21.4 | [currency-reform-0.2.4+1.21.2-1.21.4.jar](fabric/1.21.2-1.21.4/currency-reform-0.2.4+1.21.2-1.21.4.jar) |
+| 1.20.5 to 1.21.1 | [currency-reform-0.2.4+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/currency-reform-0.2.4+1.20.5-1.21.1.jar) |
+| 1.20 to 1.20.4 | [currency-reform-0.2.4+1.20-1.20.4.jar](fabric/1.20-1.20.4/currency-reform-0.2.4+1.20-1.20.4.jar) |
 
 Villagers take and give coins instead of emeralds. Villager trades added by other mods are converted as well.
 
-**Back up your world first.** Trades of existing villagers change too, and removing the mod removes all coins and wallets.
+**Back up your world first.** Trades of existing villagers change too, and removing the mod removes all coins and wallets. Before moving a world from 1.20.4 or older to 1.20.5 or newer, take your money out of your wallets. The balance does not carry over, but coins do.
 
 ## Coins
 
@@ -60,7 +68,7 @@ Write them in `data/<namespace>/currency_reform/item_values/<name>.json`. Prices
 
 You need:
 
-- Minecraft Java Edition 26.4 to 26.4.1
+- Minecraft Java Edition 26.4 to 26.4.1, 26.1 to 26.3, 1.21.5 to 1.21.11, 1.21.2 to 1.21.4, 1.20.5 to 1.21.1, 1.20 to 1.20.4. Each has its own file, so pick the one for your version
 - Fabric Loader 0.20.1 or later
 - [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version
 

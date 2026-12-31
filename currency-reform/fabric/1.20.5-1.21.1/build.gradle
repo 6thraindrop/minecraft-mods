@@ -1,0 +1,54 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+base.archivesName = project.archive_name
+def newest = '26.4'
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	compileOnly 'org.jspecify:jspecify:1.0.0'
+}
+
+// 이 버전에 맞게 바꾼 데이터는 generated에 있고, 그림과 모델은 26.x용 폴더의 것을 그대로 넣는다
+processResources {
+	duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+	from('src/main/generated')
+	if (project.minecraft_version == '1.21.1') {
+		// 1.20.6까지는 데이터 폴더의 이름이 복수형이라, 같은 파일을 두 이름으로 넣는다
+		from('src/main/generated') {
+			include 'data/**'
+			includeEmptyDirs = false
+			eachFile { it.path = it.path.replaceFirst('^(data/[^/]+/(?:recipe|advancement|loot_table|structure|tags/block|tags/item))/', '$1s/') }
+		}
+	}
+	from("../${newest}/src/main/resources") {
+		exclude 'data/**', 'fabric.mod.json', '*.mixins.json'
+		if (project.minecraft_version != '1.21.11') {
+			exclude 'assets/*/items/**'
+		}
+	}
+	def values = [version: project.version, minecraft: project.minecraft_range, java: project.java_version]
+	inputs.properties values
+	filesMatching(['fabric.mod.json', '*.mixins.json']) {
+		expand values
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = project.java_version as int
+	it.options.encoding = 'UTF-8'
+}
+
+// Grindset Villager와 함께 쓸 때의 코드를 컴파일하는 데만 쓴다
+sourceSets {
+	together {
+		java.srcDir "../../../grindset-villager/fabric/${projectDir.name}/src/main/java"
+		java.include 'grindset/money/**'
+		compileClasspath += main.compileClasspath
+	}
+	main.compileClasspath += together.output
+}

@@ -1,11 +1,14 @@
 package grindset.station;
 
+import grindset.Game;
 import grindset.registry.SimpleLiving;
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.Set;
 import java.util.function.Predicate;
 import net.fabricmc.fabric.api.entity.FakePlayer;
 import net.minecraft.core.BlockPos;
@@ -13,12 +16,12 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.sounds.SoundEvents;
-import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.SimpleContainer;
 import net.minecraft.world.attribute.EnvironmentAttributes;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.entity.schedule.Activity;
 import net.minecraft.world.item.BlockItem;
@@ -310,13 +313,30 @@ final class FarmWork {
 			return List.of();
 		}
 
-		state.useWithoutItem(level, FakePlayer.get(level), new BlockHitResult(Vec3.atCenterOf(pos), Direction.UP, pos, false));
+		// 근처에 이미 떨어져 있던 것은 줍지 않는다
+		Set<Entity> before = new HashSet<>(level.getEntitiesOfClass(ItemEntity.class, new AABB(pos).inflate(1.0)));
+		FakePlayer hand = FakePlayer.get(level);
+		// 수확한 것을 바로 가방에 넣어 주는 모드도 있다
+		Inventory given = hand.getInventory();
+		int[] had = new int[given.getContainerSize()];
+		for (int slot = 0; slot < had.length; slot++) {
+			had[slot] = given.getItem(slot).getCount();
+		}
+
+		state.useWithoutItem(level, hand, new BlockHitResult(Vec3.atCenterOf(pos), Direction.UP, pos, false));
 		if (level.getBlockState(pos).equals(state)) {
 			return List.of();
 		}
 
 		List<ItemStack> found = new ArrayList<>();
-		for (ItemEntity item : level.getEntitiesOfClass(ItemEntity.class, new AABB(pos).inflate(1.0), item -> item.isAlive() && item.tickCount == 0)) {
+		for (int slot = 0; slot < had.length; slot++) {
+			int more = given.getItem(slot).getCount() - had[slot];
+			if (more > 0) {
+				found.add(given.removeItem(slot, more));
+			}
+		}
+
+		for (ItemEntity item : level.getEntitiesOfClass(ItemEntity.class, new AABB(pos).inflate(1.0), item -> item.isAlive() && !before.contains(item))) {
 			found.add(item.getItem().copy());
 			item.discard();
 		}
@@ -334,7 +354,7 @@ final class FarmWork {
 
 	private void place(final ServerLevel level, final BlockPos pos, final BlockState young) {
 		level.setBlockAndUpdate(pos, young);
-		level.playSound(null, pos, SoundEvents.CROP_PLANTED.value(), SoundSource.BLOCKS, 1.0F, 1.0F);
+		Game.playPlantSound(level, pos);
 	}
 
 	/** 줄이 섞이지 않게, 옆 칸과 같은 작물의 씨앗을 먼저 고른다. */

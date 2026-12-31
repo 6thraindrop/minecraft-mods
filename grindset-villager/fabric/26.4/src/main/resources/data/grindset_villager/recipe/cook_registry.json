@@ -26,9 +26,9 @@
 		"B": "minecraft:book"
 	},
 	"pattern": [
-		"WCW",
-		"PBP",
-		" P "
+		" C ",
+		"WBW",
+		"PPP"
 	],
 	"result": {
 		"id": "grindset_villager:cook_registry"

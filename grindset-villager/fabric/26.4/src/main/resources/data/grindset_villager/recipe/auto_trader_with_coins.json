@@ -16,9 +16,9 @@
 		"X": "minecraft:chest"
 	},
 	"pattern": [
-		"CEC",
-		"HXH",
-		"C C"
+		"C C",
+		"HEH",
+		"CXC"
 	],
 	"result": {
 		"id": "grindset_villager:auto_trader"

@@ -17,9 +17,9 @@
 		"B": "minecraft:book"
 	},
 	"pattern": [
-		"WCW",
-		"PBP",
-		" P "
+		" C ",
+		"WBW",
+		"PPP"
 	],
 	"result": {
 		"id": "grindset_villager:cartographer_registry"

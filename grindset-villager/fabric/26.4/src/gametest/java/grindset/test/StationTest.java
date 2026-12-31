@@ -27,7 +27,6 @@ import net.minecraft.tags.BlockTags;
 import net.minecraft.world.clock.WorldClocks;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntitySpawnReason;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.ai.memory.MemoryModuleType;
 import net.minecraft.world.entity.animal.golem.IronGolem;
 import net.minecraft.world.entity.item.ItemEntity;
@@ -97,7 +96,7 @@ public class StationTest {
 		}
 
 		private Villager villager(final int dx, final int dz) {
-			Villager villager = EntityTypes.VILLAGER.create(this.level, EntitySpawnReason.COMMAND);
+			Villager villager = TestKit.VILLAGER.create(this.level, EntitySpawnReason.COMMAND);
 			villager.snapTo(Vec3.atBottomCenterOf(this.at(dx, 0, dz)));
 			this.level.addFreshEntity(villager);
 			this.villagers.add(villager);
@@ -181,11 +180,18 @@ public class StationTest {
 		Item blue = block("blue_bed").asItem();
 		Item bread = Items.BREAD;
 		Item dirt = Blocks.DIRT.asItem();
-		expectBlock(test, StationContent.BLOCKS.get(Station.GUARD_POST),
-			craft(test, bed, blue, bed, Items.LECTERN, Items.BARREL, Items.LECTERN, Items.OAK_BOAT, Items.CHEST, gold));
-		expectBlock(test, StationContent.BLOCKS.get(Station.GRANARY),
-			craft(test, air, gold, air, Items.CHEST, Items.COMPOSTER, Items.WATER_BUCKET, dirt, dirt, dirt));
-		expectBlock(test, StationContent.BLOCKS.get(Station.FAMILY_HOME), craft(test, bread, bread, bread, bed, blue, bed, bread, gold, bread));
+		// 경계소의 윗줄과 식량창고의 가운뎃줄은 어떤 순서로 놓아도 된다
+		for (int[] order : new int[][]{{0, 1, 2}, {0, 2, 1}, {1, 0, 2}, {1, 2, 0}, {2, 0, 1}, {2, 1, 0}}) {
+			Item[] top = {Items.OAK_BOAT, Items.CHEST, gold};
+			expectBlock(test, StationContent.BLOCKS.get(Station.GUARD_POST),
+				craft(test, top[order[0]], top[order[1]], top[order[2]], Items.LECTERN, Items.BARREL, Items.LECTERN, bed, blue, bed));
+			Item[] middle = {Items.CHEST, Items.COMPOSTER, Items.WATER_BUCKET};
+			expectBlock(test, StationContent.BLOCKS.get(Station.GRANARY),
+				craft(test, air, gold, air, middle[order[0]], middle[order[1]], middle[order[2]], dirt, dirt, dirt));
+		}
+
+		expect(test, craft(test, bed, blue, bed, Items.LECTERN, Items.BARREL, Items.LECTERN, Items.OAK_BOAT, Items.CHEST, gold).isEmpty(), "경계소의 침대는 아랫줄이어야 한다");
+		expectBlock(test, StationContent.BLOCKS.get(Station.FAMILY_HOME), craft(test, bread, bread, bread, bread, gold, bread, bed, blue, bed));
 		expectBlock(test, StationContent.SHELTER, craft(test, bed, bed, bed, bed, silver(), blue, bed, bed, bed));
 		test.succeed();
 	}

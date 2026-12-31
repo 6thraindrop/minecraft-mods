@@ -1,0 +1,9 @@
+{
+	"values": [
+		"#c:villager_job_sites",
+		{
+			"id": "thousand_dishes:oven",
+			"required": false
+		}
+	]
+}

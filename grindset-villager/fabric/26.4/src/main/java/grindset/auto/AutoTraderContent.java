@@ -1,7 +1,7 @@
 package grindset.auto;
 
+import grindset.Game;
 import grindset.GrindsetVillager;
-import java.util.Set;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
@@ -15,16 +15,14 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.material.PushReaction;
 
 /** 자동 거래기에 필요한 블록과 화면을 등록한다. */
 public final class AutoTraderContent {
 	public static final AutoTraderBlock BLOCK = registerBlock();
 	public static final BlockEntityType<AutoTraderBlockEntity> BLOCK_ENTITY = Registry.register(
-		BuiltInRegistries.BLOCK_ENTITY_TYPE, GrindsetVillager.id("auto_trader"), new BlockEntityType<>(AutoTraderBlockEntity::new, Set.of(BLOCK))
+		BuiltInRegistries.BLOCK_ENTITY_TYPE, GrindsetVillager.id("auto_trader"), Game.blockEntity(AutoTraderBlockEntity::new, BLOCK)
 	);
 	public static final MenuType<AutoTraderMenu> MENU = Registry.register(
 		BuiltInRegistries.MENU, GrindsetVillager.id("auto_trader"), new MenuType<>(AutoTraderMenu::new, FeatureFlags.VANILLA_SET)
@@ -46,7 +44,7 @@ public final class AutoTraderContent {
 
 	private static AutoTraderBlock registerBlock() {
 		ResourceKey<Block> key = ResourceKey.create(Registries.BLOCK, GrindsetVillager.id("auto_trader"));
-		BlockBehaviour.Properties properties = BlockBehaviour.Properties.ofFullCopy(Blocks.LOOM).noOcclusion().pushReaction(PushReaction.IMMOVEABLE);
+		BlockBehaviour.Properties properties = Game.blockProperties();
 		AutoTraderBlock block = Registry.register(BuiltInRegistries.BLOCK, key, new AutoTraderBlock(properties.setId(key)));
 		ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, key.identifier());
 		Registry.register(BuiltInRegistries.ITEM, itemKey, new BlockItem(block, new Item.Properties().setId(itemKey).useBlockDescriptionPrefix()));

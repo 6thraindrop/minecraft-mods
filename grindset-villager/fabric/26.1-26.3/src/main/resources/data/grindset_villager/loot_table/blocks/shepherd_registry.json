@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"condition": {
+				"type": "minecraft:survives_explosion"
+			},
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "grindset_villager:shepherd_registry"
+				}
+			],
+			"rolls": 1
+		}
+	],
+	"random_sequence": "grindset_villager:blocks/shepherd_registry"
+}

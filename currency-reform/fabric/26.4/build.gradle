@@ -25,7 +25,7 @@ fabricApi {
 	}
 }
 
-def grindsetVillager = project.findProperty('grindsetVillager') ?: '../../../grindset-villager/fabric/26.4/grindset-villager-0.1.4.jar'
+def grindsetVillager = project.findProperty('grindsetVillager') ?: '../../../grindset-villager/fabric/26.4/grindset-villager-0.1.5.jar'
 
 dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"

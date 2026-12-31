@@ -31,7 +31,6 @@ import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.ProblemReporter;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.entity.npc.villager.VillagerProfession;
 import net.minecraft.world.item.ItemStack;
@@ -52,7 +51,7 @@ public class TogetherTest {
 		var gold = Coin.GOLD.item();
 		expect(test, craft(test, Items.PAPER, Coin.SILVER.item()).is(RegistryContent.CARD), "은화로 등록증을 만들어야 한다");
 		expect(test, craft(test, Items.PAPER, Items.EMERALD).isEmpty(), "에메랄드로는 만들 수 없어야 한다");
-		ItemStack trader = craft(test, gold, Items.EMERALD, gold, Items.HOPPER, Items.CHEST, Items.HOPPER, gold, Items.AIR, gold);
+		ItemStack trader = craft(test, gold, Items.AIR, gold, Items.HOPPER, Items.EMERALD, Items.HOPPER, gold, Items.CHEST, gold);
 		expect(test, trader.is(AutoTraderContent.BLOCK.asItem()), "금화로 자동 거래기를 만들어야 한다: " + trader);
 		test.succeed();
 	}
@@ -134,7 +133,7 @@ public class TogetherTest {
 	/** 고친 값이 나오기 전에 고른 거래를 저장해 둔 자동 거래기. */
 	@GameTest(maxTicks = 100)
 	public void savedAutoTraderKeepsWorking(final GameTestHelper test) {
-		Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, new BlockPos(3, 2, 3));
+		Villager villager = test.spawnWithNoFreeWill(CoinRulesTest.VILLAGER, new BlockPos(3, 2, 3));
 		CoinRulesTest.profession(test, villager, VillagerProfession.FLETCHER);
 		ExistingVillagerTest.load(test, villager, ExistingVillagerTest.VANILLA_OFFERS);
 		GlobalPos registry = register(test, Job.FLETCHER, villager);

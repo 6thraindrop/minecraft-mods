@@ -48,7 +48,6 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.monster.zombie.Zombie;
 import net.minecraft.world.entity.npc.villager.Villager;
@@ -89,7 +88,7 @@ public class RegistryTest {
 			if (job.isAvailable()) {
 				// 다른 모드의 블록은 이 클래스를 읽을 때 아직 없을 수 있어 여기서 찾는다
 				Item work = job == Job.COOK ? BuiltInRegistries.ITEM.getValue(Identifier.fromNamespaceAndPath("thousand_dishes", "oven")) : WORK_BLOCKS.get(job);
-				ItemStack made = craft(test, work, gold, work, Items.OAK_PLANKS, Items.BOOK, Items.BIRCH_PLANKS, Items.AIR, Items.OAK_PLANKS, Items.AIR);
+				ItemStack made = craft(test, Items.AIR, gold, Items.AIR, work, Items.BOOK, work, Items.OAK_PLANKS, Items.BIRCH_PLANKS, Items.OAK_PLANKS);
 				expect(test, made.is(block.asItem()) && made.getCount() == 1, job + " 등록소를 만들어야 한다: " + made);
 				// 재료로 넣은 블록이 정말 그 직업의 작업대인지 바닐라에 물어본다
 				var site = net.minecraft.world.entity.ai.village.poi.PoiTypes.forState(Block.byItem(work).defaultBlockState()).orElseThrow();
@@ -102,7 +101,7 @@ public class RegistryTest {
 			expect(test, block.defaultBlockState().is(BlockTags.MINEABLE_WITH_AXE), "도끼로 빨리 부서져야 한다");
 		}
 
-		expect(test, craft(test, Items.LECTERN, gold, Items.LOOM, Items.OAK_PLANKS, Items.BOOK, Items.OAK_PLANKS, Items.AIR, Items.OAK_PLANKS, Items.AIR).isEmpty(),
+		expect(test, craft(test, Items.AIR, gold, Items.AIR, Items.LECTERN, Items.BOOK, Items.LOOM, Items.OAK_PLANKS, Items.OAK_PLANKS, Items.OAK_PLANKS).isEmpty(),
 			"다른 종류의 작업 블록을 섞으면 만들 수 없어야 한다");
 		expect(test, craft(test, Items.PAPER, silver()).is(RegistryContent.CARD), "종이와 에메랄드나 은화로 등록증을 만들어야 한다");
 		test.succeed();
@@ -205,7 +204,7 @@ public class RegistryTest {
 		Villager killed = farmer(test);
 		Villager unloaded = farmer(test);
 		List.of(infected, killed, unloaded).forEach(villager -> CardItem.toggle(test.getLevel(), registry, villager));
-		Zombie zombie = test.spawnWithNoFreeWill(EntityTypes.ZOMBIE, SPOT);
+		Zombie zombie = test.spawnWithNoFreeWill(TestKit.ZOMBIE, SPOT);
 		expect(test, zombie.convertVillagerToZombieVillager(test.getLevel(), infected), "좀비 주민이 되어야 한다");
 		expect(test, book(test).homeOf(infected.getUUID()) == null, "좀비가 되면 등록이 풀려야 한다");
 		killed.remove(net.minecraft.world.entity.Entity.RemovalReason.KILLED);
@@ -419,9 +418,10 @@ public class RegistryTest {
 	}
 
 	static Villager farmer(final GameTestHelper test, final MerchantOffer... offers) {
-		Villager villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, SPOT);
+		Villager villager = test.spawnWithNoFreeWill(TestKit.VILLAGER, SPOT);
 		profession(test, villager, VillagerProfession.FARMER);
 		if (offers.length > 0) {
+			TestKit.plainPrices(test);
 			villager.getOffers().clear();
 			villager.getOffers().addAll(Arrays.asList(offers));
 		}

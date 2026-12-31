@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "lightpath.mixin",
+	"compatibilityLevel": "JAVA_${java}",
+	"mixins": [
+		"BeaconBlockEntityAccessor",
+		"BeaconBlockEntityMixin",
+		"BeaconMenuAccessor",
+		"BlockMixin",
+		"LevelChunkMixin",
+		"LivingEntityMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

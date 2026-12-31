@@ -1,0 +1,27 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:not",
+			"value": {
+				"condition": "fabric:all_mods_loaded",
+				"values": [
+					"currency_reform"
+				]
+			}
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"B": "#minecraft:beds",
+		"S": "minecraft:emerald"
+	},
+	"pattern": [
+		"BBB",
+		"BSB",
+		"BBB"
+	],
+	"result": {
+		"id": "grindset_villager:shelter"
+	}
+}

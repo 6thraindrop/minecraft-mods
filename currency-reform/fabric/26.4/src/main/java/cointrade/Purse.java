@@ -3,7 +3,6 @@ package cointrade;
 import java.util.ArrayList;
 import java.util.List;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.util.Prediction;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.item.ItemStack;
 
@@ -75,10 +74,17 @@ public final class Purse {
 		}
 
 		for (ItemStack stack : coins(money)) {
-			inventory.add(-1, stack);
+			insert(inventory, stack);
 			if (!stack.isEmpty()) {
-				inventory.player.drop(stack, false, Prediction.SERVER_ONLY);
+				Game.drop(inventory.player, stack);
 			}
+		}
+	}
+
+	/** 들어가는 만큼 넣고 나머지를 {@code stack}에 남긴다. 크리에이티브에서는 게임이 들어가지 않은 것을 없애므로 다 들어갈 때만 넣는다. */
+	private static void insert(final Inventory inventory, final ItemStack stack) {
+		if (!inventory.player.getAbilities().instabuild || Room.fits(inventory, List.of(stack))) {
+			inventory.add(-1, stack);
 		}
 	}
 
@@ -169,7 +175,7 @@ public final class Purse {
 		int available = (int)Math.min(count, walletBalance(inventory) / coin.value);
 		if (available > 0) {
 			ItemStack stack = coin.stack(available);
-			inventory.add(-1, stack);
+			insert(inventory, stack);
 			takeFromWallets(inventory, (long)(available - stack.getCount()) * coin.value);
 		}
 	}

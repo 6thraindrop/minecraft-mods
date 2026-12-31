@@ -1,0 +1,6 @@
+{
+	"values": [
+		{ "id": "#minecraft:flowers", "required": false },
+		"#minecraft:small_flowers"
+	]
+}

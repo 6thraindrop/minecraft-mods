@@ -1,5 +1,6 @@
 package grindset.station;
 
+import grindset.Game;
 import grindset.registry.SimpleLife;
 import grindset.station.StationBlockEntity.Status;
 import java.util.UUID;
@@ -7,8 +8,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.UUIDUtil;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.EntitySpawnReason;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.storage.ValueInput;
@@ -55,7 +54,7 @@ public class GuardPostBlockEntity extends BlockEntity implements Working {
 	}
 
 	private boolean summon(final ServerLevel level) {
-		var created = EntityTypes.IRON_GOLEM.create(level, EntitySpawnReason.MOB_SUMMONED);
+		var created = Game.golem(level);
 		if (created == null) {
 			return false;
 		}

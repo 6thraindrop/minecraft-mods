@@ -1,0 +1,42 @@
+{
+	"fabric:load_conditions": [
+		{
+			"condition": "fabric:not",
+			"value": {
+				"condition": "fabric:all_mods_loaded",
+				"values": [
+					"currency_reform"
+				]
+			}
+		}
+	],
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"O": {
+			"item": "minecraft:composter"
+		},
+		"D": {
+			"item": "minecraft:dirt"
+		},
+		"W": {
+			"item": "minecraft:water_bucket"
+		},
+		"X": {
+			"item": "minecraft:chest"
+		},
+		"C": {
+			"item": "minecraft:emerald_block"
+		}
+	},
+	"pattern": [
+		" C ",
+		"XWO",
+		"DDD"
+	],
+	"result": {
+		"id": "grindset_villager:granary"
+	},
+	"group": "granary",
+	"show_notification": false
+}
