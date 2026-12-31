@@ -1,0 +1,6 @@
+{
+	"gamerule.farming_season.days_per_season": "Days in each season",
+	"commands.farming_season.season": "%s, day %s of %s",
+	"commands.farming_season.season.none": "There are no seasons here",
+	"gamerule.farming_season:days_per_season": "Days in each season"
+}

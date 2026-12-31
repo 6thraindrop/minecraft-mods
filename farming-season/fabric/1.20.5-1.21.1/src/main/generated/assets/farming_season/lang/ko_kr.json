@@ -1,0 +1,6 @@
+{
+	"gamerule.farming_season.days_per_season": "한 계절의 날짜 수",
+	"commands.farming_season.season": "%s %s일째 (한 계절은 %s일)",
+	"commands.farming_season.season.none": "이곳에는 계절이 없습니다",
+	"gamerule.farming_season:days_per_season": "한 계절의 날짜 수"
+}

@@ -11,10 +11,10 @@
 |---|---|
 | 26.3~26.4.1 | [picky-climate-0.1.6.jar](fabric/26.3-26.4/picky-climate-0.1.6.jar) |
 | 26.1~26.2 | [picky-climate-0.1.6+26.1-26.2.jar](fabric/26.1-26.2/picky-climate-0.1.6+26.1-26.2.jar) |
-| 1.21.5~1.21.11 | [picky-climate-0.1.6+1.21.5-1.21.11.jar](fabric/1.21.5-1.21.11/picky-climate-0.1.6+1.21.5-1.21.11.jar) |
-| 1.21.2~1.21.4 | [picky-climate-0.1.6+1.21.2-1.21.4.jar](fabric/1.21.2-1.21.4/picky-climate-0.1.6+1.21.2-1.21.4.jar) |
-| 1.20.5~1.21.1 | [picky-climate-0.1.6+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/picky-climate-0.1.6+1.20.5-1.21.1.jar) |
-| 1.20~1.20.4 | [picky-climate-0.1.6+1.20-1.20.4.jar](fabric/1.20-1.20.4/picky-climate-0.1.6+1.20-1.20.4.jar) |
+| 1.21.5~1.21.11 | [picky-climate-0.1.7+1.21.5-1.21.11.jar](fabric/1.21.5-1.21.11/picky-climate-0.1.7+1.21.5-1.21.11.jar) |
+| 1.21.2~1.21.4 | [picky-climate-0.1.7+1.21.2-1.21.4.jar](fabric/1.21.2-1.21.4/picky-climate-0.1.7+1.21.2-1.21.4.jar) |
+| 1.20.5~1.21.1 | [picky-climate-0.1.7+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/picky-climate-0.1.7+1.20.5-1.21.1.jar) |
+| 1.20~1.20.4 | [picky-climate-0.1.7+1.20-1.20.4.jar](fabric/1.20-1.20.4/picky-climate-0.1.7+1.20-1.20.4.jar) |
 
 작물 모드와 함께 쓰는 모드입니다. 이 모드만 깔면 새 작물은 나오지 않습니다. 작물 모드는 이 모드가 없어도 되고, 그때는 작물이 어디서나 자랍니다.
 
