@@ -9,13 +9,13 @@
 
 | 마인크래프트 | 내려받기 |
 |---|---|
-| 26.4~26.4.1 | [bountiful-seas-0.1.3.jar](fabric/26.4/bountiful-seas-0.1.3.jar) |
-| 26.3 | [bountiful-seas-0.1.3+26.3.jar](fabric/26.3/bountiful-seas-0.1.3+26.3.jar) |
-| 26.1~26.2 | [bountiful-seas-0.1.3+26.1-26.2.jar](fabric/26.1-26.2/bountiful-seas-0.1.3+26.1-26.2.jar) |
-| 1.21.6~1.21.11 | [bountiful-seas-0.1.3+1.21.6-1.21.11.jar](fabric/1.21.6-1.21.11/bountiful-seas-0.1.3+1.21.6-1.21.11.jar) |
-| 1.21.2~1.21.5 | [bountiful-seas-0.1.3+1.21.2-1.21.5.jar](fabric/1.21.2-1.21.5/bountiful-seas-0.1.3+1.21.2-1.21.5.jar) |
-| 1.20.5~1.21.1 | [bountiful-seas-0.1.3+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/bountiful-seas-0.1.3+1.20.5-1.21.1.jar) |
-| 1.20~1.20.4 | [bountiful-seas-0.1.3+1.20-1.20.4.jar](fabric/1.20-1.20.4/bountiful-seas-0.1.3+1.20-1.20.4.jar) |
+| 26.4~26.4.1 | [bountiful-seas-0.1.4.jar](fabric/26.4/bountiful-seas-0.1.4.jar) |
+| 26.3 | [bountiful-seas-0.1.4+26.3.jar](fabric/26.3/bountiful-seas-0.1.4+26.3.jar) |
+| 26.1~26.2 | [bountiful-seas-0.1.4+26.1-26.2.jar](fabric/26.1-26.2/bountiful-seas-0.1.4+26.1-26.2.jar) |
+| 1.21.6~1.21.11 | [bountiful-seas-0.1.4+1.21.6-1.21.11.jar](fabric/1.21.6-1.21.11/bountiful-seas-0.1.4+1.21.6-1.21.11.jar) |
+| 1.21.2~1.21.5 | [bountiful-seas-0.1.4+1.21.2-1.21.5.jar](fabric/1.21.2-1.21.5/bountiful-seas-0.1.4+1.21.2-1.21.5.jar) |
+| 1.20.5~1.21.1 | [bountiful-seas-0.1.4+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/bountiful-seas-0.1.4+1.20.5-1.21.1.jar) |
+| 1.20~1.20.4 | [bountiful-seas-0.1.4+1.20-1.20.4.jar](fabric/1.20-1.20.4/bountiful-seas-0.1.4+1.20-1.20.4.jar) |
 
 바다, 강, 호수, 늪, 동굴처럼 지형에 따라 다른 물고기가 잡힙니다. 낚는 방법은 바닐라 그대로입니다.
 
@@ -59,7 +59,7 @@
 ## 함께 쓰면 좋은 모드
 
 - **Thousand Dishes:** 물고기, 해산물, 해초로 만드는 요리가 생깁니다.
-- **Farming Season:** 해초가 제철에 1.5배로 자라고, 제철이 아니면 절반으로 자랍니다.
+- **Farming Season:** 해초가 제철에 1.5배로 자라고, 제철이 아니면 절반으로 자랍니다. 해초 설명에 제철이 나옵니다.
 
 ## 설치
 

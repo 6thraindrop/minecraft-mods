@@ -18,6 +18,7 @@ import java.util.List;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.fabricmc.fabric.api.client.gametest.v1.context.TestSingleplayerContext;
+import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.CameraType;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
@@ -183,7 +184,7 @@ public class LookTest implements FabricClientGameTest {
 			context.getInput().setCursorPos(2, 2);
 			context.waitTicks(3);
 			context.takeScreenshot("items_" + page);
-			for (String name : new String[] {"trout", "oyster", "iron_fishing_rod", "cooked_trout"}) {
+			for (String name : new String[] {"trout", "oyster", "iron_fishing_rod", "cooked_trout", "wakame"}) {
 				int index = all.indexOf(item(name)) - from;
 				if (index >= 0 && index < 36) {
 					this.hover(context, index);
@@ -199,10 +200,14 @@ public class LookTest implements FabricClientGameTest {
 			context.setScreen(() -> null);
 		}
 		context.runOnClient(client -> {
+			// 계절 모드가 함께 있으면 해초에만 제철이 한 줄 더 나온다
+			boolean seasons = FabricLoader.getInstance().isModLoaded("farming_season");
+			List<String> kelp = new ItemStack(Items.KELP).getTooltipLines(Item.TooltipContext.of(client.level), client.player, TooltipFlag.NORMAL).stream().map(Component::getString).toList();
+			check(kelp.equals(seasons ? List.of("다시마", "제철: 봄, 겨울") : List.of("다시마")), "다시마의 설명: " + kelp);
 			for (Item item : all) {
 				String name = new ItemStack(item).getHoverName().getString();
 				List<Component> lines = new ItemStack(item).getTooltipLines(Item.TooltipContext.of(client.level), client.player, TooltipFlag.NORMAL);
-				check(lines.size() == 1, name + "의 설명: " + lines);
+				check(lines.size() == (seasons && Seaweed.ALL.stream().anyMatch(seaweed -> seaweed.item() == item) ? 2 : 1), name + "의 설명: " + lines);
 				check(!name.contains("."), "이름이 없다: " + name);
 			}
 			check(new ItemStack(Items.KELP).getHoverName().getString().equals("다시마") && new ItemStack(Items.DRIED_KELP).getHoverName().getString().equals("말린 다시마"), "켈프의 이름이 다시마여야 한다");

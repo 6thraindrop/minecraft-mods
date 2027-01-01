@@ -9,6 +9,7 @@ import bountifulcrops.core.VanillaCrops;
 import bountifulcrops.seasons.BountifulSeasons;
 import bountifulcrops.seasons.SeasonClock;
 import java.util.List;
+import java.util.Map;
 import net.fabricmc.fabric.api.gametest.v1.GameTest;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -218,6 +219,16 @@ public class SeasonTest extends RuleTest {
 		test.succeed();
 	}
 
+	/** 심지 않는 수확물과 나무 열매에는 기후 없이 제철만 나온다. */
+	@GameTest
+	public void produceShowsItsSeason(final GameTestHelper test) {
+		Map.of("strawberry", "[spring]", "shiitake", "[spring, autumn]", "avocado", "[rainy, dry]").forEach((name, seasons) -> {
+			List<String> shown = tooltip(test, item(name));
+			expect(test, shown.equals(List.of("tooltip.shared_soil.season=" + seasons)), name + "의 설명: " + shown);
+		});
+		test.succeed();
+	}
+
 	private static void expectTooltip(final GameTestHelper test, final String name, final String climate, final String season) {
 		List<String> shown = tooltip(test, item(name));
 		expect(test, shown.containsAll(List.of("tooltip.shared_soil.climate=" + climate, "tooltip.shared_soil." + season)), name + "의 설명: " + shown);
@@ -283,7 +294,7 @@ public class SeasonTest extends RuleTest {
 		test.succeed();
 	}
 
-	@GameTest(maxTicks = 200)
+	@GameTest(maxTicks = 20000)
 	public void mushroomsOnlyPauseInWinter(final GameTestHelper test) {
 		test.setBlock(SOIL, Blocks.OAK_LOG);
 		test.setBlock(CROP, mushroom(1));
@@ -292,7 +303,7 @@ public class SeasonTest extends RuleTest {
 				test.setBlock(CROP.relative(side), Blocks.STONE);
 			}
 		}
-		whenDark(test, 100, () -> {
+		whenDark(test, 10000, () -> {
 			biome(test, Biomes.PLAINS);
 			in(test, Season.WINTER, () -> tick(test, CROP));
 			expect(test, test.getBlockState(CROP) == mushroom(1), "버섯은 겨울에 시들지 않고 멈춰 있어야 한다");

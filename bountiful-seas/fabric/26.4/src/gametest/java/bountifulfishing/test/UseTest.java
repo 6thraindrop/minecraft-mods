@@ -9,6 +9,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.stream.Collectors;
 import net.fabricmc.fabric.api.gametest.v1.GameTest;
+import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -137,6 +138,7 @@ public class UseTest {
 	public void fishermenBuyFish(final GameTestHelper test) {
 		Map<Item, Fish> ours = ours().stream().collect(Collectors.toMap(Fish::item, fish -> fish));
 		Set<Item> bought = new HashSet<>();
+		boolean coins = FabricLoader.getInstance().isModLoaded("currency_reform");
 		for (int level = 1; level <= 5; level++) {
 			Set<Item> atLevel = new HashSet<>();
 			for (int i = 0; i < 150; i++) {
@@ -149,7 +151,9 @@ public class UseTest {
 					Fish fish = ours.get(offer.getCostA().getItem());
 					test.assertTrue(fish.rarity() == LEVELS.get(level), level + "레벨 어부가 " + fish + "을 산다");
 					test.assertTrue(offer.getCostA().getCount() == PRICES.get(fish.rarity()) * (fish.method() == Fish.Method.NET ? 2 : 1), fish + "의 값이 " + offer.getCostA().getCount() + "개다");
-					test.assertTrue(offer.getResult().is(Items.EMERALD) && offer.getResult().getCount() == 1 && offer.getCostB().isEmpty(), "에메랄드 1개를 받아야 한다");
+					// 동전 모드가 있으면 에메랄드 1개 대신 은화 1개를, 10개 이상 사 가는 거래에서는 동화 5개를 준다
+					String pay = !coins ? "1 minecraft:emerald" : offer.getCostA().getCount() >= 10 ? "5 currency_reform:copper_coin" : "1 currency_reform:silver_coin";
+					test.assertTrue((offer.getResult().getCount() + " " + BuiltInRegistries.ITEM.getKey(offer.getResult().getItem())).equals(pay) && offer.getCostB().isEmpty(), pay + "를 받아야 한다: " + offer.getResult());
 					atLevel.add(fish.item());
 				}
 			}

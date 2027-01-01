@@ -28,7 +28,7 @@ public class MushroomRulesTest extends RuleTest {
 		test.succeed();
 	}
 
-	@GameTest(maxTicks = 60)
+	@GameTest(maxTicks = 20000)
 	public void mushroomGrowsOnlyInDark(final GameTestHelper test) {
 		test.setBlock(SOIL, Blocks.OAK_LOG);
 		test.setBlock(CROP, mushroom(0, Direction.DOWN));
@@ -40,8 +40,9 @@ public class MushroomRulesTest extends RuleTest {
 				test.setBlock(CROP.relative(side), Blocks.STONE);
 			}
 		}
-		// 빛이 다시 계산될 때까지 기다린다
-		test.runAfterDelay(20, () -> {
+		whenDark(test, () -> {
+			// 기다리는 동안 게임이 스스로 자라게 했을 수 있다
+			test.setBlock(CROP, mushroom(0, Direction.DOWN));
 			biome(test, Biomes.DESERT);
 			tick(test, CROP);
 			expect(test, mushroomAge(test) == 0, "어두워도 사막에서는 시들지 않고 멈춰 있어야 한다");
@@ -52,7 +53,7 @@ public class MushroomRulesTest extends RuleTest {
 		});
 	}
 
-	@GameTest(maxTicks = 60)
+	@GameTest(maxTicks = 20000)
 	public void mushroomGrowsTwiceAsFastOnSubstrate(final GameTestHelper test) {
 		biome(test, Biomes.PLAINS);
 		for (Direction side : Direction.values()) {
@@ -61,7 +62,7 @@ public class MushroomRulesTest extends RuleTest {
 			}
 		}
 		test.setBlock(SOIL, Blocks.OAK_LOG);
-		test.runAfterDelay(20, () -> {
+		whenDark(test, () -> {
 			int onLog = growths(test);
 			test.setBlock(SOIL, block("mushroom_substrate"));
 			int onSubstrate = growths(test);

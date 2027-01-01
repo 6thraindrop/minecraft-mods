@@ -140,7 +140,7 @@ public final class CropPack {
 		boolean isMushroom = crop.kind() == CropDefinition.Kind.MUSHROOM;
 		Item planted;
 		if (crop.separateSeed()) {
-			this.item(crop.id(), Item::new, produce(crop), COMPOSTABLE_MEDIUM);
+			this.item(crop.id(), p -> new ProduceItem(crop, p), produce(crop), COMPOSTABLE_MEDIUM);
 			planted = this.item(
 				crop.id() + (isMushroom ? "_spawn" : "_seeds"), p -> new SeedItem(crop, block, p.useItemDescriptionPrefix()), new Item.Properties(), COMPOSTABLE_LOW
 			);
@@ -154,7 +154,7 @@ public final class CropPack {
 
 	private void registerTree(final CropDefinition crop) {
 		if (crop.fruit().equals(this.id(crop.id()).toString())) {
-			this.item(crop.id(), Item::new, produce(crop), COMPOSTABLE_MEDIUM);
+			this.item(crop.id(), p -> new ProduceItem(crop, p), produce(crop), COMPOSTABLE_MEDIUM);
 		}
 		ResourceKey<ConfiguredFeature<?, ?>> tree = ResourceKey.create(Registries.CONFIGURED_FEATURE, this.id(crop.id() + "_tree"));
 		TreeGrower grower = new TreeGrower(tree.identifier().toString(), Optional.empty(), Optional.of(tree), Optional.empty());

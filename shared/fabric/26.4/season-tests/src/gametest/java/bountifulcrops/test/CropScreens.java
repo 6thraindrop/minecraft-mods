@@ -87,6 +87,7 @@ public class CropScreens implements FabricClientGameTest {
 			scenes.put("climates", this::winterByClimate);
 			scenes.put("vanilla", this::vanillaRules);
 			scenes.put("item", this::items);
+			scenes.put("produce", this::produce);
 			scenes.put("irrigation", () -> new IrrigationScreens(context, this.server).run());
 			scenes.forEach((name, scene) -> {
 				if (only == null || only.contains(name)) {
@@ -508,6 +509,31 @@ public class CropScreens implements FabricClientGameTest {
 			});
 			this.context.waitTicks(5);
 			this.context.takeScreenshot(TestScreenshotOptions.of("8-items-" + page).withSize(1280, 720).disableCounterPrefix());
+		}
+	}
+
+	/** 상자에 담은 수확물에 마우스를 올려 제철이 나오는 모습을 찍는다. */
+	private void produce() {
+		List<String> names = List.of("strawberry", "avocado", "shiitake", "strawberry_seeds");
+		List<Item> items = names.stream().map(name -> BuiltInRegistries.ITEM.stream()
+			.filter(item -> OurMods.has(BuiltInRegistries.ITEM.getKey(item).getNamespace()) && BuiltInRegistries.ITEM.getKey(item).getPath().equals(name)).findFirst().orElseThrow()).toList();
+		this.server.runOnServer(server -> {
+			SimpleContainer chest = new SimpleContainer(54);
+			for (int i = 0; i < items.size(); i++) {
+				chest.setItem(i, new ItemStack(items.get(i)));
+			}
+			server.getPlayerList().getPlayers().getFirst().openMenu(new SimpleMenuProvider((id, inventory, player) -> ChestMenu.sixRows(id, inventory, chest), Component.literal("수확물")));
+		});
+		this.context.waitTicks(5);
+		for (int i = 0; i < names.size(); i++) {
+			int x = (176 - 16) / -2 + 8 + i * 18;
+			double[] place = this.context.computeOnClient(client -> {
+				double scale = client.getWindow().getGuiScale();
+				return new double[] {(client.getWindow().getGuiScaledWidth() / 2 + x) * scale, ((client.getWindow().getGuiScaledHeight() - 222) / 2 + 26) * scale};
+			});
+			this.context.getInput().setCursorPos(place[0], place[1]);
+			this.context.waitTicks(3);
+			this.context.takeScreenshot("9-produce-" + names.get(i));
 		}
 	}
 }

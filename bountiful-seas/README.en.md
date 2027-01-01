@@ -9,13 +9,13 @@
 
 | Minecraft | Download |
 |---|---|
-| 26.4 to 26.4.1 | [bountiful-seas-0.1.3.jar](fabric/26.4/bountiful-seas-0.1.3.jar) |
-| 26.3 | [bountiful-seas-0.1.3+26.3.jar](fabric/26.3/bountiful-seas-0.1.3+26.3.jar) |
-| 26.1 to 26.2 | [bountiful-seas-0.1.3+26.1-26.2.jar](fabric/26.1-26.2/bountiful-seas-0.1.3+26.1-26.2.jar) |
-| 1.21.6 to 1.21.11 | [bountiful-seas-0.1.3+1.21.6-1.21.11.jar](fabric/1.21.6-1.21.11/bountiful-seas-0.1.3+1.21.6-1.21.11.jar) |
-| 1.21.2 to 1.21.5 | [bountiful-seas-0.1.3+1.21.2-1.21.5.jar](fabric/1.21.2-1.21.5/bountiful-seas-0.1.3+1.21.2-1.21.5.jar) |
-| 1.20.5 to 1.21.1 | [bountiful-seas-0.1.3+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/bountiful-seas-0.1.3+1.20.5-1.21.1.jar) |
-| 1.20 to 1.20.4 | [bountiful-seas-0.1.3+1.20-1.20.4.jar](fabric/1.20-1.20.4/bountiful-seas-0.1.3+1.20-1.20.4.jar) |
+| 26.4 to 26.4.1 | [bountiful-seas-0.1.4.jar](fabric/26.4/bountiful-seas-0.1.4.jar) |
+| 26.3 | [bountiful-seas-0.1.4+26.3.jar](fabric/26.3/bountiful-seas-0.1.4+26.3.jar) |
+| 26.1 to 26.2 | [bountiful-seas-0.1.4+26.1-26.2.jar](fabric/26.1-26.2/bountiful-seas-0.1.4+26.1-26.2.jar) |
+| 1.21.6 to 1.21.11 | [bountiful-seas-0.1.4+1.21.6-1.21.11.jar](fabric/1.21.6-1.21.11/bountiful-seas-0.1.4+1.21.6-1.21.11.jar) |
+| 1.21.2 to 1.21.5 | [bountiful-seas-0.1.4+1.21.2-1.21.5.jar](fabric/1.21.2-1.21.5/bountiful-seas-0.1.4+1.21.2-1.21.5.jar) |
+| 1.20.5 to 1.21.1 | [bountiful-seas-0.1.4+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/bountiful-seas-0.1.4+1.20.5-1.21.1.jar) |
+| 1.20 to 1.20.4 | [bountiful-seas-0.1.4+1.20-1.20.4.jar](fabric/1.20-1.20.4/bountiful-seas-0.1.4+1.20-1.20.4.jar) |
 
 What you catch depends on where you fish: seas, rivers, lakes, swamps, caves and more. Fishing itself works as in vanilla.
 
@@ -58,7 +58,7 @@ Hold bait in the hand opposite the rod. Fish that like it are 4 times as likely.
 ## Works well with
 
 - **Thousand Dishes:** adds dishes made with fish, seafood and seaweed.
-- **Farming Season:** seaweed grows 1.5× as fast in season and half as fast out of season.
+- **Farming Season:** seaweed grows 1.5× as fast in season and half as fast out of season. Seaweed items show their season.
 
 ## Installation
 

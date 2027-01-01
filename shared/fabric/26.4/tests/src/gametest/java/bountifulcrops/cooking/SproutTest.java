@@ -46,7 +46,7 @@ public class SproutTest {
 		);
 	}
 
-	@GameTest(maxTicks = 60)
+	@GameTest(maxTicks = 20000)
 	public void seedsBecomeSproutsInTheDark(final GameTestHelper test) {
 		test.setBlock(POT, BountifulCooking.SPROUT_POT);
 		for (Direction side : Direction.values()) {
@@ -55,13 +55,12 @@ public class SproutTest {
 			}
 		}
 		// 빛이 다시 계산될 때까지 기다린다
-		test.runAfterDelay(20, () -> {
+		test.startSequence().thenWaitUntil(() -> expect(test, test.getLevel().getRawBrightness(test.absolutePos(POT), 0) <= 12, "어두워져야 한다")).thenExecute(() -> {
 			for (Growing growing : all()) {
 				boolean bucket = growing.seed() == Seed.SOYBEAN;
 				grow(test, growing, bucket ? new ItemStack(Items.WATER_BUCKET) : PotionContents.createItemStack(Items.POTION, Potions.WATER), bucket ? Items.BUCKET : Items.GLASS_BOTTLE);
 			}
-			test.succeed();
-		});
+		}).thenSucceed();
 	}
 
 	private static void grow(final GameTestHelper test, final Growing growing, final ItemStack water, final Item emptied) {

@@ -9,12 +9,12 @@
 
 | 마인크래프트 | 내려받기 |
 |---|---|
-| 26.3~26.4.1 | [garden-patch-0.1.6.jar](fabric/26.3-26.4/garden-patch-0.1.6.jar) |
-| 26.1~26.2 | [garden-patch-0.1.6+26.1-26.2.jar](fabric/26.1-26.2/garden-patch-0.1.6+26.1-26.2.jar) |
-| 1.21.5~1.21.11 | [garden-patch-0.1.7+1.21.5-1.21.11.jar](fabric/1.21.5-1.21.11/garden-patch-0.1.7+1.21.5-1.21.11.jar) |
-| 1.21.2~1.21.4 | [garden-patch-0.1.7+1.21.2-1.21.4.jar](fabric/1.21.2-1.21.4/garden-patch-0.1.7+1.21.2-1.21.4.jar) |
-| 1.20.5~1.21.1 | [garden-patch-0.1.7+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/garden-patch-0.1.7+1.20.5-1.21.1.jar) |
-| 1.20~1.20.4 | [garden-patch-0.1.7+1.20-1.20.4.jar](fabric/1.20-1.20.4/garden-patch-0.1.7+1.20-1.20.4.jar) |
+| 26.3~26.4.1 | [garden-patch-0.1.8.jar](fabric/26.3-26.4/garden-patch-0.1.8.jar) |
+| 26.1~26.2 | [garden-patch-0.1.8+26.1-26.2.jar](fabric/26.1-26.2/garden-patch-0.1.8+26.1-26.2.jar) |
+| 1.21.5~1.21.11 | [garden-patch-0.1.8+1.21.5-1.21.11.jar](fabric/1.21.5-1.21.11/garden-patch-0.1.8+1.21.5-1.21.11.jar) |
+| 1.21.2~1.21.4 | [garden-patch-0.1.8+1.21.2-1.21.4.jar](fabric/1.21.2-1.21.4/garden-patch-0.1.8+1.21.2-1.21.4.jar) |
+| 1.20.5~1.21.1 | [garden-patch-0.1.8+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/garden-patch-0.1.8+1.20.5-1.21.1.jar) |
+| 1.20~1.20.4 | [garden-patch-0.1.8+1.20-1.20.4.jar](fabric/1.20-1.20.4/garden-patch-0.1.8+1.20-1.20.4.jar) |
 
 밭에서 기르는 채소와, 얕은 물에서 기르는 미나리, 연근, 물밤이 들어 있습니다.
 

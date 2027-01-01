@@ -184,7 +184,7 @@ public class NetTest {
 			}
 			double each = found.values().stream().mapToInt(Integer::intValue).sum() / (double)throwsMade;
 			double expected = ThrownNet.CHANCE * (ThrownNet.LEAST + ThrownNet.MOST) / 2;
-			test.assertTrue(SHOALS.get(Terrain.OCEAN).containsAll(found.keySet()) && found.size() >= 5, "투망으로 잡은 것: " + found);
+			test.assertTrue(SHOALS.get(Terrain.OCEAN).containsAll(found.keySet()) && found.size() >= 5, "투망으로 잡은 것: " + found + ", 바이옴: " + test.getLevel().getBiome(test.absolutePos(SURFACE)).unwrapKey().orElseThrow());
 			test.assertTrue(Math.abs(each - expected) < 0.7, "한 번 던져 평균 " + expected + "마리여야 하는데 " + each);
 			test.succeed();
 		});

@@ -34,7 +34,7 @@ dependencies {
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 	// 계절 모드와 함께 시험: gradlew runGameTest -Pseasons (바깥 저장소에서 먼저 빌드해 둔 파일을 쓴다)
 	if (project.hasProperty('seasons')) {
-		gametestRuntimeOnly files('../../../farming-season/fabric/26.3-26.4/farming-season-0.1.6.jar')
+		gametestRuntimeOnly files('../../../farming-season/fabric/26.3-26.4/farming-season-0.1.8.jar')
 	}
 }
 

@@ -322,10 +322,16 @@ public class FruitRulesTest extends RuleTest {
 	// ---- 사과나무 ----
 
 	/** 묘목은 밝아야 자라는데 시험 월드는 이어 쓰여 밤일 수 있으므로, 낮으로 바꾸고 밝아질 때까지 잠깐 기다린다. */
-	@GameTest(environment = "bountiful_tests:day", setupTicks = 5)
+	@GameTest(environment = "bountiful_tests:day", maxTicks = 20000)
 	public void appleSaplingFollowsClimate(final GameTestHelper test) {
 		test.setBlock(SOIL, Blocks.GRASS_BLOCK);
 		test.setBlock(CROP, block("apple_sapling"));
+		// 시험 환경이 맞춘 시각은 땅을 불러오는 동안 밤까지 지나갈 수 있어서, 시작할 때 다시 맞춘다
+		test.setTime(6000);
+		test.startSequence().thenWaitUntil(() -> expect(test, test.getLevel().getMaxLocalRawBrightness(test.absolutePos(CROP.above())) >= 9, "아직 밝아지지 않았다")).thenExecute(() -> growAppleTree(test)).thenSucceed();
+	}
+
+	private static void growAppleTree(final GameTestHelper test) {
 		biome(test, Biomes.DESERT);
 		tick(test, CROP);
 		test.assertBlockPresent(block("apple_sapling"), CROP);
@@ -339,7 +345,6 @@ public class FruitRulesTest extends RuleTest {
 			leaves += state.is(block("apple_leaves")) || state.is(block("apple_fruit_leaves")) ? 1 : 0;
 		}
 		expect(test, leaves > 20, "사과나무 잎이 달려야 하는데 " + leaves + "개");
-		test.succeed();
 	}
 
 	private static final BlockPos LEAF = new BlockPos(3, 4, 3);

@@ -51,6 +51,8 @@ public class CookTest {
 	/** 주민은 밤에 일터를 찾아가지 않는다. 시험 월드는 이어 쓰여 밤일 수 있으므로 낮으로 바꾼다. */
 	@GameTest(maxTicks = 600, environment = "bountiful_tests:day")
 	public void ovenTurnsUnemployedVillagerIntoCook(final GameTestHelper test) {
+		// 시험 환경이 맞춘 시각은 땅을 불러오는 동안 밤까지 지나갈 수 있어서, 시작할 때 다시 맞춘다
+		test.setTime(6000);
 		for (int x = 0; x < 8; x++) {
 			for (int z = 0; z < 8; z++) {
 				test.setBlock(new BlockPos(x, 1, z), Blocks.STONE);

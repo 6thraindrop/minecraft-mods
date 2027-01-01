@@ -37,11 +37,15 @@ class SeedItem extends BlockItem {
 		if (Climate.LIMITS_GROWTH) {
 			builder.accept(line("climate", this.crop.needs().climates(), Climate::displayName));
 		}
+		// 나무의 제철은 심는 때가 아니라 열매가 여는 때다
+		addSeasons(this.crop, this.crop.kind() == CropDefinition.Kind.TREE ? "fruit_season" : "season", builder);
+	}
+
+	/** 계절 모드가 있으면 제철을 적는다. */
+	static void addSeasons(final CropDefinition crop, final String label, final Consumer<Component> builder) {
 		if (Season.isTracked()) {
-			// 나무의 제철은 심는 때가 아니라 열매가 여는 때다
-			String label = this.crop.kind() == CropDefinition.Kind.TREE ? "fruit_season" : "season";
-			List<Season> usual = this.seasons(false);
-			List<Season> tropical = this.seasons(true);
+			List<Season> usual = seasons(crop, false);
+			List<Season> tropical = seasons(crop, true);
 			if (!usual.isEmpty()) {
 				builder.accept(line(label, usual, Season::displayName));
 			}
@@ -52,8 +56,8 @@ class SeedItem extends BlockItem {
 	}
 
 	/** 사계절이 있는 곳이나 열대에서의 제철. 기후 모드가 있으면 그곳에서 자라지 않는 작물에는 없다. */
-	private List<Season> seasons(final boolean tropical) {
-		Set<Season> seasons = this.crop.seasons();
+	private static List<Season> seasons(final CropDefinition crop, final boolean tropical) {
+		Set<Season> seasons = crop.seasons();
 		return Stream.of(Season.values())
 			.filter(season -> season.isTropical() == tropical && (Climate.LIMITS_GROWTH ? seasons.contains(season) : season.suits(seasons)))
 			.toList();

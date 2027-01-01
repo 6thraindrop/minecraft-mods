@@ -1,5 +1,6 @@
 package bountifulcrops.test;
 
+import bountifulcrops.core.Growing;
 import bountifulcrops.core.HangingFruitBlock;
 import java.util.ArrayList;
 import java.util.List;
@@ -75,6 +76,11 @@ abstract class RuleTest {
 			}
 			state.randomTick(level, absolute, level.getRandom());
 		}
+	}
+
+	/** 버섯이 자랄 만큼 어두워진 다음에 한다. 빛은 다른 스레드가 계산하므로 틱을 세지 않고 바뀔 때까지 기다린다. */
+	static void whenDark(final GameTestHelper test, final Runnable check) {
+		test.startSequence().thenWaitUntil(() -> expect(test, Growing.isDarkEnough(test.getLevel(), test.absolutePos(CROP)), "아직 어두워지지 않았다")).thenExecute(check::run).thenExecute(test::succeed);
 	}
 
 	/** 아이템을 들고 블록의 윗면을 누른다. */

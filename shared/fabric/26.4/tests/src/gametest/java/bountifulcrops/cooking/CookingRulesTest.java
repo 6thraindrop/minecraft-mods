@@ -296,7 +296,8 @@ public class CookingRulesTest {
 		return found;
 	}
 
-	@GameTest(skyAccess = true, maxTicks = 300)
+	// 시험 서버는 쉬지 않고 돌아 300틱도 0.2초가 안 된다. 빛은 다른 스레드가 계산하므로 넉넉히 기다린다
+	@GameTest(skyAccess = true, maxTicks = 20000)
 	public void saltPanDriesSeawaterInBrightLight(final GameTestHelper test) {
 		Block pan = BountifulCooking.SALT_PAN;
 		Player player = test.makeMockPlayer(GameType.SURVIVAL);

@@ -10,6 +10,19 @@ Skip this page if you are installing the mods for the first time.
 2. Delete the old files from your `mods` folder.
 3. Add the new files. Update the six crop mods, Picky Climate and Farming Season together.
 
+## Crop mods, Picky Climate and Farming Season 0.1.8, Bountiful Seas 0.1.4
+
+- With Farming Season, harvested crops that have separate seeds, tree fruit and seaweed now show their season too.
+- The names of game rules are now translated on 1.20 to 1.21.10 (0.1.7).
+
+## Fixes released since 2026-12-30
+
+- **Metabolism Boost 0.1.5:** Healing costs food only for the health that comes back. Losing a lot of maximum health no longer empties the hunger bar, and changing armor no longer takes exhaustion away.
+- **Currency Reform 0.2.4:** In Creative mode, money taken out of a wallet no longer disappears when your inventory is full.
+- **Grindset Villager 0.1.5:** Registries, the auto-trader, the guard post, the granary and the family home have new crafting layouts. The ingredients are the same. Farmers pick up everything they harvest with a right-click, and an auto-trader's money no longer disappears when a Creative player's inventory is full.
+- **Patina Circuits 0.1.5:** The circuit meter also reports devices in unloaded chunks.
+- **Aquaworks 0.1.4:** Blocks cleared when a paddy floods no longer risk losing the data stored in them.
+
 ## Crop mods, Picky Climate and Farming Season 0.1.6
 
 - Farmer villagers no longer break ripe water crops such as rice and wasabi. They now leave water crops alone.

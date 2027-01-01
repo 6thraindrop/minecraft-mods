@@ -16,6 +16,7 @@ import net.minecraft.resources.ResourceKey;
 public class BountifulFishingClient implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
+		SeasonTooltip.init();
 		MenuScreens.ScreenConstructor<TrapMenu, TrapScreen> trap = TrapScreen::new;
 		Registry.register(BuiltInClientRegistries.MENU_SCREEN, ResourceKey.create(ClientRegistries.MENU_SCREEN, BountifulFishing.id("fish_trap")), trap);
 		// 펼친 그물은 두 칸 크기로 보인다

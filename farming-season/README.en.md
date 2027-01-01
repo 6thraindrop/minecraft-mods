@@ -9,12 +9,12 @@ Four seasons, plus rainy and dry seasons in the tropics
 
 | Minecraft | Download |
 |---|---|
-| 26.3 to 26.4.1 | [farming-season-0.1.6.jar](fabric/26.3-26.4/farming-season-0.1.6.jar) |
-| 26.1 to 26.2 | [farming-season-0.1.6+26.1-26.2.jar](fabric/26.1-26.2/farming-season-0.1.6+26.1-26.2.jar) |
-| 1.21.5 to 1.21.11 | [farming-season-0.1.7+1.21.5-1.21.11.jar](fabric/1.21.5-1.21.11/farming-season-0.1.7+1.21.5-1.21.11.jar) |
-| 1.21.2 to 1.21.4 | [farming-season-0.1.7+1.21.2-1.21.4.jar](fabric/1.21.2-1.21.4/farming-season-0.1.7+1.21.2-1.21.4.jar) |
-| 1.20.5 to 1.21.1 | [farming-season-0.1.7+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/farming-season-0.1.7+1.20.5-1.21.1.jar) |
-| 1.20 to 1.20.4 | [farming-season-0.1.7+1.20-1.20.4.jar](fabric/1.20-1.20.4/farming-season-0.1.7+1.20-1.20.4.jar) |
+| 26.3 to 26.4.1 | [farming-season-0.1.8.jar](fabric/26.3-26.4/farming-season-0.1.8.jar) |
+| 26.1 to 26.2 | [farming-season-0.1.8+26.1-26.2.jar](fabric/26.1-26.2/farming-season-0.1.8+26.1-26.2.jar) |
+| 1.21.5 to 1.21.11 | [farming-season-0.1.8+1.21.5-1.21.11.jar](fabric/1.21.5-1.21.11/farming-season-0.1.8+1.21.5-1.21.11.jar) |
+| 1.21.2 to 1.21.4 | [farming-season-0.1.8+1.21.2-1.21.4.jar](fabric/1.21.2-1.21.4/farming-season-0.1.8+1.21.2-1.21.4.jar) |
+| 1.20.5 to 1.21.1 | [farming-season-0.1.8+1.20.5-1.21.1.jar](fabric/1.20.5-1.21.1/farming-season-0.1.8+1.20.5-1.21.1.jar) |
+| 1.20 to 1.20.4 | [farming-season-0.1.8+1.20-1.20.4.jar](fabric/1.20-1.20.4/farming-season-0.1.8+1.20-1.20.4.jar) |
 
 Crops get growing seasons, and the land changes color and gets snow through the year.
 
@@ -30,6 +30,7 @@ Crops get growing seasons, and the land changes color and gets snow through the 
 - Crops grow only in season and stop out of season. With [Picky Climate](../picky-climate/README.en.md) they also need the right climate.
 - Without Picky Climate, tropical crops planted where there are four seasons grow in summer and autumn instead of the rainy season, and in winter and spring instead of the dry season. Other crops planted in the tropics do the opposite.
 - Crops that are not in season wither in winter, and in the tropical dry season. In dry biomes such as deserts they only stop in winter.
+- Seeds, saplings and harvested crops show their season.
 - Trees and mushrooms never wither. A tree's season is when it bears fruit.
 - Under a [greenhouse](../shared/GROWING.en.md#greenhouse) roof the season does not matter.
 
@@ -49,7 +50,7 @@ Crops get growing seasons, and the land changes color and gets snow through the 
 
 - **The six crop mods:** every crop has its own season.
 - **Picky Climate:** crops grow only in biomes with the right climate.
-- **Bountiful Seas:** seaweed grows faster in season.
+- **Bountiful Seas:** seaweed grows faster in season, and its items show the season.
 
 ## Installation
 
