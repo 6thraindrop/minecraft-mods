@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:sulfur_slab"
+  ],
+  "result": {
+    "id": "slabs:sulfur_mini",
+    "count": 4
+  }
+}

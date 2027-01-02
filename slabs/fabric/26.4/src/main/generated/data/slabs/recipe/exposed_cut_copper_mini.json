@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:exposed_cut_copper_slab"
+  ],
+  "result": {
+    "id": "slabs:exposed_cut_copper_mini",
+    "count": 4
+  }
+}

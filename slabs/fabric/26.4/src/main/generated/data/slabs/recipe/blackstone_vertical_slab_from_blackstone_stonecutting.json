@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:blackstone",
+  "result": {
+    "id": "slabs:blackstone_vertical_slab",
+    "count": 2
+  }
+}

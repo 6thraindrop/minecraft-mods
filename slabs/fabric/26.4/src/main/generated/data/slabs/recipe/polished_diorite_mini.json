@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:polished_diorite_slab"
+  ],
+  "result": {
+    "id": "slabs:polished_diorite_mini",
+    "count": 4
+  }
+}

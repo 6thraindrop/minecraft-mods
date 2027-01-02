@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "slabs:slab_from_minis",
+  "key": {
+    "#": "slabs:yellow_wool_mini"
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:yellow_wool_slab"
+  }
+}

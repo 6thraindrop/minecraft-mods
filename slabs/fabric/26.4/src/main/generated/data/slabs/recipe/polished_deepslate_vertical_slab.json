@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "slabs:vertical_slab",
+  "key": {
+    "#": "minecraft:polished_deepslate_slab"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "slabs:polished_deepslate_vertical_slab",
+    "count": 3
+  }
+}

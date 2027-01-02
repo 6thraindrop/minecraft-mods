@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "axis=x,place=low": {
+      "model": "slabs:block/yellow_concrete_vertical_slab",
+      "y": 270,
+      "uvlock": true
+    },
+    "axis=x,place=middle": {
+      "model": "slabs:block/yellow_concrete_vertical_slab_middle",
+      "y": 90,
+      "uvlock": true
+    },
+    "axis=x,place=high": {
+      "model": "slabs:block/yellow_concrete_vertical_slab",
+      "y": 90,
+      "uvlock": true
+    },
+    "axis=x,place=double": {
+      "model": "minecraft:block/yellow_concrete"
+    },
+    "axis=z,place=low": {
+      "model": "slabs:block/yellow_concrete_vertical_slab"
+    },
+    "axis=z,place=middle": {
+      "model": "slabs:block/yellow_concrete_vertical_slab_middle"
+    },
+    "axis=z,place=high": {
+      "model": "slabs:block/yellow_concrete_vertical_slab",
+      "y": 180,
+      "uvlock": true
+    },
+    "axis=z,place=double": {
+      "model": "minecraft:block/yellow_concrete"
+    }
+  }
+}

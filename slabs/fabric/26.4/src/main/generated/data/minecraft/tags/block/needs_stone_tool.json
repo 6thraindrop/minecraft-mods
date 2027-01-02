@@ -1,0 +1,28 @@
+{
+  "values": [
+    "slabs:cut_copper_middle_slab",
+    "slabs:exposed_cut_copper_middle_slab",
+    "slabs:oxidized_cut_copper_middle_slab",
+    "slabs:waxed_cut_copper_middle_slab",
+    "slabs:waxed_exposed_cut_copper_middle_slab",
+    "slabs:waxed_oxidized_cut_copper_middle_slab",
+    "slabs:waxed_weathered_cut_copper_middle_slab",
+    "slabs:weathered_cut_copper_middle_slab",
+    "slabs:cut_copper_vertical_slab",
+    "slabs:exposed_cut_copper_vertical_slab",
+    "slabs:oxidized_cut_copper_vertical_slab",
+    "slabs:waxed_cut_copper_vertical_slab",
+    "slabs:waxed_exposed_cut_copper_vertical_slab",
+    "slabs:waxed_oxidized_cut_copper_vertical_slab",
+    "slabs:waxed_weathered_cut_copper_vertical_slab",
+    "slabs:weathered_cut_copper_vertical_slab",
+    "slabs:cut_copper_mini",
+    "slabs:exposed_cut_copper_mini",
+    "slabs:oxidized_cut_copper_mini",
+    "slabs:waxed_cut_copper_mini",
+    "slabs:waxed_exposed_cut_copper_mini",
+    "slabs:waxed_oxidized_cut_copper_mini",
+    "slabs:waxed_weathered_cut_copper_mini",
+    "slabs:weathered_cut_copper_mini"
+  ]
+}

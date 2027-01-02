@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:waxed_cut_copper_mini",
+  "ingredients": [
+    "slabs:cut_copper_mini",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "slabs:waxed_cut_copper_mini"
+  }
+}

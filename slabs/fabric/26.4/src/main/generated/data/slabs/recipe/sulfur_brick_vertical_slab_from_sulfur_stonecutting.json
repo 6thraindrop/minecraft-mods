@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:sulfur",
+  "result": {
+    "id": "slabs:sulfur_brick_vertical_slab",
+    "count": 2
+  }
+}

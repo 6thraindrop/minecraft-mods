@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:tuff_slab"
+  ],
+  "result": {
+    "id": "slabs:tuff_mini",
+    "count": 4
+  }
+}

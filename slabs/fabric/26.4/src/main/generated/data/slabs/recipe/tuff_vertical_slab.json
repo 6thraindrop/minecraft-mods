@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "slabs:vertical_slab",
+  "key": {
+    "#": "minecraft:tuff_slab"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "slabs:tuff_vertical_slab",
+    "count": 3
+  }
+}

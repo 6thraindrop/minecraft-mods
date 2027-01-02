@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:granite",
+  "result": {
+    "id": "slabs:granite_vertical_slab",
+    "count": 2
+  }
+}

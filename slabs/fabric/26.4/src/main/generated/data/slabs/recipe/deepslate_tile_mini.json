@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:deepslate_tile_slab"
+  ],
+  "result": {
+    "id": "slabs:deepslate_tile_mini",
+    "count": 4
+  }
+}

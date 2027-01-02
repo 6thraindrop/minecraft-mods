@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:spruce_slab"
+  ],
+  "result": {
+    "id": "slabs:spruce_mini",
+    "count": 4
+  }
+}

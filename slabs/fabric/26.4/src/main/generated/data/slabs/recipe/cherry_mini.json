@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:cherry_slab"
+  ],
+  "result": {
+    "id": "slabs:cherry_mini",
+    "count": 4
+  }
+}

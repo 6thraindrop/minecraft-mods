@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "slabs:vertical_slab",
+  "key": {
+    "#": "minecraft:yellow_wool_slab"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "slabs:yellow_wool_vertical_slab",
+    "count": 3
+  }
+}

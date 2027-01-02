@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:quartz_block",
+  "result": {
+    "id": "slabs:quartz_vertical_slab",
+    "count": 2
+  }
+}

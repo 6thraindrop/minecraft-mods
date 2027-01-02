@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:cobbled_deepslate_slab"
+  ],
+  "result": {
+    "id": "slabs:cobbled_deepslate_mini",
+    "count": 4
+  }
+}

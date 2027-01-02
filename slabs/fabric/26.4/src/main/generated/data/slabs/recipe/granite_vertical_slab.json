@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "slabs:vertical_slab",
+  "key": {
+    "#": "minecraft:granite_slab"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "slabs:granite_vertical_slab",
+    "count": 3
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "slabs:vertical_slab",
+  "key": {
+    "#": "minecraft:orange_wool_slab"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "slabs:orange_wool_vertical_slab",
+    "count": 3
+  }
+}

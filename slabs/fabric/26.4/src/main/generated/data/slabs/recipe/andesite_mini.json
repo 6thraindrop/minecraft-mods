@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:andesite_slab"
+  ],
+  "result": {
+    "id": "slabs:andesite_mini",
+    "count": 4
+  }
+}

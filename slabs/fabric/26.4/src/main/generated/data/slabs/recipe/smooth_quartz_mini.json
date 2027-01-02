@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:smooth_quartz_slab"
+  ],
+  "result": {
+    "id": "slabs:smooth_quartz_mini",
+    "count": 4
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "slabs:stone_mini",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": 2,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "slabs:stone_mini",
+                "state": {
+                  "count": "2"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 3,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "slabs:stone_mini",
+                "state": {
+                  "count": "3"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 4,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "slabs:stone_mini",
+                "state": {
+                  "count": "4"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 5,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "slabs:stone_mini",
+                "state": {
+                  "count": "5"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 6,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "slabs:stone_mini",
+                "state": {
+                  "count": "6"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 7,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "slabs:stone_mini",
+                "state": {
+                  "count": "7"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 8,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "slabs:stone_mini",
+                "state": {
+                  "count": "8"
+                }
+              }
+            },
+            {
+              "type": "minecraft:explosion_decay"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "slabs:blocks/stone_mini"
+}

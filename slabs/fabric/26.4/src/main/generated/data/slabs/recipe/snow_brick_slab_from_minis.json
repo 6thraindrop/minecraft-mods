@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "slabs:slab_from_minis",
+  "key": {
+    "#": "slabs:snow_brick_mini"
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:snow_brick_slab"
+  }
+}

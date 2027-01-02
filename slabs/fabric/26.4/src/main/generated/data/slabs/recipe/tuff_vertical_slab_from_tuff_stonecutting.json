@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:tuff",
+  "result": {
+    "id": "slabs:tuff_vertical_slab",
+    "count": 2
+  }
+}

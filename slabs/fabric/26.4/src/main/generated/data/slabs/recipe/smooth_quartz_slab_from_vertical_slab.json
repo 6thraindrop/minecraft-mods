@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:slab_from_vertical_slab",
+  "ingredients": [
+    "slabs:smooth_quartz_vertical_slab"
+  ],
+  "result": {
+    "id": "minecraft:smooth_quartz_slab"
+  }
+}

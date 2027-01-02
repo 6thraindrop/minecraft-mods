@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:slab_from_vertical_slab",
+  "ingredients": [
+    "slabs:purple_concrete_vertical_slab"
+  ],
+  "result": {
+    "id": "minecraft:purple_concrete_slab"
+  }
+}

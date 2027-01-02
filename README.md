@@ -2,7 +2,7 @@
 
 한국어 | [English](README.en.md)
 
-직접 만든 마인크래프트 모드 18개의 설명서와 내려받기입니다. 모두 Minecraft Java Edition의 Fabric용입니다. 마음에 드는 것 하나만 깔아도 되고, 함께 깔면 기능이 이어집니다.
+직접 만든 마인크래프트 모드 19개의 설명서와 내려받기입니다. 모두 Minecraft Java Edition의 Fabric용입니다. 마음에 드는 것 하나만 깔아도 되고, 함께 깔면 기능이 이어집니다.
 
 **차례**
 
@@ -47,6 +47,12 @@
 | [Currency Reform](currency-reform/README.md) | 에메랄드 대신 동전으로 거래하고, 한 번에 여러 번 거래하기 | 26.4~26.4.1<br>26.1~26.3<br>1.21.5~1.21.11<br>1.21.2~1.21.4<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.2.4](currency-reform/fabric/26.4/currency-reform-0.2.4.jar)<br>[26.1~26.3용](currency-reform/fabric/26.1-26.3/currency-reform-0.2.4+26.1-26.3.jar)<br>[1.21.5~1.21.11용](currency-reform/fabric/1.21.5-1.21.11/currency-reform-0.2.4+1.21.5-1.21.11.jar)<br>[1.21.2~1.21.4용](currency-reform/fabric/1.21.2-1.21.4/currency-reform-0.2.4+1.21.2-1.21.4.jar)<br>[1.20.5~1.21.1용](currency-reform/fabric/1.20.5-1.21.1/currency-reform-0.2.4+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](currency-reform/fabric/1.20-1.20.4/currency-reform-0.2.4+1.20-1.20.4.jar) |
 | [Grindset Villager](grindset-villager/README.md) | 주민을 등록해 한곳에서 거래하고, 일을 맡기고, 렉을 줄이기 | 26.4~26.4.1<br>26.1~26.3<br>1.21.5~1.21.11<br>1.21.2~1.21.4<br>1.20.5~1.21.1<br>1.20~1.20.4 | 유니버설 | [0.1.5](grindset-villager/fabric/26.4/grindset-villager-0.1.5.jar)<br>[26.1~26.3용](grindset-villager/fabric/26.1-26.3/grindset-villager-0.1.5+26.1-26.3.jar)<br>[1.21.5~1.21.11용](grindset-villager/fabric/1.21.5-1.21.11/grindset-villager-0.1.5+1.21.5-1.21.11.jar)<br>[1.21.2~1.21.4용](grindset-villager/fabric/1.21.2-1.21.4/grindset-villager-0.1.5+1.21.2-1.21.4.jar)<br>[1.20.5~1.21.1용](grindset-villager/fabric/1.20.5-1.21.1/grindset-villager-0.1.5+1.20.5-1.21.1.jar)<br>[1.20~1.20.4용](grindset-villager/fabric/1.20-1.20.4/grindset-villager-0.1.5+1.20-1.20.4.jar) |
 
+### 건축
+
+| 모드 | 하는 일 | 마인크래프트 | 환경 | 내려받기 |
+|---|---|---|---|---|
+| [Slabs!](slabs/README.md) | 반 블록을 가운데에도, 세로로도 놓고, 더 작은 미니로 꾸밉니다 | 26.4~26.4.1 | 유니버설 | [0.1.0](slabs/fabric/26.4/slabs-0.1.0.jar) |
+
 ### 회로와 편의
 
 | 모드 | 하는 일 | 마인크래프트 | 환경 | 내려받기 |
@@ -58,7 +64,7 @@
 
 ## 설치하는 법
 
-1. 위의 표에서 쓰는 마인크래프트 버전에 맞는 모드를 고릅니다. 18개를 모두 함께 쓰려면 26.4나 26.4.1이어야 합니다. Patina Circuits를 뺀 17개는 26.1부터 26.4.1까지 어느 버전에서나 함께 쓸 수 있습니다.
+1. 위의 표에서 쓰는 마인크래프트 버전에 맞는 모드를 고릅니다. 19개를 모두 함께 쓰려면 26.4나 26.4.1이어야 합니다. Patina Circuits와 Slabs!를 뺀 17개는 26.1부터 26.4.1까지 어느 버전에서나 함께 쓸 수 있습니다.
 2. 그 버전에 [Fabric](https://fabricmc.net/use/installer/)을 설치합니다. Fabric Loader 0.20.1 이상이 필요합니다.
 3. `mods` 폴더를 엽니다. 없으면 새로 만듭니다.
    - Windows: `%APPDATA%\.minecraft\mods`
@@ -105,7 +111,7 @@ flowchart LR
 | Currency Reform | 작물 모드 6개, Bountiful Seas, Thousand Dishes, Grindset Villager | 주민과 에메랄드 대신 동전으로 거래합니다 |
 | Metabolism Boost | Too Many Hearts | 늘어난 배고픔 최대치가 숫자로 나옵니다 |
 
-Patina Circuits, Lightpath, Tread Lightly는 다른 모드와 이어지는 기능이 없습니다.
+Patina Circuits, Lightpath, Tread Lightly, Slabs!는 다른 모드와 이어지는 기능이 없습니다.
 
 ## 문제가 생겼을 때
 

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:packed_ice_brick_slab"
+  ],
+  "result": {
+    "id": "slabs:packed_ice_brick_mini",
+    "count": 4
+  }
+}

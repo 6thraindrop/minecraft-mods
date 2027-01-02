@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:calcite_slab"
+  ],
+  "result": {
+    "id": "slabs:calcite_mini",
+    "count": 4
+  }
+}

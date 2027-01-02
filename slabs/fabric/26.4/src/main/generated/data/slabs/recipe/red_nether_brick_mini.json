@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:red_nether_brick_slab"
+  ],
+  "result": {
+    "id": "slabs:red_nether_brick_mini",
+    "count": 4
+  }
+}

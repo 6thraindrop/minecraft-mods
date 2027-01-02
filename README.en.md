@@ -2,7 +2,7 @@
 
 [한국어](README.md) | English
 
-The manual and downloads for 18 homemade Minecraft mods. All of them are for Fabric on Minecraft Java Edition. Each mod works on its own, and they work with each other when installed together.
+The manual and downloads for 19 homemade Minecraft mods. All of them are for Fabric on Minecraft Java Edition. Each mod works on its own, and they work with each other when installed together.
 
 **Contents**
 
@@ -47,6 +47,12 @@ Environment says where a mod must be installed for multiplayer. In single player
 | [Currency Reform](currency-reform/README.en.md) | Trade with coins instead of emeralds, many trades at a click | 26.4 to 26.4.1<br>26.1 to 26.3<br>1.21.5 to 1.21.11<br>1.21.2 to 1.21.4<br>1.20.5 to 1.21.1<br>1.20 to 1.20.4 | Universal | [0.2.4](currency-reform/fabric/26.4/currency-reform-0.2.4.jar)<br>[for 26.1 to 26.3](currency-reform/fabric/26.1-26.3/currency-reform-0.2.4+26.1-26.3.jar)<br>[for 1.21.5 to 1.21.11](currency-reform/fabric/1.21.5-1.21.11/currency-reform-0.2.4+1.21.5-1.21.11.jar)<br>[for 1.21.2 to 1.21.4](currency-reform/fabric/1.21.2-1.21.4/currency-reform-0.2.4+1.21.2-1.21.4.jar)<br>[for 1.20.5 to 1.21.1](currency-reform/fabric/1.20.5-1.21.1/currency-reform-0.2.4+1.20.5-1.21.1.jar)<br>[for 1.20 to 1.20.4](currency-reform/fabric/1.20-1.20.4/currency-reform-0.2.4+1.20-1.20.4.jar) |
 | [Grindset Villager](grindset-villager/README.en.md) | Register villagers to trade in one place, put them to work and cut lag | 26.4 to 26.4.1<br>26.1 to 26.3<br>1.21.5 to 1.21.11<br>1.21.2 to 1.21.4<br>1.20.5 to 1.21.1<br>1.20 to 1.20.4 | Universal | [0.1.5](grindset-villager/fabric/26.4/grindset-villager-0.1.5.jar)<br>[for 26.1 to 26.3](grindset-villager/fabric/26.1-26.3/grindset-villager-0.1.5+26.1-26.3.jar)<br>[for 1.21.5 to 1.21.11](grindset-villager/fabric/1.21.5-1.21.11/grindset-villager-0.1.5+1.21.5-1.21.11.jar)<br>[for 1.21.2 to 1.21.4](grindset-villager/fabric/1.21.2-1.21.4/grindset-villager-0.1.5+1.21.2-1.21.4.jar)<br>[for 1.20.5 to 1.21.1](grindset-villager/fabric/1.20.5-1.21.1/grindset-villager-0.1.5+1.20.5-1.21.1.jar)<br>[for 1.20 to 1.20.4](grindset-villager/fabric/1.20-1.20.4/grindset-villager-0.1.5+1.20-1.20.4.jar) |
 
+### Building blocks
+
+| Mod | What it does | Minecraft | Environment | Download |
+|---|---|---|---|---|
+| [Slabs!](slabs/README.en.md) | Slabs that sit in the middle or stand upright, and smaller minis for detail | 26.4 to 26.4.1 | Universal | [0.1.0](slabs/fabric/26.4/slabs-0.1.0.jar) |
+
 ### Redstone and utilities
 
 | Mod | What it does | Minecraft | Environment | Download |
@@ -58,7 +64,7 @@ Environment says where a mod must be installed for multiplayer. In single player
 
 ## Installation
 
-1. In the tables above, pick mods that support your Minecraft version. To use all 18 together, you need 26.4 or 26.4.1. Without Patina Circuits, the other 17 work together on every version from 26.1 to 26.4.1.
+1. In the tables above, pick mods that support your Minecraft version. To use all 19 together, you need 26.4 or 26.4.1. Without Patina Circuits and Slabs!, the other 17 work together on every version from 26.1 to 26.4.1.
 2. Install [Fabric](https://fabricmc.net/use/installer/) for that version. Fabric Loader 0.20.1 or later is required.
 3. Open your `mods` folder. Create it if it is not there.
    - Windows: `%APPDATA%\.minecraft\mods`
@@ -105,7 +111,7 @@ flowchart LR
 | Currency Reform | Six crop mods, Bountiful Seas, Thousand Dishes, Grindset Villager | Villagers trade with coins instead of emeralds |
 | Metabolism Boost | Too Many Hearts | The raised food maximum is shown as a number |
 
-Patina Circuits, Lightpath and Tread Lightly have no features that depend on other mods.
+Patina Circuits, Lightpath, Tread Lightly and Slabs! have no features that depend on other mods.
 
 ## Troubleshooting
 

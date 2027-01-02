@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:brown_concrete",
+  "result": {
+    "id": "slabs:brown_concrete_vertical_slab",
+    "count": 2
+  }
+}

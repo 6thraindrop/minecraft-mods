@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "slabs",
+	"version": "${version}",
+	"name": "Slabs!",
+	"description": "Slabs that stand upright or sit in the middle of a block, and minis for finer building.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["slabs.Slabs"],
+		"client": ["slabs.client.SlabsClient"]
+	},
+	"mixins": ["slabs.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

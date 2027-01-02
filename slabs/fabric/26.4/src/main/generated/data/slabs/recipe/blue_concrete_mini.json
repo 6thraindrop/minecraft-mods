@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:blue_concrete_slab"
+  ],
+  "result": {
+    "id": "slabs:blue_concrete_mini",
+    "count": 4
+  }
+}

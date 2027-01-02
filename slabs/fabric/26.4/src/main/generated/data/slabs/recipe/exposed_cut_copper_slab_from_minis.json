@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "slabs:slab_from_minis",
+  "key": {
+    "#": "slabs:exposed_cut_copper_mini"
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "minecraft:exposed_cut_copper_slab"
+  }
+}

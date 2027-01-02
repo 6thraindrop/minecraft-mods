@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:mini",
+  "ingredients": [
+    "minecraft:orange_wool_slab"
+  ],
+  "result": {
+    "id": "slabs:orange_wool_mini",
+    "count": 4
+  }
+}

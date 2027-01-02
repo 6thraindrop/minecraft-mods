@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:smooth_sandstone",
+  "result": {
+    "id": "slabs:smooth_sandstone_vertical_slab",
+    "count": 2
+  }
+}

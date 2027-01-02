@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:weathered_cut_copper",
+  "result": {
+    "id": "slabs:weathered_cut_copper_vertical_slab",
+    "count": 2
+  }
+}

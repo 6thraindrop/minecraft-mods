@@ -1,0 +1,11 @@
+{
+	"schemaVersion": 1,
+	"id": "slabs_test",
+	"version": "1.0.0",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": ["slabs.test.PlaceTest", "slabs.test.GhostTest", "slabs.test.MaterialTest"],
+		"fabric-client-gametest": ["slabs.test.LookTest", "slabs.test.GhostLookTest"]
+	},
+	"depends": { "slabs": "*" }
+}

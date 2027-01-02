@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slabs:waxed_weathered_cut_copper_vertical_slab",
+  "ingredients": [
+    "slabs:weathered_cut_copper_vertical_slab",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "slabs:waxed_weathered_cut_copper_vertical_slab"
+  }
+}

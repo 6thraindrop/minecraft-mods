@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:cobblestone",
+  "result": {
+    "id": "slabs:cobblestone_vertical_slab",
+    "count": 2
+  }
+}
